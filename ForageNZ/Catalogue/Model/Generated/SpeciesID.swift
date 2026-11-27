@@ -80,6 +80,7 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case caulerpaParvifolia = "caulerpa-parvifolia"
     case celery = "celery"
     case celeryLeavedButtercup = "celery-leaved-buttercup"
+    case centuryPlant = "century-plant"
     case chalciporusAurantiacus = "chalciporus-aurantiacus"
     case chathamIslandIcePlant = "chatham-island-ice-plant"
     case cheeseweedMallow = "cheeseweed-mallow"

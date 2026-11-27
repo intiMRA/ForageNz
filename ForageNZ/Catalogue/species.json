@@ -91341,6 +91341,13 @@
         "name" : "Soap aloe",
         "risk" : "toxic",
         "scientificName" : "Aloe maculata"
+      },
+      {
+        "entry" : "century-plant",
+        "howToTell" : "Size and stem tell them apart. Candelabra aloe is a shrub up to 5 m tall with branching stems that keep their dead leaves; its leaves are up to 60 cm long and 7 cm wide, with a long tapering tip and yellow teeth about 4 mm long, 1–1.5 cm apart, and its flowers are orange to scarlet in dense erect spikes 20–40 cm long on stalks up to 60 cm. Century plant is stemless: one huge rosette of fleshy grey-green leaves 1–2 m long and about 15 cm wide, each ending in a stout conical spine about 2.5 cm long, with grey-brown teeth up to 5 mm long set about 4 cm apart, and after 10–15 years it sends up a woody stalk 7–10 m tall with a candelabra-like panicle of many yellow flowers. Both have toothed, fleshy, greyish-green leaves in rosettes and both grow on coastal banks and cliffs, so leaf colour and general shape do not separate them; tooth size alone does not either (4 mm against up to 5 mm). Sources give leaf size only for mature plants, so judge a small rosette by its stem, tooth spacing and, when present, its flowers. Century plant is not food: the fresh sap holds calcium oxalate crystals that irritate the skin and can blister it.",
+        "name" : "Century plant",
+        "risk" : "toxic",
+        "scientificName" : "Agave americana"
       }
     ],
     "months" : [
@@ -91400,7 +91407,8 @@
       "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2670.json, 8 staged, each with at least 2 agreeing identifications) and picked by eye against the identification text: Glenduan 7071, New Zealand (CC BY), Port Levy 8972, New Zealand (CC BY), Redcliffs, Christchurch 8081, New Zealand (CC BY), Golden Bay, Collingwood, Beach Road (CC0); the frames from North Island, Whangamatā, Waikato, NZ, Birdlings Flat, New Zealand, Kuku Beach 5570, New Zealand, Te Waipounamu / South Island, Christchurch, Canterbury, NZ not used.",
       "Food draft 27/11/2026 (owner 27/11/2026, asked whether candelabra aloe should be food: '1 yes as draft i'll find out more'): group greens, caution careRequired, edible parts from PROTA (PFAF repeats it); no preparation is sourced, so preparation is left empty and the entry stays a draft until the owner finds one. The latex warning stays. The doNotEat caution line above is superseded; its NC State and PROTA hazard facts are kept in the warning.",
       "Lookalikes 27/11/2026, candelabra aloe ↔ soap aloe (owner 27/11/2026: '2 sure'): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Aloe saponaria' (soap aloe: leaves, spots, teeth, flat-topped racemes, scapes) and PROTA 'Aloe arborescens Mill.' (candelabra aloe: habit, leaves, teeth, racemes, flowers; no spots described), both in the identification sources; ranges overlap (Northland to Canterbury).",
-      "Held card 27/11/2026, for soap aloe's page once candelabra aloe ships (a shipped card can't open a draft): risk 'unknown'; howToTell: Look at the leaves and the flower heads. Soap aloe's leaves are marked with many white oblong spots in irregular bands across the leaf, and are short and broad, 15–30 cm long and 5–12 cm wide, dark green or purple-tinged, with brown teeth about 10 mm apart; candelabra aloe's description gives greyish-green leaves (reddish in dry conditions) with no spots, up to 60 cm long and 7 cm wide, with firm yellow teeth 1–1.5 cm apart. Soap aloe grows as low clumps of rosettes with little or no stem and carries its flowers in a dense, flat-topped head 10–12 cm long on a stalk 40–100 cm high; candelabra aloe is a branching shrub up to 5 m tall whose stems keep their dead leaves, with its flowers in erect cylindrical spikes 20–40 cm long. What does not separate them: both have fleshy, toothed leaves in rosettes and tubular orange to red flowers 3.5–4.5 cm long, and both grow wild on coastal banks and dunes from Northland to Canterbury. Candelabra aloe's leaves are eaten as a vegetable in Japan, but its latex also causes cramping and diarrhoea, and no safe preparation is given (see its page)."
+      "Held card 27/11/2026, for soap aloe's page once candelabra aloe ships (a shipped card can't open a draft): risk 'unknown'; howToTell: Look at the leaves and the flower heads. Soap aloe's leaves are marked with many white oblong spots in irregular bands across the leaf, and are short and broad, 15–30 cm long and 5–12 cm wide, dark green or purple-tinged, with brown teeth about 10 mm apart; candelabra aloe's description gives greyish-green leaves (reddish in dry conditions) with no spots, up to 60 cm long and 7 cm wide, with firm yellow teeth 1–1.5 cm apart. Soap aloe grows as low clumps of rosettes with little or no stem and carries its flowers in a dense, flat-topped head 10–12 cm long on a stalk 40–100 cm high; candelabra aloe is a branching shrub up to 5 m tall whose stems keep their dead leaves, with its flowers in erect cylindrical spikes 20–40 cm long. What does not separate them: both have fleshy, toothed leaves in rosettes and tubular orange to red flowers 3.5–4.5 cm long, and both grow wild on coastal banks and dunes from Northland to Canterbury. Candelabra aloe's leaves are eaten as a vegetable in Japan, but its latex also causes cramping and diarrhoea, and no safe preparation is given (see its page).",
+      "Lookalike card to century plant 27/11/2026 (owner 27/11/2026: '2 sure', on cards between the aloes and century plant): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Agave americana L.' and this entry's identification sources; ranges overlap."
     ],
     "sourcingNote" : "Owed a preparation for the leaves: the owner is finding out how they are prepared and eaten (owner 27/11/2026: 'yes as draft i'll find out more'). When it ships, add the held card from soap aloe back to it (its text is in the 27/11/2026 held-card sources line here).",
     "summary" : {
@@ -91464,7 +91472,13 @@
       "text" : "Plant acaulescent, densely caespitose, or a caulescent basal rosette. Leaves 12-20 in a dense rosette, 15-30 × 5-12 cm, c. 5 mm thick, lanceolate, erect and spreading, ± recurved near apex, flat to ± canaliculate, dark green or purple-tinged, with glaucous frosting and numerous white oblong spots in irregular transverse bands, margins cartilaginous, sinuate-dentate with brown horny pungent teeth 3-5 mm long and c. 10 mm distant. Scapes simple or branched, 40-100 cm high, racemes 10-12 × 12-16 cm, densely capitate. Flowers yellow, salmon-pink, orange to red, erect, later drooping; pedicels 35-45 mm long, bracteate; segments 3.5-4.5 cm long, connate below with tube twice as long as spreading lobes. Capsule 2.5-4 cm long, globose-trigonous.\n[From: Healy & Edgar (1980) Flora of New Zealand. Volume 3.]"
     },
     "lookalikes" : [
-
+      {
+        "entry" : "century-plant",
+        "howToTell" : "Size and flower stalk tell them apart. Soap aloe has 12–20 leaves 15–30 cm long and 5–12 cm wide, dark green or purple-tinged with a frosting and numerous white oblong spots in irregular bands, brown pungent teeth 3–5 mm long about 10 mm apart, and flower stalks 40–100 cm high with dense heads of yellow, salmon-pink, orange or red flowers. Century plant is a huge stemless rosette of grey-green leaves 1–2 m long and about 15 cm wide, tipped by a stout conical spine about 2.5 cm long, with teeth about 4 cm apart, no white spots in its description, and a woody flower stalk 7–10 m tall carrying a candelabra-like panicle of many yellow flowers. Flower colour does not separate them reliably, because both can be yellow, and tooth size does not either (3–5 mm against up to 5 mm). Sources give leaf size only for mature plants, so for a small rosette check for white spots, tooth spacing and the flower stalk. Century plant is not food: the fresh sap holds calcium oxalate crystals that irritate the skin and can blister it.",
+        "name" : "Century plant",
+        "risk" : "toxic",
+        "scientificName" : "Agave americana"
+      }
     ],
     "months" : [
 
@@ -91522,7 +91536,8 @@
       "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2670.json, 8 staged, each with at least 2 agreeing identifications) and picked by eye against the identification text: Mahurangi East (CC BY), Okitu, Gisborne, New Zealand (CC BY), Far North District, Northland, New Zealand (CC BY), Melrose, Wellington, New Zealand (CC BY); the frames from West Coast 7825, New Zealand, New Zealand, Roseneath, Wellington, New Zealand, Te Waipounamu/South Island, Oamaru, Otago, NZ not used.",
       "Shipped 27/11/2026: finished, with no non-food use written or planned, so it is not held as a use-review draft (owner's rule that a finished draft with no use ships, as for bush lily).",
       "Lookalikes 27/11/2026, candelabra aloe ↔ soap aloe (owner 27/11/2026: '2 sure'): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Aloe saponaria' (soap aloe: leaves, spots, teeth, flat-topped racemes, scapes) and PROTA 'Aloe arborescens Mill.' (candelabra aloe: habit, leaves, teeth, racemes, flowers; no spots described), both in the identification sources; ranges overlap (Northland to Canterbury).",
-      "Lookalike card to candelabra aloe held 27/11/2026: candelabra aloe is a food draft waiting on the owner, and a shipped card can't open a draft; its text is kept on candelabra aloe's sources."
+      "Lookalike card to candelabra aloe held 27/11/2026: candelabra aloe is a food draft waiting on the owner, and a shipped card can't open a draft; its text is kept on candelabra aloe's sources.",
+      "Lookalike card to century plant 27/11/2026 (owner 27/11/2026: '2 sure', on cards between the aloes and century plant): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Agave americana L.' and this entry's identification sources; ranges overlap."
     ],
     "summary" : {
       "sources" : [
@@ -91538,6 +91553,162 @@
     ],
     "warnings" : [
       "Do not eat. The leaves are harmful if eaten: the yellow latex under the skin contains anthraquinone glycosides that cause abdominal cramps, diarrhoea and red urine, and it can irritate the skin. Wear gloves when handling."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "commonName" : "Century plant",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "group" : "useful",
+    "habitat" : {
+      "sources" : [
+        "NZ Plant Conservation Network, 'Agave americana' (NZPCN; all rights reserved, facts restated), retrieved 27/11/2026, https://www.nzpcn.org.nz/flora/species/agave-americana/",
+        "Healy, A.J.; Edgar, E. 1980: Flora of New Zealand vol. III, 'Agave americana L.' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 27/11/2026, https://floraseries.landcareresearch.co.nz/taxa/4824cf06-2791-494c-b0de-5bd7859d2fb4",
+        "Weedbusters New Zealand, 'Century plant' weed information sheet (all rights reserved, facts restated), retrieved 27/11/2026, https://www.weedbusters.org.nz/weed-information/century-plant/",
+        "Herbarium specimen labels via GBIF (https://api.gbif.org/v1/occurrence/search?scientificName=Agave%20americana&country=NZ&basisOfRecord=PRESERVED_SPECIMEN, retrieved 27/11/2026; 44 New Zealand preserved specimens, CHR, AK, NZFRI, NMNZ and overseas herbaria, 1935–2017): CHR 652915 (2017, in marram-covered dunes), CHR 570613 A–D (2004, stony clay bank, west aspect, among ungrazed kikuyu and periwinkle), CHR 517235 (1997, north-facing low gravel cliff on a dune lake edge), CHR 497932 (1994, coastal cliffs), CHR 495306 (1993, rank pasture behind a lighthouse settlement), CHR 480235 (1992, bank by a track above the sea), CHR 474228 (1991, lava rock crevice beside a track), CHR 467013 A–B (1990, sand near a beach between road and railway), CHR 228817 (1972, earth bank above the sea), CHR 172841 (1966, coastal gravels), and three 1935 sheets from Robertson's Island, Bay of Islands (sandy ocean beach just above the high-tide mark); sheets with no habitat given, and CHR 465480 and 472434 (old dwelling sites, 'relic of cultivation?') not used — restated"
+      ],
+      "text" : "Coastal cliffs, sand dunes, banks above the sea and dry places.\nNew Zealand herbarium specimens also record it in marram-covered dunes, on a stony clay bank among kikuyu and periwinkle, on a gravel cliff at a dune lake edge, in rank pasture, in a lava rock crevice, on beach sand between a road and a railway, on coastal gravels, and just above the high-tide mark on a sandy ocean beach."
+    },
+    "habitats" : [
+      "coastal",
+      "disturbed"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "McAlpine, K.G.; Howell, C.J. 2024: List of environmental weeds in New Zealand 2024. Science for Conservation 340, Department of Conservation, Table 2 (CC BY 4.0), retrieved 27/11/2026, https://www.doc.govt.nz/globalassets/documents/science-and-technical/sfc340.pdf — 'Agave americana L.', century plant, regional pest plans 'Northland (SC), Auckland (SC)'",
+        "Weedbusters New Zealand, 'Century plant' weed information sheet (all rights reserved, facts restated), retrieved 27/11/2026, https://www.weedbusters.org.nz/weed-information/century-plant/"
+      ],
+      "text" : "Do not harvest. This entry exists so you can recognise it.\nIt is on DOC's 2024 list of environmental weeds and under sustained control in the Northland and Auckland regions. Dropped leaves and stem pieces resprout and daughter plants spread, so leave no pieces behind; if you remove a plant, take the material to a landfill or refuse transfer station."
+    },
+    "id" : "century-plant",
+    "identification" : {
+      "sources" : [
+        "Healy, A.J.; Edgar, E. 1980: Flora of New Zealand vol. III, 'Agave americana L.' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 27/11/2026, https://floraseries.landcareresearch.co.nz/taxa/4824cf06-2791-494c-b0de-5bd7859d2fb4",
+        "NZ Plant Conservation Network, 'Agave americana' (NZPCN; all rights reserved, facts restated), retrieved 27/11/2026, https://www.nzpcn.org.nz/flora/species/agave-americana/",
+        "Weedbusters New Zealand, 'Century plant' weed information sheet (all rights reserved, facts restated), retrieved 27/11/2026, https://www.weedbusters.org.nz/weed-information/century-plant/"
+      ],
+      "text" : "Acaulescent perennial. Leaves 1-2 m × 15 cm in large basal rosette fleshy, triangular in section, rosette dying after flowering and replaced by several small lateral rosettes; lamina rigid, leathery, glaucous, lanceolate, ± concave, outer often recurved from above middle, tipped by a conical hard stout dark brown or grey spine 2.5 cm long, margins with coarse grey-brown teeth to 5 mm long borne on horny prominences c. 4 cm apart. Panicle large, 1-2 m long, candelabra-like, terminal on stout ± woody scape 7-10 m high (produced rapidly at maturity of plant after 10-15 years' vegetative growth). Flowers many, yellow. Capsule to 5 cm long, oblong. Seeds black.\n[From: Healy & Edgar (1980) Flora of New Zealand. Volume 3.]\nNZPCN describes the leaves as dull green (there is also a variegated form) and the capsules as holding black seeds. It says the plant is very distinctive: it looks like the trunked, bulbil-producing Furcraea foetida, but agave has no trunk at all and makes no bulbils, and other rosette herbs in New Zealand, such as Beschorneria yuccoides, are neither as large nor as well armed. Weedbusters lists yucca species and Furcraea foetida as similar."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "candelabra-aloe",
+        "howToTell" : "Size and stem tell them apart. Century plant is stemless: a single huge rosette of fleshy leaves 1–2 m long and about 15 cm wide, each ending in a stout conical spine about 2.5 cm long, with teeth up to 5 mm long set about 4 cm apart. Candelabra aloe is a shrub up to 5 m tall with branching stems that keep their dead leaves, and its leaves are up to 60 cm long and 7 cm wide, narrowing to a long tip, with yellow teeth about 4 mm long only 1–1.5 cm apart. The flowers differ too: century plant carries many yellow flowers in a candelabra-like panicle on a woody stalk 7–10 m tall, while candelabra aloe has dense erect spikes 20–40 cm long of orange to scarlet flowers on stalks up to 60 cm. Both have toothed, fleshy, greyish-green leaves in rosettes and both grow on coastal banks and cliffs, so leaf colour and general shape do not separate them; tooth size alone does not either (4 mm against up to 5 mm). Sources give leaf size only for mature plants, so judge a small rosette by its stem, tooth spacing and, when present, its flowers. If the plant is a single stemless rosette with leaves over 60 cm, or has yellow flowers on a very tall woody stalk, it is not candelabra aloe.",
+        "name" : "Candelabra aloe",
+        "risk" : "unknown",
+        "scientificName" : "Aloe arborescens"
+      },
+      {
+        "entry" : "soap-aloe",
+        "howToTell" : "Size and flower stalk tell them apart. Century plant is a huge stemless rosette of grey-green leaves 1–2 m long and about 15 cm wide, tipped by a stout conical spine about 2.5 cm long, with teeth about 4 cm apart, and a woody flower stalk 7–10 m tall carrying a candelabra-like panicle of many yellow flowers. Soap aloe has 12–20 leaves 15–30 cm long and 5–12 cm wide, dark green or purple-tinged with a frosting and numerous white oblong spots in irregular bands, with brown pungent teeth 3–5 mm long about 10 mm apart, and flower stalks 40–100 cm high with dense heads of yellow, salmon-pink, orange or red flowers. The white spots and the closely set teeth are not part of the century plant description. Flower colour does not separate them reliably, because both can be yellow, and tooth size does not either (soap aloe 3–5 mm, century plant up to 5 mm). Sources give leaf size only for mature plants, so for a small rosette check for white spots, tooth spacing and the flower stalk. Mature leaves over 30 cm long, or a flower stalk taller than 1 m, mean it is not soap aloe.",
+        "name" : "Soap aloe",
+        "risk" : "toxic",
+        "scientificName" : "Aloe maculata"
+      }
+    ],
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/64103",
+    "needsBookSource" : false,
+    "origin" : "pest",
+    "photos" : [
+      {
+        "caption" : "Huge rosette of grey-green, spine-tipped leaves",
+        "credit" : "(c) slob973, some rights reserved (CC BY)",
+        "fileName" : "century-plant-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/204523235"
+      },
+      {
+        "caption" : "Rosettes on a beach, leaves ending in dark spines",
+        "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
+        "fileName" : "century-plant-2.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/368489"
+      },
+      {
+        "caption" : "Stemless rosette on a roadside bank",
+        "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
+        "fileName" : "century-plant-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/160220488"
+      },
+      {
+        "caption" : "Young rosette with toothed leaf margins",
+        "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
+        "fileName" : "century-plant-4.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/422452"
+      }
+    ],
+    "plannedUses" : [
+      "fibre"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Agave americana",
+    "sources" : [
+      "New entry 27/11/2026 (owner 27/11/2026, asked whether to add cards between the aloes and century plant: '2 sure'). NZ presence: iNaturalist NZ, taxon 64103 'Agave americana' (American century plant), wild (not captive) research-grade observations in New Zealand (place 6803), https://api.inaturalist.org/v1/observations?taxon_id=64103&place_id=6803&captive=false&quality_grade=research&per_page=0, retrieved 27/11/2026: 174 (231 wild in all, 106 more marked captive), latitudes 34.9°S to 45.9°S, mostly Auckland, Canterbury, Wellington, Tasman and Hawke's Bay; NZ Plant Conservation Network, 'Agave americana' (NZPCN; all rights reserved, facts restated), retrieved 27/11/2026, https://www.nzpcn.org.nz/flora/species/agave-americana/: biostatus Exotic, naturalised 1869, origin Mexico, reason for introduction ornamental, 'Environmental Weed (2024)'; Flora of New Zealand vol. III (Healy & Edgar 1980): garden outcast, first record Kirk 1869, first collection Seatoun 1942 (WELT); GBIF, 44 New Zealand preserved specimens (CHR, AK, NZFRI, NMNZ and overseas herbaria), wild sheets listed in the habitat sources. Clearly wild in New Zealand.",
+      "Origin 'pest' 27/11/2026: McAlpine, K.G.; Howell, C.J. 2024: List of environmental weeds in New Zealand 2024. Science for Conservation 340, Department of Conservation, Table 2 (CC BY 4.0), retrieved 27/11/2026, https://www.doc.govt.nz/globalassets/documents/science-and-technical/sfc340.pdf — 'Agave americana L.', century plant, regional pest plans 'Northland (SC), Auckland (SC)' (row: 'Agave americana L. century plant shrub — — 110 48 Northland (SC), Auckland (SC)'; SC = sustained control, the same criterion as the other Auckland-RPMP pest entries); Weedbusters lists it as a weed. NZTCS (https://nztcs.org.nz) has no record for it (it lists no naturalised plant that is not assessed); NZPCN conservation status 'Not applicable'. No page checked names it on the National Pest Plant Accord, and the Northland and Auckland regional plans were not read directly (the regions come from the DOC list).",
+      "Caution 'doNotEat' and warning 27/11/2026: North Carolina Extension Gardener Plant Toolbox, 'Agave americana' (NC State University; all rights reserved, facts restated), retrieved 27/11/2026, https://plants.ces.ncsu.edu/plants/agave-americana/: poisonous to humans, poison severity low, poison part the sap of the leaves, toxic principle calcium oxalate crystals, causes contact dermatitis; Plants For A Future, 'Agave americana' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Agave+americana: Known Hazards 'contact with the fresh sap can cause dermatitis in sensitive people' and the plants have a very sharp tough spine at each leaf tip; Arizona-Sonora Desert Museum, 'Agave' educational booklet (Brown, P.; Gregonis, L.; Christensen, T., 2018; for educational use; facts restated; covers the genus Agave, not A. americana alone), retrieved 27/11/2026, https://www.desertmuseum.org/fileexchange/fileexchange/agave2.pdf — fibre production diagram (leaves cut, teeth cut away, leaves pounded, retted or soaked, pulp scraped away, fibres hung to dry): 'the raw juices and flesh of many agaves are caustic and can even blister skin' (genus-level, from Dimmitt, A Natural History of the Sonoran Desert). Food leads exist but are not written (owner to decide): PFAF (species page) says the heart is eaten baked, the flower stalk roasted and used like asparagus, the sap used as a syrup or fermented, and the seed ground into flour; the Desert Museum booklet (genus-level) says the cut 'cabeza' is pit-roasted and the roasted pulp is sweet and extremely fibrous, and cites Castetter & Underhill (1978) for pit-baking 12 or more hours. No New Zealand source, no safe home method with temperature and time, and NC State's human-poison entry for this species, so no edible part is written and the entry is doNotEat, not careRequired.",
+      "PFAF check 27/11/2026: Plants For A Future, 'Agave americana' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Agave+americana: has a page. Edible uses (heart baked, seed flour, flower stalk roasted, sap syrup or fermented) as above, not written; Known Hazards: sap dermatitis, sharp spines; Other uses: 'a very strong fibre obtained from the leaves is used for making rope, coarse fabrics' (part only; used with Hulle et al. for the fibre use), an extract of the leaves or roots used as a soap (PFAF's own simmering note is unreferenced; single source, so soap is not written), thorns as pins and needles, paper, dried stems as thatch and a razor strop (part but no method, not used). Medicinal lines on the page (antiseptic, laxative, and so on) are out of scope and not used. PFAF counts as one source.",
+      "Other uses 27/11/2026: fibre written from Hulle et al. 2015 (species-specific review: leaves cut, spines and teeth removed, hand decortication by pounding and scraping with a knife, washing, shade drying, water or field retting up to three weeks) and the Arizona-Sonora Desert Museum booklet (genus-level diagram: leaves cut, teeth cut away, pounded, retted or soaked, pulp scraped away, fibres hung to dry), with PFAF for rope and coarse fabrics. Not written: soap (PFAF's method is unreferenced and it is the only source with a method; NC State lists 'Mexican soap plant' as a common name and the Desert Museum says agaves and yuccas are used in Mexico to make soap, but give no method for this species), paper, thatch, pins and needles (no method), mechanical and chemical fibre extraction (factory methods), and every medicinal use. No tikanga sentence: an introduced plant. The entry stays a draft until the owner's use review.",
+      "Months reason 27/11/2026: entry months are empty because nothing on the plant is eaten; the fibre months are empty because no New Zealand source dates the harvest of the leaves (PFAF notes the plant is in leaf all year). NZPCN gives the flowering as February and March (Flora: FL. 2-3), which is not a harvest window.",
+      "Lookalikes 27/11/2026: cards to candelabra-aloe (Aloe arborescens) and soap-aloe (Aloe maculata), both already in the catalogue, written after the owner's '2 sure' (27/11/2026). The tests come from Flora of New Zealand vol. III (Healy & Edgar 1980) for century plant and for soap aloe (as Aloe saponaria), and from the candelabra aloe entry's identification text (Flora of New Zealand Online and PROTA); NZPCN names Furcraea foetida and Beschorneria yuccoides as other plants it resembles, which have no entry here.",
+      "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2671.json, 8 staged) and picked by eye against the identification text: Nicholson Park, Christchurch, Canterbury, NZ (cc-by), Napier Bayview beach (cc-by), Selwyn, Canterbury, New Zealand (cc-by), Boulder Bay, Port Hills, Christchurch, Canterbury, New Zealand (cc-by); the frames from Boulder Bay track, Taylor's Mistake, Port Hills, Christchurch, Canterbury, New Zealand, Cashmere, Christchurch 8022, New Zealand, Whakarewarewa, Rotorua, New Zealand, Foxton Beach, New Zealand not used (a distant cliff shot, a variegated plant in a garden bed, and two weaker frames)."
+    ],
+    "summary" : {
+      "sources" : [
+        "NZ Plant Conservation Network, 'Agave americana' (NZPCN; all rights reserved, facts restated), retrieved 27/11/2026, https://www.nzpcn.org.nz/flora/species/agave-americana/",
+        "Healy, A.J.; Edgar, E. 1980: Flora of New Zealand vol. III, 'Agave americana L.' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 27/11/2026, https://floraseries.landcareresearch.co.nz/taxa/4824cf06-2791-494c-b0de-5bd7859d2fb4",
+        "McAlpine, K.G.; Howell, C.J. 2024: List of environmental weeds in New Zealand 2024. Science for Conservation 340, Department of Conservation, Table 2 (CC BY 4.0), retrieved 27/11/2026, https://www.doc.govt.nz/globalassets/documents/science-and-technical/sfc340.pdf — 'Agave americana L.', century plant, regional pest plans 'Northland (SC), Auckland (SC)'",
+        "North Carolina Extension Gardener Plant Toolbox, 'Agave americana' (NC State University; all rights reserved, facts restated), retrieved 27/11/2026, https://plants.ces.ncsu.edu/plants/agave-americana/"
+      ],
+      "text" : "A huge rosette succulent from Mexico, grown as a garden plant and naturalised in New Zealand since 1869. Flora of New Zealand lists wild plants from northern Auckland, the Hauraki Gulf islands and Firth of Thames, the Bay of Plenty and Wellington, and from southern Marlborough to Kaikōura; wild iNaturalist records now run from Northland to the lower South Island, most of them around Auckland, Canterbury and Wellington. After 10 to 15 years it sends up a flowering stalk up to 10 m tall in February and March, and the rosette then dies and is replaced by daughter rosettes. It is on DOC's 2024 list of environmental weeds and is under sustained control in the Northland and Auckland regions. The leaves are not food: the sap holds calcium oxalate crystals that irritate the skin."
+    },
+    "uses" : [
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Hulle, A.; Kadole, P.; Katkar, P. 2015: Agave Americana Leaf Fibers. Fibers 3(1): 64–75 (MDPI, open access, CC BY; facts restated), retrieved 27/11/2026, https://mdpi-res.com/d_attachment/fibers/fibers-03-00064/article_deploy/fibers-03-00064.pdf",
+            "Arizona-Sonora Desert Museum, 'Agave' educational booklet (Brown, P.; Gregonis, L.; Christensen, T., 2018; for educational use; facts restated; covers the genus Agave, not A. americana alone), retrieved 27/11/2026, https://www.desertmuseum.org/fileexchange/fileexchange/agave2.pdf — fibre production diagram (leaves cut, teeth cut away, leaves pounded, retted or soaked, pulp scraped away, fibres hung to dry)",
+            "Plants For A Future, 'Agave americana' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Agave+americana"
+          ],
+          "text" : "By hand, the leaves are pounded and the pulp scraped away with a knife, leaving the fibres, which are then washed and dried in the shade (direct sun bleaches them). Alternatively the pounded leaves are retted, that is soaked in water so the soft tissue rots away from the fibres; natural retting takes up to three weeks and must be watched, because leaving the leaves too long weakens the fibre. The pulp is then scraped off and the fibres are hung to dry. The fibre is strong, off-white to golden yellow, and is used for rope and coarse cloth."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Hulle, A.; Kadole, P.; Katkar, P. 2015: Agave Americana Leaf Fibers. Fibers 3(1): 64–75 (MDPI, open access, CC BY; facts restated), retrieved 27/11/2026, https://mdpi-res.com/d_attachment/fibers/fibers-03-00064/article_deploy/fibers-03-00064.pdf",
+            "Arizona-Sonora Desert Museum, 'Agave' educational booklet (Brown, P.; Gregonis, L.; Christensen, T., 2018; for educational use; facts restated; covers the genus Agave, not A. americana alone), retrieved 27/11/2026, https://www.desertmuseum.org/fileexchange/fileexchange/agave2.pdf — fibre production diagram (leaves cut, teeth cut away, leaves pounded, retted or soaked, pulp scraped away, fibres hung to dry)"
+          ],
+          "text" : "Leaves from mature plants, with the spines at the leaf tip and the teeth along the edges cut off first."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "The fresh sap can cause dermatitis and each leaf ends in a very sharp spine, so cut the spine and teeth off before handling the leaves."
+        ]
+      }
+    ],
+    "warnings" : [
+      "Do not eat. The fresh sap of the leaves holds needle-like calcium oxalate crystals that irritate the skin and can cause contact dermatitis, the raw juice of agaves can blister skin, and each leaf ends in a very sharp spine."
     ]
   }
 ]
