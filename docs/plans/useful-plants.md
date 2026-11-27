@@ -485,7 +485,7 @@ Genus-level leads: the blog dyed with another species in the same genus; unteste
 
 | Our entries (ids) | Blog species and dye notes | Posts |
 |---|---|---|
-| Blackwood (`blackwood`), gossamer wattle (`gossamer-wattle`), Sydney golden wattle (`sydney-golden-wattle`) | Cutch, an extract from the heartwood of *Acacia catechu* (India and South-East Asia): substantive, needs no mordant, tested on wool, silk, cotton, linen and paper with acid, alkali, copper and iron modifiers; colours not described in the text. | ['More from the one-year natural dyeing course at Ditchling Museum (3)' 23/06/2018](https://www.jennydean.co.uk/more-from-the-one-year-natural-dyeing-course-at-ditchling-museum/), ['More Dye Extracts' 27/11/2008](https://www.jennydean.co.uk/more-dye-extracts/), ['Ethel Mairet Recipes' 09/03/2017](https://www.jennydean.co.uk/ethel-mairet-recipes/) |
+| Blackwood (`blackwood`), gossamer wattle (`gossamer-wattle`), Sydney golden wattle (`sydney-golden-wattle`) | Cutch, an extract from the heartwood of *Acacia catechu* (India and South-East Asia): substantive, needs no mordant, tested on wool, silk, cotton, linen and paper with acid, alkali, copper and iron modifiers; colours not described in the text. Owner link round 27/11/2026: Maiwa's two cutch pages are also *A. catechu* heartwood extract, not used; the wattles' flower dye was written instead from Myra Made Color (genus page). | ['More from the one-year natural dyeing course at Ditchling Museum (3)' 23/06/2018](https://www.jennydean.co.uk/more-from-the-one-year-natural-dyeing-course-at-ditchling-museum/), ['More Dye Extracts' 27/11/2008](https://www.jennydean.co.uk/more-dye-extracts/), ['Ethel Mairet Recipes' 09/03/2017](https://www.jennydean.co.uk/ethel-mairet-recipes/) |
 | Stinking mayweed (`stinking-chamomile`) | Dyer's chamomile (*Anthemis tinctoria*) named as one of the most useful readily available yellow sources; the author rarely cuts the flowers for the dye pot. | ['Yellows' 09/09/2009](https://www.jennydean.co.uk/yellows/), ['More from the Garden' 18/07/2012](https://www.jennydean.co.uk/more-from-the-garden/) |
 | French broom (`french-broom`), sweet broom (`sweet-broom`) | Dyer's broom (*Genista tinctoria*): yellows with an alum mordant, near-identical on unmordanted wool followed by a wood-ash-water modifier; iron modifier gave moss or olive greens; fresh prunings give bright greenish yellows. | ['Anglo-Saxon dyes – weld and dyer’s broom' 01/08/2011](https://www.jennydean.co.uk/anglo-saxon-dyes-weld-and-dyers-broom/), ['Anglo-Saxon Dye Experiments – Part 2' 21/04/2009](https://www.jennydean.co.uk/anglo-saxon-dye-experiments-part-2/), ['Mediaeval Dyes' 10/06/2013](https://www.jennydean.co.uk/mediaeval-dyes/), +8 more |
 | Japanese walnut (`japanese-walnut`) | *Juglans* spp. hulls and leaves dyed wool, silk, cotton and linen without a mordant, with acid, alkali, copper and iron modifiers; leaves tan or brown without alum, yellow with it. Pliny is quoted for hulls as a brown dye in Roman times. | ['One-year natural dyeing course at Ditchling Museum: 2nd session' 27/05/2018](https://www.jennydean.co.uk/one-year-natural-dyeing-course-at-ditchling-museum-2nd-session/), ['Colours of the Romans' 23/02/2015](https://www.jennydean.co.uk/colours-of-the-romans/), ['Some Useful Garden Trees' 01/06/2010](https://www.jennydean.co.uk/some-useful-garden-trees/), +1 more |
@@ -531,6 +531,27 @@ Source: Mavis, '83 Plants You Can Create Fabric Dyes From', One Hundred Dollars 
 | Reindeer moss (`reindeer-moss`) | Lichen — red | Ambiguous: no lichen named; lichen harvest ethics apply |
 
 No catalogue entry for the rest of the list (eucalyptus, St John's wort, chokecherries, beets, bloodroot, pomegranate, crab apple, juniper, paprika, butternut, dahlias, chicory, sunflower, turmeric, horseradish, saffron, sage, alfalfa, daffodil, artichoke, red onion and onion skin, spinach, bayberry, larkspur, hydrangea, lilac, indigo, blueberries, dogwood, hyacinth, red cabbage, iris, hibiscus, huckleberry, basil, hollyhock, avocado, alder, ivy, poplar, meadowsweet, pokeberries).
+
+## Owner link round, wattles (27/11/2026)
+
+The owner pasted nine pages on wattles and plant fibre. Written: a flower dye on blackwood, gossamer wattle and
+Sydney golden wattle from Myra Made Color (genus page; see each entry's sources line). Not used for the wattles:
+cutch (*Acacia catechu*), the general basketry pages, the Taipei Times and High Atlas Foundation articles, and Wattle
+Day's indigenous uses (every use is for a named species not in New Zealand, or medicine). Wattle fibre is still
+planned on blackwood and gossamer wattle with no method: Fibre Artists Network gives one only for *A. mucronata*
+(dried inner bark soaked an hour in hot water until strong and pliable), which is not in New Zealand.
+
+Leads the fibre pages give for other entries (not written; group by group):
+
+| Entry (id) | Lead | Source |
+|---|---|---|
+| Cabbage tree (`cabbage-tree`) | Leaves that dry on the plant or fall can be picked and used after soaking | Craft School Oz, 'How to Prepare Plant Fibre for Weaving' (21/02/2024) |
+| Raupō (`raupo`) | *Typha orientalis* listed as a weaving fibre, no method | Fibre Artists Network, 'Weaving with Natural Plant Fibres' |
+| Tasmanian blue gum (`tasmanian-blue-gum`), shining gum (`shining-gum`), snow gum (`snow-gum`) | *Eucalyptus* spp. inner and outer bark for cordage, plaiting and twining; fresh twigs for stitched baskets; gumnuts for knobs and decorations — no processing method | Fibre Artists Network |
+| Nettle (`nettle`), dwarf stinging nettle (`dwarf-stinging-nettle`) | Nettle needs processing to give a weavable fibre; no method on the page | Mollie McMillen, 'Summer Harvest: Gathering Plant Fibres for Weaving' (07/07/2023) |
+
+All retrieved 27/11/2026. The pages also name couch grass, red hot poker, daylily, crocosmia, yellow flag iris and
+Norfolk pine, none of them a catalogue entry.
 
 ## Recipe leads
 
