@@ -168,6 +168,12 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
     /// the draft flag.
     public var awaitsUseReview: Bool { draft && !(uses.isEmpty && plannedUses.isEmpty) }
 
+    /// A draft held for a person rather than for missing data: the owner's use review, or the
+    /// text its `sourcingNote` says is owed (owner, 27/11/2026, on candelabra aloe's food:
+    /// "yes as draft i'll find out more"). It may be complete. Unlike `awaitsUseReview`, shipped
+    /// cards may not point at it: its page is not finished food content.
+    public var awaitsPerson: Bool { awaitsUseReview || (draft && sourcingNote != nil) }
+
     /// `true` once someone has checked this entry against a field guide.
     public var isVerified: Bool { !sources.isEmpty }
 

@@ -917,7 +917,9 @@ gathered, its harvest window, how it is processed, its warnings and recipes.
   food page included. `plannedUses` records the kinds the plan's lead tables name for it;
   `Tools/use_leads.py --draft` reads those tables, sets `plannedUses` and drafts each entry (it only
   adds; only the owner clears a draft). Such a draft may be complete and shipped cards may open it
-  (`ForageSpecies.awaitsUseReview`); UI tests launch with the debug drawer's "show unverified" switch
+  (`ForageSpecies.awaitsUseReview`). A draft whose `sourcingNote` says a person owes it text (candelabra
+  aloe's preparation, 27/11/2026) may also be complete, but no shipped card may open it
+  (`ForageSpecies.awaitsPerson`); UI tests launch with the debug drawer's "show unverified" switch
   on so they do not depend on which entries are shipped. The report's *Other uses next* section
   batches the drafts still waiting by app group with every lead from the plan (a reviewed entry
   drops out), and splits each group by species or similar use: two or more entries of one genus

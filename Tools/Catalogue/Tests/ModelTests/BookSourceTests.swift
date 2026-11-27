@@ -105,6 +105,15 @@ struct BookSourceTests {
         #expect(species.with(commonName: "Other").needsBookSource == false)
     }
 
+    @Test("A draft owed a person's text waits on that person; a shipped one or one with no note does not")
+    func awaitsPerson() {
+        let owed = makeSpecies(needsBookSource: false, sourcingNote: "Owner finding a preparation.").with(draft: true)
+        #expect(owed.awaitsPerson)
+        #expect(!owed.awaitsUseReview)
+        #expect(!makeSpecies(needsBookSource: false, sourcingNote: nil).with(draft: true).awaitsPerson)
+        #expect(!makeSpecies(needsBookSource: false, sourcingNote: "Owner finding a preparation.").awaitsPerson)
+    }
+
     private func makeSpecies(needsBookSource: Bool, sourcingNote: String?) -> ForageSpecies {
         ForageSpecies(
             id: "test",

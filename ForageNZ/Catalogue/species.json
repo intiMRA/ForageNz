@@ -91303,16 +91303,17 @@
     "associations" : [
 
     ],
-    "caution" : "doNotEat",
+    "caution" : "careRequired",
     "commonName" : "Candelabra aloe",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
-
+        "Plant Resources of Tropical Africa (PROTA4U), 'Aloe arborescens Mill.' (all rights reserved, facts restated), retrieved 27/11/2026, https://prota.prota4u.org/protav8.asp?g=pe&p=Aloe+arborescens+Mill. — in Japan the leaves are used as a vegetable and a health food, stem pieces with leaves attached are sold as a vegetable, and it is an ingredient of 'Kidachi aloe' sweets",
+        "Plants For A Future, 'Aloe arborescens' (PFAF = Useful Temperate Plants, one source; its reference for this is PROTA), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Aloe+arborescens"
       ],
-      "text" : "None."
+      "text" : "Leaves, and pieces of stem with the leaves attached, as a vegetable."
     },
-    "group" : "useful",
+    "group" : "greens",
     "habitat" : {
       "sources" : [
         "Herbarium specimen labels via GBIF (https://api.gbif.org/v1/occurrence/search?scientificName=Aloe%20arborescens&country=NZ&basisOfRecord=PRESERVED_SPECIMEN, retrieved 27/11/2026; 27 New Zealand preserved specimens, CHR and AK, 1986–2025): CHR 610418 (2008: back of a beach among low vegetation, mainly lupins), CHR 644541 (2008: top of a coastal bank by a footpath, sandy clay), CHR 609290 (2005: sand dune above a south-facing beach), CHR 536411 (2000: near-vertical roadside bank, well-drained clay, with other succulent weeds), CHR 494012 (1993: roadside gravel), CHR 474013 (1991: steep north-facing bank under tree canopy), CHR 474225 (1991: forest dominated by pōhutukawa on volcanic rubble, shade), CHR 472435 and CHR 465478 (1990, 1989: rough lava at an old garden frontage and an old dwelling site); sheets with no habitat and garden sheets not used — restated"
@@ -91325,12 +91326,6 @@
       "forest",
       "urban"
     ],
-    "harvestEthics" : {
-      "sources" : [
-
-      ],
-      "text" : "Do not harvest. This entry exists so you can recognise it."
-    },
     "id" : "candelabra-aloe",
     "identification" : {
       "sources" : [
@@ -91340,7 +91335,13 @@
       "text" : "A succulent shrub up to 5 m tall, with stems that branch at or near the base and keep their dead leaves. The leaves form dense rosettes, spreading and later recurved, lance-shaped, up to 60 cm long and 7 cm wide with a long tapering tip. They are greyish green, reddish in dry conditions, and the margin carries firm, forward-pointing yellow teeth about 4 mm long, 1–1.5 cm apart. The flowers are carried in dense, erect, cylindrical racemes 20–40 cm long, one to four per rosette, on stalks up to 60 cm. Each flower is tubular, 3.5–4 cm long, bright orange to scarlet. The fruit is an oblong capsule up to 18 mm long with many seeds. NZPCN gives the flower colours as orange and red/pink."
     },
     "lookalikes" : [
-
+      {
+        "entry" : "soap-aloe",
+        "howToTell" : "Look at the leaves and the flower heads. Soap aloe's leaves are marked with many white oblong spots in irregular bands across the leaf, and are short and broad, 15–30 cm long and 5–12 cm wide, dark green or purple-tinged, with brown teeth about 10 mm apart; candelabra aloe's description gives greyish-green leaves (reddish in dry conditions) with no spots, up to 60 cm long and 7 cm wide, with firm yellow teeth 1–1.5 cm apart. Soap aloe grows as low clumps of rosettes with little or no stem and carries its flowers in a dense, flat-topped head 10–12 cm long on a stalk 40–100 cm high; candelabra aloe is a branching shrub up to 5 m tall whose stems keep their dead leaves, with its flowers in erect cylindrical spikes 20–40 cm long. What does not separate them: both have fleshy, toothed leaves in rosettes and tubular orange to red flowers 3.5–4.5 cm long, and both grow wild on coastal banks and dunes from Northland to Canterbury. Soap aloe is harmful if eaten (see its page).",
+        "name" : "Soap aloe",
+        "risk" : "toxic",
+        "scientificName" : "Aloe maculata"
+      }
     ],
     "months" : [
 
@@ -91381,7 +91382,7 @@
       "sources" : [
 
       ],
-      "text" : "None."
+      "text" : ""
     },
     "recipes" : [
 
@@ -91397,8 +91398,11 @@
       "Lookalikes: left empty. No source read names a plant confused with it in New Zealand; owner to decide whether to add a card for Aloe maculata (soap aloe), the other naturalised aloe.",
       "Photos: none yet; to be staged with Tools/fetch_catalogue_photos.py. Stays a draft.",
       "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2670.json, 8 staged, each with at least 2 agreeing identifications) and picked by eye against the identification text: Glenduan 7071, New Zealand (CC BY), Port Levy 8972, New Zealand (CC BY), Redcliffs, Christchurch 8081, New Zealand (CC BY), Golden Bay, Collingwood, Beach Road (CC0); the frames from North Island, Whangamatā, Waikato, NZ, Birdlings Flat, New Zealand, Kuku Beach 5570, New Zealand, Te Waipounamu / South Island, Christchurch, Canterbury, NZ not used.",
-      "Shipped 27/11/2026: finished, with no non-food use written or planned, so it is not held as a use-review draft (owner's rule that a finished draft with no use ships, as for bush lily)."
+      "Food draft 27/11/2026 (owner 27/11/2026, asked whether candelabra aloe should be food: '1 yes as draft i'll find out more'): group greens, caution careRequired, edible parts from PROTA (PFAF repeats it); no preparation is sourced, so preparation is left empty and the entry stays a draft until the owner finds one. The latex warning stays. The doNotEat caution line above is superseded; its NC State and PROTA hazard facts are kept in the warning.",
+      "Lookalikes 27/11/2026, candelabra aloe ↔ soap aloe (owner 27/11/2026: '2 sure'): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Aloe saponaria' (soap aloe: leaves, spots, teeth, flat-topped racemes, scapes) and PROTA 'Aloe arborescens Mill.' (candelabra aloe: habit, leaves, teeth, racemes, flowers; no spots described), both in the identification sources; ranges overlap (Northland to Canterbury).",
+      "Held card 27/11/2026, for soap aloe's page once candelabra aloe ships (a shipped card can't open a draft): risk 'unknown'; howToTell: Look at the leaves and the flower heads. Soap aloe's leaves are marked with many white oblong spots in irregular bands across the leaf, and are short and broad, 15–30 cm long and 5–12 cm wide, dark green or purple-tinged, with brown teeth about 10 mm apart; candelabra aloe's description gives greyish-green leaves (reddish in dry conditions) with no spots, up to 60 cm long and 7 cm wide, with firm yellow teeth 1–1.5 cm apart. Soap aloe grows as low clumps of rosettes with little or no stem and carries its flowers in a dense, flat-topped head 10–12 cm long on a stalk 40–100 cm high; candelabra aloe is a branching shrub up to 5 m tall whose stems keep their dead leaves, with its flowers in erect cylindrical spikes 20–40 cm long. What does not separate them: both have fleshy, toothed leaves in rosettes and tubular orange to red flowers 3.5–4.5 cm long, and both grow wild on coastal banks and dunes from Northland to Canterbury. Candelabra aloe's leaves are eaten as a vegetable in Japan, but its latex also causes cramping and diarrhoea, and no safe preparation is given (see its page)."
     ],
+    "sourcingNote" : "Owed a preparation for the leaves: the owner is finding out how they are prepared and eaten (owner 27/11/2026: 'yes as draft i'll find out more'). When it ships, add the held card from soap aloe back to it (its text is in the 27/11/2026 held-card sources line here).",
     "summary" : {
       "sources" : [
         "New Zealand Plant Conservation Network, 'Aloe arborescens' factsheet (NZPCN; all rights reserved, facts restated), retrieved 27/11/2026, https://www.nzpcn.org.nz/flora/species/aloe-arborescens/",
@@ -91407,13 +91411,13 @@
         "Herbarium specimen labels via GBIF (https://api.gbif.org/v1/occurrence/search?scientificName=Aloe%20arborescens&country=NZ&basisOfRecord=PRESERVED_SPECIMEN, retrieved 27/11/2026; 27 New Zealand preserved specimens, CHR and AK, 1986–2025)",
         "Plant Resources of Tropical Africa (PROTA4U), 'Aloe arborescens Mill.' (all rights reserved, facts restated), retrieved 27/11/2026, https://prota.prota4u.org/protav8.asp?g=pe&p=Aloe+arborescens+Mill.; PFAF page (habitat: South Africa montane grassland and forest, from PROTA reference 308), retrieved 27/11/2026"
       ],
-      "text" : "A tall, branching succulent from southern Africa, also called tree aloe, torch plant and octopus plant, that was brought in as a garden plant and is now wild in New Zealand. Wild plants are recorded from Northland and Auckland through Waikato, Gisborne, Hawke's Bay, Wellington and Nelson to Canterbury, with most records around Auckland and Canterbury. It has orange to scarlet flower spikes and the leaves carry a yellow latex that can irritate the skin and gut, so it is not food."
+      "text" : "A tall, branching succulent from southern Africa, also called tree aloe, torch plant and octopus plant, that was brought in as a garden plant and is now wild in New Zealand. Wild plants are recorded from Northland and Auckland through Waikato, Gisborne, Hawke's Bay, Wellington and Nelson to Canterbury, with most records around Auckland and Canterbury. It has orange to scarlet flower spikes and the leaves carry a yellow latex that can irritate the skin and gut."
     },
     "uses" : [
 
     ],
     "warnings" : [
-      "Do not eat. The leaves and sap contain anthraquinone glycosides such as aloin, which cause abdominal cramping, diarrhoea and red urine, and the latex can irritate the skin."
+      "The leaves and sap contain anthraquinone glycosides such as aloin: eaten, they cause abdominal cramping, diarrhoea and red urine, and the latex can irritate the skin."
     ]
   },
   {
@@ -91516,7 +91520,9 @@
       "Months 27/11/2026: left empty; nothing on the entry is eaten and no New Zealand source dates a harvest.",
       "Lookalikes 27/11/2026: left empty; no New Zealand source consulted names a plant mistaken for soap aloe. The other naturalised aloe, candelabra aloe (Aloe arborescens), is on NZPCN with no 'similar taxa' text; Wikipedia says A. maculata is distinctive for its flat-topped flower heads and 'H-shaped' leaf spots and hybridises readily with other aloes (not carried).",
       "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2670.json, 8 staged, each with at least 2 agreeing identifications) and picked by eye against the identification text: Mahurangi East (CC BY), Okitu, Gisborne, New Zealand (CC BY), Far North District, Northland, New Zealand (CC BY), Melrose, Wellington, New Zealand (CC BY); the frames from West Coast 7825, New Zealand, New Zealand, Roseneath, Wellington, New Zealand, Te Waipounamu/South Island, Oamaru, Otago, NZ not used.",
-      "Shipped 27/11/2026: finished, with no non-food use written or planned, so it is not held as a use-review draft (owner's rule that a finished draft with no use ships, as for bush lily)."
+      "Shipped 27/11/2026: finished, with no non-food use written or planned, so it is not held as a use-review draft (owner's rule that a finished draft with no use ships, as for bush lily).",
+      "Lookalikes 27/11/2026, candelabra aloe ↔ soap aloe (owner 27/11/2026: '2 sure'): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Aloe saponaria' (soap aloe: leaves, spots, teeth, flat-topped racemes, scapes) and PROTA 'Aloe arborescens Mill.' (candelabra aloe: habit, leaves, teeth, racemes, flowers; no spots described), both in the identification sources; ranges overlap (Northland to Canterbury).",
+      "Lookalike card to candelabra aloe held 27/11/2026: candelabra aloe is a food draft waiting on the owner, and a shipped card can't open a draft; its text is kept on candelabra aloe's sources."
     ],
     "summary" : {
       "sources" : [

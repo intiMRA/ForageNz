@@ -39,8 +39,9 @@ struct CatalogueTests {
     func draftsAreStubsNotShippedContent() async throws {
         for entry in try await loadCatalogue() where entry.draft {
             #expect(entry.isVerified, "\(entry.id) is a draft with no source — where did its facts come from?")
-            // A draft held for the owner's use review may be finished: what it waits on is a person.
-            if entry.awaitsUseReview { continue }
+            // A draft held for the owner's use review, or for text its sourcing note says a person
+            // owes, may be finished: what it waits on is a person.
+            if entry.awaitsPerson { continue }
             #expect(!entry.blockingIssues.isEmpty, "\(entry.id) passes validation, so it should no longer be a draft")
         }
     }
