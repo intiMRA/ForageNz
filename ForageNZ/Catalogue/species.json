@@ -58440,6 +58440,13 @@
         "name" : "Purple amaranth",
         "risk" : "edible",
         "scientificName" : "Amaranthus blitum subsp. oleraceus"
+      },
+      {
+        "entry" : "slim-amaranth",
+        "howToTell" : "Both can have green, erect flower spikes, and the two are easily confused; older New Zealand books used slim amaranth's name for redroot. Redroot's longer bracteoles are 4–8 mm long and its longer tepals 2.5–3–(4) mm, so its spikes feel prickly; slim amaranth's bracteoles are 2–4 mm and its tepals mostly 1–2 mm (the longest about 3 mm). Slim amaranth is eaten too, the same way, with the same nitrate caution.",
+        "name" : "Slim amaranth",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus hybridus"
       }
     ],
     "months" : [
@@ -58506,7 +58513,8 @@
       "Owner link round 18/11/2026 (10 links): Plants For A Future 'Amaranthus powellii' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+powellii) — re-read, edible parts, preparation, nitrate hazard and dye row confirmed, no change. Wikipedia 'Amaranthus powellii' (https://en.wikipedia.org/wiki/Amaranthus_powellii) — still revision 1369406073, the 18/11 review stands. NZPCN (https://www.nzpcn.org.nz/flora/species/amaranthus-powellii/) — common name redroot, Exotic, naturalised 1940, N. America; confirmed, no change. Massey NZ weeds database 'Redroot' — used for the habitat crop sentence, the field ID sentence, the summary's native range, names and climate sentence, the months reason and the two new cards; not used: its height 'as high as 1 m or more under good conditions' (the Flora's 'c. 80 cm' stays), 'shiny black seeds' (the Flora's 'dark brown or black' stays), and its black nightshade and galinsoga leaf-shape likeness ('looks a little like … though the flower parts are very different', a likeness, not a named confusion — no card). Flora of New Zealand Online (https://www.nzflora.info/factsheet/taxon/Amaranthus-powellii.html) — Flora description, flowering Dec.–Feb., vernaculars 'Powell's amaranth; Redroot'; used for the name. Biota of New Zealand (https://biotanz.landcareresearch.co.nz/scientific-names/48180C6D-B15E-43D1-8B65-1DAACF36464F) — Exotic, Wild; databased records Canterbury 25, Wellington 9, Hawke's Bay, Nelson and Taranaki 1 each, all inside the Flora's 'throughout': confirmed, range unchanged. eOrganic 'Powell Amaranth' (https://eorganic.org/node/5123, Schonbeck) — US weed-management page; not used (overseas, its '3–6 feet' conflicts with the Flora; its confusion with redroot and smooth pigweeds is already on the page from the Flora). Te Papa SP114756 (https://collections.tepapa.govt.nz/object/2068120; API record) — Wellington, Te Aro, Barnett Street, 11 May 2022, D Whaanga & LR Perrie, det. Perrie; no habitat note, inside the range: confirmed, no change. Useful Tropical Plants 'Amaranthus powellii' (https://tropical.theferns.info/viewtropical.php?id=Amaranthus+powellii) — Ken Fern's database, one source with PFAF; same edible uses, hazard and dye; North American range and habitat not used (NZ sources cover them). Eat Weeds 'Amaranthus retroflexus' (https://www.eatweeds.co.uk/amaranthus-retroflexus) — a page about A. retroflexus that only lists A. powellii among British amaranths; not a food record for this species, not used. Owner's photo swap kept (redroot-4 removed, redroot-5 added, iNaturalist 105637692, research grade, Ōtāne, CC0) and captioned 'Bristly green flower spikes'.",
       "Other uses, lead re-read 27/11/2026: Plants For A Future 'Amaranthus powellii' (Other Uses: yellow and green dyes from the whole plant). No method is given, so no dye is written. Nothing written.",
       "Owner link round 28/11/2026 (8 links), nothing written. Dye: KnittyVet 'Dyeing Pink with Hopi Red Dye Amaranth' (https://knittyvet.com/2021/07/24/dyeing-pink-with-hopi-red-dye-amaranth/), Hilltop Farm & Fiber Arts 'Hopi Red Amaranth Extraction' (https://www.hilltopfarmfiberarts.com/hopi-red-amaranth-extraction) and Rosemary & Pines Fiber Arts 'Natural Dyeing With Amaranth' (https://rosemaryandpinesfiberarts.de/natural-dyeing-with-amaranth/) all dye with the cultivar 'Hopi Red Dye' (Amaranthus cruentus, grain amaranth, which has no entry here; corrected below) — a vinegar cold soak or a 60 °C bath, colour from the red parts of the plant — so they are pages about one other species, not records for this one. Maker Gardener 'Using amaranth as a fabric dye' (https://www.makergardener.com/diy/amaranth-fabric-dye/) uses an unnamed garden red amaranth, gives no amounts or times and was unsure of the result; The Interior of My Brain tag 'amaranth' (https://theinteriorofmybrain.com/tag/amaranth/, its two 2017 posts read) dyes with an unidentified amaranth from a garden. Neither is a genus-wide claim, so neither counts for this species; PFAF's yellow and green dyes stay a planned use with no method. Food: Food Revolution Network 'What Is Amaranth?' (https://foodrevolution.org/blog/what-is-amaranth/) and Healthy Supplies 'Ten ways to use amaranth' (https://www.healthysupplies.co.uk/blog/article/ten-ways-to-use-amaranth/) cook bought grain amaranth (cultivated species such as A. hypochondriacus; flour, flakes and puffs) and carry health claims; Center for Traditional Medicine 'Indigenous knowledge & nutritional value of Amaranthus' (https://centerfortraditionalmedicine.org/indigenous-knowledge-nutritional-value-of-amaranthus/) is nutrition and medicine. Not used.",
-      "Correction 28/11/2026 (owner's five links): the line above first said Amaranthus cruentus was not in New Zealand's naturalised flora. That was wrong. Flora of New Zealand vol. IV via Flora of New Zealand Series, 'Amaranthus cruentus' (https://floraseries.landcareresearch.co.nz/taxa/70d0149b-cf66-428a-b211-4d9f837ec3a6) treats it as naturalised ('N.: Wairarapa (near Masterton); S.: Canterbury (Rangiora, Lincoln, Waimate areas). Origin unknown 1983. Crops, gardens, waste places in settled areas.'), and NZOR (https://www.nzor.org.nz/names/9f23995a-632e-41c2-ac4a-7ba053e0acaf), Flora of New Zealand Online (https://www.nzflora.info/factsheet/taxon/Amaranthus-cruentus.html), Biota of NZ (https://biotanz.landcareresearch.co.nz/scientific-names/f48cd383-3960-4d5e-9aec-79052f0433c3) and NZPCN (https://www.nzpcn.org.nz/flora/species/amaranthus-cruentus/) give it as exotic and present in the wild, with the name grain amaranth. Native Seeds/SEARCH 'Hopi Red Dye Amaranth' (https://www.nativeseeds.org/pages/hopi-red-dye-amaranth) names the cultivar as A. cruentus. The Hopi Red Dye pages are still records for that species, not for this one."
+      "Correction 28/11/2026 (owner's five links): the line above first said Amaranthus cruentus was not in New Zealand's naturalised flora. That was wrong. Flora of New Zealand vol. IV via Flora of New Zealand Series, 'Amaranthus cruentus' (https://floraseries.landcareresearch.co.nz/taxa/70d0149b-cf66-428a-b211-4d9f837ec3a6) treats it as naturalised ('N.: Wairarapa (near Masterton); S.: Canterbury (Rangiora, Lincoln, Waimate areas). Origin unknown 1983. Crops, gardens, waste places in settled areas.'), and NZOR (https://www.nzor.org.nz/names/9f23995a-632e-41c2-ac4a-7ba053e0acaf), Flora of New Zealand Online (https://www.nzflora.info/factsheet/taxon/Amaranthus-cruentus.html), Biota of NZ (https://biotanz.landcareresearch.co.nz/scientific-names/f48cd383-3960-4d5e-9aec-79052f0433c3) and NZPCN (https://www.nzpcn.org.nz/flora/species/amaranthus-cruentus/) give it as exotic and present in the wild, with the name grain amaranth. Native Seeds/SEARCH 'Hopi Red Dye Amaranth' (https://www.nativeseeds.org/pages/hopi-red-dye-amaranth) names the cultivar as A. cruentus. The Hopi Red Dye pages are still records for that species, not for this one.",
+      "Lookalike cards 28/11/2026 (owner, 28/11/2026: 'yes look and add if it also applies for it'): grain amaranth, love-lies-bleeding and slim amaranth carry cards to each other, and slim amaranth and redroot carry cards both ways. Tests are from Flora of New Zealand vol. IV's Amaranthus key (couplets 5, 6 and 7, https://floraseries.landcareresearch.co.nz/taxa/80320f78-fd5d-4c6e-aeb9-014e0fa6f8d5) and each species' description; the close relationship of grain amaranth and slim amaranth from the Flora's A. cruentus note ('often known as A. hybridus var. cruentus'); the slim amaranth–redroot confusion from the Flora's var. hybridus note ('Allan (1940) used A. hybridus for plants referred here to A. powellii') and Plants For A Future 'Amaranthus hybridus' ('the two are often confused — but both are edible and processed in the same manner'). All risk edible: every one is eaten the same way, with the genus nitrate caution."
     ],
     "summary" : {
       "sources" : [
@@ -91393,6 +91401,426 @@
       "The fresh sap of the leaves holds needle-like calcium oxalate crystals that irritate the skin and can cause contact dermatitis, and the raw juice of agaves can blister skin, so cook every part and wear eye protection when cutting it; do not cut it with a chainsaw. Each leaf ends in a very sharp spine.",
       "Even cooked, agave foods can be strongly laxative the first few times they are eaten; some agaves are high in saponins, which taste bitter, and in other compounds that can cause bellyache.",
       "Only the plain grey-green wild form is covered here: the striped and variegated garden cultivars have no food record."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "careRequired",
+    "commonName" : "Grain amaranth",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+        "Plants For A Future, 'Amaranthus cruentus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+cruentus, retrieved 28/11/2026) — one source with Useful Temperate Plants — leaves 'eaten fresh, cooked, or boiled'; seed cooked, ground or sprouted; 'The flowers are used as a food colouring in ceremonial maize bread'",
+        "Native Seeds/SEARCH, 'Hopi Red Dye Amaranth' (https://www.nativeseeds.org/pages/hopi-red-dye-amaranth, retrieved 28/11/2026) — the cultivar is named as Amaranthus cruentus — leaves 'eaten and used similar to spinach', seeds popped, bracts soaked to colour piki bread",
+        "Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — genus-wide: 'There are no poisonous amaranths', leaves 'raw in salads, or cooked like spinach', seeds 'eaten raw or ground into flour'; names A. hybridus among the amaranths it sees"
+      ],
+      "text" : "Leaves, raw or cooked; seeds, cooked, popped or sprouted; the red flower bracts, as a pink food colouring."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus cruentus' (https://floraseries.landcareresearch.co.nz/taxa/70d0149b-cf66-428a-b211-4d9f837ec3a6) — restated",
+        "Allan Herbarium (CHR) sheets via GBIF (basisOfRecord PRESERVED_SPECIMEN, country NZ, retrieved 28/11/2026): CHR 398251 ('waste land', 1984), CHR 535767 ('Abandoned section, closed community of herbaceous adventives', 1999), CHR 509407 ('Neglected garden, covered with dense growth of mainly annual weeds', 1996), CHR 526250 and 565397 ('self sown from planting in previous year', 2002), CHR 89792 ('In paddock of carrots on light land', 1955) — habitat notes restated"
+      ],
+      "text" : "In New Zealand: crops, gardens and waste places in settled areas. Herbarium sheets record it on waste land, an abandoned section among other weeds, a neglected garden full of annual weeds where it had sown itself, and a carrot paddock."
+    },
+    "habitats" : [
+      "urban",
+      "disturbed"
+    ],
+    "id" : "grain-amaranth",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus cruentus' (https://floraseries.landcareresearch.co.nz/taxa/70d0149b-cf66-428a-b211-4d9f837ec3a6) — verbatim, abbreviations spelled out (lvs, infl., fls, c.); the description's fruit and seed sentence is cut off on the Flora page and is not used",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus' genus key (https://floraseries.landcareresearch.co.nz/taxa/80320f78-fd5d-4c6e-aeb9-014e0fa6f8d5) — last paragraph restated from the key (couplets 6–7)"
+      ],
+      "text" : "Annual, often much-branched, erect herb, to c. 1 m high, hairless or nearly so (apart from the inflorescence axis). Petioles of lower leaves to c. 10 cm long. Leaf blade of middle and upper stem leaves 3–8 × 1–6 cm, lanceolate, ovate or rhombic, often red-tinged, hairless at maturity; base wedge-shaped; tip blunt to acute. Inflorescence a dense spike-like panicle, interrupted towards the base, more or less crimson, usually with a few branches, but simpler in plants on poor soils; main spike to c. 25 cm high, drooping towards the tip; side spikes c. 10 cm or more, also drooping. Inflorescence axis hairy. Longer bracteoles 3–4 mm long, ovate, with a fine awl-shaped tip; keel greenish to red. Tepals (4)–5, about equal, 1.5–2.3 mm long, scarcely overlapping, oblong or obovate-oblong; keel darker than the rest of the tepal; tip blunt, acute or with a short point. Stigmas 3, longer than the perianth.\nIt has few thick flower spikes, at least 10 mm wide, standing erect or partly so; prince's feather, the red form of slim amaranth, has many slender spikes about 5 mm wide, and love-lies-bleeding's whole crimson panicle hangs from its base."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "love-lies-bleeding",
+        "howToTell" : "Both have crimson flower spikes. Love-lies-bleeding's whole panicle hangs down from its base, and its tepals overlap strongly; grain amaranth's spikes stand erect or partly so, the main one only drooping towards the tip, and its tepals barely overlap. Love-lies-bleeding is eaten too, the same way.",
+        "name" : "Love-lies-bleeding",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus caudatus"
+      },
+      {
+        "entry" : "slim-amaranth",
+        "howToTell" : "Prince's feather, the red form of slim amaranth, also has erect crimson spikes. Its panicle is made of many slender spikes about 5 mm wide; grain amaranth usually has few thick spikes at least 10 mm wide. The two are close relatives: some authorities treat grain amaranth as a variety of slim amaranth, so not every plant will be clear-cut. Slim amaranth is eaten too, the same way.",
+        "name" : "Slim amaranth",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus hybridus"
+      }
+    ],
+    "months" : [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/52328",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Bushy plant with crimson flower spikes",
+        "credit" : "no rights reserved",
+        "fileName" : "grain-amaranth-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/21191431"
+      },
+      {
+        "caption" : "Crimson spikes with drooping tips",
+        "credit" : "no rights reserved",
+        "fileName" : "grain-amaranth-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/3170369"
+      },
+      {
+        "caption" : "Thick upright crimson flower spike",
+        "credit" : "(c) prosperosity, some rights reserved (CC BY)",
+        "fileName" : "grain-amaranth-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/153629149"
+      },
+      {
+        "caption" : "Purple-leaved plant with upright spike",
+        "credit" : "(c) Noel, some rights reserved (CC BY-NC)",
+        "fileName" : "grain-amaranth-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/10024957"
+      }
+    ],
+    "plannedUses" : [
+
+    ],
+    "preparation" : {
+      "sources" : [
+        "Plants For A Future, 'Amaranthus cruentus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+cruentus, retrieved 28/11/2026) — one source with Useful Temperate Plants — restated",
+        "Native Seeds/SEARCH, 'Hopi Red Dye Amaranth' (https://www.nativeseeds.org/pages/hopi-red-dye-amaranth, retrieved 28/11/2026) — the cultivar is named as Amaranthus cruentus — restated",
+        "Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — restated (10-minute boil, bag-and-shake seed harvest, overnight soak)"
+      ],
+      "text" : "Eat young, tender leaves raw in salads, or cook them as spinach; boiling them for about 10 minutes and seasoning them works, and the boiled leaves can go into dishes that call for spinach. Harvest the seed by bagging the flower head, tipping the plant and shaking it. Pop the seed like popcorn, toast it, boil it into porridge, or grind it into flour; soaking it overnight first is recommended. Cooked whole, the seed turns very gelatinous, and some of the tiny seeds pass through undigested.\nFor a pink food colouring, soak the pink to magenta flower bracts in water overnight and mix the coloured water into cornmeal the next day; the Hopi colour their thin piki bread this way."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Amaranthus cruentus",
+    "sources" : [
+      "New entry 28/11/2026 (owner, 28/11/2026: 'add it and yes look and add if it also applies for it'), after the owner's five links showed that Amaranthus cruentus is naturalised in New Zealand (see the correction lines on the four other amaranths). Presence: Flora of New Zealand vol. IV treatment; iNaturalist New Zealand research-grade wild records 37 (78 in all); 57 GBIF New Zealand records including wild Allan Herbarium sheets (see habitat).",
+      "Name 28/11/2026: scientificName as iNaturalist writes it (taxon 52328). Common name 'Grain amaranth' from NZOR (Nicol 1997), Flora of New Zealand Online and Biota; iNaturalist's 'Red amaranth' is not used because New Zealand sources do not give it. Flora of New Zealand Online also lists 'Grain amaranth' among love-lies-bleeding's vernaculars; NZOR assigns it to Amaranthus cruentus, so this entry keeps it.",
+      "Origin 28/11/2026: introduced. Biostatus Exotic and present in the wild: NZ Organisms Register (Environmental Context Wild, Occurrence Present, Origin Exotic, per NZFLORA), Flora of New Zealand Online and Biota of New Zealand (biostatus Exotic, after Webb et al. 1988). The New Zealand Threat Classification System has no record of Amaranthus cruentus (REST name search, 28/11/2026), as expected for an exotic. Not a pest: the genus Amaranthus was checked on 20/10/2026 and 09/11/2026 against DOC's List of environmental weeds (Science for Conservation 340), Wildland Consultants' regional pest management plans table (2021) and Unwanted Organism / National Pest Plant Accord listings (see the lines on purple amaranth and redroot), and none lists an amaranth.",
+      "Edibility 28/11/2026: careRequired on the genus nitrate warning, with three food records: Plants For A Future (leaves, seed, flower colouring), Native Seeds/SEARCH (leaves as spinach, popped seed, bract colouring) and Eat The Weeds (genus-wide: 'There are no poisonous amaranths'). A search for human poison or toxic claims on Amaranthus cruentus found none; Plants For A Future's Known Hazards is the genus nitrate note. The flower colouring rests on Plants For A Future and Native Seeds/SEARCH.",
+      "Months 28/11/2026: December–May. Flora of New Zealand vol. IV 'FL Dec–May'; the seed and the flower bracts follow flowering, and the leaves are picked from the same summer annual.",
+      "Warnings 28/11/2026: nitrate, genus-level, worded as on the other amaranth entries — Plants For A Future, 'Amaranthus cruentus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+cruentus, retrieved 28/11/2026) Known Hazards (genus-wide): 'No members of this genus are known to be poisonous, but when grown on nitrogen-rich soils they are known to concentrate nitrates in the leaves. This is especially noticeable on land where chemical fertilizers are used.'; Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — 'if amaranth is fertilized heavily or grows in drought conditions it can hold a lot of nitrates'",
+      "Not used 28/11/2026: Plants For A Future's 'Habitats: Not known in a truly wild situation' and 'red amaranth is primarily a cultivated species rather than a common wild plant' (overseas statements; in New Zealand it is naturalised, per the Flora); Plants For A Future's medicinal uses (no medical claims); Eat The Weeds' genus-wide raw seed (Plants For A Future gives this species' seed cooked, ground, popped or sprouted, so raw seed is not written); KnittyVet's 'All parts of the plant are edible' (no parts or methods).",
+      "Photos 28/11/2026: four of eight staged New Zealand research-grade frames (manifest2672), chosen by eye: crimson spike-like panicles, the main spike drooping towards the tip in one, as the Flora describes. Rejected: a seedling with no flowers, a pressed specimen, a distant plant and an unclear frame.",
+      "Other uses 28/11/2026 (owner's link round 28/11/2026, first recorded on the other amaranths): dye written from three independent pages, all dyeing with the cultivar 'Hopi Red Dye', which Native Seeds/SEARCH names as Amaranthus cruentus: KnittyVet and Hilltop Farm & Fiber Arts (cold vinegar bath, animal fibres only, no mordant) and Rosemary & Pines Fiber Arts (warm bath at 60 °C on alum-mordanted wool). The colour comes from the plant's red parts (KnittyVet: 'All parts of the plant that have a red coloration will add to the dye'); New Zealand plants have more or less crimson flower spikes and often red-tinged leaves (Flora vol. IV). Dye months are the Flora's flowering months, December–May. Native Seeds/SEARCH says a mordant should be used on fabric so the colour does not wash out; KnittyVet and Hilltop use none, so the page gives both and the wash-fastness warning. Not used: Rosemary & Pines' three-day sun steep (it did not work in a cool summer, so she heated the pot), a commenter's report that iron turns it green (a single comment), Maker Gardener and The Interior of My Brain (unidentified amaranths). It stays a draft for the owner's use review.",
+      "Lookalike cards 28/11/2026 (owner, 28/11/2026: 'yes look and add if it also applies for it'): grain amaranth, love-lies-bleeding and slim amaranth carry cards to each other, and slim amaranth and redroot carry cards both ways. Tests are from Flora of New Zealand vol. IV's Amaranthus key (couplets 5, 6 and 7, https://floraseries.landcareresearch.co.nz/taxa/80320f78-fd5d-4c6e-aeb9-014e0fa6f8d5) and each species' description; the close relationship of grain amaranth and slim amaranth from the Flora's A. cruentus note ('often known as A. hybridus var. cruentus'); the slim amaranth–redroot confusion from the Flora's var. hybridus note ('Allan (1940) used A. hybridus for plants referred here to A. powellii') and Plants For A Future 'Amaranthus hybridus' ('the two are often confused — but both are edible and processed in the same manner'). All risk edible: every one is eaten the same way, with the genus nitrate caution."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus cruentus' (https://floraseries.landcareresearch.co.nz/taxa/70d0149b-cf66-428a-b211-4d9f837ec3a6) — restated",
+        "Native Seeds/SEARCH, 'Hopi Red Dye Amaranth' (https://www.nativeseeds.org/pages/hopi-red-dye-amaranth, retrieved 28/11/2026) — the cultivar is named as Amaranthus cruentus",
+        "Plants For A Future, 'Amaranthus cruentus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+cruentus, retrieved 28/11/2026) — one source with Useful Temperate Plants — cultivated for its edible seed",
+        "NZ Organisms Register, 'Amaranthus cruentus L.' (https://www.nzor.org.nz/names/9f23995a-632e-41c2-ac4a-7ba053e0acaf, retrieved 28/11/2026) — common name 'Grain amaranth' (Nicol 1997); Flora of New Zealand Online (https://www.nzflora.info/factsheet/taxon/Amaranthus-cruentus.html) and Biota of New Zealand (https://biotanz.landcareresearch.co.nz/scientific-names/f48cd383-3960-4d5e-9aec-79052f0433c3) biostatus Exotic, vernacular 'Grain amaranth'; iNaturalist New Zealand research-grade wild records (taxon 52328, place 6803, retrieved 28/11/2026: 37) for 'recent records elsewhere'"
+      ],
+      "text" : "Grain amaranth is an upright annual of the amaranth family (Amaranthaceae), a widespread tropical and subtropical cultivated amaranth of uncertain origin. It is grown for its seed, eaten like a grain, and for its leaves. In New Zealand it was first recorded wild in 1983 and is fully naturalised in the Wairarapa (near Masterton) and Canterbury (around Rangiora, Lincoln and Waimate), with recent records elsewhere. Its taxonomy is unsettled: some authorities treat it as a form of Amaranthus hybridus, others place it near A. caudatus. The red-flowered cultivar 'Hopi Red Dye' belongs to this species."
+    },
+    "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "KnittyVet, 'Dyeing Pink with Hopi Red Dye Amaranth' (Kendra, 24/07/2021, https://knittyvet.com/2021/07/24/dyeing-pink-with-hopi-red-dye-amaranth/, retrieved 28/11/2026; cultivar 'Hopi Red Dye', A. cruentus per Native Seeds/SEARCH) — restated, US gallons converted",
+            "Hilltop Farm & Fiber Arts, 'Hopi Red Dye Amaranth Extraction for Protein Fibers Only' (https://www.hilltopfarmfiberarts.com/hopi-red-amaranth-extraction, retrieved 28/11/2026; cultivar 'Hopi Red Dye') — restated",
+            "Annika, Rosemary & Pines Fiber Arts, 'Natural Dyeing With Amaranth' (https://rosemaryandpinesfiberarts.de/natural-dyeing-with-amaranth/, retrieved 28/11/2026; cultivar 'Hopi Red Dye'; the author's replies in the comments for wash-fastness) — restated"
+          ],
+          "text" : "A cold vinegar bath gives pink to deep magenta on wool, silk, alpaca and other animal fibres. Roughly chop the plant tops and flower heads and loosely fill a bucket about half full. Cover them with white vinegar (5%), about 4 litres for 10 litres of plant, adding only a little water if needed: the bath should stay acid, around pH 3. Cover the bucket and leave it somewhere cool and dark for 24 hours; the liquid turns bright pink and the plant pale. Strain out the plant. Put in wetted, washed fibre with no mordant, roughly as much fibre as plant by volume, cover and leave it in the dark for another 24 hours, until the liquid is almost clear. Rinse, and dry the fibre out of the sun. Leave it dry for at least a day, better two weeks, before washing it gently with a neutral detergent. The bath can be reused, topped up with water so the fibre floats freely: the first gives deep magenta, the later ones pink.\nA warm bath works too, on alum-mordanted wool: fresh seed heads and leaves are steeped in water, warmed to no more than 60 °C for an hour and left to stand for two days, then strained; the wool is heated in the liquid at 60 °C for an hour and left in it overnight. It came out pink, red and orange, and the exhaust bath gave soft pinks. Hotter baths dull the colour."
+        },
+        "months" : [
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts" : {
+          "sources" : [
+            "KnittyVet, 'Dyeing Pink with Hopi Red Dye Amaranth' (Kendra, 24/07/2021, https://knittyvet.com/2021/07/24/dyeing-pink-with-hopi-red-dye-amaranth/, retrieved 28/11/2026; cultivar 'Hopi Red Dye', A. cruentus per Native Seeds/SEARCH) — restated, US gallons converted",
+            "Hilltop Farm & Fiber Arts, 'Hopi Red Dye Amaranth Extraction for Protein Fibers Only' (https://www.hilltopfarmfiberarts.com/hopi-red-amaranth-extraction, retrieved 28/11/2026; cultivar 'Hopi Red Dye') — restated",
+            "Annika, Rosemary & Pines Fiber Arts, 'Natural Dyeing With Amaranth' (https://rosemaryandpinesfiberarts.de/natural-dyeing-with-amaranth/, retrieved 28/11/2026; cultivar 'Hopi Red Dye'; the author's replies in the comments for wash-fastness) — restated"
+          ],
+          "text" : "The red parts of the plant, especially the flower heads, best when the flowers are opening and before seed sets; the leaves and fresh seed heads add colour too."
+        },
+        "recipes" : [
+          {
+            "method" : "A 20-litre bucket of grain amaranth tops and flower heads, picked as the flowers open, about 4 litres of white vinegar, and washed, unmordanted wool. Roughly chop the plant and fill the bucket about half full. Pour in the vinegar and add a little water to cover, no more. Leave it covered, somewhere cool and dark, for 24 hours. Strain the pink liquid into a second bucket. Add the wetted wool, about as much wool as plant, and leave it in the dark for another 24 hours. Rinse, wash with a no-rinse wool wash, and hang to dry out of the sun.",
+            "sourceURL" : "https://knittyvet.com/2021/07/24/dyeing-pink-with-hopi-red-dye-amaranth/",
+            "title" : "Magenta wool from a cold vinegar bath"
+          },
+          {
+            "method" : "Put grain amaranth flower heads in a plastic bucket and cover them completely with 5% white vinegar. Cover the bucket and leave it overnight. Next day strain out the plant, add wetted wool or other animal fibre (no mordant needed), cover and leave overnight again. Take out the fibre, rinse and dry it, and leave it dry for at least 24 hours, preferably two weeks, before washing it gently with a neutral detergent. Reuse the bath for more skeins, adding water so they float freely, until it is spent: the first skein comes out deep magenta, the later ones pink.",
+            "sourceURL" : "https://www.hilltopfarmfiberarts.com/hopi-red-amaranth-extraction",
+            "title" : "Magenta to pink skeins from one amaranth bath"
+          }
+        ],
+        "warnings" : [
+          "It does not dye cotton or other plant fibres.",
+          "The colour fades in light (a window test faded it to a pinkish tan in six months) and changes when washed (a washed hat turned light orange). Use it for things kept out of the sun and seldom washed.",
+          "Use buckets, pots and utensils kept only for dyeing, never your kitchen ones; wear gloves and work in a well-ventilated place."
+        ]
+      }
+    ],
+    "warnings" : [
+      "Amaranths, as a genus, concentrate nitrates in their leaves when grown on nitrogen-rich soil, especially where chemical fertilisers are used, so do not eat plants from fertilised ground."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "careRequired",
+    "commonName" : "Love-lies-bleeding",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+        "Plants For A Future, 'Amaranthus caudatus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+caudatus, retrieved 28/11/2026) — one source with Useful Temperate Plants — 'Leaves - raw or cooked as a spinach or added to soups'; 'Seed - cooked'; popped",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus caudatus' (https://floraseries.landcareresearch.co.nz/taxa/b0967b8a-1439-403a-913b-f811af90a881) — 'Overseas, A. caudatus is also cultivated for its edible seeds'",
+        "Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — genus-wide: 'There are no poisonous amaranths', leaves 'raw in salads, or cooked like spinach', seeds 'eaten raw or ground into flour'; names A. hybridus among the amaranths it sees"
+      ],
+      "text" : "Leaves, raw or cooked; seeds, cooked or popped."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus caudatus' (https://floraseries.landcareresearch.co.nz/taxa/b0967b8a-1439-403a-913b-f811af90a881) — restated",
+        "Herbarium sheets via GBIF (basisOfRecord PRESERVED_SPECIMEN, country NZ, retrieved 28/11/2026): Te Papa SP087462 and SP086857 ('weedy road verge', State Highway 1 north of the Manawatū River bridge, 2009), SP070652 (roadside weeds near Te Uku, 1981), CHR 418794 ('In old rubbish dump', 1984), CHR 225196, 174158, 174266 ('waste land', 1966–72), CHR 143602 ('waste land: railway siding', 1964), CHR 89501 ('amongst weeds on soil dump', 1955) — restated"
+      ],
+      "text" : "In New Zealand: waste places and gardens, where it comes up as a garden weed from its abundant seed. Herbarium sheets record it on weedy road verges, roadsides, old rubbish dumps, soil dumps, waste land and a railway siding."
+    },
+    "habitats" : [
+      "urban",
+      "disturbed"
+    ],
+    "id" : "love-lies-bleeding",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus caudatus' (https://floraseries.landcareresearch.co.nz/taxa/b0967b8a-1439-403a-913b-f811af90a881) — verbatim, abbreviations spelled out (lvs, infl., Frs, diam., c.), 'circumscissile' and 'urceolate' restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus' genus key (https://floraseries.landcareresearch.co.nz/taxa/80320f78-fd5d-4c6e-aeb9-014e0fa6f8d5) — last paragraph restated from the key (couplet 6)"
+      ],
+      "text" : "Annual herb; stem erect, to c. 1 m high, simple, rather angular, red-tinged, somewhat hairy. Petioles to c. 6 cm long, red-tinged. Leaf blade 3.5–11 × 1.5–5 cm (to 20 × 10 cm in cultivation), lanceolate-ovate or rhombic-ovate, hairless above, more or less finely hairy on the main veins beneath; base usually narrowly wedge-shaped; tip blunt and often with a short point. Inflorescence a dense spike-like panicle, usually interrupted near the base, to c. 18 cm high, crimson, often with shorter side branches near the base, the whole panicle hanging from its base. Inflorescence axis hairy. Longer bracteoles 3–3.5 mm long, ovate with a fine awl-shaped tip; shorter bracteoles similar. Tepals 5, (1.2)–1.5–2.2 mm long, strongly overlapping, more or less obovate, keeled; tip usually with a short point. Stigmas 3, crimson, longer than the perianth. Fruit slightly longer than the perianth, splitting open around the middle like a lid, more or less urn-shaped. Seed 1–1.5 mm diameter, round, dark brown or black, shining.\nIts whole crimson panicle hangs down from the base, and its tepals overlap strongly; grain amaranth and prince's feather (the red form of slim amaranth) hold their spikes erect or partly so, with tepals that barely overlap."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "grain-amaranth",
+        "howToTell" : "Both have crimson flower spikes. Love-lies-bleeding's whole panicle hangs down from its base, and its tepals overlap strongly; grain amaranth's spikes stand erect or partly so, the main one only drooping towards the tip, and its tepals barely overlap. Grain amaranth is eaten too, the same way.",
+        "name" : "Grain amaranth",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus cruentus"
+      },
+      {
+        "entry" : "slim-amaranth",
+        "howToTell" : "Prince's feather, the red form of slim amaranth, has crimson flower spikes too, but its panicle is erect and made of many slender spikes about 5 mm wide, with tepals that barely overlap. Love-lies-bleeding's whole panicle hangs down from its base, and its tepals overlap strongly. Slim amaranth is eaten too, the same way.",
+        "name" : "Slim amaranth",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus hybridus"
+      }
+    ],
+    "months" : [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/75392",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Plant with hanging crimson tassels",
+        "credit" : "no rights reserved",
+        "fileName" : "love-lies-bleeding-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/40856462"
+      },
+      {
+        "caption" : "Tassels of tiny crimson flowers",
+        "credit" : "(c) Courtney Tregurtha-Nairn, some rights reserved (CC BY)",
+        "fileName" : "love-lies-bleeding-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/345871321"
+      },
+      {
+        "caption" : "Long crimson tassels hanging from the base",
+        "credit" : "(c) vaughanlewis, some rights reserved (CC BY-NC)",
+        "fileName" : "love-lies-bleeding-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/152591357"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+        "Plants For A Future, 'Amaranthus caudatus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+caudatus, retrieved 28/11/2026) — one source with Useful Temperate Plants — restated",
+        "Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — restated (10-minute boil, bag-and-shake seed harvest, overnight soak)"
+      ],
+      "text" : "Eat the leaves raw, or cook them as spinach or add them to soups; boiling them for about 10 minutes and seasoning them works, and the boiled leaves can go into dishes that call for spinach. Harvest the seed by bagging the hanging flower tassel and shaking it. Cook the seed, grind it into a flour for baking, or pop it like popcorn; soaking it overnight first is recommended. Cooked whole, the seed turns very gelatinous, and some of the tiny seeds pass through undigested."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Amaranthus caudatus",
+    "sources" : [
+      "New entry 28/11/2026 (owner, 28/11/2026: 'add it and yes look and add if it also applies for it'), as grain amaranth's lookalike: the Flora of New Zealand vol. IV key separates the two red-flowered amaranths at couplet 6, and the Flora places A. cruentus 'nearest to A. caudatus' in some treatments. Presence: Flora of New Zealand vol. IV treatment ('scattered localities, common in and around Christchurch'); iNaturalist New Zealand research-grade wild records 13 (taxon 75392, place 6803, retrieved 28/11/2026); 18 GBIF New Zealand herbarium records, the wild ones listed under habitat.",
+      "Name 28/11/2026: scientificName as iNaturalist writes it; common name love-lies-bleeding from Flora of New Zealand vol. IV, also iNaturalist's and Plants For A Future's.",
+      "Origin 28/11/2026: introduced. Biostatus Exotic and present in the wild: NZ Organisms Register (Environmental Context Wild, Occurrence Present, Origin Exotic, per NZFLORA), Flora of New Zealand Online and Biota of New Zealand (biostatus Exotic, after Webb et al. 1988). The New Zealand Threat Classification System has no record of Amaranthus caudatus (REST name search, 28/11/2026), as expected for an exotic. Not a pest: the genus Amaranthus was checked on 20/10/2026 and 09/11/2026 against DOC's List of environmental weeds (Science for Conservation 340), Wildland Consultants' regional pest management plans table (2021) and Unwanted Organism / National Pest Plant Accord listings (see the lines on purple amaranth and redroot), and none lists an amaranth.",
+      "Edibility 28/11/2026: careRequired on the genus nitrate warning. Leaves: Plants For A Future and Eat The Weeds (genus-wide). Seeds: Plants For A Future, Flora of New Zealand vol. IV ('Overseas, A. caudatus is also cultivated for its edible seeds') and Eat The Weeds. A search for human poison or toxic claims on Amaranthus caudatus found none; Plants For A Future's Known Hazards is the genus nitrate note.",
+      "Months 28/11/2026: December–May. Flora of New Zealand vol. IV 'FL Dec–May' (Flora of New Zealand Online phenology 'Flowering: Dec.–May.'); seed follows flowering, and the leaves are picked from the same summer annual.",
+      "Warnings 28/11/2026: nitrate, genus-level, worded as on the other amaranth entries — Plants For A Future, 'Amaranthus cruentus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+cruentus, retrieved 28/11/2026) Known Hazards (genus-wide): 'No members of this genus are known to be poisonous, but when grown on nitrogen-rich soils they are known to concentrate nitrates in the leaves. This is especially noticeable on land where chemical fertilizers are used.'; Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — 'if amaranth is fertilized heavily or grows in drought conditions it can hold a lot of nitrates'",
+      "Other uses 28/11/2026: Plants For A Future 'Amaranthus caudatus' (Other Uses: 'Yellow and green dyes can be obtained from the whole plant'; Edible Uses: 'A red food colouring called betalaina is obtained from red cultivars'). No method for either is given, so the dye is planned, not written, as on the other amaranths, and the colouring is not written. Searched 28/11/2026 for a dye method for this species ('Amaranthus caudatus natural dye wool'): Wikipedia (betalain extracted from red varieties in Peru, no method), a 2021 paper on ultrasound extraction of betalains from the flowers (PMC8067032; laboratory, not a home method) and Grokipedia (machine-written) — none used. The 'Hopi Red Dye' pages are about Amaranthus cruentus (grain amaranth), not this species.",
+      "Not used 28/11/2026: Plants For A Future's medicinal uses (no medical claims); Eat The Weeds' genus-wide raw seed (Plants For A Future gives this species' seed cooked); Useful Tropical Plants (= Plants For A Future, one source); ECHO Community's 'Amaranthus caudatus' seed page (the page did not render past its menu, so it was not read).",
+      "Photos 28/11/2026: three of eight staged New Zealand research-grade frames (manifest2672), chosen because the whole crimson panicle hangs from its base, the Flora's key character. Rejected: two frames with upright spikes (contradicting the Flora's 'whole panicle pendulous from base'), a plant with no flowers, and two that add nothing.",
+      "Lookalike cards 28/11/2026 (owner, 28/11/2026: 'yes look and add if it also applies for it'): grain amaranth, love-lies-bleeding and slim amaranth carry cards to each other, and slim amaranth and redroot carry cards both ways. Tests are from Flora of New Zealand vol. IV's Amaranthus key (couplets 5, 6 and 7, https://floraseries.landcareresearch.co.nz/taxa/80320f78-fd5d-4c6e-aeb9-014e0fa6f8d5) and each species' description; the close relationship of grain amaranth and slim amaranth from the Flora's A. cruentus note ('often known as A. hybridus var. cruentus'); the slim amaranth–redroot confusion from the Flora's var. hybridus note ('Allan (1940) used A. hybridus for plants referred here to A. powellii') and Plants For A Future 'Amaranthus hybridus' ('the two are often confused — but both are edible and processed in the same manner'). All risk edible: every one is eaten the same way, with the genus nitrate caution."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus caudatus' (https://floraseries.landcareresearch.co.nz/taxa/b0967b8a-1439-403a-913b-f811af90a881) — restated",
+        "Plants For A Future, 'Amaranthus caudatus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+caudatus, retrieved 28/11/2026) — one source with Useful Temperate Plants — 'cultivated for its edible seed and leaves in the Andes'",
+        "Flora of New Zealand Online, 'Amaranthus caudatus' (https://www.nzflora.info/factsheet/taxon/Amaranthus-caudatus.html, retrieved 28/11/2026) — biostatus Exotic; vernaculars 'Cat-tail; Grain amaranth; Inca wheat; Love-lies-bleeding; tassel flower; Tumbleweed'"
+      ],
+      "text" : "Love-lies-bleeding is an upright annual of the amaranth family (Amaranthaceae), widely grown for its ornamental hanging crimson flower tassels. Overseas it is also cultivated for its edible seeds and leaves, especially in the Andes of South America. Like most amaranths it seeds in abundance, so it sometimes turns up as a garden weed. In New Zealand it was first recorded wild in 1870 and is fully naturalised at scattered localities in both islands, commonest in and around Christchurch."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "Amaranths, as a genus, concentrate nitrates in their leaves when grown on nitrogen-rich soil, especially where chemical fertilisers are used, so do not eat plants from fertilised ground."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "careRequired",
+    "commonName" : "Slim amaranth",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+        "Plants For A Future, 'Amaranthus hybridus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+hybridus, retrieved 28/11/2026) — one source with Useful Temperate Plants — 'Leaves and young seedlings - cooked as a spinach, added to soups etc or eaten raw'; 'Seed - raw or cooked'",
+        "Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — genus-wide: 'There are no poisonous amaranths', leaves 'raw in salads, or cooked like spinach', seeds 'eaten raw or ground into flour'; names A. hybridus among the amaranths it sees"
+      ],
+      "text" : "Leaves and young seedlings, raw or cooked; seeds, raw or cooked."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus hybridus var. erythrostachys' (https://floraseries.landcareresearch.co.nz/taxa/7036e8fa-666d-4da4-813c-34087b1a38d2) and 'var. hybridus' (https://floraseries.landcareresearch.co.nz/taxa/d3fd7ebf-a80d-4df6-ad1a-af1161723c8c) — restated",
+        "Allan Herbarium (CHR) sheets via GBIF (retrieved 28/11/2026): CHR 572609–572611 ('weed in garden', 1971), CHR 276439 ('growing with A. hybridus (powellii) on disturbed roads', 1975); Te Papa 65454 ('North Island: Wellington; cultivated lands') — restated"
+      ],
+      "text" : "In New Zealand: prince's feather, the red form, is an occasional garden weed and grows in waste places outside gardens; the green form grows on disturbed ground, mainly roadsides. Herbarium sheets record it as a weed in gardens, on disturbed roadsides and on cultivated land."
+    },
+    "habitats" : [
+      "urban",
+      "disturbed"
+    ],
+    "id" : "slim-amaranth",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus hybridus' (https://floraseries.landcareresearch.co.nz/taxa/5566db2b-90ea-4188-9f8a-e11c57357ca0), 'var. erythrostachys' (https://floraseries.landcareresearch.co.nz/taxa/7036e8fa-666d-4da4-813c-34087b1a38d2) and 'var. hybridus' (https://floraseries.landcareresearch.co.nz/taxa/d3fd7ebf-a80d-4df6-ad1a-af1161723c8c) — verbatim, abbreviations spelled out (lvs, infl., fls, Fr., diam., c.), 'circumscissile' restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus' genus key (https://floraseries.landcareresearch.co.nz/taxa/80320f78-fd5d-4c6e-aeb9-014e0fa6f8d5) — last paragraph restated from the key (couplets 5 and 7)"
+      ],
+      "text" : "Annual to c. 1 m high, erect, branched, often red-tinged, with stout ribbed hairy stems, sometimes slender if in poor dry soil. Petioles of lower leaves to 10 cm long, hairy or hairless. Leaf blade 6–15 × 2–7.5 cm (smaller leaves below the inflorescence), ovate, lanceolate-ovate to elliptic-ovate, becoming hairless apart from finely hairy veins below; base wedge-shaped; tip blunt or acute. Panicle crimson-red or green, much-branched; main axis erect, to c. 20 cm high; branches spreading, further divided or not. Spikes densely arranged, c. 5 mm wide, short or slender and up to 5–(10) cm long. Bracteoles 2–4 mm long, ovate with a fine awl-shaped tip; keel greenish or red. Tepals 5, unequal, mostly 1–2 mm long (the longest c. 3 mm long), elliptic-oblong, acute or shortly tapering, green or reddish with a darker keel; tepals of male flowers slightly longer than female ones at flowering. Stigmas 3–(4), usually longer than the tepals. Fruit as long as or longer than the perianth, splitting open around the middle like a lid, obovoid, with a very short neck. Seed 1–1.2–(5) mm diameter, more or less round, shining dark brown or black; margin keeled.\nTwo varieties grow wild in New Zealand. Prince's feather (var. erythrostachys) has an erect crimson inflorescence to c. 20 cm high, with side spikes to c. 5 cm × 5 mm, and bracteoles and tepals usually crimson; plants are nearly always reddish to some extent. Var. hybridus has an erect green inflorescence, with side spikes to c. 3 cm × 4 mm, and green bracteoles and tepals.\nThe green form is told from redroot by its shorter bracteoles (2–4 mm, against redroot's 4–8 mm) and shorter tepals (mostly 1–2 mm, against 2.5–3–(4) mm). The red form is told from grain amaranth by its many slender spikes about 5 mm wide, where grain amaranth usually has few thick spikes at least 10 mm wide."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "grain-amaranth",
+        "howToTell" : "Prince's feather, the red form of slim amaranth, has erect crimson spikes like grain amaranth. Slim amaranth's panicle is made of many slender spikes about 5 mm wide; grain amaranth usually has few thick spikes at least 10 mm wide. The two are close relatives: some authorities treat grain amaranth as a variety of slim amaranth, so not every plant will be clear-cut. Grain amaranth is eaten too, the same way.",
+        "name" : "Grain amaranth",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus cruentus"
+      },
+      {
+        "entry" : "love-lies-bleeding",
+        "howToTell" : "Love-lies-bleeding's whole crimson panicle hangs down from its base, and its tepals overlap strongly. Slim amaranth's panicle is erect, crimson or green, made of many slender spikes about 5 mm wide, with tepals that barely overlap. Love-lies-bleeding is eaten too, the same way.",
+        "name" : "Love-lies-bleeding",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus caudatus"
+      },
+      {
+        "entry" : "redroot",
+        "howToTell" : "Both can have green, erect flower spikes, and the two are easily confused; older New Zealand books used slim amaranth's name for redroot. Redroot's longer bracteoles are 4–8 mm long and its longer tepals 2.5–3–(4) mm, so its spikes feel prickly; slim amaranth's bracteoles are 2–4 mm and its tepals mostly 1–2 mm (the longest about 3 mm). Redroot is eaten too, the same way, with the same nitrate caution.",
+        "name" : "Redroot",
+        "risk" : "edible",
+        "scientificName" : "Amaranthus powellii"
+      }
+    ],
+    "months" : [
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/75395",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Slender green flower spikes",
+        "credit" : "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+        "fileName" : "slim-amaranth-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/248590381"
+      },
+      {
+        "caption" : "Red stem with many slender spikes",
+        "credit" : "(c) Peter A. Greenberg, some rights reserved (CC BY)",
+        "fileName" : "slim-amaranth-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/140367290"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+        "Plants For A Future, 'Amaranthus hybridus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+hybridus, retrieved 28/11/2026) — one source with Useful Temperate Plants — restated",
+        "Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — restated (10-minute boil, bag-and-shake seed harvest, overnight soak)"
+      ],
+      "text" : "Eat young, tender leaves raw in salads, or cook them as spinach or add them to soups; older leaves get fibrous, and a brief boil softens them. Boiling them for about 10 minutes and seasoning them works, and the boiled leaves can go into dishes that call for spinach. Harvest the seed by bagging the flower head, tipping the plant and shaking it. Eat the seed raw, or better toasted or boiled, or grind it into flour for porridge and bread; soaking it overnight first is recommended. Cooked whole, the seed turns very gelatinous, and some of the tiny seeds pass through undigested."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Amaranthus hybridus",
+    "sources" : [
+      "New entry 28/11/2026 (owner, 28/11/2026: 'add it and yes look and add if it also applies for it'), as grain amaranth's lookalike: Flora of New Zealand vol. IV says A. cruentus 'is considered by some authorities to be related to A. hybridus' and 'is often known as A. hybridus var. cruentus', and its key separates the two at couplet 7. Presence: Flora of New Zealand vol. IV treatment with two naturalised varieties; iNaturalist New Zealand research-grade wild records 160 (taxon 75395, place 6803, retrieved 28/11/2026); 39 GBIF New Zealand herbarium records, the wild ones listed under habitat.",
+      "Name 28/11/2026: scientificName as iNaturalist writes it (species level; the two New Zealand varieties are described in the identification). Common name 'Slim amaranth' from Flora of New Zealand Online's vernaculars ('Prince's feather; Redroot; Slim amaranth') and Plants For A Future; 'Redroot' is not used because the catalogue's 'redroot' is A. powellii, and 'Prince's feather' is the Flora's name for the red variety only. The Flora also notes 'prince's feather' is used for Polygonum orientale (princess' feather).",
+      "Origin 28/11/2026: introduced. Biostatus Exotic and present in the wild: NZ Organisms Register (Environmental Context Wild, Occurrence Present, Origin Exotic, per NZFLORA), Flora of New Zealand Online and Biota of New Zealand (biostatus Exotic, after Webb et al. 1988). The New Zealand Threat Classification System has no record of Amaranthus hybridus (REST name search, 28/11/2026), as expected for an exotic. Not a pest: the genus Amaranthus was checked on 20/10/2026 and 09/11/2026 against DOC's List of environmental weeds (Science for Conservation 340), Wildland Consultants' regional pest management plans table (2021) and Unwanted Organism / National Pest Plant Accord listings (see the lines on purple amaranth and redroot), and none lists an amaranth.",
+      "Edibility 28/11/2026: careRequired on the genus nitrate warning. Leaves and seeds: Plants For A Future (species text, refs 22, 46, 61, 62, 85, 159, 183) and Eat The Weeds, which names A. hybridus and says 'There are no poisonous amaranths'. A search for human poison or toxic claims on Amaranthus hybridus found none; Plants For A Future's Known Hazards is the genus nitrate note.",
+      "Months 28/11/2026: December–May. Flora of New Zealand vol. IV 'FL Dec–May'; seed follows flowering, and the leaves are picked from the same summer annual.",
+      "Warnings 28/11/2026: nitrate, genus-level, worded as on the other amaranth entries — Plants For A Future, 'Amaranthus cruentus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+cruentus, retrieved 28/11/2026) Known Hazards (genus-wide): 'No members of this genus are known to be poisonous, but when grown on nitrogen-rich soils they are known to concentrate nitrates in the leaves. This is especially noticeable on land where chemical fertilizers are used.'; Green Deane, Eat The Weeds, 'Amaranth: Grain, Vegetable, Icon' (https://www.eattheweeds.com/amaranth-grain-vegetable-icon/, retrieved 28/11/2026) — 'if amaranth is fertilized heavily or grows in drought conditions it can hold a lot of nitrates'. Redroot confusion: Plants For A Future 'Amaranthus hybridus' ('Because it resembles Amaranthus powellii closely, the two are often confused — but both are edible and processed in the same manner'); Flora of New Zealand vol. IV var. hybridus ('has been confused with other weedy amaranths … Allan (1940) used A. hybridus for plants referred here to A. powellii').",
+      "Other uses 28/11/2026: Plants For A Future 'Amaranthus hybridus' (Other Uses: 'Yellow and green dyes can be obtained from the whole plant'). No method is given, so the dye is planned, not written, as on the other amaranths. No dye page for this species was found; the 'Hopi Red Dye' pages are about Amaranthus cruentus (grain amaranth).",
+      "Not used 28/11/2026: Plants For A Future's medicinal tea (no medical claims); Wikipedia 'Amaranthus hybridus' and iNaturalist's summary (seeds and cooked leaves edible; Plants For A Future and Eat The Weeds cover it); Practical Plants (a copy of Plants For A Future).",
+      "Photos 28/11/2026: this entry's two photos are from outside New Zealand (Japan, and Brooklyn, New York), research-grade iNaturalist observations under CC BY: no New Zealand observation of Amaranthus hybridus has a CC0 or CC BY photo (iNaturalist API, taxon 75395, place 6803, photo_license cc-by,cc0: 0). They show the green form, which the Flora's New Zealand description fits (erect panicle of many slender spikes c. 5 mm wide; stems often red-tinged). Rejected: a prostrate plant (the species is erect), a bristly plant that does not match the description, and three unclear frames.",
+      "Lookalike cards 28/11/2026 (owner, 28/11/2026: 'yes look and add if it also applies for it'): grain amaranth, love-lies-bleeding and slim amaranth carry cards to each other, and slim amaranth and redroot carry cards both ways. Tests are from Flora of New Zealand vol. IV's Amaranthus key (couplets 5, 6 and 7, https://floraseries.landcareresearch.co.nz/taxa/80320f78-fd5d-4c6e-aeb9-014e0fa6f8d5) and each species' description; the close relationship of grain amaranth and slim amaranth from the Flora's A. cruentus note ('often known as A. hybridus var. cruentus'); the slim amaranth–redroot confusion from the Flora's var. hybridus note ('Allan (1940) used A. hybridus for plants referred here to A. powellii') and Plants For A Future 'Amaranthus hybridus' ('the two are often confused — but both are edible and processed in the same manner'). All risk edible: every one is eaten the same way, with the genus nitrate caution."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA), 'Amaranthus hybridus', 'var. erythrostachys' and 'var. hybridus' (https://floraseries.landcareresearch.co.nz/taxa/5566db2b-90ea-4188-9f8a-e11c57357ca0, https://floraseries.landcareresearch.co.nz/taxa/7036e8fa-666d-4da4-813c-34087b1a38d2, https://floraseries.landcareresearch.co.nz/taxa/d3fd7ebf-a80d-4df6-ad1a-af1161723c8c) — restated",
+        "Flora of New Zealand Online, 'Amaranthus hybridus' (https://www.nzflora.info/factsheet/taxon/Amaranthus-hybridus.html, retrieved 28/11/2026) — biostatus Exotic, 'Exotic: Fully Naturalised 2' varieties; vernaculars 'Prince's feather; Redroot; Slim amaranth'"
+      ],
+      "text" : "Slim amaranth is an upright annual of the amaranth family (Amaranthaceae), widespread in the tropics and subtropics. Two forms grow wild in New Zealand. Prince's feather, with erect crimson flower spikes, is grown in gardens for its colour and has escaped from them; it was first recorded wild here in 1983 and is scattered throughout both islands. The green form is rare: the Flora knew it certainly only from a few collections in Auckland, Thames and Hawke's Bay. Slim amaranth has long been confused with other weedy amaranths, and older New Zealand books used its name for redroot."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "Amaranths, as a genus, concentrate nitrates in their leaves when grown on nitrogen-rich soil, especially where chemical fertilisers are used, so do not eat plants from fertilised ground.",
+      "Redroot (Amaranthus powellii) is easily confused with the green form. It is eaten the same way, with the same nitrate caution; tell them apart by the length of the bracteoles and tepals (see the lookalikes)."
     ]
   }
 ]
