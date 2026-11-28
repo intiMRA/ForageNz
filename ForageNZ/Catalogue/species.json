@@ -91344,9 +91344,9 @@
       },
       {
         "entry" : "century-plant",
-        "howToTell" : "Size and stem tell them apart. Candelabra aloe is a shrub up to 5 m tall with branching stems that keep their dead leaves; its leaves are up to 60 cm long and 7 cm wide, with a long tapering tip and yellow teeth about 4 mm long, 1–1.5 cm apart, and its flowers are orange to scarlet in dense erect spikes 20–40 cm long on stalks up to 60 cm. Century plant is stemless: one huge rosette of fleshy grey-green leaves 1–2 m long and about 15 cm wide, each ending in a stout conical spine about 2.5 cm long, with grey-brown teeth up to 5 mm long set about 4 cm apart, and after 10–15 years it sends up a woody stalk 7–10 m tall with a candelabra-like panicle of many yellow flowers. Both have toothed, fleshy, greyish-green leaves in rosettes and both grow on coastal banks and cliffs, so leaf colour and general shape do not separate them; tooth size alone does not either (4 mm against up to 5 mm). Sources give leaf size only for mature plants, so judge a small rosette by its stem, tooth spacing and, when present, its flowers. Century plant is not food: the fresh sap holds calcium oxalate crystals that irritate the skin and can blister it.",
+        "howToTell" : "Size and stem tell them apart. Candelabra aloe is a shrub up to 5 m tall with branching stems that keep their dead leaves; its leaves are up to 60 cm long and 7 cm wide, with a long tapering tip and yellow teeth about 4 mm long, 1–1.5 cm apart, and its flowers are orange to scarlet in dense erect spikes 20–40 cm long on stalks up to 60 cm. Century plant is stemless: one huge rosette of fleshy grey-green leaves 1–2 m long and about 15 cm wide, each ending in a stout conical spine about 2.5 cm long, with grey-brown teeth up to 5 mm long set about 4 cm apart, and after 10–15 years it sends up a woody stalk 7–10 m tall with a candelabra-like panicle of many yellow flowers. Both have toothed, fleshy, greyish-green leaves in rosettes and both grow on coastal banks and cliffs, so leaf colour and general shape do not separate them; tooth size alone does not either (4 mm against up to 5 mm). Sources give leaf size only for mature plants, so judge a small rosette by its stem, tooth spacing and, when present, its flowers. Century plant's flowers, flower stalk and heart are eaten cooked, never raw: its fresh sap holds calcium oxalate crystals that irritate the skin and can blister it (see its page).",
         "name" : "Century plant",
-        "risk" : "toxic",
+        "risk" : "edible",
         "scientificName" : "Agave americana"
       }
     ],
@@ -91474,9 +91474,9 @@
     "lookalikes" : [
       {
         "entry" : "century-plant",
-        "howToTell" : "Size and flower stalk tell them apart. Soap aloe has 12–20 leaves 15–30 cm long and 5–12 cm wide, dark green or purple-tinged with a frosting and numerous white oblong spots in irregular bands, brown pungent teeth 3–5 mm long about 10 mm apart, and flower stalks 40–100 cm high with dense heads of yellow, salmon-pink, orange or red flowers. Century plant is a huge stemless rosette of grey-green leaves 1–2 m long and about 15 cm wide, tipped by a stout conical spine about 2.5 cm long, with teeth about 4 cm apart, no white spots in its description, and a woody flower stalk 7–10 m tall carrying a candelabra-like panicle of many yellow flowers. Flower colour does not separate them reliably, because both can be yellow, and tooth size does not either (3–5 mm against up to 5 mm). Sources give leaf size only for mature plants, so for a small rosette check for white spots, tooth spacing and the flower stalk. Century plant is not food: the fresh sap holds calcium oxalate crystals that irritate the skin and can blister it.",
+        "howToTell" : "Size and flower stalk tell them apart. Soap aloe has 12–20 leaves 15–30 cm long and 5–12 cm wide, dark green or purple-tinged with a frosting and numerous white oblong spots in irregular bands, brown pungent teeth 3–5 mm long about 10 mm apart, and flower stalks 40–100 cm high with dense heads of yellow, salmon-pink, orange or red flowers. Century plant is a huge stemless rosette of grey-green leaves 1–2 m long and about 15 cm wide, tipped by a stout conical spine about 2.5 cm long, with teeth about 4 cm apart, no white spots in its description, and a woody flower stalk 7–10 m tall carrying a candelabra-like panicle of many yellow flowers. Flower colour does not separate them reliably, because both can be yellow, and tooth size does not either (3–5 mm against up to 5 mm). Sources give leaf size only for mature plants, so for a small rosette check for white spots, tooth spacing and the flower stalk. Century plant's flowers, flower stalk and heart are eaten cooked, never raw: its fresh sap holds calcium oxalate crystals that irritate the skin and can blister it (see its page).",
         "name" : "Century plant",
-        "risk" : "toxic",
+        "risk" : "edible",
         "scientificName" : "Agave americana"
       }
     ],
@@ -91559,16 +91559,18 @@
     "associations" : [
 
     ],
-    "caution" : "doNotEat",
+    "caution" : "careRequired",
     "commonName" : "Century plant",
     "draft" : true,
     "edibleParts" : {
       "sources" : [
-
+        "Green Deane, Eat The Weeds, 'Agave, Century Plant' (31/08/2011), https://www.eattheweeds.com/century-plant/, retrieved 28/11/2026 — restated",
+        "Plants For A Future, 'Agave americana' (Edible Uses; PFAF = Useful Temperate Plants, one source), https://pfaf.org/user/Plant.aspx?LatinName=Agave+americana, retrieved 27/11/2026 — restated",
+        "Arizona-Sonora Desert Museum, 'Agave' educational booklet (Brown, P.; Gregonis, L.; Christensen, T., 2018; genus Agave), https://www.desertmuseum.org/fileexchange/fileexchange/agave2.pdf, retrieved 27/11/2026 — pit-roasted cabeza, citing Castetter & Underhill 1978 for 12 or more hours; restated"
       ],
-      "text" : "None."
+      "text" : "Cooked only: the flowers, the flower stalk before the flowers open, and the heart (the base of the rosette with the leaves cut away)."
     },
-    "group" : "useful",
+    "group" : "greens",
     "habitat" : {
       "sources" : [
         "NZ Plant Conservation Network, 'Agave americana' (NZPCN; all rights reserved, facts restated), retrieved 27/11/2026, https://www.nzpcn.org.nz/flora/species/agave-americana/",
@@ -91587,7 +91589,7 @@
         "McAlpine, K.G.; Howell, C.J. 2024: List of environmental weeds in New Zealand 2024. Science for Conservation 340, Department of Conservation, Table 2 (CC BY 4.0), retrieved 27/11/2026, https://www.doc.govt.nz/globalassets/documents/science-and-technical/sfc340.pdf — 'Agave americana L.', century plant, regional pest plans 'Northland (SC), Auckland (SC)'",
         "Weedbusters New Zealand, 'Century plant' weed information sheet (all rights reserved, facts restated), retrieved 27/11/2026, https://www.weedbusters.org.nz/weed-information/century-plant/"
       ],
-      "text" : "Do not harvest. This entry exists so you can recognise it.\nIt is on DOC's 2024 list of environmental weeds and under sustained control in the Northland and Auckland regions. Dropped leaves and stem pieces resprout and daughter plants spread, so leave no pieces behind; if you remove a plant, take the material to a landfill or refuse transfer station."
+      "text" : "It is on DOC's 2024 list of environmental weeds and under sustained control in the Northland and Auckland regions. Dropped leaves and stem pieces resprout and daughter plants spread, so leave no pieces behind; if you remove a plant, take the material to a landfill or refuse transfer station."
     },
     "id" : "century-plant",
     "identification" : {
@@ -91651,9 +91653,11 @@
     ],
     "preparation" : {
       "sources" : [
-
+        "Green Deane, Eat The Weeds, 'Agave, Century Plant' (31/08/2011), https://www.eattheweeds.com/century-plant/, retrieved 28/11/2026 — restated",
+        "Plants For A Future, 'Agave americana' (Edible Uses; PFAF = Useful Temperate Plants, one source), https://pfaf.org/user/Plant.aspx?LatinName=Agave+americana, retrieved 27/11/2026 — restated",
+        "Arizona-Sonora Desert Museum, 'Agave' educational booklet (Brown, P.; Gregonis, L.; Christensen, T., 2018; genus Agave), https://www.desertmuseum.org/fileexchange/fileexchange/agave2.pdf, retrieved 27/11/2026 — pit-roasted cabeza, citing Castetter & Underhill 1978 for 12 or more hours; restated"
       ],
-      "text" : "None."
+      "text" : "Never eat any part raw: the raw juice burns the skin. Flowers are boiled or roasted; in the Tehuacán area of Mexico they are boiled and then mixed with scrambled eggs. The flower stalk is roasted before it blossoms, and tastes like molasses. The heart is baked: traditionally the leaves are cut off and the heart is pit-baked, in a rock-lined pit where a large fire has burnt down to ashes, covered to hold the heat and left until the next day, 12 hours or more. The cooked pulp is sweet and very fibrous. Old plants about to flower hold the most sugar, so they are the ones to use."
     },
     "recipes" : [
 
@@ -91667,7 +91671,8 @@
       "Other uses 27/11/2026: fibre written from Hulle et al. 2015 (species-specific review: leaves cut, spines and teeth removed, hand decortication by pounding and scraping with a knife, washing, shade drying, water or field retting up to three weeks) and the Arizona-Sonora Desert Museum booklet (genus-level diagram: leaves cut, teeth cut away, pounded, retted or soaked, pulp scraped away, fibres hung to dry), with PFAF for rope and coarse fabrics. Not written: soap (PFAF's method is unreferenced and it is the only source with a method; NC State lists 'Mexican soap plant' as a common name and the Desert Museum says agaves and yuccas are used in Mexico to make soap, but give no method for this species), paper, thatch, pins and needles (no method), mechanical and chemical fibre extraction (factory methods), and every medicinal use. No tikanga sentence: an introduced plant. The entry stays a draft until the owner's use review.",
       "Months reason 27/11/2026: entry months are empty because nothing on the plant is eaten; the fibre months are empty because no New Zealand source dates the harvest of the leaves (PFAF notes the plant is in leaf all year). NZPCN gives the flowering as February and March (Flora: FL. 2-3), which is not a harvest window.",
       "Lookalikes 27/11/2026: cards to candelabra-aloe (Aloe arborescens) and soap-aloe (Aloe maculata), both already in the catalogue, written after the owner's '2 sure' (27/11/2026). The tests come from Flora of New Zealand vol. III (Healy & Edgar 1980) for century plant and for soap aloe (as Aloe saponaria), and from the candelabra aloe entry's identification text (Flora of New Zealand Online and PROTA); NZPCN names Furcraea foetida and Beschorneria yuccoides as other plants it resembles, which have no entry here.",
-      "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2671.json, 8 staged) and picked by eye against the identification text: Nicholson Park, Christchurch, Canterbury, NZ (cc-by), Napier Bayview beach (cc-by), Selwyn, Canterbury, New Zealand (cc-by), Boulder Bay, Port Hills, Christchurch, Canterbury, New Zealand (cc-by); the frames from Boulder Bay track, Taylor's Mistake, Port Hills, Christchurch, Canterbury, New Zealand, Cashmere, Christchurch 8022, New Zealand, Whakarewarewa, Rotorua, New Zealand, Foxton Beach, New Zealand not used (a distant cliff shot, a variegated plant in a garden bed, and two weaker frames)."
+      "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2671.json, 8 staged) and picked by eye against the identification text: Nicholson Park, Christchurch, Canterbury, NZ (cc-by), Napier Bayview beach (cc-by), Selwyn, Canterbury, New Zealand (cc-by), Boulder Bay, Port Hills, Christchurch, Canterbury, New Zealand (cc-by); the frames from Boulder Bay track, Taylor's Mistake, Port Hills, Christchurch, Canterbury, New Zealand, Cashmere, Christchurch 8022, New Zealand, Whakarewarewa, Rotorua, New Zealand, Foxton Beach, New Zealand not used (a distant cliff shot, a variegated plant in a garden bed, and two weaker frames).",
+      "Owner link round 28/11/2026 (century plant as food): the owner pasted Eat The Weeds 'Agave, Century Plant' and World of Succulents 'Edible Agave: History and Culinary Uses Revealed' (https://worldofsucculents.com/century-plant-edible-agave/; live page behind a bot check, read from the Wayback copy of 10/02/2026). World of Succulents is a near-word-for-word copy of Eat The Weeds, so the two count as one source. Written: food from Eat The Weeds with PFAF and the Desert Museum booklet — caution changes from doNotEat to careRequired and group from useful to greens; the edible parts are the ones at least two of them give (heart baked or pit-roasted; flower stalk roasted) plus the flowers (Eat The Weeds: boiled or roasted, and boiled with scrambled eggs in Tehuacán). NC State's calcium oxalate warning and PFAF's sap and spine hazards stay in the warning, with Eat The Weeds' eye protection and no-chainsaw advice; its note that the edibility of striped cultivars is unknown becomes the second warning. Not written: leaves (Eat The Weeds alone: roasted and chewed, or boiled for soup after testing a little, and often too bitter; they hold saponins), sap as tequila, syrup or a beer-like drink (fermented drinks and syrups left out), seed flour (PFAF and Eat The Weeds name it, no method), nectar sauces, and 'the root is caustic but sweet once cooked for a couple of days' (unclear which part). The soapy foam from beaten raw leaves (Eat The Weeds) gives a part and a method but is one source with PFAF's unreferenced note; held for the use review. Months stay empty: the heart can be taken whenever a plant is about to flower, and no New Zealand source dates the flower stalk; NZPCN gives flowering as February and March."
     ],
     "summary" : {
       "sources" : [
@@ -91676,7 +91681,7 @@
         "McAlpine, K.G.; Howell, C.J. 2024: List of environmental weeds in New Zealand 2024. Science for Conservation 340, Department of Conservation, Table 2 (CC BY 4.0), retrieved 27/11/2026, https://www.doc.govt.nz/globalassets/documents/science-and-technical/sfc340.pdf — 'Agave americana L.', century plant, regional pest plans 'Northland (SC), Auckland (SC)'",
         "North Carolina Extension Gardener Plant Toolbox, 'Agave americana' (NC State University; all rights reserved, facts restated), retrieved 27/11/2026, https://plants.ces.ncsu.edu/plants/agave-americana/"
       ],
-      "text" : "A huge rosette succulent from Mexico, grown as a garden plant and naturalised in New Zealand since 1869. Flora of New Zealand lists wild plants from northern Auckland, the Hauraki Gulf islands and Firth of Thames, the Bay of Plenty and Wellington, and from southern Marlborough to Kaikōura; wild iNaturalist records now run from Northland to the lower South Island, most of them around Auckland, Canterbury and Wellington. After 10 to 15 years it sends up a flowering stalk up to 10 m tall in February and March, and the rosette then dies and is replaced by daughter rosettes. It is on DOC's 2024 list of environmental weeds and is under sustained control in the Northland and Auckland regions. The leaves are not food: the sap holds calcium oxalate crystals that irritate the skin."
+      "text" : "A huge rosette succulent from Mexico, grown as a garden plant and naturalised in New Zealand since 1869. Flora of New Zealand lists wild plants from northern Auckland, the Hauraki Gulf islands and Firth of Thames, the Bay of Plenty and Wellington, and from southern Marlborough to Kaikōura; wild iNaturalist records now run from Northland to the lower South Island, most of them around Auckland, Canterbury and Wellington. After 10 to 15 years it sends up a flowering stalk up to 10 m tall in February and March, and the rosette then dies and is replaced by daughter rosettes. It is on DOC's 2024 list of environmental weeds and is under sustained control in the Northland and Auckland regions. Its flowers, flower stalk and heart are eaten cooked; the raw sap holds calcium oxalate crystals that irritate the skin."
     },
     "uses" : [
       {
@@ -91708,7 +91713,8 @@
       }
     ],
     "warnings" : [
-      "Do not eat. The fresh sap of the leaves holds needle-like calcium oxalate crystals that irritate the skin and can cause contact dermatitis, the raw juice of agaves can blister skin, and each leaf ends in a very sharp spine."
+      "The fresh sap of the leaves holds needle-like calcium oxalate crystals that irritate the skin and can cause contact dermatitis, and the raw juice of agaves can blister skin, so cook every part and wear eye protection when cutting it; do not cut it with a chainsaw. Each leaf ends in a very sharp spine.",
+      "Only the plain grey-green wild form is covered here: the striped and variegated garden cultivars have no food record."
     ]
   }
 ]
