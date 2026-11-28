@@ -538,7 +538,8 @@ The owner pasted nine pages on wattles and plant fibre. Written: a flower dye on
 Sydney golden wattle from Myra Made Color (genus page; see each entry's sources line). Not used for the wattles:
 cutch (*Acacia catechu*), the general basketry pages, the Taipei Times and High Atlas Foundation articles, and Wattle
 Day's indigenous uses (every use is for a named species not in New Zealand, or medicine). Wattle fibre is still
-planned on blackwood and gossamer wattle with no method: Fibre Artists Network gives one only for *A. mucronata*
+planned on blackwood (inner-bark string) with no method; gossamer wattle's and Sydney golden wattle's planned
+fibre came from 'linen and paper' in the cutch row and was removed 28/11/2026: Fibre Artists Network gives one only for *A. mucronata*
 (dried inner bark soaked an hour in hot water until strong and pliable), which is not in New Zealand.
 
 Leads the fibre pages give for other entries (not written; group by group):

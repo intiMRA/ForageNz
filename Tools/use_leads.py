@@ -55,8 +55,23 @@ KIND_ORDER = ["fibre", "dye", "craft", "cosmetics"]
 ID_PATTERN = re.compile(r"`([a-z0-9-]+)`")
 
 
+#: Phrases where a kind word means something else, cut out before matching (owner 28/11/2026:
+#: wattles were planned for fibre because a cutch dye lead was "tested on ... linen and paper").
+#: Textiles named as what a dye or mordant was used on, clothes and clothing, stringed
+#: instruments, papers to read, and fronds lining a cooking basket are not fibre uses.
+FALSE_HITS: dict[str, str] = {
+    "plant fibres": " ", "plant fibers": " ", "fiber dyes": " dyes", "fibre dyes": " dyes",
+    "fibre dye": " dye", "fiber dye": " dye", "silk and plant": " ", "linen and paper": " ",
+    "linen and cloth": " ", "between paper": " ", "sizing paper": " ", "clothes": " ",
+    "clothing": " ", "stringed": " ", "papers read": " ", "sails and nets": " ",
+    "cover baskets": " ",
+}
+
+
 def kinds_in(text: str) -> list[str]:
     lowered = " " + text.lower() + " "
+    for phrase, keep in FALSE_HITS.items():
+        lowered = lowered.replace(phrase, keep)
     found = []
     for kind in KIND_ORDER:
         for word in KIND_WORDS[kind]:

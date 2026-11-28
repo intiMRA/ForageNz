@@ -98,3 +98,14 @@ def test_the_report_batches_waiting_drafts_by_group_and_splits_them_by_genus_or_
     ]
     html = "\n".join(report.render_uses(batches))
     assert "Tough stem fibre" in html and "Rumex" in html and "Scotch broom" not in html
+
+
+def test_textile_words_that_are_not_a_fibre_use_plan_no_fibre():
+    assert use_leads.kinds_in("cutch dye tested on wool, silk, cotton, linen and paper with iron") == ["dye"]
+    assert use_leads.kinds_in("the barks gave very little colour on plant fibres") == []
+    assert use_leads.kinds_in("Fibre dye: listed in 'Fungi used for fiber dyes'") == ["dye"]
+    assert use_leads.kinds_in("leaves used as soap to wash clothes") == ["cosmetics"]
+    assert use_leads.kinds_in("wood for stringed instruments") == []
+    assert use_leads.kinds_in("unverified, needs the papers read") == []
+    assert use_leads.kinds_in("fronds to cover baskets of eels while cooking") == []
+    assert use_leads.kinds_in("string from the inner bark") == ["fibre"]
