@@ -673,6 +673,12 @@ check (0 iNaturalist records, no Flora treatment, three herbarium sheets 1988–
 plant. Possibly wild but near gardens.') — no entry, and nothing carried to French or sweet broom. Colefax and Fowler's
 'Genista' is a furnishing fabric; the Frontiers paper is on a Qatari *Pulicaria*. Not relevant.
 
+Self-check afterwards: French and sweet broom's planned dye rested only on Jenny Dean's dyer's broom row (*G. tinctoria*),
+and French broom's planned fibre only on the BioResources *Teline monspessulana* paper, now read: laboratory sodium
+hydroxide pulping at 170 °C, no home method. Those kinds are cleared; French broom is left with craft, sweet broom with
+craft and cosmetics, all written, both shipped before (`8dc05aa`) and waiting on the owner's use review. Spanish broom's
+plan gains cosmetics (already written).
+
 ## Recipe leads
 
 Non-food recipes (skin care, soap, dye and craft preparations) that could fill a use once its kind
