@@ -658,6 +658,21 @@ its Auckland Regionally Critical status no use may go on it, so it ships again w
 stripping native bark (black usually needs iron); their craft was tannin only. Owner chose to clear both (30/11/2026:
 'A'), and both ship again with no use.
 
+## Owner link round, brooms and dyer's greenweed (30/11/2026)
+
+Eight pages. Fibre written on Spanish broom (`spanish-broom`), still a draft: Kew's 1892 *Bulletin of Miscellaneous
+Information* article 'The Spanish Broom as a Fibre Plant' (JSTOR preview only; the public-domain issue read in full on
+archive.org) restates Loudon's 1838 process — sun-dried bundles of shoots, beaten with a mallet, three or four hours in
+water, eight or nine days in a ditch of water and mud, washed, dried and combed as flax; the best spun and woven, the
+rest for sacking or mattress stuffing. ARTES's 'Ginestra' industrial enzyme-retting project is a second account that the
+stems give a spinnable fibre (no home method). Not used: the lye boiling process (no handling warning), hot-spring
+retting, baskets and vine ties (no method). Spanish broom's planned dye stays unwritten: Natural Dye Store says Spanish
+and Scotch broom dye like dyer's greenweed 'but need higher WOF', with no amount or part. Natural Dye Store, Dyeing
+Crafts, Nature's Rainbow and the Arizona weaving-archive extract are all *Genista tinctoria*, which fails the NZ presence
+check (0 iNaturalist records, no Flora treatment, three herbarium sheets 1988–1990 from Canterbury roadsides, one 'Single
+plant. Possibly wild but near gardens.') — no entry, and nothing carried to French or sweet broom. Colefax and Fowler's
+'Genista' is a furnishing fabric; the Frontiers paper is on a Qatari *Pulicaria*. Not relevant.
+
 ## Recipe leads
 
 Non-food recipes (skin care, soap, dye and craft preparations) that could fill a use once its kind
