@@ -677,7 +677,7 @@ Self-check afterwards: French and sweet broom's planned dye rested only on Jenny
 and French broom's planned fibre only on the BioResources *Teline monspessulana* paper, now read: laboratory sodium
 hydroxide pulping at 170 °C, no home method. Those kinds are cleared; French broom is left with craft, sweet broom with
 craft and cosmetics, all written, both shipped before (`8dc05aa`) and waiting on the owner's use review. Spanish broom's
-plan gains cosmetics (already written).
+plan gains cosmetics (already written). Owner approved French and sweet broom (30/11/2026: 'yeah'); both ship again.
 
 ## Recipe leads
 
