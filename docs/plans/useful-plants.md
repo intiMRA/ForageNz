@@ -568,7 +568,9 @@ poplar and Balm of Gilead poplar, the two whose New Zealand trees bear capsules 
 gets nothing (buds not viscid, female trees only in cultivation, no bark-dye record). Balm of Gilead and Yunnan
 poplar were shipped and are drafts again.
 
-Not written: Farm & Folk's apple leaf and bark recipe (no apple entry), washing-soda extractions and iron, copper
+Apple (`apple`, new entry 29/11/2026 at the owner's request) then got Farm & Folk's leaf and bark dye (its soda ash and iron steps left out).
+
+Not written: washing-soda extractions and iron, copper
 and cream-of-tartar steps (no handling warning on the pages), Propopulus (industrial fibre from wood pulp), Aspen
 Textile (a mill), the aspen inner-bark question, Primitive Technology (unnamed tree), the timber, pulp and medicine
 pages, and the PFAF copies (floralens, Practical Plants, White Rabbit Institute).

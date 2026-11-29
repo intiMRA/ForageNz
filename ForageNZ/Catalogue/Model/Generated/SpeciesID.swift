@@ -11,6 +11,7 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case americanSeaRocket = "american-sea-rocket"
     case annualWallRocket = "annual-wall-rocket"
     case antarcticBeech = "antarctic-beech"
+    case apple = "apple"
     case appleMint = "apple-mint"
     case appleOfPeru = "apple-of-peru"
     case arrowBamboo = "arrow-bamboo"

@@ -17878,6 +17878,13 @@
         "name" : "Quince",
         "risk" : "edible",
         "scientificName" : "Cydonia oblonga"
+      },
+      {
+        "entry" : "apple",
+        "howToTell" : "Pear leaves are glossy and hairless above when mature and only sometimes hairy beneath when young; apple leaves are densely greyish or greenish woolly beneath, on woolly leaf stalks. Pear's young shoots are shining brown or reddish brown and soon hairless; apple's are greyish and woolly. Pear flowers come in clusters of usually 5–10, white, with purplish anthers; apple flowers come in clusters of usually 4–6, often pink outside and in bud. Pear fruit is usually pear-shaped or broadly egg-shaped and gritty when ripe; apple fruit is nearly round to broadly egg-shaped and its flesh usually lacks grit. Apple fruit is eaten.",
+        "name" : "Apple",
+        "risk" : "edible",
+        "scientificName" : "Malus domestica"
       }
     ],
     "months" : [
@@ -18013,7 +18020,8 @@
       "Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard'): recipe amounts given in metric only — imperial equivalents in brackets removed ((1/2 inch), (2 oz), (375°F), (4 oz), (400°F), (450°F)), house style.",
       "Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard'): recipe amounts given in metric only — the remaining pound and ounce equivalents ('2 1/2 lb', '1 1/2 lb', '1 1/4 lb', '5 oz') removed from beside their metric weights, house style.",
       "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
-      "Other uses, sourced leads 27/11/2026: none written. Plants For A Future 'Pyrus communis' (Other Uses: 'A yellow-tan dye is obtained from the leaves'), Useful Temperate Plants 'Pyrus communis' (same text, and a light brown dye from the bark citing Flora of the USSR) and Wikipedia 'Pyrus communis' (raw wikitext) re-read 27/11/2026: the dyes name a part but no method. Wood, shelterbelt, agroforestry and bee forage are out of scope. Months not applicable."
+      "Other uses, sourced leads 27/11/2026: none written. Plants For A Future 'Pyrus communis' (Other Uses: 'A yellow-tan dye is obtained from the leaves'), Useful Temperate Plants 'Pyrus communis' (same text, and a light brown dye from the bark citing Flora of the USSR) and Wikipedia 'Pyrus communis' (raw wikitext) re-read 27/11/2026: the dyes name a part but no method. Wood, shelterbelt, agroforestry and bee forage are out of scope. Months not applicable.",
+      "Card 29/11/2026: common pear ↔ apple (new entry), each test from the Flora of New Zealand vol. IV descriptions of both species; full citations on the apple entry's cards line."
     ],
     "summary" : {
       "sources" : [
@@ -63612,6 +63620,13 @@
         "name" : "Common pear",
         "risk" : "edible",
         "scientificName" : "Pyrus communis"
+      },
+      {
+        "entry" : "apple",
+        "howToTell" : "Quince leaves have smooth, untoothed margins; apple leaves are toothed (both are woolly beneath). Quince flowers sit singly at the tips of short leafy shoots, 30–50 mm across; apple flowers come in clusters of usually 4–6. Quince fruit is usually 80–150 mm long, yellow, finely downy and fragrant, with plenty of gritty stone cells; apple fruit has smooth skin, is usually 30–80 mm across and usually lacks grit. Apple fruit is eaten.",
+        "name" : "Apple",
+        "risk" : "edible",
+        "scientificName" : "Malus domestica"
       }
     ],
     "months" : [
@@ -63747,7 +63762,8 @@
       "Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard'): recipe amounts given in metric only — imperial equivalents in brackets removed ((2 lb), (3 lb), (5 lb)), house style.",
       "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
       "Other uses 27/11/2026: Plants For A Future 'Cydonia oblonga' and Useful Temperate Plants re-read: seed-coat mucilage 'used as a gum arabic substitute to add gloss to material' and leaf tannin give no extraction method; aromatic fruit in pot-pourri gives none either. Wikipedia and CONECT-e not re-read for further uses. Months n/a.",
-      "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q25 craft from Useful Temperate Plants (Read Useful Temperate Plants (temperate.theferns.info). Only pot-pourri use found; no method and no wardrobe/moth statement, so none written. Seed poison hazard concerns eating seed, not applied.)"
+      "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q25 craft from Useful Temperate Plants (Read Useful Temperate Plants (temperate.theferns.info). Only pot-pourri use found; no method and no wardrobe/moth statement, so none written. Seed poison hazard concerns eating seed, not applied.)",
+      "Card 29/11/2026: quince ↔ apple (new entry), each test from the Flora of New Zealand vol. IV descriptions of both species; full citations on the apple entry's cards line."
     ],
     "summary" : {
       "sources" : [
@@ -92915,6 +92931,216 @@
     ],
     "warnings" : [
       "No record of Yunnan poplar as food was found, so it is not given as food here."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "straightforward",
+    "commonName" : "Apple",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+        "Plants For A Future, 'Malus domestica' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Malus+domestica, retrieved 29/11/2026",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Malus ×domestica Borkh.' (https://floraseries.landcareresearch.co.nz/taxa/99bd4627-792e-4607-b14c-cd67d0fcaa3f), retrieved 29/11/2026 — abbreviations spelled out, restated"
+      ],
+      "text" : "Ripe fruit, raw, cooked or dried. Wild trees vary: their fruit can be sweet or sour, dry and mealy or crisp and juicy, small or large."
+    },
+    "group" : "fruit",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Malus ×domestica Borkh.' (https://floraseries.landcareresearch.co.nz/taxa/99bd4627-792e-4607-b14c-cd67d0fcaa3f), retrieved 29/11/2026 — abbreviations spelled out, restated"
+      ],
+      "text" : "Along railway lines, roadsides and tracks, often beside picnic sites, orchards and abandoned gardens; sometimes in wasteland and gullies or on hillsides up to at least 750 m."
+    },
+    "habitats" : [
+      "disturbed",
+      "urban"
+    ],
+    "id" : "apple",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Malus ×domestica Borkh.' (https://floraseries.landcareresearch.co.nz/taxa/99bd4627-792e-4607-b14c-cd67d0fcaa3f), retrieved 29/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), genus 'Malus Mill.' (https://floraseries.landcareresearch.co.nz/taxa/502d841c-9346-41f1-b457-1b82afa26259), retrieved 29/11/2026 — restated"
+      ],
+      "text" : "Deciduous small to medium-sized tree up to 6 m high (sometimes taller in cultivation), without thorns, with spreading branches. Young stems greyish brown and densely woolly; bark of older stems grey and fairly smooth except near the base. Leaves often crowded on short shoots; leaf stalk 10–35 mm long, woolly; blade ovate to broadly elliptic or nearly round, 30–110 × 15–80 mm, pointed at the tip, softly hairy above when young and often becoming hairless, densely greyish or greenish woolly beneath; margins with rounded to sharp teeth; stipules narrow, woolly and often reddish. Flowers in clusters of usually 4–6 (2–8) on short shoots, on woolly stalks 8–15 mm long. Sepals 5–8 mm, triangular, often dark red-tipped, woolly and turned back. Petals white to pink, most often white inside and pink outside and in bud, 17–24 mm long, slightly cupped and crinkled. Fruit nearly round to broadly egg-shaped, usually 30–80 mm across (to about 120 mm in cultivation), sweet to sour when ripe; skin smooth, green to yellow, reddish, or streaked green and red. The flesh usually lacks the gritty stone cells of pears and quinces.\nFlowers September to November; fruit March to June. Crab apples and other ornamental Malus are common in gardens, but the apple is the only one naturalised in New Zealand."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "common-pear",
+        "howToTell" : "Apple leaves are densely greyish or greenish woolly beneath, on woolly leaf stalks; pear leaves are glossy and hairless above when mature and only sometimes hairy beneath when young. Apple's young stems are greyish and woolly; pear's are shining brown or reddish brown and soon hairless. Apple flowers come in clusters of usually 4–6, often pink outside and in bud; pear flowers come in clusters of usually 5–10, white, with purplish anthers. Apple fruit is nearly round to broadly egg-shaped and its flesh usually lacks grit; pear fruit is usually pear-shaped or broadly egg-shaped, and gritty when ripe. Pear fruit is eaten.",
+        "name" : "Common pear",
+        "risk" : "edible",
+        "scientificName" : "Pyrus communis"
+      },
+      {
+        "entry" : "quince",
+        "howToTell" : "Apple leaves are toothed; quince leaves have smooth, untoothed margins (both are woolly beneath). Apple flowers come in clusters of usually 4–6; quince flowers sit singly at the tips of short leafy shoots, 30–50 mm across. Apple fruit has smooth skin, is usually 30–80 mm across and usually lacks grit; quince fruit is usually 80–150 mm long, yellow, finely downy and fragrant, with plenty of gritty stone cells. Quince fruit is eaten, usually cooked.",
+        "name" : "Quince",
+        "risk" : "edible",
+        "scientificName" : "Cydonia oblonga"
+      }
+    ],
+    "months" : [
+      3,
+      4,
+      5,
+      6
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/469472",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Tree hung with red-blushed fruit",
+        "credit" : "(c) Murray NZ, some rights reserved (CC BY)",
+        "fileName" : "apple-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/20934887"
+      },
+      {
+        "caption" : "Flower cluster with pink buds",
+        "credit" : "(c) John Barkla, some rights reserved (CC BY)",
+        "fileName" : "apple-2.heic",
+        "sourceURL" : "http://naturewatch.inaturalist.org/observations/1036486"
+      },
+      {
+        "caption" : "Yellow fruit on a bare twig",
+        "credit" : "(c) Lisa Bennett, some rights reserved (CC BY)",
+        "fileName" : "apple-3.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/1339207"
+      },
+      {
+        "caption" : "Leaves with pale woolly undersides",
+        "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
+        "fileName" : "apple-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/64990714"
+      },
+      {
+        "caption" : "Young green fruit in a cluster",
+        "credit" : "(c) Nathan, some rights reserved (CC BY)",
+        "fileName" : "apple-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/332412465"
+      },
+      {
+        "caption" : "Wild tree fruiting above long grass",
+        "credit" : "(c) derek_onley, some rights reserved (CC BY)",
+        "fileName" : "apple-6.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/68073246"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+        "Plants For A Future, 'Malus domestica' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Malus+domestica, retrieved 29/11/2026",
+        "Atli Arnarson, 'Apple seeds: Are they poisonous?', Medical News Today (first published 15/05/2020, updated 16/02/2024), https://www.medicalnewstoday.com/articles/318706, retrieved 29/11/2026 — restated"
+      ],
+      "text" : "Eat the fruit raw, cook it, or slice and dry it to keep. Sour fruit is good cooked, and the fruit of some apples is rich in pectin, which helps other fruit set when making jam. Leave out the core and seeds."
+    },
+    "recipes" : [
+      {
+        "method" : "Ingredients: 3 kg tart windfall cooking apples; 1 litre water; 5 good sprigs of sage; 1 litre malt vinegar; sugar, one cup for each cup of strained juice (about 1.5–2 kg). Wash the apples and cut them into rough chunks without peeling or coring. Bring them to the boil with the water and one sprig of sage, then simmer for an hour until pulpy. Add the vinegar and boil hard for 10 minutes. Strain through a jelly bag, ideally hanging overnight; don't squeeze the bag or the jelly turns cloudy. Measure the liquid into a clean pan, add a cup of sugar per cup of liquid and dissolve it over a low heat, stirring now and then. Boil for 10–15 minutes until setting point. Stir in the rest of the sage, finely chopped, skim off any scum and pour into warm sterilised jars; seal and label. Good with lamb, pork or sausages.",
+        "sourceURL" : "https://ourwayoflife.co.nz/make-old-fashioned-apple-jelly/",
+        "title" : "Windfall apple and sage jelly"
+      },
+      {
+        "method" : "Ingredients: 1 kg apples; 1 onion; ½ cup (125 ml) raisins; 1 tbsp each ground ginger, paprika (smoked or plain), mixed spice and salt; 1½ cups (375 ml) sugar; 2 cups (500 ml) malt vinegar. Core and chop the apples (no need to peel) and dice the onion. Put everything in a large stainless steel saucepan and bring slowly to the boil, stirring until the sugar dissolves. Simmer on a low heat for an hour and a half, stirring now and then so it doesn't stick, until thick: a spoon drawn through leaves a channel that doesn't fill at once. Pour to the top of hot sterilised jars, seal and cool. Best left a few weeks before eating.",
+        "sourceURL" : "https://www.nzherald.co.nz/eatwell/recipes/easy-apple-chutney/IBWTKNXKZNGV7JEGNJ2YCB3N7Q/",
+        "title" : "Easy apple chutney"
+      },
+      {
+        "method" : "Serves 6. Ingredients: 120 g butter, softened; ½ cup (125 ml) caster sugar; 1 tbsp brandy (optional); 6 cooking apples; 1 tsp vanilla extract; 400 g sweet short pastry, rolled to fit the pan. Heat the oven to 180 °C. Spread the butter over the base of a heavy ovenproof pan, then sprinkle over the sugar, and the brandy if using. Peel and core the apples, cut each into eighths and pack them tightly in the pan. Cook over a medium heat for about 20 minutes, until the butter and sugar begin to caramelise. Put the pan in the oven for 10 minutes, then lay the pastry over the apples and bake until deep golden. Rest 5 minutes, run a knife round the edge and turn out onto a serving plate. Serve with softly whipped cream.",
+        "sourceURL" : "https://www.nzherald.co.nz/eatwell/recipes/apple-tarte-tatin/EXX4IBYINNLMHBPNYXWHWA4EZA/",
+        "title" : "Apple tarte Tatin"
+      },
+      {
+        "method" : "Ingredients: 1 kg apples, peeled, cored and thinly sliced; 1 cup (250 ml) apple juice; ¼ cup (60 ml) caster sugar; 1 tsp ground ginger; ½ tsp ground cinnamon; ¼ tsp salt; 4 whole cloves; 1 vanilla bean, split lengthways. Put the apple, juice, sugar, ginger, cinnamon, salt and cloves in a 4.5-litre slow cooker and cook, covered, on High for 6 hours. Uncover, add the vanilla bean and boil, uncovered and stirring, for about 20 minutes, until thick and browned. Take out the vanilla bean and cloves. Pour the hot butter into hot sterilised jars and seal at once; label and date when cold.",
+        "sourceURL" : "https://www.nzwomansweeklyfood.co.nz/recipe/breakfast/slow-cooked-apple-butter-33696/",
+        "title" : "Slow-cooked apple butter"
+      },
+      {
+        "method" : "Serves 10–12. Base: 250 g butter, softened; 1 cup (250 ml) sugar; 1 tsp vanilla extract; 1 tbsp iced water; 4 egg yolks; 3 cups (750 ml) plain flour; 1 more egg yolk to glaze. Filling: 8 large green apples (or 5 apples and 5 feijoas); sugar to taste (about ½ cup, 125 ml); ¼ cup (60 ml) water. Beat the butter and sugar until very fluffy, beat in the vanilla and water, then the yolks one at a time; stir in the flour until just combined, without beating. Press two-thirds into a 26 cm springform tin, over the base and two-thirds up the sides; roll the rest out on greaseproof paper to the tin's diameter, and chill both for at least 15 minutes. Peel and slice the fruit and simmer it with the sugar and water over a very low heat for 12–15 minutes, stirring often, until the liquid has evaporated (strain it if still wet: the fruit must be very dry or the pastry goes soggy). Cool completely. Heat the oven to 180 °C, spread the fruit in the shell, flip the lid on top, peel off the paper and press the edges to seal. Brush with beaten yolk, mark a criss-cross with a fork and bake for 45–50 minutes, until golden. Serve warm or cold; keeps 2–3 days in the fridge.",
+        "sourceURL" : "https://www.langbein.com/recipes/apple-breton-cake",
+        "title" : "Apple Breton cake"
+      },
+      {
+        "method" : "Ingredients: 230 g packed apple scraps (cores and peels); 0.9 litre warm water; 100 g white sugar; 60 ml raw cider vinegar (optional). Pack the scraps into a clean glass jar. Stir the sugar into the water until it dissolves and pour it over, covering the scraps by 3–5 cm but leaving about 10 cm of headroom. Cover the mouth with a clean, tightly woven cloth held with a rubber band and keep it out of direct sun at room temperature (21–24 °C), away from other ferments. When it starts to bubble after a few days, stir daily and push the scraps back under; scoop off any mould. When the bubbling slows, strain into a new jar, add the raw vinegar if using, stir hard with a wooden or plastic spoon until foamy and re-cover with the cloth. Leave 3–6 weeks, checking now and then; a pale film (the 'mother') is normal, but scoop off any mould. When it smells and tastes like tart cider vinegar, bottle it airtight and keep it in a cool dark cupboard; use within a year.",
+        "sourceURL" : "https://www.splendidtable.org/story/2017/11/16/apple-scrap-cider-vinegar",
+        "title" : "Apple scrap cider vinegar"
+      },
+      {
+        "method" : "Makes 4–6 strips. Ingredients: 4 apples; 2 tbsp lemon juice; 60 g sugar or honey, to taste (or none). Heat the oven to its lowest setting (about 60–80 °C). Wash, peel, core and chop the apples and blend them raw to a purée; stir in the lemon juice and sweetener to taste. Spread it evenly on a baking tray lined with baking paper, to about 30 × 30 cm. Bake in the centre of the oven for 6–8 hours, until no longer gooey or sticky, just slightly tacky. Cool completely, cut into strips, peel off the paper and store airtight for up to 4 months.",
+        "sourceURL" : "https://www.nzherald.co.nz/eatwell/recipes/apple-fruit-leather-roll-up/KN52GEL2UVEDMPDMMZXYPMQJYM/",
+        "title" : "Apple fruit leather"
+      },
+      {
+        "method" : "Ingredients: 4 apples, peeled and evenly chopped; 1 lemon, zested and juiced; 1 tbsp sugar; ¼ tsp ground allspice or nutmeg (or the page's spice mix: 1 tsp each of cloves, cinnamon, allspice, mace or nutmeg and black peppercorns, lightly toasted, cooled and finely ground); a small piece of vanilla bean, split; ½ cup (125 ml) good apple juice. Put everything in a saucepan and simmer over a low heat until the apple is soft and the liquid has evaporated. Cool and chill. Serve with pork chops, roast chicken, latkes or cake.",
+        "sourceURL" : "https://www.nzherald.co.nz/eatwell/recipes/apple-sauce/IBPOC34JXGJRWPUVMTNGXPUTCQ/",
+        "title" : "Apple sauce"
+      },
+      {
+        "method" : "Ingredients: 900 g apples; 40 g butter; 2 tbsp sugar; 1 lemon. Crumble: 170 g flour; 2 pinches cinnamon or ginger; 110 g butter; 55 g white or brown sugar. Peel, quarter and core the apples and chop them. Melt the butter in a saucepan over a medium heat, add the apple and sugar, cover and cook gently for about 10 minutes, stirring a couple of times; no water is needed, as the apple cooks in its own juice. Off the heat, taste and add more sugar if needed, then grate in the rind of about half the lemon, to taste. Heat the oven to 200 °C. Mix the flour and spice, rub in the butter, cut small, until it looks like coarse breadcrumbs, and stir in the sugar. Put the apple in an ovenproof dish, spread the crumble over and bake on an oven tray in the centre of the oven for 25–30 minutes, until golden and crisp. Serve warm with cream, ice cream or yoghurt.",
+        "sourceURL" : "https://www.nzherald.co.nz/eatwell/recipes/stewed-apple-with-lemon-crumble/KUHARTDQB62DXJFDMRWFRKDXHI/",
+        "title" : "Stewed apple with lemon crumble"
+      }
+    ],
+    "scientificName" : "Malus domestica",
+    "sources" : [
+      "New entry 29/11/2026 (owner 29/11/2026: 'add an entry use the landcare research pages(flora, biota, etc..) plants for a future and find some interesting apple recipes too', after the presence check the owner asked for). Draft until the owner's review (it carries a dye use).",
+      "NZ presence 29/11/2026: passes easily. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Malus ×domestica Borkh.' (https://floraseries.landcareresearch.co.nz/taxa/99bd4627-792e-4607-b14c-cd67d0fcaa3f), retrieved 29/11/2026 — abbreviations spelled out, restated — 'N.; S.; St.', naturalised 1872, 'frequent as a relic of cultivation', 'naturalised as solitary trees or occasionally in groves', Healy (Trans. Roy. Soc. N.Z. 85: 541, 1958) on the band of Malus trees along the main trunk railway lines; New Zealand Plant Conservation Network, 'Malus ×domestica' (https://www.nzpcn.org.nz/flora/species/malus-domestica/, all rights reserved, restated), retrieved 29/11/2026 — biostatus Exotic, naturalised 1872, 'Cultivated hybrid from Eurasian spp.'; iNaturalist NZ, Malus domestica (taxon 469472), observation counts in New Zealand retrieved 29/11/2026: 586 not captive (436 research grade), 281 captive. NZTCS has no record (searched 29/11/2026), usual for a cultivated hybrid.",
+      "Origin 'introduced' 29/11/2026: NZ Organisms Register, 'Malus ×domestica Borkh.' (https://data.nzor.org.nz/names/search?query=Malus%20domestica), retrieved 29/11/2026 — biostatus: New Zealand, wild, Exotic, Present; New Zealand Plant Conservation Network, 'Malus ×domestica' (https://www.nzpcn.org.nz/flora/species/malus-domestica/, all rights reserved, restated), retrieved 29/11/2026 — biostatus Exotic, naturalised 1872, 'Cultivated hybrid from Eurasian spp.'; Department of Conservation, Weeds database 'Malus domestica' (https://weeds.doc.govt.nz/species/malus-domestica, restated), retrieved 29/11/2026 — 'Currently classified as a weed: No' (461 records). Not on DOC's environmental weed list, so not 'pest'. No NZTCS assessment exists.",
+      "Name 29/11/2026: scientificName 'Malus domestica' as iNaturalist (taxon 469472) and Biota's preferred name write it; the Flora and NZOR use 'Malus ×domestica Borkh.'. Biota of New Zealand, Manaaki Whenua – Landcare Research, 'Malus domestica' (https://biotanz.landcareresearch.co.nz/scientific-names/f1049b33-e056-43c2-8533-3b2fb4b104e7), retrieved 29/11/2026 — preferred name Malus domestica; synonyms Malus ×domestica Borkh., Malus pumila, Pyrus malus; vernacular 'apple'.",
+      "Summary, habitat and identification 29/11/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Malus ×domestica Borkh.' (https://floraseries.landcareresearch.co.nz/taxa/99bd4627-792e-4607-b14c-cd67d0fcaa3f), retrieved 29/11/2026 — abbreviations spelled out, restated (description, distribution, 'Cultivated hybrid from Eurasian spp. 1872', habitat, 'FL Sep-Nov FT Mar-Jun', remarks on cultivation, naturalisation, variation and Healy's railway note); Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), genus 'Malus Mill.' (https://floraseries.landcareresearch.co.nz/taxa/502d841c-9346-41f1-b457-1b82afa26259), retrieved 29/11/2026 — restated (fruit 'usually lacking stone cells'; M. ×domestica the only naturalised Malus, with M. baccata, M. floribunda, M. trilobata, M. ioensis and M. ×purpurea common in cultivation); New Zealand Plant Conservation Network, 'Malus ×domestica' (https://www.nzpcn.org.nz/flora/species/malus-domestica/, all rights reserved, restated), retrieved 29/11/2026 — biostatus Exotic, naturalised 1872, 'Cultivated hybrid from Eurasian spp.'; Biota of New Zealand, Manaaki Whenua – Landcare Research, 'Malus domestica' (https://biotanz.landcareresearch.co.nz/scientific-names/f1049b33-e056-43c2-8533-3b2fb4b104e7), retrieved 29/11/2026 — preferred name Malus domestica; synonyms Malus ×domestica Borkh., Malus pumila, Pyrus malus; vernacular 'apple'. The Flora's ancestry list (from Bean 1973) is not carried.",
+      "Months [3, 4, 5, 6] 29/11/2026: the Flora's fruiting months, 'FT Mar-Jun' (the fruit is the harvested part).",
+      "Habitats 29/11/2026: disturbed (railway lines, roadsides, tracks, wasteland) and urban (picnic sites, abandoned gardens), from the Flora's habitat line.",
+      "Edible parts and preparation 29/11/2026: Plants For A Future, 'Malus domestica' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Malus+domestica, retrieved 29/11/2026 — 'Fruit - raw, cooked or dried', flavours 'ranging from sour to sweet and textures from dry and mealy to crisp and juicy', pectin-rich fruit used to help other fruits set in jam; Edibility Rating 5 of 5; the Flora's 'sweet to sour when ripe' and wide variation among naturalised apples. Not used: the edible seed oil (it conflicts with the seed warning), PFAF's radiation line (a health claim), the medicinal uses, and the cultivar and ripening-season notes (orchard cultivars, northern seasons).",
+      "Warning 29/11/2026: Atli Arnarson, 'Apple seeds: Are they poisonous?', Medical News Today (first published 15/05/2020, updated 16/02/2024), https://www.medicalnewstoday.com/articles/318706, retrieved 29/11/2026 — restated ('Eating one or two apple seeds by accident … is unlikely to cause problems'; crushing or chewing releases amygdalin, which the stomach breaks down into cyanide; a review gives about 83–500 seeds for acute poisoning; 'remove the seeds from all apples before giving them to young children or pets'); Plants For A Future, 'Malus domestica' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Malus+domestica, retrieved 29/11/2026 (Known Hazards: genus seeds contain hydrogen cyanide, 'but not in their fruits'; apple seeds 'should not be consumed in very large quantities'). Not used: PFAF's claim that hydrogen cyanide stimulates respiration, improves digestion or treats cancer.",
+      "PFAF check 29/11/2026: Plants For A Future, 'Malus domestica' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Malus+domestica, retrieved 29/11/2026 — edible uses in the edible-parts line; Known Hazards in the warning line; Habitats 'Not known in a truly wild situation' (its own range, not New Zealand's). Other Uses: agroforestry, windbreak and hedgerow; pectin; the fruit as a dentifrice; seed oil as an illuminant; hard, fine-grained wood for turnery, tool handles and canes, and fuel — none written (no part and method for a use in scope). No dye is listed.",
+      "Caution straightforward 29/11/2026: the fruit is a familiar, widely eaten food; the only hazard found is the seeds, carried by the warning (as on European plum).",
+      "Cards 29/11/2026: apple ↔ common pear and apple ↔ quince, each test from the Flora description of both species — apple: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Malus ×domestica Borkh.' (https://floraseries.landcareresearch.co.nz/taxa/99bd4627-792e-4607-b14c-cd67d0fcaa3f), retrieved 29/11/2026 — abbreviations spelled out, restated; Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), genus 'Malus Mill.' (https://floraseries.landcareresearch.co.nz/taxa/502d841c-9346-41f1-b457-1b82afa26259), retrieved 29/11/2026 — restated; pear: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Pyrus communis L.', as already cited on the common pear entry — restated (shoots shining brown, becoming glabrous; leaves glossy and glabrous above when mature, sometimes pilose beneath when young; inflorescence of usually 5–10 white flowers, anthers purplish; fruit pyriform or broadly obovoid, gritty when ripe); quince: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Cydonia oblonga' and genus 'Cydonia', as already cited on the quince entry — restated (leaf margin entire; flowers solitary and terminal on short leafy shoots, 30–50 mm; fruit 80–150 mm, finely tomentose, abundant stone cells). Both apple and pear and quince grow wild beside old cultivation in New Zealand. No card to crab apples or other Malus: none is naturalised (Flora genus note) and none has an entry.",
+      "Other uses, owner link round 29/11/2026: dye from leaves and bark written from Farm & Folk, 'Natural Dyeing with Apple Leaves and Bark' (Sara Buscaglia, 26/08/2025), https://www.farmandfolk.com/blog/2025/8/26/natural-dyeing-with-apple-leaves-and-bark, retrieved 29/11/2026 — restated (apple prunings stripped of leaves and chipped; leaf and bark baths at 50% of the fibre's weight, an hour's low boil, a second extraction, steeping overnight; protein fibres need no tannin bath; an apple-bark tannin bath at 30% for cellulose; colours shown and called 'apple brown'). Not written: her soda ash (2%) with the 12% alum mordant and the 2–4% ferrous sulphate modifier (no handling warning on the page; the same call as washing soda on the plums), her own scouring and mordant posts (not read). Months [] because the page dates nothing in New Zealand's seasons. One page gives the method, so by the 27/11/2026 evidence rule the dye is not ready to ship.",
+      "Not read 29/11/2026: Johanna Knox, A Forager's Treasury (2013) — not yet searched for apple.",
+      "Photos 29/11/2026: six New Zealand research-grade iNaturalist observations (staging manifest2676), picked by eye: apple-1.heic = https://www.inaturalist.org/observations/20934887 (Shantytown, West Coast, New Zealand, 2019-02-27 08:43:04, cc-by); apple-2.heic = http://naturewatch.inaturalist.org/observations/1036486 (Lawrence to Beaumont Cycle Trail, Otago, 2014-10-25, cc-by); apple-3.heic = http://naturewatch.org.nz/observations/1339207 (Lake Tekapo, 2015-03-10, cc-by); apple-4.heic = https://www.inaturalist.org/observations/64990714 (Pioneer Church, Cave, Timaru, 2020/11/14 4:52 PM NZDT, cc-by); apple-5.heic = https://www.inaturalist.org/observations/332412465 (Selwyn, Canterbury, New Zealand, 2025/12/01 7:09 PM, cc-by); apple-6.heic = https://www.inaturalist.org/observations/68073246 (Waitati, New Zealand, 2021/01/15 9:04 AM NZDT, cc-by). Rejected: a distant canopy and an indistinct thicket, a tree of small orange fruit among birches (could be an ornamental Malus), and a divided leaf that does not match the apple's simple leaves.",
+      "Recipes 29/11/2026 (owner 29/11/2026: 'find some interesting apple recipes too'), all 29/11/2026, restated with cups given in millilitres and the vinegar's US measures in metric: Our Way of Life (Kristina Jensen, 31/03/2017; adapted from Favourite Somerset Recipes and Favourite Romany Recipes) windfall apple and sage jelly; NZ Herald Eat Well (Jan Bilton, 19/06/2012, from Bite) easy apple chutney; NZ Herald Eat Well (13/05/2008, no author shown) apple tarte Tatin; NZ Woman's Weekly Food (no date shown) slow-cooked apple butter; Annabel Langbein, langbein.com (no date shown) apple Breton cake; The Splendid Table (16/11/2017, from Emma Christensen, Modern Cider, Ten Speed Press) apple scrap cider vinegar; NZ Herald Eat Well (Kylee Newton, 17/07/2016) apple fruit leather; NZ Herald Eat Well (Warren Elwin, 23/04/2017) apple sauce; NZ Herald Eat Well (22/09/2010, no author shown) stewed apple with lemon crumble. Found by a research pass that read each page; the jelly and Breton cake were re-read against their pages. Not used: Getty Stewart's oven-dried apple rings (Canadian blog; drying is already in the preparation, and nine recipes leave room), Edmonds Fruit Chutney (apples or plums or tamarillos; one chutney is enough), Annabel Langbein's tarte Tatin (ingredients did not load) and one-pot spiced apple cake (few apples), Chelsea's tarte Tatin (mostly pastry and custard), a Langbein apple butter page (now redirects), Stuff crab-apple jelly (not readable), piwakawakavalley.co.nz vinegar (SEO blog), and dishes where apple is a minor ingredient (braised red cabbage, roast pork)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Malus ×domestica Borkh.' (https://floraseries.landcareresearch.co.nz/taxa/99bd4627-792e-4607-b14c-cd67d0fcaa3f), retrieved 29/11/2026 — abbreviations spelled out, restated",
+        "New Zealand Plant Conservation Network, 'Malus ×domestica' (https://www.nzpcn.org.nz/flora/species/malus-domestica/, all rights reserved, restated), retrieved 29/11/2026 — biostatus Exotic, naturalised 1872, 'Cultivated hybrid from Eurasian spp.'",
+        "Biota of New Zealand, Manaaki Whenua – Landcare Research, 'Malus domestica' (https://biotanz.landcareresearch.co.nz/scientific-names/f1049b33-e056-43c2-8533-3b2fb4b104e7), retrieved 29/11/2026 — preferred name Malus domestica; synonyms Malus ×domestica Borkh., Malus pumila, Pyrus malus; vernacular 'apple'"
+      ],
+      "text" : "Apple (Malus domestica) is a small to medium-sized deciduous tree of the rose family, a cultivated hybrid of several Eurasian species and the apple of commercial orchards and home gardens. In New Zealand it has been naturalised since 1872 in the North, South and Stewart islands, persisting as a relic of cultivation and growing wild as solitary trees or occasionally in groves. A band of apple trees runs along the main trunk railway lines of both islands, even far from settlement, spread by people throwing away fruit. Hundreds of cultivars have been described, and wild apples vary widely in habit, size, petal colour and fruit."
+    },
+    "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Farm & Folk, 'Natural Dyeing with Apple Leaves and Bark' (Sara Buscaglia, 26/08/2025), https://www.farmandfolk.com/blog/2025/8/26/natural-dyeing-with-apple-leaves-and-bark, retrieved 29/11/2026 — restated"
+          ],
+          "text" : "Use leaves or chipped wood and bark at about half the weight of the fibre. Bring them to a low boil in water for an hour, let it cool, and heat again for a second extraction for the strongest colour; strain the bath if you are dyeing yarn. Add alum-mordanted fibre and bring it up to a low simmer (keep wool and silk below a simmer), stirring often and keeping it submerged; leave it to steep and cool in the pot overnight for the richest colour, and reheat and steep again for deeper shades. Wool and silk need no tannin step. For cotton, linen or hemp, soak the fibre first for a few hours in a tannin bath of chipped apple bark at about 30% of the fibre's weight, steeped for 30 minutes in water heated to about 70 °C, then rinse and mordant; the tannin bath can then be topped up with more leaves or bark and used as the dye bath. The colours are soft browns."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Farm & Folk, 'Natural Dyeing with Apple Leaves and Bark' (Sara Buscaglia, 26/08/2025), https://www.farmandfolk.com/blog/2025/8/26/natural-dyeing-with-apple-leaves-and-bark, retrieved 29/11/2026 — restated"
+          ],
+          "text" : "Leaves and bark, from prunings or windfallen branches, fresh or dried; the branches can be put through a chipper. Bark gives a slightly richer shade than the leaves."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
+    ],
+    "warnings" : [
+      "Apple seeds contain amygdalin, which chewing or crushing releases and the stomach turns into cyanide. One or two seeds swallowed by accident are unlikely to cause harm, but a lot of crushed or ground seeds can poison: core the fruit, and take the seeds out before giving apple to young children or pets."
     ]
   }
 ]
