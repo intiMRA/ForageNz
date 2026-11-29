@@ -621,6 +621,12 @@ silver birch. Not used: soda ash, iron, copper and cream of tartar (no handling 
 no method), birchessentialoil.com and Bon Parfumeur (bought sweet-birch or commercial oils, no home method). Cosmetics
 stays planned: PFAF's 'Russian Leather' perfume oil and hair lotion still have no method.
 
+Cosmetics researched the same day (owner: 'research'): a leaf hair rinse written on both birches from Naturbunden (cold
+soak) and Green Goddess (hot water overnight), with their dandruff and hair-loss claims left out. Birch leaf and bark
+infused oils and salves (Homespun Seasonal Living, Eldrum, Grow Forage Cook Ferment, Société Apothecary) are sold only
+for sore muscles, joints or skin repair, so they are not used; The Lost Herbs salve has birch bark only as a minor
+ingredient. Every planned kind is now written on both birches.
+
 ## Recipe leads
 
 Non-food recipes (skin care, soap, dye and craft preparations) that could fill a use once its kind

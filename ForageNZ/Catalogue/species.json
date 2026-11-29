@@ -22980,7 +22980,8 @@
       "Other uses, sourced leads 27/11/2026: fibre (inner bark separated into thin layers as an oiled-paper substitute) and craft (inner-bark decoction to preserve cordage) from Plants For A Future 'Betula pubescens' (Other Uses), re-read 27/11/2026. Not used: cordage from the inner-bark fibres, a brown dye from the inner bark, a glue from the sap, a tar-oil from the white bark (shoe polish, fungicide), a 'Russian Leather' perfume oil, a black paint from soot, whisks and besoms from the young branches, and the bark for drinking vessels and canoe skins: each names a part and a product but no method; tannin, thatching, wattles, wood, pulp, charcoal and compost (out of scope); the wintergreen-like oil and tea (medicinal use, out of scope). The tar-oil as an insect repellent is asked about. Months left empty because no New Zealand or other source dates the harvest of the inner bark; PFAF only dates removing the outer bark.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q15 craft from Plants For A Future, 'Betula pubescens' (Read PFAF. Same handling as silver birch.)",
       "Owner link round 30/11/2026 (eleven links, no instruction): dye written — bark (Natural Dye Store bark method; Youblob, unsigned CC0 page, its alum colours agree with Natural Dye Store's birch samples) and leaves (Wool Tribulations, The Easy Blues); downy birch is not named on any page: the bark method is Natural Dye Store's generic one for all barks (as on white poplar), the bark colours are Youblob's for 'Betula species', and the leaf method and colour are The Easy Blues' (birch in Finland, where downy and silver birch both grow); Wool Tribulations' leaves and Natural Dye Store's chips are silver birch, so their colours are not used here. Left out: soda ash, iron, copper and cream of tartar (no handling warning on the pages), Youblob's 200% bark and history claims. Fibre gains bark-strip basket weaving (Jon's Bushcraft method; The Wicker Woman, harvest from felled trees and firewood; species not named on either, UK and Minnesota birches, genus rule). Craft gains the dry-distillation method for the tar-oil and the tar glue made by rendering it further (Woodland Ways, UK birch; Wilderstead), with Woodland Ways' fire and fume handling as a warning. Not used: Woodspirit Handcraft (Vladimir Yarish class, photos, no method); birchessentialoil.com solid perfume (a retailer's bought sweet-birch oil, methyl salicylate, B. lenta, not in NZ; no home method from our trees); Bon Parfumeur (perfumery overview, commercial birch tar oil, no method). Cosmetics still planned and unwritten, so it stays a draft.",
-      "Months [] on dye 30/11/2026: the bark comes from fallen or felled wood at any time; leaves are picked while the tree is in leaf, and the pages say the earliest summer leaves give the brightest green (no New Zealand month is stated)."
+      "Months [] on dye 30/11/2026: the bark comes from fallen or felled wood at any time; leaves are picked while the tree is in leaf, and the pages say the earliest summer leaves give the brightest green (no New Zealand month is stated).",
+      "Cosmetics researched 30/11/2026 (owner: 'research', after the birch link round left cosmetics planned): hair rinse written from Naturbunden (cold soak) and Green Goddess (hot water overnight); neither page names downy birch; both are leaf rinses for birch in general (Sweden, where downy and silver birch both grow, and New Zealand), so written on the genus rule. Left out: dandruff, sebum and hair-loss claims; a darkening of blond hair seen in a search summary, which no page read here states. Not used, every one sold only as a remedy with no cosmetic use stated: birch leaf infused oil — Homespun Seasonal Living 'Make Birch Leaf Oil for Sore Muscles' (https://homespunseasonalliving.com/make-birch-leaf-oil-for-sore-muscles/) and Eldrum 'Birch Infused Oil and Salve' (https://eldrum.co.uk/2021/05/11/birch-infused-oil-and-salve-excerpt-from-wild-medicine-spring/); birch bark oil and salve — Grow Forage Cook Ferment 'Foraging and Using Birch' (https://www.growforagecookferment.com/foraging-birch/) and Société Apothecary 'Birch Bark Benefits & Traditional Uses' (https://societeapothecary.com/blog/birch-bark-benefits-traditional-uses). The Lost Herbs winter skin salve (https://thelostherbs.com/beat-dry-winter-skin-with-this-homemade-salve/) has birch bark as a minor ingredient among calendula and soy, peeled from living green branches: not used. PFAF's 'Russian Leather' perfume oil still has no method. Months [] because the leaves are dried for year-round use; no New Zealand source dates leaf-out (midsummer here is 21 December)."
     ],
     "summary" : {
       "sources" : [
@@ -23080,6 +23081,32 @@
         "warnings" : [
           "Birch tar is irritating to the skin.",
           "Dry distillation needs a fire of 250–500 °C round a closed tin: use a prepared fire pit with water to hand, open the hot tin with heat-resistant gloves, and don't breathe in the oil's strong fumes."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Naturbunden, 'Birch hair rinse' (09/08/2024; birch leaves, Betula pendula named as the commonest; recipe from Tina Melkersson's Genevad Nygård blog), https://naturbunden.se/birch-hair-rinse/, retrieved 30/11/2026 — restated",
+            "Green Goddess (NZ), 'Old Fashioned Hair Rinses' ('Birch Water'), https://greengoddess.co.nz/old-fashioned-hair-rinses/, retrieved 30/11/2026 — restated; its dandruff, sebum and hair-loss claims not used"
+          ],
+          "text" : "Hair rinse: one or two tablespoons of dried leaves, or a fistful of fresh ones, are put in a jar with 200–300 ml of cold water and left for at least 30 minutes, shaken now and then, or kept in the fridge for a few days. Or a handful of leaves is covered with hot water and left overnight. The leaves are strained off and the liquid, about 120 ml at a time, is poured over the hair, massaged into the scalp and rinsed out with lukewarm water. It cleans without foaming. Pick the leaves before midsummer, a little from each of several trees rather than many from one, and dry them in jars to use through the year."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Naturbunden, 'Birch hair rinse' (09/08/2024; birch leaves, Betula pendula named as the commonest; recipe from Tina Melkersson's Genevad Nygård blog), https://naturbunden.se/birch-hair-rinse/, retrieved 30/11/2026 — restated",
+            "Green Goddess (NZ), 'Old Fashioned Hair Rinses' ('Birch Water'), https://greengoddess.co.nz/old-fashioned-hair-rinses/, retrieved 30/11/2026 — restated; its dandruff, sebum and hair-loss claims not used"
+          ],
+          "text" : "Leaves, fresh or dried, picked before midsummer."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
         ]
       }
     ],
@@ -73993,7 +74020,8 @@
       "Other uses, sourced leads 27/11/2026: fibre (inner bark separated into thin layers as an oiled-paper substitute) and craft (inner-bark decoction to preserve cordage) from Plants For A Future 'Betula pendula' (Other Uses), re-read 27/11/2026. Not used: cordage from the inner-bark fibres, a brown dye from the inner bark, a glue from the sap, a tar-oil from the white bark (shoe polish, fungicide), a 'Russian Leather' perfume oil, a hair lotion or resin-gland product, whisks and besoms from the young branches, and the bark for drinking vessels and canoe skins: each names a part and a product but no method; tannin, thatching, wattles, wood, pulp, charcoal and compost (out of scope); the wintergreen-like oil and tea (medicinal use, out of scope). The tar-oil as an insect repellent is asked about. Months left empty because no New Zealand or other source dates the harvest of the inner bark; PFAF only dates removing the outer bark.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q14 craft from Plants For A Future, 'Betula pendula' (Read PFAF. Fungicidal wording not used. Patient-condition caution dropped (medical wording). Months left empty per instruction.)",
       "Owner link round 30/11/2026 (eleven links, no instruction): dye written — bark (Natural Dye Store bark method; Youblob, unsigned CC0 page, its alum colours agree with Natural Dye Store's birch samples) and leaves (Wool Tribulations, The Easy Blues); silver birch is named on Wool Tribulations and on the Natural Dye Store bark chips, so their colours stay on silver birch. Left out: soda ash, iron, copper and cream of tartar (no handling warning on the pages), Youblob's 200% bark and history claims. Fibre gains bark-strip basket weaving (Jon's Bushcraft method; The Wicker Woman, harvest from felled trees and firewood; species not named on either, UK and Minnesota birches, genus rule). Craft gains the dry-distillation method for the tar-oil and the tar glue made by rendering it further (Woodland Ways, UK birch; Wilderstead), with Woodland Ways' fire and fume handling as a warning. Not used: Woodspirit Handcraft (Vladimir Yarish class, photos, no method); birchessentialoil.com solid perfume (a retailer's bought sweet-birch oil, methyl salicylate, B. lenta, not in NZ; no home method from our trees); Bon Parfumeur (perfumery overview, commercial birch tar oil, no method). Cosmetics still planned and unwritten, so it stays a draft.",
-      "Months [] on dye 30/11/2026: the bark comes from fallen or felled wood at any time; leaves are picked while the tree is in leaf, and the pages say the earliest summer leaves give the brightest green (no New Zealand month is stated)."
+      "Months [] on dye 30/11/2026: the bark comes from fallen or felled wood at any time; leaves are picked while the tree is in leaf, and the pages say the earliest summer leaves give the brightest green (no New Zealand month is stated).",
+      "Cosmetics researched 30/11/2026 (owner: 'research', after the birch link round left cosmetics planned): hair rinse written from Naturbunden (cold soak) and Green Goddess (hot water overnight); silver birch is named as the commonest birch on Naturbunden. Left out: dandruff, sebum and hair-loss claims; a darkening of blond hair seen in a search summary, which no page read here states. Not used, every one sold only as a remedy with no cosmetic use stated: birch leaf infused oil — Homespun Seasonal Living 'Make Birch Leaf Oil for Sore Muscles' (https://homespunseasonalliving.com/make-birch-leaf-oil-for-sore-muscles/) and Eldrum 'Birch Infused Oil and Salve' (https://eldrum.co.uk/2021/05/11/birch-infused-oil-and-salve-excerpt-from-wild-medicine-spring/); birch bark oil and salve — Grow Forage Cook Ferment 'Foraging and Using Birch' (https://www.growforagecookferment.com/foraging-birch/) and Société Apothecary 'Birch Bark Benefits & Traditional Uses' (https://societeapothecary.com/blog/birch-bark-benefits-traditional-uses). The Lost Herbs winter skin salve (https://thelostherbs.com/beat-dry-winter-skin-with-this-homemade-salve/) has birch bark as a minor ingredient among calendula and soy, peeled from living green branches: not used. PFAF's 'Russian Leather' perfume oil still has no method. Months [] because the leaves are dried for year-round use; no New Zealand source dates leaf-out (midsummer here is 21 December)."
     ],
     "summary" : {
       "sources" : [
@@ -74090,6 +74118,32 @@
         "warnings" : [
           "Birch tar is irritating to the skin.",
           "Dry distillation needs a fire of 250–500 °C round a closed tin: use a prepared fire pit with water to hand, open the hot tin with heat-resistant gloves, and don't breathe in the oil's strong fumes."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Naturbunden, 'Birch hair rinse' (09/08/2024; birch leaves, Betula pendula named as the commonest; recipe from Tina Melkersson's Genevad Nygård blog), https://naturbunden.se/birch-hair-rinse/, retrieved 30/11/2026 — restated",
+            "Green Goddess (NZ), 'Old Fashioned Hair Rinses' ('Birch Water'), https://greengoddess.co.nz/old-fashioned-hair-rinses/, retrieved 30/11/2026 — restated; its dandruff, sebum and hair-loss claims not used"
+          ],
+          "text" : "Hair rinse: one or two tablespoons of dried leaves, or a fistful of fresh ones, are put in a jar with 200–300 ml of cold water and left for at least 30 minutes, shaken now and then, or kept in the fridge for a few days. Or a handful of leaves is covered with hot water and left overnight. The leaves are strained off and the liquid, about 120 ml at a time, is poured over the hair, massaged into the scalp and rinsed out with lukewarm water. It cleans without foaming. Pick the leaves before midsummer, a little from each of several trees rather than many from one, and dry them in jars to use through the year."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Naturbunden, 'Birch hair rinse' (09/08/2024; birch leaves, Betula pendula named as the commonest; recipe from Tina Melkersson's Genevad Nygård blog), https://naturbunden.se/birch-hair-rinse/, retrieved 30/11/2026 — restated",
+            "Green Goddess (NZ), 'Old Fashioned Hair Rinses' ('Birch Water'), https://greengoddess.co.nz/old-fashioned-hair-rinses/, retrieved 30/11/2026 — restated; its dandruff, sebum and hair-loss claims not used"
+          ],
+          "text" : "Leaves, fresh or dried, picked before midsummer."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
         ]
       }
     ],
