@@ -609,6 +609,18 @@ celery's after-sun lead, so sea celery's planned cosmetics is cleared and the en
 Academy's 'Apium Graveolens (Celery) Seed Extract' is a commercial seed extract classed as fragrance, with no method;
 celery's cosmetics stays declined.
 
+## Owner link round, birches (30/11/2026)
+
+Eleven pages. Written on silver birch (`silver-birch`) and downy birch (`downy-birch`), both still drafts: dye from the
+bark (Natural Dye Store's bark method; Youblob's alum salmon-pink to cinnamon, which agrees with Natural Dye Store's
+birch samples) and from fresh leaves (Wool Tribulations on silver birch, yellow-green; The Easy Blues, green from early
+summer leaves); bark-strip basket weaving added to fibre (Jon's Bushcraft method, The Wicker Woman's dead and felled
+bark); the dry-distillation method for the bark tar-oil, and the tar glue it renders down to, added to craft
+(Woodland Ways, Wilderstead), with a fire and fume warning. Silver birch is named on two pages, so those colours stay on
+silver birch. Not used: soda ash, iron, copper and cream of tartar (no handling warning), Woodspirit Handcraft (photos,
+no method), birchessentialoil.com and Bon Parfumeur (bought sweet-birch or commercial oils, no home method). Cosmetics
+stays planned: PFAF's 'Russian Leather' perfume oil and hair lotion still have no method.
+
 ## Recipe leads
 
 Non-food recipes (skin care, soap, dye and craft preparations) that could fill a use once its kind
