@@ -32220,7 +32220,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Grain amaranth",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Amaranthus cruentus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+cruentus, retrieved 28/11/2026) — one source with Useful Temperate Plants — leaves 'eaten fresh, cooked, or boiled'; seed cooked, ground or sprouted; 'The flowers are used as a food colouring in ceremonial maize bread'",
@@ -32352,7 +32352,9 @@
       "Owner link round 29/11/2026 (three links): Plants For A Future was already used (its live page still gives raw-or-cooked leaves in its summary and 'cooked as spinach' in Edible Uses, so raw young leaves rest on it, Eat The Weeds and Gardeners' World). Useful Tropical Plants (one source with Plants For A Future) adds 'A red dye is obtained from the inflorescence of red forms' to the dye parts, with no method. Gardeners' World (genus-wide: 'Both the leaves and seeds are edible'; small tender leaves in salads; ripe seed in late summer or autumn, shaken out or the heads hung in a bag) adds the hanging-bag seed harvest to the preparation and is a second source for raw young leaves. Not used: Plants For A Future's northern-hemisphere flowering months (July–September; the Flora's New Zealand months stand) and 'Not known in a truly wild situation' (it is naturalised here); Useful Tropical Plants' potash from the burnt plant (lye, no handling warning), medicinal uses (no medical claims) and yields; Gardeners' World's nutrition claims and 'invasive in frost-free countries'. Gardeners' World's cut and dried flowers for arrangements is a possible craft use, not written: the owner decides whether ornamental cut flowers are in scope.",
       "Other uses 29/11/2026 (owner, 29/11/2026: 'sure', to cut and dried flowers as a craft use): craft written from Gardeners' World, a genus-wide page ('Amaranthus makes a good cut flower and can also be dried for arrangements'), so it covers every amaranth; it gives no more method than cutting and drying, and the use is written as the page states it, no more. One source, so the entry stays a draft. Craft months are this entry's flowering months.",
       "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan.",
-      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used."
+      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used.",
+      "Other uses 29/11/2026 (owner's links 29/11/2026): craft method rewritten from three pages — Gardeners' World (cut and dried flowers, genus-wide), Johnny's Selected Seeds' air-drying guide (harvest stage, dry morning, leaves stripped, small bunches hung upside down in a dark ventilated place, about a month, done when rigid; trailing amaranths displayed drooping) and eHow, Tracy Barnhart (long stems, warm dark ventilated place, upright kinds stood in a container, hanging kinds laid over a curve, two to three weeks then a moisture check). eHow reads as templated content-farm writing, so nothing rests on it alone.",
+      "Other uses reviewed 29/11/2026: shipped on the owner's question 'are they ready to ship?' after the owner's links gave the craft use its second source, by the evidence rule of 27/11/2026 — dye rests on KnittyVet, Hilltop Farm & Fiber Arts and Rosemary & Pines; craft rests on Gardeners' World and Johnny's Selected Seeds (with eHow), each giving the part and a method."
     ],
     "summary" : {
       "sources" : [
@@ -32413,9 +32415,11 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "Cut the flower spikes and use them fresh in a vase, or dry them for arrangements."
+          "text" : "Cut on a dry morning, once the dew has gone, leaving a long stem; use the spikes fresh in a vase, or dry them for arrangements. To dry them, strip off the leaves and tie the stems in small bunches. Hang the bunches upside down, spaced apart, in a warm, dark, well-ventilated place such as an attic or cupboard; darkness keeps the colour. Upright kinds can instead stand in a container, and hanging tassels keep their curve if laid over something curved, such as a book, rather than hung. Leave them undisturbed for two to four weeks; they are done when stems and flowers feel stiff and the base of the stems is no longer moist."
         },
         "months" : [
           12,
@@ -32427,9 +32431,11 @@
         ],
         "parts" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "The flower spikes."
+          "text" : "The flower spikes, cut with a long stem when the flowers are almost fully open and before they set seed."
         },
         "recipes" : [
 
@@ -46427,7 +46433,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Love-lies-bleeding",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Amaranthus caudatus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+caudatus, retrieved 28/11/2026) — one source with Useful Temperate Plants — 'Leaves - raw or cooked as a spinach or added to soups'; 'Seed - cooked'; popped",
@@ -46559,7 +46565,9 @@
       "Other uses 29/11/2026 (owner, 29/11/2026: 'sure', to cut and dried flowers as a craft use): craft written from Gardeners' World, a genus-wide page ('Amaranthus makes a good cut flower and can also be dried for arrangements'), so it covers every amaranth; it gives no more method than cutting and drying, and the use is written as the page states it, no more. One source, so the entry stays a draft. Craft months are this entry's flowering months.",
       "Edibility 29/11/2026 (owner, 29/11/2026: 'yeah', to Gardeners' World as a food source on every amaranth): Gardeners' World, 'How to grow amaranthus', genus-wide ('Both the leaves and seeds are edible'), added to the edible-parts sources; the text is unchanged.",
       "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan.",
-      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used."
+      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used.",
+      "Other uses 29/11/2026 (owner's links 29/11/2026): craft method rewritten from three pages — Gardeners' World (cut and dried flowers, genus-wide), Johnny's Selected Seeds' air-drying guide (harvest stage, dry morning, leaves stripped, small bunches hung upside down in a dark ventilated place, about a month, done when rigid; trailing amaranths displayed drooping) and eHow, Tracy Barnhart (long stems, warm dark ventilated place, upright kinds stood in a container, hanging kinds laid over a curve, two to three weeks then a moisture check). eHow reads as templated content-farm writing, so nothing rests on it alone.",
+      "Other uses reviewed 29/11/2026: shipped on the owner's question 'are they ready to ship?' after the owner's links gave the craft use its second source, by the evidence rule of 27/11/2026 — dye rests on The Interior of My Brain, Eleanor Tillmans and Maker Gardener (genus-wide), and the Hopi Red Dye pages the owner extended to it; craft rests on Gardeners' World and Johnny's Selected Seeds (with eHow), each giving the part and a method."
     ],
     "summary" : {
       "sources" : [
@@ -46637,9 +46645,11 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "Cut the flower spikes and use them fresh in a vase, or dry them for arrangements."
+          "text" : "Cut on a dry morning, once the dew has gone, leaving a long stem; use the spikes fresh in a vase, or dry them for arrangements. To dry them, strip off the leaves and tie the stems in small bunches. Hang the bunches upside down, spaced apart, in a warm, dark, well-ventilated place such as an attic or cupboard; darkness keeps the colour. Upright kinds can instead stand in a container, and hanging tassels keep their curve if laid over something curved, such as a book, rather than hung. Leave them undisturbed for two to four weeks; they are done when stems and flowers feel stiff and the base of the stems is no longer moist. Love-lies-bleeding's tassels look best displayed drooping."
         },
         "months" : [
           12,
@@ -46651,9 +46661,11 @@
         ],
         "parts" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "The flower spikes."
+          "text" : "The flower spikes, cut with a long stem when the flowers are almost fully open and before they set seed."
         },
         "recipes" : [
 
@@ -61625,7 +61637,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Prostrate amaranth",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Rapoport, Marzocca & Drausal, Malezas Comestibles del Cono Sur (INTA, 2009), 'Bledo rastrero — Amaranthus deflexus', via the authors' Malezas Comestibles site (https://malezascomestibles.blogspot.com/2011/11/bledo-rastrero.html, retrieved 09/11/2026), citing Hurtado-Fuertes & Balbín-Ordaya 1986",
@@ -61753,7 +61765,9 @@
       "Other uses 29/11/2026 (owner, 29/11/2026: 'the dye recipe might apply to all amaranthus species remember what I told you earlier'; the standing rule that a page naming only the genus applies to every species): dye written from three independent pages that dye with unnamed or unidentified amaranth — The Interior of My Brain (wild garden amaranths simmered, alum and cream of tartar, deep rose to salmon pink), Eleanor Tillmans (leaves and seeds, alum and cream of tartar, 71–82 °C) and Maker Gardener (solar dyeing, alum pre-mordant). Maker Gardener was wrongly set aside in the 28/11/2026 round as making no genus-wide claim; on the genus rule a page naming only 'amaranth' covers every species. The 'Hopi Red Dye' pages (KnittyVet, Hilltop Farm & Fiber Arts, Rosemary & Pines) are not written here: each names that cultivar of Amaranthus cruentus (grain amaranth), no page says its cold vinegar bath works on another species, and KnittyVet ties the colour to the plant's red parts. Not used: Garvillo, 'Growing And Utilizing Amaranth Love Lies Bleeding' (machine-written: it carries a leftover 'remaining sections of the prompt have been omitted' note; no mordant or amounts); Eleanor Tillmans' 'dyes are safe' (no basis given); Dye months are this entry's harvest months, since the fresh plant is the collected part; The Interior of My Brain adds that the colour weakens late in the season.",
       "Other uses 29/11/2026 (owner, 29/11/2026: 'sure', to cut and dried flowers as a craft use): craft written from Gardeners' World, a genus-wide page ('Amaranthus makes a good cut flower and can also be dried for arrangements'), so it covers every amaranth; it gives no more method than cutting and drying, and the use is written as the page states it, no more. One source, so the entry stays a draft. Craft months are this entry's flowering months.",
       "Edibility 29/11/2026 (owner, 29/11/2026: 'yeah', to Gardeners' World as a food source on every amaranth): Gardeners' World, 'How to grow amaranthus', genus-wide ('Both the leaves and seeds are edible'), added to the edible-parts sources; the text is unchanged.",
-      "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan."
+      "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan.",
+      "Other uses 29/11/2026 (owner's links 29/11/2026): craft method rewritten from three pages — Gardeners' World (cut and dried flowers, genus-wide), Johnny's Selected Seeds' air-drying guide (harvest stage, dry morning, leaves stripped, small bunches hung upside down in a dark ventilated place, about a month, done when rigid; trailing amaranths displayed drooping) and eHow, Tracy Barnhart (long stems, warm dark ventilated place, upright kinds stood in a container, hanging kinds laid over a curve, two to three weeks then a moisture check). eHow reads as templated content-farm writing, so nothing rests on it alone.",
+      "Other uses reviewed 29/11/2026: shipped on the owner's question 'are they ready to ship?' after the owner's links gave the craft use its second source, by the evidence rule of 27/11/2026 — dye rests on The Interior of My Brain, Eleanor Tillmans and Maker Gardener, all naming only the genus; craft rests on Gardeners' World and Johnny's Selected Seeds (with eHow), each giving the part and a method."
     ],
     "summary" : {
       "sources" : [
@@ -61813,9 +61827,11 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "Cut the flower spikes and use them fresh in a vase, or dry them for arrangements."
+          "text" : "Cut on a dry morning, once the dew has gone, leaving a long stem; use the spikes fresh in a vase, or dry them for arrangements. To dry them, strip off the leaves and tie the stems in small bunches. Hang the bunches upside down, spaced apart, in a warm, dark, well-ventilated place such as an attic or cupboard; darkness keeps the colour. Upright kinds can instead stand in a container, and hanging tassels keep their curve if laid over something curved, such as a book, rather than hung. Leave them undisturbed for two to four weeks; they are done when stems and flowers feel stiff and the base of the stems is no longer moist."
         },
         "months" : [
           11,
@@ -61828,9 +61844,11 @@
         ],
         "parts" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "The flower spikes."
+          "text" : "The flower spikes, cut with a long stem when the flowers are almost fully open and before they set seed."
         },
         "recipes" : [
 
@@ -62654,7 +62672,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Purple amaranth",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Amaranthus blitum' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+blitum, retrieved 09/11/2026) — leaves raw or cooked, seed cooked; one source with Useful Temperate Plants",
@@ -62829,7 +62847,9 @@
       "Other uses 29/11/2026 (owner, 29/11/2026: 'the dye recipe might apply to all amaranthus species remember what I told you earlier'; the standing rule that a page naming only the genus applies to every species): dye written from three independent pages that dye with unnamed or unidentified amaranth — The Interior of My Brain (wild garden amaranths simmered, alum and cream of tartar, deep rose to salmon pink), Eleanor Tillmans (leaves and seeds, alum and cream of tartar, 71–82 °C) and Maker Gardener (solar dyeing, alum pre-mordant). Maker Gardener was wrongly set aside in the 28/11/2026 round as making no genus-wide claim; on the genus rule a page naming only 'amaranth' covers every species. The 'Hopi Red Dye' pages (KnittyVet, Hilltop Farm & Fiber Arts, Rosemary & Pines) are not written here: each names that cultivar of Amaranthus cruentus (grain amaranth), no page says its cold vinegar bath works on another species, and KnittyVet ties the colour to the plant's red parts. Not used: Garvillo, 'Growing And Utilizing Amaranth Love Lies Bleeding' (machine-written: it carries a leftover 'remaining sections of the prompt have been omitted' note; no mordant or amounts); Eleanor Tillmans' 'dyes are safe' (no basis given); Dye months are this entry's harvest months, since the fresh plant is the collected part; The Interior of My Brain adds that the colour weakens late in the season.",
       "Other uses 29/11/2026 (owner, 29/11/2026: 'sure', to cut and dried flowers as a craft use): craft written from Gardeners' World, a genus-wide page ('Amaranthus makes a good cut flower and can also be dried for arrangements'), so it covers every amaranth; it gives no more method than cutting and drying, and the use is written as the page states it, no more. One source, so the entry stays a draft. Craft months are this entry's flowering months.",
       "Edibility 29/11/2026 (owner, 29/11/2026: 'yeah', to Gardeners' World as a food source on every amaranth): Gardeners' World, 'How to grow amaranthus', genus-wide ('Both the leaves and seeds are edible'), added to the edible-parts sources; the text is unchanged.",
-      "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan."
+      "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan.",
+      "Other uses 29/11/2026 (owner's links 29/11/2026): craft method rewritten from three pages — Gardeners' World (cut and dried flowers, genus-wide), Johnny's Selected Seeds' air-drying guide (harvest stage, dry morning, leaves stripped, small bunches hung upside down in a dark ventilated place, about a month, done when rigid; trailing amaranths displayed drooping) and eHow, Tracy Barnhart (long stems, warm dark ventilated place, upright kinds stood in a container, hanging kinds laid over a curve, two to three weeks then a moisture check). eHow reads as templated content-farm writing, so nothing rests on it alone.",
+      "Other uses reviewed 29/11/2026: shipped on the owner's question 'are they ready to ship?' after the owner's links gave the craft use its second source, by the evidence rule of 27/11/2026 — dye rests on The Interior of My Brain, Eleanor Tillmans and Maker Gardener, all naming only the genus; craft rests on Gardeners' World and Johnny's Selected Seeds (with eHow), each giving the part and a method."
     ],
     "summary" : {
       "sources" : [
@@ -62887,9 +62907,11 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "Cut the flower spikes and use them fresh in a vase, or dry them for arrangements."
+          "text" : "Cut on a dry morning, once the dew has gone, leaving a long stem; use the spikes fresh in a vase, or dry them for arrangements. To dry them, strip off the leaves and tie the stems in small bunches. Hang the bunches upside down, spaced apart, in a warm, dark, well-ventilated place such as an attic or cupboard; darkness keeps the colour. Upright kinds can instead stand in a container, and hanging tassels keep their curve if laid over something curved, such as a book, rather than hung. Leave them undisturbed for two to four weeks; they are done when stems and flowers feel stiff and the base of the stems is no longer moist."
         },
         "months" : [
           12,
@@ -62900,9 +62922,11 @@
         ],
         "parts" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "The flower spikes."
+          "text" : "The flower spikes, cut with a long stem when the flowers are almost fully open and before they set seed."
         },
         "recipes" : [
 
@@ -65404,7 +65428,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Redroot",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Amaranthus powellii' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+powellii, retrieved 09/11/2026) — one source with Useful Temperate Plants",
@@ -65551,7 +65575,9 @@
       "Other uses 29/11/2026 (owner, 29/11/2026: 'sure', to cut and dried flowers as a craft use): craft written from Gardeners' World, a genus-wide page ('Amaranthus makes a good cut flower and can also be dried for arrangements'), so it covers every amaranth; it gives no more method than cutting and drying, and the use is written as the page states it, no more. One source, so the entry stays a draft. Craft months are this entry's flowering months.",
       "Edibility 29/11/2026 (owner, 29/11/2026: 'yeah', to Gardeners' World as a food source on every amaranth): Gardeners' World, 'How to grow amaranthus', genus-wide ('Both the leaves and seeds are edible'), added to the edible-parts sources; the text is unchanged.",
       "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan.",
-      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used."
+      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used.",
+      "Other uses 29/11/2026 (owner's links 29/11/2026): craft method rewritten from three pages — Gardeners' World (cut and dried flowers, genus-wide), Johnny's Selected Seeds' air-drying guide (harvest stage, dry morning, leaves stripped, small bunches hung upside down in a dark ventilated place, about a month, done when rigid; trailing amaranths displayed drooping) and eHow, Tracy Barnhart (long stems, warm dark ventilated place, upright kinds stood in a container, hanging kinds laid over a curve, two to three weeks then a moisture check). eHow reads as templated content-farm writing, so nothing rests on it alone.",
+      "Other uses reviewed 29/11/2026: shipped on the owner's question 'are they ready to ship?' after the owner's links gave the craft use its second source, by the evidence rule of 27/11/2026 — dye rests on The Interior of My Brain, Eleanor Tillmans and Maker Gardener, all naming only the genus; craft rests on Gardeners' World and Johnny's Selected Seeds (with eHow), each giving the part and a method."
     ],
     "summary" : {
       "sources" : [
@@ -65609,9 +65635,11 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "Cut the flower spikes and use them fresh in a vase, or dry them for arrangements."
+          "text" : "Cut on a dry morning, once the dew has gone, leaving a long stem; use the spikes fresh in a vase, or dry them for arrangements. To dry them, strip off the leaves and tie the stems in small bunches. Hang the bunches upside down, spaced apart, in a warm, dark, well-ventilated place such as an attic or cupboard; darkness keeps the colour. Upright kinds can instead stand in a container, and hanging tassels keep their curve if laid over something curved, such as a book, rather than hung. Leave them undisturbed for two to four weeks; they are done when stems and flowers feel stiff and the base of the stems is no longer moist."
         },
         "months" : [
           12,
@@ -65622,9 +65650,11 @@
         ],
         "parts" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "The flower spikes."
+          "text" : "The flower spikes, cut with a long stem when the flowers are almost fully open and before they set seed."
         },
         "recipes" : [
 
@@ -65645,7 +65675,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Redroot amaranth",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "USDA Forest Service, Fire Effects Information System, 'Amaranthus retroflexus' (https://research.fs.usda.gov/feis/species-reviews/amaret, retrieved 18/11/2026), citing Elias and Dykeman 1982 — restated",
@@ -65772,7 +65802,9 @@
       "Other uses 29/11/2026 (owner, 29/11/2026: 'sure', to cut and dried flowers as a craft use): craft written from Gardeners' World, a genus-wide page ('Amaranthus makes a good cut flower and can also be dried for arrangements'), so it covers every amaranth; it gives no more method than cutting and drying, and the use is written as the page states it, no more. One source, so the entry stays a draft. Craft months are this entry's flowering months.",
       "Edibility 29/11/2026 (owner, 29/11/2026: 'yeah', to Gardeners' World as a food source on every amaranth): Gardeners' World, 'How to grow amaranthus', genus-wide ('Both the leaves and seeds are edible'), added to the edible-parts sources; the text is unchanged.",
       "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan.",
-      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used."
+      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used.",
+      "Other uses 29/11/2026 (owner's links 29/11/2026): craft method rewritten from three pages — Gardeners' World (cut and dried flowers, genus-wide), Johnny's Selected Seeds' air-drying guide (harvest stage, dry morning, leaves stripped, small bunches hung upside down in a dark ventilated place, about a month, done when rigid; trailing amaranths displayed drooping) and eHow, Tracy Barnhart (long stems, warm dark ventilated place, upright kinds stood in a container, hanging kinds laid over a curve, two to three weeks then a moisture check). eHow reads as templated content-farm writing, so nothing rests on it alone.",
+      "Other uses reviewed 29/11/2026: shipped on the owner's question 'are they ready to ship?' after the owner's links gave the craft use its second source, by the evidence rule of 27/11/2026 — dye rests on The Interior of My Brain, Eleanor Tillmans and Maker Gardener, all naming only the genus; craft rests on Gardeners' World and Johnny's Selected Seeds (with eHow), each giving the part and a method."
     ],
     "summary" : {
       "sources" : [
@@ -65831,9 +65863,11 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "Cut the flower spikes and use them fresh in a vase, or dry them for arrangements."
+          "text" : "Cut on a dry morning, once the dew has gone, leaving a long stem; use the spikes fresh in a vase, or dry them for arrangements. To dry them, strip off the leaves and tie the stems in small bunches. Hang the bunches upside down, spaced apart, in a warm, dark, well-ventilated place such as an attic or cupboard; darkness keeps the colour. Upright kinds can instead stand in a container, and hanging tassels keep their curve if laid over something curved, such as a book, rather than hung. Leave them undisturbed for two to four weeks; they are done when stems and flowers feel stiff and the base of the stems is no longer moist."
         },
         "months" : [
           12,
@@ -65844,9 +65878,11 @@
         ],
         "parts" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "The flower spikes."
+          "text" : "The flower spikes, cut with a long stem when the flowers are almost fully open and before they set seed."
         },
         "recipes" : [
 
@@ -74195,7 +74231,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Slim amaranth",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Amaranthus hybridus' (https://pfaf.org/user/Plant.aspx?LatinName=Amaranthus+hybridus, retrieved 28/11/2026) — one source with Useful Temperate Plants — 'Leaves and young seedlings - cooked as a spinach, added to soups etc or eaten raw'; 'Seed - raw or cooked'",
@@ -74332,7 +74368,9 @@
       "Edibility 29/11/2026 (owner, 29/11/2026: 'yeah', to Gardeners' World as a food source on every amaranth): Gardeners' World, 'How to grow amaranthus', genus-wide ('Both the leaves and seeds are edible'), added to the edible-parts sources; the text is unchanged.",
       "Owner link round 29/11/2026: Carrick Seeds, 'Harvesting Grain Amaranth', a page naming no species, so it is written on every amaranth on the genus rule: threshing, sifting, winnowing, drying and storing the seed and popping it, added to the preparation, with two recipes (porridge and popped amaranth). Not used: its Ontario harvest timing around the first frost (New Zealand months stand), cutting whole plants to hang indoors and threshing machines (treadle thresher, bicycle wheel), and its note that dry high heat is hard on a cast-iron pan.",
       "Photos 29/11/2026: the owner added slim-amaranth-3 (iNaturalist 8756618, research grade, Chiapas, Mexico, CC BY), a young plant with flower clusters in the leaf axils, and slim-amaranth-5, which is the same file as slim-amaranth-2 (same observation, byte-identical). Both captioned; still no openly licensed New Zealand photo.",
-      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used."
+      "Lookalike cards 29/11/2026 (owner, 29/11/2026: 'rumex and amarath lookalike'): curled dock and the five erect amaranths carry cards both ways. The confusion is recorded: Chavez Park Conservancy, 'Not Amaranth. Rumex Crispus.' (09/05/2015, https://chavezpark.org/not-amaranth-rumex-crispus/, read from the Wayback Machine 29/11/2026 as the live page has a bot check), where a reddish-brown plant taken for amaranth was identified by a Berkeley Horticultural Nursery botanist as curled dock; Permies, 'Amaranth? Or something else?' (https://permies.com/t/90150/Amaranth, about 2018), a plant asked about as amaranth that every reply named as dock, one as curly dock; and a reader on Practical Self Reliance, 'Foraging Yellow Dock (Curly Dock)' (https://practicalselfreliance.com/foraging-yellow-dock-curly-dock-rumex-sp/, comment 28/02/2022), suggesting a plant taken for yellow dock was redroot pigweed (amaranth). Tests are from the Flora of New Zealand descriptions already on these pages (vol. IV: curled dock's petiole sheath (ochrea), leaf size and crisped margins, fruiting valves and tubercles; each amaranth's habit, leaf, bracteoles and seed) and curled dock's identification sources (yellow taproot, rusty brown fruiting heads). Not carded: prostrate amaranth and purple amaranth, which spread along the ground (Flora: procumbent), unlike a dock's erect 1 m stems; the Chavez Park page's poisoning and medicinal remarks are not used.",
+      "Other uses 29/11/2026 (owner's links 29/11/2026): craft method rewritten from three pages — Gardeners' World (cut and dried flowers, genus-wide), Johnny's Selected Seeds' air-drying guide (harvest stage, dry morning, leaves stripped, small bunches hung upside down in a dark ventilated place, about a month, done when rigid; trailing amaranths displayed drooping) and eHow, Tracy Barnhart (long stems, warm dark ventilated place, upright kinds stood in a container, hanging kinds laid over a curve, two to three weeks then a moisture check). eHow reads as templated content-farm writing, so nothing rests on it alone.",
+      "Other uses reviewed 29/11/2026: shipped on the owner's question 'are they ready to ship?' after the owner's links gave the craft use its second source, by the evidence rule of 27/11/2026 — dye rests on The Interior of My Brain, Eleanor Tillmans and Maker Gardener, all naming only the genus; craft rests on Gardeners' World and Johnny's Selected Seeds (with eHow), each giving the part and a method."
     ],
     "summary" : {
       "sources" : [
@@ -74389,9 +74427,11 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "Cut the flower spikes and use them fresh in a vase, or dry them for arrangements."
+          "text" : "Cut on a dry morning, once the dew has gone, leaving a long stem; use the spikes fresh in a vase, or dry them for arrangements. To dry them, strip off the leaves and tie the stems in small bunches. Hang the bunches upside down, spaced apart, in a warm, dark, well-ventilated place such as an attic or cupboard; darkness keeps the colour. Upright kinds can instead stand in a container, and hanging tassels keep their curve if laid over something curved, such as a book, rather than hung. Leave them undisturbed for two to four weeks; they are done when stems and flowers feel stiff and the base of the stems is no longer moist."
         },
         "months" : [
           12,
@@ -74403,9 +74443,11 @@
         ],
         "parts" : {
           "sources" : [
-            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated"
+            "Gardeners' World, 'How to grow amaranthus' (https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-amaranthus/, retrieved 29/11/2026) — genus-wide: 'Amaranthus makes a good cut flower and can also be dried for arrangements'; 'Love Lies Bleeding' flowers 'can be cut and used fresh or dried' — restated",
+            "Johnny's Selected Seeds, 'Dried Flowers Instructions' (https://www.johnnyseeds.com/growers-library/flowers/drying-crafts/dried-flowers-instructions-slideshow.html, retrieved 29/11/2026) — general air-drying method for the flowers it lists, amaranthus among them; trailing amaranthus 'Emerald Tassels' and 'Love-Lies-Bleeding' displayed drooping rather than hung — restated",
+            "Tracy Barnhart, eHow, 'How to Dry Amaranthus' (https://www.ehow.com/how_8676561_dry-amaranthus.html, retrieved 29/11/2026; names no species, so genus-wide) — restated"
           ],
-          "text" : "The flower spikes."
+          "text" : "The flower spikes, cut with a long stem when the flowers are almost fully open and before they set seed."
         },
         "recipes" : [
 
