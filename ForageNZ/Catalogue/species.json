@@ -18471,7 +18471,9 @@
       "Owner link round 12/11/2026 (9 links, all retrieved 12/11/2026). USED: Bayer Crop Science NZ, 'Storksbill' (21/06/2026), https://www.cropscience.bayer.co.nz/crop-management/weeds/storksbill (all rights reserved, restated) — seedling 'Cotyledons: Violin-shaped, Apex rounded, Base indented, Long-stalked; Leaves: Elongated, Lobed' (identification, new seedling sentence; wild radish precedent). NOT used from Bayer: 'sticky' as a general trait (Flora of New Zealand: only sometimes glandular; Wikipedia: plants with simple hairs much less sticky), rosettes 'up to 30 cm across' (Flora: to c. 75 cm wide), and its range, habitat, flowering (Sep–May) and seed-pod lines, which repeat the Flora and Wikipedia text already on the page; herbicide products. NZPCN, 'Erodium cicutarium', https://www.nzpcn.org.nz/flora/species/erodium-cicutarium/ — etymology 'From the Greek erodios ‘a heron’, in reference to the style and ovaries resembling a heron' (summary, restated); common name storksbill, Exotic, naturalised 1855, origin Europe, N. Africa, temperate Asia — confirmed, no change. Confirmed, no change: Flora of New Zealand Series vol. IV (floraseries 98f4931c…) and Flora of New Zealand Online factsheet — same description already on the page; Massey 'Musky storksbill' — already cited (very similar, drier less fertile sites, finer leaflets, sheep-piercing fruits, herbicides); PGG Wrightson 'Pasture Watch: The storksbills' — already the NZ food record; Plants For A Future 'Erodium cicutarium' — already cited (re-read: its 'roots, stems, leaves, flowers, flower buds, and young fruits are edible' and roots and lower stems as the best parts are on this one record only, so flowers, buds, young fruits and roots as a vegetable are not added; its watermelon-seed use goes to docs/plans/useful-plants.md); Biota of NZ (record 111b4e7b…) — Exotic, Wild; herbarium records in Canterbury, Hawke's Bay, Marlborough, Nelson, North Auckland, Otago and Wellington land districts, all inside the Flora's 'very common throughout', and its description is the Flora's. Not used: Kiwicare 'Storksbill' — a lawn-weedkiller page ('a common rosette weed in lawns, flowerbeds, waste areas and paths', inside the Flora's habitat line; product advice only).",
       "Owner photo swap 12/11/2026: common-storksbill-1, -3, -4, -5 and -6 replaced by the owner (credits and iNaturalist links as listed); captioned by eye — reddened rosette on stony ground (Flora of New Zealand: plants on poor or stony soils usually more or less red), fern-like rosette, glandular-hairy buds, flowers on a long peduncle, and dark spots at the petal bases (Wikipedia, already cited).",
       "Wikipedia review re-confirmed 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): article edit history read at https://en.wikipedia.org/w/index.php?title=<article>&action=history, retrieved 21/11/2026 — 'Erodium cicutarium' was last edited 30/06/2026 (revision 1361851508), before the 12/11/2026 review, so that review was made against today's text. The dated review stands; no change.",
-      "Other uses 27/11/2026: Plants For A Future and Eat The Weeds 'Erodium cicutarium' re-read: green dye from the whole plant needing no mordant names a part but no method, so no dye is written; hygrometer and weather indicator use and powder on watermelon seeds are out of scope. Months n/a."
+      "Other uses 27/11/2026: Plants For A Future and Eat The Weeds 'Erodium cicutarium' re-read: green dye from the whole plant needing no mordant names a part but no method, so no dye is written; hygrometer and weather indicator use and powder on watermelon seeds are out of scope. Months n/a.",
+      "Owner link round 30/11/2026 (five links, no instruction). USED for dye, now written: Practical Plants and Eat The Weeds (cited in the dye use) repeat Plants For A Future's green dye from the whole plant with no mordant (one lineage, not separate witnesses); Obovate Designs names Erodium cicutarium and shows yellowish green on cotton and browns, greens and grey from eco-print bundles on pre-mordanted cotton (written as colours only; its bundles give no heating step, and its rusty-iron bundles are left out under the iron convention); Nøkkviðr's generic 'colour soup' method (chop, twice the water, boil and simmer an hour, strain, wool at 80 °C for an hour, overnight soak) supplies the method, without its mordant. NOT used: Practical Plants and Eat The Weeds hygrometer, weather-indicator and watermelon-seed uses (out of scope, as on 27/11/2026); Nøkkviðr's lye wool wash and copper pot; its plant list has no Erodium. Plants For A Future 'Erodium moschatum' (musky storksbill's page) adds nothing here.",
+      "Dye months []: the whole plant is the dye part and the food months are all 12 (rosettes year-round); no source dates the dye harvest."
     ],
     "summary" : {
       "sources" : [
@@ -18486,7 +18488,36 @@
       "text" : "Erodium cicutarium, also known as common stork's-bill, redstem filaree, redstem stork's bill or pinweed, is a herbaceous annual – or in warm climates, biennial – member of the family Geraniaceae of flowering plants. It is native to Macaronesia, temperate Eurasia and north and northeast Africa, and was introduced to North America in the eighteenth century, where it has since become naturalised, particularly in the deserts and arid grasslands of the southwestern United States. It is also naturalised elsewhere, including South America and southern Africa.\nIn New Zealand (Flora of New Zealand): North and South Islands and the Chatham Islands, very common throughout. Naturalised from Europe, North Africa and temperate Asia, first recorded in 1855. It flowers from September to May. New Zealand plants are subspecies cicutarium. It is also called storksbill, alfilaria, common crowfoot, pin clover and pin grass. It is commoner in drier places and in the South Island than musky storksbill, which favours fertile North Island pastures, though each turns up in the other’s territory. The genus name comes from the Greek erodios, 'a heron', because the style and ovaries together look like a heron.\nIt is a weed of turf and pasture. Its sharply pointed fruits can pierce the skin of sheep and work into the flesh, more often than those of musky storksbill. The long awn of each fruit winds and unwinds with the humidity, burying the seed in the soil.\nSheep and lambs that eat a lot of storksbill can become sensitive to sunlight (photosensitisation): it has been seen in lambs grazing herbage that was mainly storksbill in Australia and New Zealand (North Canterbury and Hawke's Bay). The agent responsible has not been identified."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Nøkkviðr, 'Natural Dyeing' (generic plant dye method, 'Making the colour soup'), https://nokkvidr.wordpress.com/make-it/natural-dyeing/, retrieved 30/11/2026 — restated; its mordant left out because the storksbill pages say none is needed, its lye wool wash and copper pot not written",
+            "Plants For A Future, 'Erodium cicutarium' (Other Uses; same lineage as Practical Plants and Useful Temperate Plants), https://pfaf.org/user/Plant.aspx?LatinName=Erodium+cicutarium — restated",
+            "Practical Plants, 'Erodium cicutarium' (historical Plants For A Future notes), https://practicalplants.org/plants/erodium-cicutarium/, retrieved 30/11/2026 — restated",
+            "Green Deane, Eat The Weeds, 'Erodium circutarium, Geranium carolinianum: Two Bills You Want to Get', https://www.eattheweeds.com/erodium-circutarium-geranium-carolinianum-two-bills-you-want-to-get-2/, retrieved 30/11/2026 — restated",
+            "Obovate Designs (Melinda Tai), 'natural dyeing, stork's-bill weed' (03/04/2015, Erodium cicutarium), https://obovate.wordpress.com/2015/04/02/naturally-dyeing-storks-bill-weed/, retrieved 30/11/2026 — restated; the rusty-iron bundles are not written"
+          ],
+          "text" : "Chop the plant into pieces and put it in a pot with twice as much water as plant. Bring to the boil, simmer for about an hour, then strain. Add the wetted wool, bring the bath to about 80 °C and keep it there for an hour; for a stronger shade, leave the wool to soak in the dye overnight as it cools. No mordant is needed. The dye is green. On mordanted cotton the plant has given yellowish green, browns and grey."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Erodium cicutarium' (Other Uses; same lineage as Practical Plants and Useful Temperate Plants), https://pfaf.org/user/Plant.aspx?LatinName=Erodium+cicutarium — restated",
+            "Practical Plants, 'Erodium cicutarium' (historical Plants For A Future notes), https://practicalplants.org/plants/erodium-cicutarium/, retrieved 30/11/2026 — restated",
+            "Green Deane, Eat The Weeds, 'Erodium circutarium, Geranium carolinianum: Two Bills You Want to Get', https://www.eattheweeds.com/erodium-circutarium-geranium-carolinianum-two-bills-you-want-to-get-2/, retrieved 30/11/2026 — restated"
+          ],
+          "text" : "The whole plant."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "Young plants are rosettes of finely divided, fern-like leaves, like those of hemlock, which is deadly. Common storksbill's leaves and stems are hairy; hemlock is hairless throughout and smells foetid when crushed. Do not pick very young plants you are unsure of; flowering and fruiting plants are much easier to name (see the lookalikes).",
@@ -52573,7 +52604,9 @@
       "Owner decision 12/11/2026 (after the common storksbill link round): genus etymology added to the summary from NZPCN, 'Erodium moschatum', https://www.nzpcn.org.nz/flora/species/erodium-moschatum/, retrieved 12/11/2026: 'From the Greek erodios ‘a heron’, in reference to the style and ovaries resembling a heron' (restated), matching common storksbill.",
       "Owner link round 12/11/2026 (7 links, 6 pages; no text change). NZPCN 'Erodium moschatum' (https://www.nzpcn.org.nz/flora/species/erodium-moschatum/): exotic, naturalised 1869, origin Europe, N. Africa, W. Asia, flowers red/pink and violet/purple, etymology — all already on the page (summary, origin line, owner decision 12/11). Flora of New Zealand Online factsheet (https://www.nzflora.info/factsheet/taxon/Erodium-moschatum.html): the vol. IV description already used for identification — confirmed, no change. Plants For A Future (linked twice) and Useful Temperate Plants (https://temperate.theferns.info/plant/Erodium+moschatum): same text as the 02/11 and 11/11 reads (leaves raw or cooked, salads or potherb; green dye; musk scent; 'Known Hazards None known' still not used, Stroebel 2002) — no change; the PFAF comment's Australian 'Musky Crowfoot' name matches the Flora's vernacular already in the summary. Eat The Weeds tag page (https://www.eattheweeds.com/tag/erodium-moschatum/): same as 02/11 ('edible but bitter'; rest written for E. cicutarium) — no change. New Zealand Lawn Addicts, 'Musky Storksbill' (https://www.newzealandlawnaddicts.com/weed-guides/musky-storksbill/, read via r.jina.ai, retrieved 12/11/2026; NZ lawn-care seller): turf and pasture weed on thinned turf, rosette, prostrate stems, flowers 1–1.5 cm, spiral humidity-driven awns, sharp seed heads in stock 'far less often than with barley grass', confusion with common storksbill (more finely divided leaflets, drier and poorer soils) — all already on the page from Massey and the Flora, so no change. NOT used: leaves 'often reaching 10–20 cm long' (Flora to c. 30 cm); 'annual or biennial, depending on climate' and 'most active through autumn and spring' (a seller page; the Flora's 'Annual' and the iNaturalist month counts above stand); photosensitivity cases 'appear to be rare' (does not remove the Stroebel 2002 warning); clopyralid ineffective and the herbicide product names (control advice, not a picking hazard — the herbicide warning already covers it); 'thrives where surface water or poor airflow' (unsupported by the Flora or Massey). No food record, card, range or non-food use added.",
       "Wikipedia review re-confirmed 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): article edit history read at https://en.wikipedia.org/w/index.php?title=<article>&action=history, retrieved 21/11/2026 — 'Erodium moschatum' was last edited 14/12/2025 (revision 1327524809), before the 11/11/2026 review, so that review was made against today's text. The dated review stands; no change.",
-      "Other uses 27/11/2026: Plants For A Future 'Erodium moschatum' Other Uses re-read: 'a green dye can be obtained from the whole plant' with no mordant, but no method; Eat The Weeds tag page adds nothing. Months n/a."
+      "Other uses 27/11/2026: Plants For A Future 'Erodium moschatum' Other Uses re-read: 'a green dye can be obtained from the whole plant' with no mordant, but no method; Eat The Weeds tag page adds nothing. Months n/a.",
+      "Owner link round 30/11/2026 (five links, no instruction). USED for dye, now written: Plants For A Future 'Erodium moschatum' re-read (green dye from the whole plant, no mordant) with Nøkkviðr's generic 'colour soup' method (chop, twice the water, boil and simmer an hour, strain, wool at 80 °C for an hour, overnight soak), without its mordant — a generic method, applied as on the birches. NOT used here: Obovate Designs' colours (written for Erodium cicutarium, so they stay on common storksbill); Practical Plants and Eat The Weeds (common storksbill pages); Nøkkviðr's lye wool wash and copper pot.",
+      "Dye months []: the whole plant is the dye part and the food months are all 12 (rosettes year-round); no source dates the dye harvest."
     ],
     "summary" : {
       "sources" : [
@@ -52589,7 +52622,31 @@
       "text" : "Erodium moschatum is a species of flowering plant in the geranium family known by the common names musk stork's-bill and whitestem filaree. This is a weedy annual or biennial herb, found as an introduced species on most continents.\nIn New Zealand (Flora of New Zealand): North and South Islands and the Chatham Islands, common in the lowlands throughout. Naturalised from Europe, North Africa and western Asia, first recorded in 1869. It flowers mainly from September to November, occasionally from January and into December. It is also called musky crowfoot. It is commoner in the North Island than common storksbill, especially in fertile dairy pastures, though each turns up in the other’s territory. The genus name comes from the Greek erodios, 'a heron', because the style and ovaries together look like a heron.\nIt is a weed of turf, where it forms large, unsightly rosettes, and of pasture, where its sharply pointed fruits can pierce the skin of sheep and work into the flesh, though much less often than those of barley grass or common storksbill. It is sometimes a weed of crops. The long awn of each fruit winds and unwinds with the humidity, burying the seed in the soil.\nSheep that eat large amounts of it can become sensitive to sunlight (photosensitisation). In South Africa sheep grazing a paddock where it grew abundantly developed severe photosensitivity, and sheep fed the pulped plant for 7 days developed mild photosensitivity. Photosensitisation has also been seen in lambs grazing herbage that was mainly storksbill in Australia and New Zealand (North Canterbury and Hawke's Bay); the agent responsible has not been identified."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Nøkkviðr, 'Natural Dyeing' (generic plant dye method, 'Making the colour soup'), https://nokkvidr.wordpress.com/make-it/natural-dyeing/, retrieved 30/11/2026 — restated; its mordant left out because the storksbill pages say none is needed, its lye wool wash and copper pot not written",
+            "Plants For A Future, 'Erodium moschatum' (Other Uses), https://pfaf.org/user/Plant.aspx?LatinName=Erodium+moschatum, retrieved 30/11/2026 — restated"
+          ],
+          "text" : "Chop the plant into pieces and put it in a pot with twice as much water as plant. Bring to the boil, simmer for about an hour, then strain. Add the wetted wool, bring the bath to about 80 °C and keep it there for an hour; for a stronger shade, leave the wool to soak in the dye overnight as it cools. No mordant is needed. The dye is green."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Erodium moschatum' (Other Uses), https://pfaf.org/user/Plant.aspx?LatinName=Erodium+moschatum, retrieved 30/11/2026 — restated"
+          ],
+          "text" : "The whole plant."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "Before eating, confirm it by its sticky glandular hairs, musky smell, pink to mauve flowers in clusters and long beaked fruits. Its rosette of divided leaves resembles that of hemlock, which is deadly; hemlock's leaf stalks are hairless and it smells foetid. If a rosette is hairless or smells foul, do not eat it (see the lookalikes).",
