@@ -498,7 +498,7 @@ Genus-level leads: the blog dyed with another species in the same genus; unteste
 | Indian strawberry (`indian-strawberry`) | Tormentil (*Potentilla erecta*) roots, reported as a tannin-rich source giving red or rust colours when treated in wood ash water (alkaline extraction); not tested by the author for this plant. | ['More experiments with the alkaline extraction method' 08/03/2016](https://www.jennydean.co.uk/more-experiments-with-the-alkaline-extraction-method/) |
 | Black cherry (`black-cherry`), cherry laurel (`cherry-laurel`), cherry-plum (`cherry-plum`), European plum (`european-plum`), Japanese cherry (`japanese-cherry`), Taiwan cherry (`taiwan-cherry`) | Damsons (*Prunus* sp.) reported as a dye for hats and wool, with trees planted for dye. Cherry bark was one of three tannin-rich barks tried as a dye; the barks gave very little colour on plant fibres. | ['Some Interesting Dye Sources' 13/07/2009](https://www.jennydean.co.uk/some-interesting-dye-sources/), ['Focus on Tannin' 18/12/2019](https://www.jennydean.co.uk/focus-on-tannin/) |
 | Holm oak (`holm-oak`) | Oak galls (*Quercus* spp.): tan and light brown alone, black with iron (Roman use); *Quercus* spp. bark also used as a tannin pre-treatment in Iron-Age-style tests. | ['Colours of the Romans' 23/02/2015](https://www.jennydean.co.uk/colours-of-the-romans/), ['Dyes of the Celts' 02/05/2012](https://www.jennydean.co.uk/dyes-of-the-celts/), ['Focus on Tannin' 18/12/2019](https://www.jennydean.co.uk/focus-on-tannin/), +2 more |
-| Garden pansy (`garden-pansy`), wild pansy (`wild-pansy`), sweet violet (`sweet-violet`) | 'Ice flowers' (after India Flint's *Eco Colour*): dead-heads of purple garden violas, species not named, frozen for at least two days, tied in muslin and squeezed in lukewarm water for a rich purple liquid; alum stirred in, cotton and silk steeped overnight; wool in the exhaust bath went light leafy green. Anthocyanin colour, fastness not yet tested by the author. Added 19/11/2026 (owner link round on garden pansy). | ['Ice Flowers' 20/09/2011](https://www.jennydean.co.uk/ice-flowers/) |
+| Garden pansy (`garden-pansy`), wild pansy (`wild-pansy`), sweet violet (`sweet-violet`) | 'Ice flowers' (after India Flint's *Eco Colour*): dead-heads of purple garden violas, species not named, frozen for at least two days, tied in muslin and squeezed in lukewarm water for a rich purple liquid; alum stirred in, cotton and silk steeped overnight; wool in the exhaust bath went light leafy green. Anthocyanin colour, fastness not yet tested by the author. Added 19/11/2026 (owner link round on garden pansy). Written 27/11/2026 on garden pansy and sweet violet (not wild pansy: cream flowers); joined 29/11/2026 by the owner link round below. | ['Ice Flowers' 20/09/2011](https://www.jennydean.co.uk/ice-flowers/) |
 
 ## One Hundred Dollars a Month dye-plant list cross-reference (19/11/2026)
 
@@ -574,6 +574,24 @@ Not written: washing-soda extractions and iron, copper
 and cream-of-tartar steps (no handling warning on the pages), Propopulus (industrial fibre from wood pulp), Aspen
 Textile (a mill), the aspen inner-bark question, Primitive Technology (unnamed tree), the timber, pulp and medicine
 pages, and the PFAF copies (floralens, Practical Plants, White Rabbit Institute).
+
+## Owner link round, violets and pansies (29/11/2026)
+
+The owner pasted twelve pages (eleven distinct) on violet and pansy dyes, salves and food colouring. Written (see each
+entry's sources line): on garden pansy, 44 Clovers' solar dye method for purple pansy dead-heads and Spruce Hill Knits'
+simmered 'wild violet' dye on alum-mordanted cotton beside Jenny Dean's ice flowers, and a petal-infused oil salve as
+cosmetics (Hobbies on a Budget's pansy and mint salve), so both its planned kinds are written; on sweet violet, Spruce
+Hill's simmered dye beside the ice flowers, with dye months now the flowering months on both; Eatweeds added to sweet
+violet's food sources. Wild pansy gets nothing (cream flowers; the salves are *Viola tricolor*), its stale planned dye
+and cosmetics are cleared and it ships again. Garden pansy and sweet violet stay drafts for the use review; sweet
+violet's planned craft and cosmetics are still unwritten.
+
+Not written: the iron and copper mordants and ammonia shift (no handling warning), the two *V. tricolor* leaf salves
+(Simple Living Creative Learning, Kateable; heartsease is recorded in error in New Zealand, and both rest on healing
+claims), Strawberry Moon Farm's colour powder (*V. sororia*), Lavender and Lovage's violet syrup (near-duplicate of the
+existing syrup), Gardenista (garden guide). The Spruce Crafts purple-dye list and Cambridge University Botanic Garden's
+purple dyes name no *Viola*; their other plants (blackberry, elder, Darwin's barberry, ivy, Portuguese laurel, flowering
+currant and others) were not followed up in this round.
 
 ## Recipe leads
 

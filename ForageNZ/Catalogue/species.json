@@ -30864,7 +30864,8 @@
       "Photos 19/11/2026: chosen from the NZ research-grade observations with CC BY or CC0 photos and a wild note (pavement, verge, naturalising), downloaded at full size, viewed and encoded with the photo tool's settings: -1 = photo 347246838, observation 197193546 (Murchison, research grade), no rights reserved (CC0); -2 = photo 2540093, observation 2172958 (North New Brighton, Christchurch, research grade), (c) Jon Sullivan, some rights reserved (CC BY); -3 = photo 232798280, observation 136406877 (Te Puna, research grade), (c) Jacqui Geux, some rights reserved (CC BY); -4 = photo 28567204, observation 18661506 (Rēkohu (Chatham Island), research grade), no rights reserved (CC0). Rejected: Rolleston 60277313 (small cream flowers that look like heartsease or wild pansy), and frames that duplicate a kept view.",
       "Owner link round 19/11/2026: (1) NZPCN https://www.nzpcn.org.nz/flora/species/viola-wittrockiana/ — the page moved (the old …/viola-x-wittrockiana/ URL 301-redirects here); same text (pansy, exotic, 1940, roadside and waste land, October–February), citations moved, no other change. (2) PFAF https://pfaf.org/user/Plant.aspx?LatinName=Viola+x+wittrockiana — re-read, matches the edible parts, preparation and warning lines; Other Uses none known; no change. (3) Biota of New Zealand 2186896f-… — vernacular names added to the summary (heartsease named as one, so the summary says which plant this guide calls heartsease); herbarium districts inside the stated range, confirmed, no change. (4) Addenbrooke NZ nursery — garden-context sentence in the summary; not a food record (retailer) and not used for size or months. (5) Jenny Dean's Wild Colour, blog page 12 https://www.jennydean.co.uk/page/12/ — 'Ice Flowers' (20/09/2011): frozen purple viola dead-heads squeezed in lukewarm water gave a purple dye bath for cotton and silk (alum added), wool in the exhaust bath a light leafy green; the violas' species isn't named, so it goes to useful-plants.md as a genus-level lead, not on the page. Owner photo swap kept: -3 (Te Puna) removed by the owner and -5 added (observation 144026849, Selwyn, research grade, (c) Jon Sullivan, CC BY), captioned 19/11/2026.",
       "Heartsease dropped 19/11/2026 (owner: 'drop'): the Checklist of the New Zealand Flora – Seed Plants (Allan Herbarium, 2020 and May 2026) does not list Viola tricolor, and Biota and NZOR give it as 'Recorded in error' in New Zealand, NZ records most likely being garden pansy. Summary now says so in place of 'in this guide heartsease is Viola tricolor'; the plain-terms identification's closing heartsease sentence now points to wild pansy (Flora genus key: annual, no rhizome, flowers 1–2.5 cm). careRequired stays on this entry's own two food records; the earlier 'matching heartsease' wording is history.",
-      "Other uses, sourced leads 27/11/2026: dye (frozen spent purple flower heads squeezed in lukewarm water, alum added, cotton and silk steeped overnight) from Jenny Dean's Wild Colour 'Ice Flowers' (20/09/2011, after India Flint's Eco Colour), re-read 27/11/2026; the page says 'purple violas' without naming a species, so under the genus rule it applies to purple-flowered garden pansies; the chlorine caution is from a comment by India Flint on the same page. The author has not yet tested light- or wash-fastness. Plants For A Future 'Viola x wittrockiana' (re-read 27/11/2026) has Other Uses none. Not used: cosmetics (listed as a Wild Colour kind, but the page is a dye method only). Dye months left empty because the dead-heads are collected after flowering and the page dates no harvest."
+      "Other uses, sourced leads 27/11/2026: dye (frozen spent purple flower heads squeezed in lukewarm water, alum added, cotton and silk steeped overnight) from Jenny Dean's Wild Colour 'Ice Flowers' (20/09/2011, after India Flint's Eco Colour), re-read 27/11/2026; the page says 'purple violas' without naming a species, so under the genus rule it applies to purple-flowered garden pansies; the chlorine caution is from a comment by India Flint on the same page. The author has not yet tested light- or wash-fastness. Plants For A Future 'Viola x wittrockiana' (re-read 27/11/2026) has Other Uses none. Not used: cosmetics (listed as a Wild Colour kind, but the page is a dye method only). Dye months left empty because the dead-heads are collected after flowering and the page dates no harvest.",
+      "Other uses, owner link round 29/11/2026: dye — Jenny Dean's cold ice-flower bath now sits with 44 Clovers' solar method (dried purple pansy dead-heads at half the fibre weight or more, alum-mordanted fibre, near-boiling water, several days in the sun; dark purple-grey turning green, alum alpaca light grey-blue; its iron and copper mordants and ammonia shift left out for want of a handling warning) and Spruce Hill Knits' simmered bath for 'wild violets' (genus page, species not named: fresh flower heads, alum-mordanted cotton, light green), written here because the claim rests on purple Viola flowers, which garden pansies have; the pot and gloves warning is Spruce Hill's. Dye months now [10, 11, 12, 1, 2], NZPCN's flowering October to February, since the dead-heads and fresh heads are picked while the plant flowers (was []). Cosmetics written: petal-infused oil salve from Hobbies on a Budget (pansies from the author's garden; the page gives no skin purpose and no medical claim), with its pansy and mint salve as the recipe; months the flowering months. Not used: Simple Living Creative Learning 'Wild Pansy Salve' (https://simplelivingcreativelearning.com/wild-pansy-salve/) and Kateable 'DIY Wild Pansy Salve Recipe' (https://kateable.com/diy-wild-pansy-salve-recipe/), both leaf salves of Viola tricolor (heartsease), which is recorded in error in New Zealand, and both built on healing claims; Gardenista's pansy growing guide (https://www.gardenista.com/garden-design-101/perennials/pansy-pansies-viola-x-wittrockiana-perennials-plant-growing-guide/), a US garden page the Flora and NZPCN already cover (its 'don't confuse with Viola cornuta and V. tricolor' is a garden note, and the Flora of New Zealand Series has no V. cornuta). Both planned kinds are now written; the entry stays a draft for the use review (every use rests on blog pages)."
     ],
     "summary" : {
       "sources" : [
@@ -30883,24 +30884,69 @@
         "kind" : "dye",
         "method" : {
           "sources" : [
-            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated"
+            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated",
+            "44 Clovers (Maine, US), 'Purple Pansy Dye; a solar method' (blog, September 2016; purple pansies dead-headed from the author's window boxes), https://44clovers.blogspot.com/2016/09/purple-pansy-dye-solar-method.html, retrieved 29/11/2026 — restated; the iron and copper mordants and the ammonia shift are not written",
+            "Spruce Hill Knits (US), 'A Beginner's Guide to Naturally Dyeing Yarn with Violets' (10/05/2025; 'wild violets' from the author's yard, species not named), https://www.sprucehillknits.com/blog/a-beginners-guide-to-naturally-dyeing-yarn-with-violets/, retrieved 29/11/2026 — restated, 4 US cups given as about 1 litre"
           ],
-          "text" : "The dead-heads are collected over several weeks and each batch frozen straight away in sealed containers or bags for at least two days. A handful of the frozen flower heads is tied in a muslin bag, dipped in lukewarm water and squeezed until the water turns a rich purple. About 5 ml of alum sulphate is stirred in (this is needed when the fibre has not been mordanted first). Cotton and silk steeped overnight in the bath take the colour, and wool put in the used bath afterwards turns a light leafy green. Adding an acid or an alkali gives other shades."
+          "text" : "For a cold bath, the dead-heads are collected over several weeks and each batch frozen straight away in sealed containers or bags for at least two days. A handful of the frozen flower heads is tied in a muslin bag, dipped in lukewarm water and squeezed until the water turns a rich purple. About 5 ml of alum sulphate is stirred in (this is needed when the fibre has not been mordanted first). Cotton and silk steeped overnight in the bath take the colour, and wool put in the used bath afterwards turns a light leafy green. Adding an acid or an alkali gives other shades. For a solar bath, dried petals, at least half the weight of the fibre, are laid on top of alum-mordanted fibre that has soaked in water for about an hour, in a glass jar with a little tap water; the jar is topped up with water just off the boil and left in the sun for several days, the fibre squeezed and put back now and then. Colour shows within an hour. The fibre turns a dark purple-grey and, left longer, green; alum-mordanted alpaca came out a light grey-blue. A little vinegar turns the bath magenta but changed little on the fibre. For a simmered bath, about 44 g of fresh flower heads are simmered for an hour in about 1 litre of water and strained. Cotton yarn (100 g) is mordanted first for an hour in 14 g of alum dissolved in warm water, kept at a gentle simmer, then left in the strained bath overnight and rinsed in cool water. The cotton came out a light green."
         },
         "months" : [
-
+          10,
+          11,
+          12,
+          1,
+          2
         ],
         "parts" : {
           "sources" : [
-            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated"
+            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated",
+            "44 Clovers (Maine, US), 'Purple Pansy Dye; a solar method' (blog, September 2016; purple pansies dead-headed from the author's window boxes), https://44clovers.blogspot.com/2016/09/purple-pansy-dye-solar-method.html, retrieved 29/11/2026 — restated; the iron and copper mordants and the ammonia shift are not written",
+            "Spruce Hill Knits (US), 'A Beginner's Guide to Naturally Dyeing Yarn with Violets' (10/05/2025; 'wild violets' from the author's yard, species not named), https://www.sprucehillknits.com/blog/a-beginners-guide-to-naturally-dyeing-yarn-with-violets/, retrieved 29/11/2026 — restated, 4 US cups given as about 1 litre"
           ],
-          "text" : "Spent flower heads of purple flowers (dead-heads), frozen."
+          "text" : "Purple flowers: spent flower heads (dead-heads), frozen or dried, or fresh flower heads picked without their stalks."
         },
         "recipes" : [
-
+          {
+            "method" : "100 g undyed cotton yarn; 14 g alum; 44 g fresh violet flower heads, picked without their stalks; about 1 litre of water. Dissolve the alum in warm water in a pot kept for dyeing, bring it to a gentle simmer (not a boil), add the yarn and leave it for an hour. Meanwhile simmer the flower heads in the water in a second pot for an hour, then strain out the flowers. Move the yarn into the strained dye and leave it overnight. Next morning rinse it in cool water, squeeze gently and hang it to dry. The author's yarn came out a light green.",
+            "sourceURL" : "https://www.sprucehillknits.com/blog/a-beginners-guide-to-naturally-dyeing-yarn-with-violets/",
+            "title" : "Violet dye for cotton yarn"
+          }
         ],
         "warnings" : [
-          "Chlorine in the water fades the colour from an ice-flower bath overnight, so use water without chlorine."
+          "Chlorine in the water fades the colour from an ice-flower bath overnight, so use water without chlorine.",
+          "Keep the pot used for dyeing for dyeing only, and wear gloves."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Sharon Williams, 'Easy Rose Mint & Pansy Mint Salve', Hobbies on a Budget (Kentucky, US, 23/05/2021; pansies from the author's garden), https://hobbiesonabudget.com/easy-rose-mint-pansy-mint-salve/, retrieved 29/11/2026 — restated, ounces given in grams"
+          ],
+          "text" : "Dry the petals on trays, or in a dehydrator on its lowest setting for several hours. Pack them into small jars and cover them completely with almond oil (olive oil also works). Stand the uncovered jars in a pan with a few centimetres of water and warm it gently without letting it boil, or cover the jars and keep them somewhere warm for a few weeks. Strain off the petals. Melt beeswax and shea butter together, stir in the infused oil and pour into small jars; it sets in about an hour. More beeswax and less shea butter make a harder salve, less beeswax a softer one."
+        },
+        "months" : [
+          10,
+          11,
+          12,
+          1,
+          2
+        ],
+        "parts" : {
+          "sources" : [
+            "Sharon Williams, 'Easy Rose Mint & Pansy Mint Salve', Hobbies on a Budget (Kentucky, US, 23/05/2021; pansies from the author's garden), https://hobbiesonabudget.com/easy-rose-mint-pansy-mint-salve/, retrieved 29/11/2026 — restated, ounces given in grams"
+          ],
+          "text" : "Petals, dried."
+        },
+        "recipes" : [
+          {
+            "method" : "Dried pansy petals; dried mint leaves; almond oil; 28 g beeswax; 57 g shea butter; about 15 drops lavender essential oil (optional). Infuse the petals and the mint leaves in almond oil as in the method, each in its own jar, and strain. Melt the shea butter and beeswax together, stir in about 115 g of the pansy and mint oils combined and the lavender oil, then pour into small jars or tins and leave for about an hour to set.",
+            "sourceURL" : "https://hobbiesonabudget.com/easy-rose-mint-pansy-mint-salve/",
+            "title" : "Pansy and mint salve"
+          }
+        ],
+        "warnings" : [
+
         ]
       }
     ],
@@ -80482,7 +80528,8 @@
         "Plants For A Future, 'Viola odorata' database entry (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Viola+odorata, retrieved 18/11/2026 — young leaves and flower buds raw or cooked, leaves thicken soup, leaf tea, flowers raw for salads, desserts and confectionery, tea from leaves and flowers, restated",
         "Wikipedia, 'Viola odorata' (CC BY-SA 4.0), revision 1386285857 (17/11/2026) — 'The leaves and flowers are edible', itself cited to Francis-Baker, Concise Foraging Guide (2021) and garden.org's Edible Landscaping page on violets (that page was behind a bot check and not read)",
         "Redžić, S.J. (2006). Wild edible plants and their traditional use in the human nutrition in Bosnia-Herzegovina. Ecology of Food and Nutrition 45: 189–232, Table 1 (read 18/11/2026) — Viola odorata flowers used as a spice and a potion",
-        "Julia Sich, Julia's Edible Weeds (Bay of Plenty, NZ), 'Violet', https://juliasedibleweeds.com/recipes/violet/ — sweet violet leaves and flowers used in a smoothie (all rights reserved; restated)"
+        "Julia Sich, Julia's Edible Weeds (Bay of Plenty, NZ), 'Violet', https://juliasedibleweeds.com/recipes/violet/ — sweet violet leaves and flowers used in a smoothie (all rights reserved; restated)",
+        "Robin Harford, Eatweeds, 'The traditional and modern uses of sweet violet' (UK, 10/02/2022), https://www.eatweeds.co.uk/sweet-violet-viola-odorata, retrieved 29/11/2026 — flowers and leaves as food: flowers crystallised, as a garnish and for tea; chopped leaves in salads and soups, dipped in batter and fried, or in a bread-and-butter sandwich; safety note that overuse may cause vomiting, restated"
       ],
       "text" : "The young leaves and flower buds, raw or cooked, and the flowers, raw. A tea can be made from the leaves, or from leaves and flowers together."
     },
@@ -80552,9 +80599,10 @@
     ],
     "preparation" : {
       "sources" : [
-        "Plants For A Future, 'Viola odorata' database entry (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Viola+odorata, retrieved 18/11/2026 — mild leaf flavour, bulk salad use, okra-like thickening of soup, tougher with age, flowers as decoration and confectionery colour and flavour, tea, restated"
+        "Plants For A Future, 'Viola odorata' database entry (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Viola+odorata, retrieved 18/11/2026 — mild leaf flavour, bulk salad use, okra-like thickening of soup, tougher with age, flowers as decoration and confectionery colour and flavour, tea, restated",
+        "Robin Harford, Eatweeds, 'The traditional and modern uses of sweet violet' (UK, 10/02/2022), https://www.eatweeds.co.uk/sweet-violet-viola-odorata, retrieved 29/11/2026 — flowers and leaves as food: flowers crystallised, as a garnish and for tea; chopped leaves in salads and soups, dipped in batter and fried, or in a bread-and-butter sandwich; safety note that overuse may cause vomiting, restated"
       ],
-      "text" : "Use the young leaves raw in salads, where their mild flavour lets them be used in bulk, or cooked; added to soup they thicken it much as okra does. Older leaves become tough. Use the flowers raw to decorate salads and desserts or to flavour and colour sweets. Steep the leaves, or leaves and flowers together, for a tea."
+      "text" : "Use the young leaves raw in salads, where their mild flavour lets them be used in bulk, or cooked; added to soup they thicken it much as okra does. Older leaves become tough. Use the flowers raw to decorate salads and desserts or to flavour and colour sweets. Steep the leaves, or leaves and flowers together, for a tea. Chopped leaves can also be dipped in batter and fried, or eaten in a bread-and-butter sandwich."
     },
     "recipes" : [
       {
@@ -80626,7 +80674,9 @@
       "Malpighiales standards check 19/11/2026 (owner /goal 'check Violets and linseed (Malpighiales) Greens & leaves / Nuts & seeds group and make sure its up to standard'): identification — the quoted Flora text keeps the Flora's own 'Flowers 1.5–2.5 mm diameter' (the Flora of New Zealand Series page reads 'Fls 1.5-2.5 mm diam.', https://floraseries.landcareresearch.co.nz/taxa/de4ca5d0-6244-4e37-bc4c-92bd0057d49b, retrieved 19/11/2026). It is almost certainly a misprint for cm, but no NZ source gives the corrected figure, so the quotation is left as printed and the plain-terms paragraph gives no flower size.",
       "Malpighiales standards check 19/11/2026 (owner /goal 'check Violets and linseed (Malpighiales) Greens & leaves / Nuts & seeds group and make sure its up to standard'): lookalikes re-searched (web search 'sweet violet Viola odorata foraging confused with / mistaken for'). Named confusions found: (1) common dog violet, Viola riviniana — Woodland Trust 'Sweet violet' (https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/sweet-violet/): 'Not to be confused with: common dog violet (Viola riviniana). This is almost identical to the sweet violet in appearance, but is completely unscented.'; Totally Wild UK 'Sweet Violet (Viola odorata) Identification' (https://totallywilduk.co.uk/2022/02/08/sweet-violet-viola-odorata-identification/): 'Could be Confused with … Dog Violet (Viola riviniana) this also has edible flowers and leaves but it lacks any scent.' In NZ: Flora of New Zealand vol. IV 'Viola riviniana' (https://floraseries.landcareresearch.co.nz/taxa/063ad644-1105-4a9a-829f-bc80b6d5a9eb) 'N.: Auckland, Opotiki, Wellington; S.: Canterbury, Westland, Dunedin' (overlaps sweet violet in Auckland, Wellington and Canterbury); iNaturalist NZ 107 research-grade wild records. (2) winter heliotrope — Wild Food UK 'Violet' (Viola odorata) (https://www.wildfooduk.com/wild-plants/violet/): 'The largest leaves could be confused with winter heliotrope so its best to identify while in flower.' In NZ: Flora of New Zealand vol. IV 'Petasites fragrans' (https://floraseries.landcareresearch.co.nz/taxa/0b865bbc-4503-4d8a-b94b-fab03603f68e) 'N.: Auckland City, Palmerston North; S.: locally established in vicinity of settlements in Canterbury, Westland, Otago and Southland; St.: Halfmoon Bay'; iNaturalist NZ 105 (as P. pyrenaicus). Neither has a catalogue entry; adding them as drafts with cards both ways is asked of the owner. Not proposed: lesser celandine (Ficaria verna), kidneyleaf buttercup and garlic mustard — Unruly Gardening names them for North American 'wild violets', not sweet violet. Not carried: Wild Food UK's 'The roots and seeds of this plant are toxic' — roots and seeds are not given as edible parts, and it is a single non-regulator source.",
       "Malpighiales standards check 19/11/2026 (owner /goal 'check Violets and linseed (Malpighiales) Greens & leaves / Nuts & seeds group and make sure its up to standard'): NZTCS name search (nztcs.org.nz REST API, retrieved 19/11/2026) returns no record for 'Viola odorata' — the NZ Threat Classification System does not assess exotic plants — so the origin rests on the NZOR/NZPCN check above; unchanged.",
-      "Other uses, sourced leads 27/11/2026: dye (frozen spent purple flower heads squeezed in lukewarm water, alum added, cotton and silk steeped overnight) from Jenny Dean's Wild Colour 'Ice Flowers' (20/09/2011, after India Flint's Eco Colour), re-read 27/11/2026; the page says 'purple violas' without naming a species, so under the genus rule it applies to sweet violet (violet-purple flowers); the chlorine caution is from a comment by India Flint on the same page. The author has not yet tested light- or wash-fastness. Not used: Plants For A Future 'Viola odorata' (Other Uses, re-read 27/11/2026): essential oil from flowers and leaves for perfumery (industrial figures, no home method) and a flower pigment used as a litmus for acids and alkalis (no method) name parts but no method. Dye months left empty because the dead-heads are collected after flowering and the page dates no harvest."
+      "Other uses, sourced leads 27/11/2026: dye (frozen spent purple flower heads squeezed in lukewarm water, alum added, cotton and silk steeped overnight) from Jenny Dean's Wild Colour 'Ice Flowers' (20/09/2011, after India Flint's Eco Colour), re-read 27/11/2026; the page says 'purple violas' without naming a species, so under the genus rule it applies to sweet violet (violet-purple flowers); the chlorine caution is from a comment by India Flint on the same page. The author has not yet tested light- or wash-fastness. Not used: Plants For A Future 'Viola odorata' (Other Uses, re-read 27/11/2026): essential oil from flowers and leaves for perfumery (industrial figures, no home method) and a flower pigment used as a litmus for acids and alkalis (no method) name parts but no method. Dye months left empty because the dead-heads are collected after flowering and the page dates no harvest.",
+      "Owner link round 29/11/2026 (violets and pansies, twelve links): Eatweeds 'The traditional and modern uses of sweet violet' (https://www.eatweeds.co.uk/sweet-violet-viola-odorata) added as an edible-parts and preparation source (flowers and leaves; battered fried leaves and the sandwich added to preparation); its vomiting note matches the existing warning; not carried: its 'best avoided in pregnancy and breastfeeding' (hedged, single non-regulator page, not tied to one of its references), the herbal-medicine section, and the perfume-oil figures (industrial). Lavender and Lovage 'Old Fashioned Sweet Violet Syrup' (Karen Burns-Booth, 29/02/2012, https://www.lavenderandlovage.com/2012/02/old-fashioned-sweet-violet-syrup-for-easter-mothering-sunday-cakes-bakes.html: 40–50 g flowers, 150 ml boiling water, 24 hours, 300 g caster sugar dissolved over a bain-marie) not added: a near-duplicate of the existing 'Violet syrup' (steep 24 hours, sugar dissolved in the liquid). Strawberry Moon Farm 'A Native Plant, A Natural Food Coloring' (https://strawberrymoonfarm.com/wordpress/violets-a-native-plant-a-natural-food-coloring/, both pasted copies) not used: its violet colour powder, salt and sugar are made from Viola sororia, the North American common blue violet, and the page does not say sweet violet works. The Spruce Crafts 'Learn How to Make Natural Purple Dye' (https://www.thesprucecrafts.com/make-natural-fabric-purple-dyes-2145994) and Cambridge University Botanic Garden 'Purple Dyes' (https://www.botanic.cam.ac.uk/collections/botanic-dyes/purple-dyes-2/) name no Viola, so not used here.",
+      "Other uses, owner link round 29/11/2026: dye — Spruce Hill Knits' simmered bath for 'wild violets' (genus page, species not named: fresh flower heads, alum-mordanted cotton, light green; recipe added) written beside Jenny Dean's cold ice-flower bath, on the genus rule because the claim rests on purple Viola flowers, which sweet violet has; the pot and gloves warning is Spruce Hill's. 44 Clovers' solar method is for garden pansies, so it stays on garden pansy. Dye months now [7, 8, 9, 10], the Flora's flowering July to October, since the heads are picked while the plant flowers (was []). Cosmetics and craft are still planned and not written (no page in this round gives sweet violet a home method; the wild pansy salves are Viola tricolor), so the entry stays a draft."
     ],
     "summary" : {
       "sources" : [
@@ -80641,24 +80691,34 @@
         "kind" : "dye",
         "method" : {
           "sources" : [
-            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated"
+            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated",
+            "Spruce Hill Knits (US), 'A Beginner's Guide to Naturally Dyeing Yarn with Violets' (10/05/2025; 'wild violets' from the author's yard, species not named), https://www.sprucehillknits.com/blog/a-beginners-guide-to-naturally-dyeing-yarn-with-violets/, retrieved 29/11/2026 — restated, 4 US cups given as about 1 litre"
           ],
-          "text" : "The dead-heads are collected over several weeks and each batch frozen straight away in sealed containers or bags for at least two days. A handful of the frozen flower heads is tied in a muslin bag, dipped in lukewarm water and squeezed until the water turns a rich purple. About 5 ml of alum sulphate is stirred in (this is needed when the fibre has not been mordanted first). Cotton and silk steeped overnight in the bath take the colour, and wool put in the used bath afterwards turns a light leafy green. Adding an acid or an alkali gives other shades."
+          "text" : "For a cold bath, the dead-heads are collected over several weeks and each batch frozen straight away in sealed containers or bags for at least two days. A handful of the frozen flower heads is tied in a muslin bag, dipped in lukewarm water and squeezed until the water turns a rich purple. About 5 ml of alum sulphate is stirred in (this is needed when the fibre has not been mordanted first). Cotton and silk steeped overnight in the bath take the colour, and wool put in the used bath afterwards turns a light leafy green. Adding an acid or an alkali gives other shades. For a simmered bath, about 44 g of fresh flower heads are simmered for an hour in about 1 litre of water and strained. Cotton yarn (100 g) is mordanted first for an hour in 14 g of alum dissolved in warm water, kept at a gentle simmer, then left in the strained bath overnight and rinsed in cool water. The cotton came out a light green."
         },
         "months" : [
-
+          7,
+          8,
+          9,
+          10
         ],
         "parts" : {
           "sources" : [
-            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated"
+            "Jenny Dean's Wild Colour, 'Ice Flowers' (20/09/2011, after India Flint, Eco Colour), https://www.jennydean.co.uk/ice-flowers/, retrieved 27/11/2026 — restated",
+            "Spruce Hill Knits (US), 'A Beginner's Guide to Naturally Dyeing Yarn with Violets' (10/05/2025; 'wild violets' from the author's yard, species not named), https://www.sprucehillknits.com/blog/a-beginners-guide-to-naturally-dyeing-yarn-with-violets/, retrieved 29/11/2026 — restated, 4 US cups given as about 1 litre"
           ],
-          "text" : "Spent flower heads of purple flowers (dead-heads), frozen."
+          "text" : "Purple flowers: spent flower heads (dead-heads), frozen, or fresh flower heads picked without their stalks."
         },
         "recipes" : [
-
+          {
+            "method" : "100 g undyed cotton yarn; 14 g alum; 44 g fresh violet flower heads, picked without their stalks; about 1 litre of water. Dissolve the alum in warm water in a pot kept for dyeing, bring it to a gentle simmer (not a boil), add the yarn and leave it for an hour. Meanwhile simmer the flower heads in the water in a second pot for an hour, then strain out the flowers. Move the yarn into the strained dye and leave it overnight. Next morning rinse it in cool water, squeeze gently and hang it to dry. The author's yarn came out a light green.",
+            "sourceURL" : "https://www.sprucehillknits.com/blog/a-beginners-guide-to-naturally-dyeing-yarn-with-violets/",
+            "title" : "Violet dye for cotton yarn"
+          }
         ],
         "warnings" : [
-          "Chlorine in the water fades the colour from an ice-flower bath overnight, so use water without chlorine."
+          "Chlorine in the water fades the colour from an ice-flower bath overnight, so use water without chlorine.",
+          "Keep the pot used for dyeing for dyeing only, and wear gloves."
         ]
       }
     ],
@@ -89799,7 +89859,7 @@
     ],
     "caution" : "doNotEat",
     "commonName" : "Wild pansy",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Searched 18/11/2026 for a food record of Viola arvensis itself: PFAF (empty template), Wikipedia (no food statement), Flora of New Zealand, NZPCN and Ngā Rauropi Whakaoranga ('pansy' and 'Viola': no result for the species), Redžić 2006 Bosnia table (lists V. alba, V. biflora, V. elegantula, V. odorata and V. tricolor, not V. arvensis). Only seed-seller pages and a genus-level Eat the Weeds line ('same as above' for Viola) say it is edible; neither is a record for this species."
@@ -89863,8 +89923,7 @@
       }
     ],
     "plannedUses" : [
-      "dye",
-      "cosmetics"
+
     ],
     "preparation" : {
       "sources" : [
@@ -89895,7 +89954,9 @@
       "Heartsease dropped 19/11/2026 (owner: 'drop'): the Checklist of the New Zealand Flora – Seed Plants (Allan Herbarium, 2020 and May 2026) does not list Viola tricolor, and Biota and NZOR give it as 'Recorded in error' in New Zealand, NZ records most likely being garden pansy. The lookalike card to heartsease is removed; the Flora's 'similar sp.' note stays in the earlier lines as history. No card to garden pansy: no source names the two as confused.",
       "Malpighiales standards check 19/11/2026 (owner /goal 'check Violets and linseed (Malpighiales) Greens & leaves / Nuts & seeds group and make sure its up to standard'): stale credit removed — 'Summary text: Wikipedia contributors. 'Viola arvensis', Wikipedia, The Free Encyclopedia. CC BY-SA 4.0. Retrieved 14/09/2026. https://en.wikipedia.org/wiki/Viol…'. The 18/11/2026 fill replaced the Wikipedia summary with Flora and NZPCN text; the Wikipedia review line records that nothing is carried.",
       "Malpighiales standards check 19/11/2026 (owner /goal 'check Violets and linseed (Malpighiales) Greens & leaves / Nuts & seeds group and make sure its up to standard'): NZTCS name search (nztcs.org.nz REST API, retrieved 19/11/2026) returns no record for 'Viola arvensis' — the NZ Threat Classification System does not assess exotic plants — so the origin rests on the NZOR/NZPCN check above; unchanged.",
-      "Other uses, leads checked 27/11/2026: Jenny Dean's Wild Colour 'Ice Flowers' (20/09/2011) re-read; its method is for purple and deep red anthocyanin flower heads from garden violas and does not carry to wild pansy, whose flowers are cream to white and yellow in the NZ sources (Flora vol. IV, NZPCN). Plants For A Future 'Viola arvensis' is an empty template (no Other Uses). So no use is written. Months not applicable."
+      "Other uses, leads checked 27/11/2026: Jenny Dean's Wild Colour 'Ice Flowers' (20/09/2011) re-read; its method is for purple and deep red anthocyanin flower heads from garden violas and does not carry to wild pansy, whose flowers are cream to white and yellow in the NZ sources (Flora vol. IV, NZPCN). Plants For A Future 'Viola arvensis' is an empty template (no Other Uses). So no use is written. Months not applicable.",
+      "Other uses, owner link round 29/11/2026: no use written. The two wild pansy salve pages (Simple Living Creative Learning, https://simplelivingcreativelearning.com/wild-pansy-salve/; Kateable, https://kateable.com/diy-wild-pansy-salve-recipe/) use the leaves of Viola tricolor (heartsease, Johnny jump up), not Viola arvensis, and rest on healing claims; the violet and pansy dye pages in the round (Spruce Hill Knits, 44 Clovers) rest on purple flowers, and wild pansy's are cream with a yellow or orange blotch (Flora vol. IV). The stale planned dye and cosmetics (declined 27/11/2026 but left in plannedUses) are cleared.",
+      "Other uses reviewed 29/11/2026: none; shipped again (it was shipped before the uses feature, has no planned use left, and nothing else holds it)."
     ],
     "summary" : {
       "sources" : [
