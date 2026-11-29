@@ -593,6 +593,14 @@ existing syrup), Gardenista (garden guide). The Spruce Crafts purple-dye list an
 purple dyes name no *Viola*; their other plants (blackberry, elder, Darwin's barberry, ivy, Portuguese laurel, flowering
 currant and others) were not followed up in this round.
 
+## Owner link round, blackwood (29/11/2026)
+
+Five pages. Written on blackwood (`blackwood`, still a draft): fresh leaves rubbed with water as a hand soap, as
+cosmetics (Recreating the Country), and a seed-cleaning dust warning from the same page. Inwardout Studio was already a
+food source. Not written: inner-bark string and trunk-sap adhesive (no method), bark for pain (medical), fish stunning.
+The other three pages (Useful Tropical Plants, PFAF, HerbalGram) are *Dalbergia melanoxylon*, African blackwood, a
+different tropical tree not recorded in New Zealand. Fibre and craft stay planned.
+
 ## Recipe leads
 
 Non-food recipes (skin care, soap, dye and craft preparations) that could fill a use once its kind
