@@ -322,3 +322,19 @@ def test_recipe_required_rows_are_read_from_their_plan_table_only():
     assert rows == [{"id": "yew", "lead": "insecticide: leaf decoction", "answer": "later"}]
     html = "\n".join(report.render_recipe_required(rows, {"yew": "Yew"}))
     assert 'id="recipe-required"' in html and "Yew" in html and "insecticide" in html
+
+
+def test_absence_corrections_list_only_dated_corrections_of_a_not_in_new_zealand_claim():
+    entries = [
+        {"id": "redroot", "commonName": "Redroot", "scientificName": "Amaranthus powellii", "draft": False,
+         "sources": ["Correction 28/11/2026 (owner's links): the line above first said Amaranthus cruentus "
+                     "was not in New Zealand's naturalised flora. That was wrong. More."]},
+        {"id": "mint", "commonName": "Mint", "draft": True,
+         "sources": ["Correction 01/11/2026: the card's leaf size was wrong.",
+                     "It is not in New Zealand, says nobody."]},
+    ]
+    rows = report.absence_corrections(entries)
+    assert [(r["id"], r["date"]) for r in rows] == [("redroot", "28/11/2026")]
+    assert rows[0]["text"].endswith("That was wrong. More.")
+    html = "\n".join(report.render_absence(rows))
+    assert 'id="absence"' in html and "Amaranthus powellii" in html

@@ -1340,6 +1340,56 @@ def render_recipe_required(rows: list[dict[str, str]], names: dict[str, str]) ->
     return out
 
 
+ABSENCE_CORRECTION = re.compile(r"^Correction (\d\d/\d\d/\d{4})[^:]*:\s*(.*)", re.S)
+ABSENCE_WORDS = re.compile(
+    r"not in New Zealand|not in New Zealand's naturalised flora|not recorded in New Zealand|"
+    r"not naturalised|no (?:wild )?New Zealand record|absent from New Zealand|garden only",
+    re.I,
+)
+
+
+def absence_corrections(entries: list[Entry]) -> list[dict[str, str]]:
+    """Entries carrying a dated 'Correction' line that withdraws a 'not in New Zealand' claim.
+
+    The owner asked for these as their own group (29/11/2026) after grain amaranth turned out
+    to be naturalised when four pages said it was not.
+    """
+    rows: list[dict[str, str]] = []
+    for e in entries:
+        for line in e.get("sources", []):
+            m = ABSENCE_CORRECTION.match(line)
+            if not m or not ABSENCE_WORDS.search(m.group(2)):
+                continue
+            text = m.group(2)
+            parts = re.split(r"(?<=[.!?])\s+", text)
+            rows.append({
+                "id": e["id"],
+                "name": e["commonName"],
+                "sci": e.get("scientificName", ""),
+                "date": m.group(1),
+                "text": " ".join(parts[:3]),
+                "draft": "draft" if e.get("draft") else "shipped",
+            })
+    return rows
+
+
+def render_absence(rows: list[dict[str, str]]) -> list[str]:
+    out = [
+        f'<h2 class="group" id="absence">Not in NZ, corrected<small>{len(rows)} corrections</small></h2>',
+        '<p class="lede">Entries where a line said a species was not in New Zealand and a later, dated '
+        "<em>Correction</em> line withdrew it. Read from the entries' sources lines.</p>",
+        '<div class="scroll"><table><thead><tr><th>Entry</th><th>Corrected</th><th>Correction</th></tr></thead><tbody>',
+    ]
+    for r in rows:
+        out.append(
+            f'<tr><td><a href="#e-{esc(r["id"])}"><b>{esc(r["name"])}</b></a><br>'
+            f'<span class="sci">{esc(r["sci"])}</span><br><code>{esc(r["id"])}</code> · {esc(r["draft"])}</td>'
+            f'<td>{esc(r["date"])}</td><td>{esc(r["text"])}</td></tr>'
+        )
+    out.append("</tbody></table></div>")
+    return out
+
+
 def render_uses(batches: list[dict[str, Any]]) -> list[str]:
     entries = sum(len(b["rows"]) for b in batches)
     out = [
@@ -1431,6 +1481,9 @@ def render(
         out.append('<a href="#uses">Other uses next</a>')
     if recipe_required:
         out.append('<a href="#recipe-required">Recipe required</a>')
+    absence = absence_corrections(entries)
+    if absence:
+        out.append('<a href="#absence">Not in NZ, corrected</a>')
     for key, label in GROUPS:
         count = sum(1 for e in entries if e["group"] == key)
         out.append(f'<a href="#{key}">{esc(label)} · {count}</a>')
@@ -1443,6 +1496,8 @@ def render(
         out.extend(render_uses(uses))
     if recipe_required:
         out.extend(render_recipe_required(recipe_required, {e["id"]: e["commonName"] for e in entries}))
+    if absence:
+        out.extend(render_absence(absence))
 
     for key, label in GROUPS:
         group = filed[key]
