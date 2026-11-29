@@ -340,7 +340,7 @@ source re-read (licence first) and the plan's rules applied before it is used.
 | Blue morning glory (`blue-morning-glory`) — added 21/11/2026 | Leaves used as soap to wash clothes (one source; an Unwanted Organism and NPPA species, so nothing may be planted or spread) | Useful Tropical Plants 'Ipomoea indica' (Other Uses, retrieved 21/11/2026) |
 | Railway creeper / pōwhiwhi (`railway-creeper`) — added 21/11/2026 | Fruit crushed against the skin with water as a soap; stems a local source of fibre; screening ornamental and sand binder (At Risk – Naturally Uncommon; aggressive where planted) | Eat The Weeds 'Ipomoea: Water, Land & See in Gardens' (soap); Useful Tropical Plants 'Ipomoea cairica' (fibre, screens); NZPCN 'Ipomoea cairica' (sand binder) |
 | Silver birch (`silver-birch`) — added 23/11/2026 | Outer bark (removed without killing the tree) for drinking vessels, canoe skins and roofing; tar-oil from the white bark as a fungicide, insect repellent and shoe polish; inner bark decoction to preserve cordage; also listed for besoms, dye, fibre, paper and wood | Plants For A Future 'Betula pendula' (Other Uses, retrieved 23/11/2026) |
-| European beech (`european-beech`) — added 23/11/2026 | Seed oil for lamp fuel, as a lubricant and for polishing wood; dried leaf buds as toothpicks; autumn leaves as mattress stuffing; hard, heavy, strong wood | Plants For A Future 'Fagus sylvatica' (Other Uses, retrieved 23/11/2026) |
+| European beech (`european-beech`) — added 23/11/2026; extended 30/11/2026 | Seed oil for lamp fuel, as a lubricant and for polishing wood; dried leaf buds as toothpicks; autumn leaves as mattress stuffing; hard, heavy, strong wood; leaves infused in oil for dry skin (cosmetics written 30/11/2026; draft again until reviewed) | Plants For A Future 'Fagus sylvatica' (Other Uses, retrieved 23/11/2026); The Lime House blog (mattress stuffing); Permaculture magazine, Glennie Kindred extract (beech leaf oil) |
 | Heather (`heather`) — added 23/11/2026 | Branches for thatch, bedding, mattress stuffing, insulation, baskets, rope and brooms (the name Calluna, 'to brush or clean', comes from its use for brooms); dried branches as fuel; rootstock for musical pipes; a yellow dye from the plant; tannin from the bark | Plants For A Future 'Calluna vulgaris' (Other Uses, retrieved 23/11/2026); NZPCN etymology; Common Weeds of New Zealand (RNZIH) |
 | Contorta pine (`contorta-pine`) — added 23/11/2026 | Tan or green dye from the needles; roots braided into rope; pitch for waterproofing canoes, baskets and shoes, as a glue and to preserve wood; turpentine and rosin from the resin; straight, light, strong wood; needle terpenes washed off by rain inhibit germination of some plants (an Unwanted Organism and NPPA species, so nothing may be planted or spread) | Plants For A Future 'Pinus contorta' (Other Uses, retrieved 23/11/2026) |
 | Corsican pine (`corsican-pine`) — added 23/11/2026 | Tan or green dye from the needles; needle terpenes washed off by rain inhibit germination of some plants; very wind-resistant shelterbelt tree; resin and turpentine for ointments and plasters, rosin and pitch for waterproofing and wood preservation; non-durable wood for rough carpentry (a wilding conifer in regional pest plans, so do not plant or spread it) | Plants For A Future 'Pinus nigra laricio' (Other Uses, retrieved 23/11/2026) |
@@ -636,6 +636,17 @@ wool at 80 °C for an hour, overnight soak) without its mordant. Obovate Designs
 yellowish green, browns and grey on mordanted cotton, so those colours stay on common storksbill. Not used: Obovate's
 rusty-iron bundles (iron convention), Nøkkviðr's lye wool wash and copper pot, the hygrometer, weather-indicator and
 watermelon-seed uses (out of scope). Dye was the only planned kind on both; both shipped 30/11/2026 (owner: 'ship').
+
+## Owner link round, European beech (30/11/2026)
+
+Four pages. Cosmetics written on European beech (`european-beech`), which is a draft again until reviewed: Glennie
+Kindred's beech leaf oil for dry skin (Permaculture magazine extract), made by her maceration method (leaves under oil
+in a sunny window two weeks, or warmed an hour or two in a double boiler), with dandruff, 'dry skin conditions', the
+bloodstream claim and the poultice left out. The Lime House blog is a second source for the leaf mattress stuffing.
+Food side: Kindred's 'Beech leaf liqueur' recipe added, and the nut warning now says raw nuts can upset the stomach and
+roasting deals with that (Kindred and SideCountry). Not used: wood, creosote, smoking, yule logs, divining rod, herbal
+medicine, folklore. Held for the owner: Eatweeds' pregnancy caution and its 'aged beech leaf tea'. Hornbeam, named by
+SideCountry as beech's usual confusion, fails the NZ presence check (cultivated sheets only, no NZTCS or Flora record).
 
 ## Recipe leads
 

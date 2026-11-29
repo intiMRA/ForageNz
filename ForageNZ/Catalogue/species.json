@@ -26060,7 +26060,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "European beech",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Fagus sylvatica' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Fagus+sylvatica, retrieved 23/11/2026",
@@ -26126,7 +26126,8 @@
     ],
     "plannedUses" : [
       "fibre",
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -26137,7 +26138,11 @@
       "text" : "Eat the young leaves raw in salads; after a few weeks they become too tough and bitter. Peel the nuts and eat them raw, or roast them lightly and salt them as a snack. The nuts can also be dried and ground to mix with cereal flour, roasted as a coffee substitute, or pressed for oil."
     },
     "recipes" : [
-
+      {
+        "method" : "Fill a wide-necked jar one-third full with young beech leaves. Add sugar or honey until the jar is half full, then fill it to the top with a good spirit such as brandy, gin or whisky. Shake the jar every few days for three months. Strain off the leaves without squeezing them and pour the liqueur into clean bottles.",
+        "sourceURL" : "https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/",
+        "title" : "Beech leaf liqueur"
+      }
     ],
     "scientificName" : "Fagus sylvatica",
     "sources" : [
@@ -26153,7 +26158,10 @@
       "Associations round 23/11/2026: Death cap (Amanita phalloides), mycorrhizalPartner — Biota of New Zealand, 'Amanita phalloides' associations (https://biotanz.landcareresearch.co.nz/scientific-names/1cb17d48-36b9-11d5-9548-00d0592d548c/associations, retrieved 23/11/2026): New Zealand PDD record(s) with host Fagus sylvatica (Biota's current name for the recorded host).",
       "Associations round 23/11/2026: Fly agaric (Amanita muscaria), mycorrhizalPartner — Biota of New Zealand, 'Amanita muscaria' associations (https://biotanz.landcareresearch.co.nz/scientific-names/1cb17d41-36b9-11d5-9548-00d0592d548c/associations, retrieved 23/11/2026): New Zealand PDD record(s) with host Fagus sylvatica (Biota's current name for the recorded host).",
       "Other uses, sourced leads 27/11/2026: craft (dried leaf-bud toothpicks) and fibre (leaf stuffing for mattresses; planned kinds listed only craft, stuffing is the fibre kind) from Plants For A Future 'Fagus sylvatica' (Other Uses), re-read 27/11/2026. Months left empty: PFAF's winter and autumn are northern-hemisphere seasons and no New Zealand source dates either harvest. Not used: seed oil for lamp fuel, lubricant and wood polish (PFAF gives no pressing method); timber, turnery, charcoal, fuel, creosote and tar (out of scope); medicinal bark and tar (out of scope); hedge and dynamic accumulator (out of scope).",
-      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (fibre, craft)."
+      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (fibre, craft).",
+      "Owner link round 30/11/2026 (four links, no instruction). USED: Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes' (extract from Glennie Kindred, 'Walking With Trees'; published 01/08/2022), https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026 — cosmetics written (beech leaf oil 'good for dry skin', made by the page's maceration method; left out: dandruff and 'dry skin conditions', the claim that oils act through the bloodstream, the bruised-leaf poultice for inflamed or infected parts, the tree essence and the skin-washing folklore), the 'Beech leaf liqueur' recipe (its 'Making tree liqueurs' method for beech leaves; young leaves because its leaf-gin note is about the leaves as they first unfurl, as SideCountry's beech-leaf noyau steeps young leaves), and with SideCountry its roasting note for the nut warning (raw nuts in large quantities 'can cause gastric problems', 'Roasting the nuts destroys the toxin'; SideCountry: roasting 'deals with the stomach upsets that large quantities of raw nuts can cause'); its saponin glycoside named by one source only, so not written. The Lime House (blog), 'The Beech Tree - Uses and Folklore.' (November 2011), https://thelimehouse.blogspot.com/2011/11/beech-tree-uses-and-folklore.html, retrieved 30/11/2026 — a second source for the leaf mattress stuffing (fibre); beech-leaf noyau confirms the liqueur; coffee substitute and nut oil already on the page. SideCountry, 'Beech (Fagus sylvatica): identification and uses' (published 23/03/2026), https://sidecountry.co.uk/resources/species/beech/, retrieved 30/11/2026 — leaves worth eating for two or three weeks after they open and nuts best roasted (as already written); its mid-April to May and September–October are British months, not shifted, so months stay empty. Eatweeds, 'The traditional and modern uses of beech' (published 31/07/2017), https://www.eatweeds.co.uk/beech-fagus-sylvatica, retrieved 30/11/2026 — food parts as already written; its pregnancy and breastfeeding caution and the 'Aged beech leaf tea' it links (dried brown leaves; the page calls it experimental and warns it has been used as an abortifacient and to avoid it with kidney problems) are one site's claims, held for the owner. NOT used: wood (furniture, bowls, baskets, utensils, cogs, keels, clogs, writing tablets), creosote and tar, smoking herrings, yule logs and the divining rod (out of scope); the herbal medicine uses; folklore. Lookalike: SideCountry names hornbeam (Carpinus betulus) as the tree people confuse with beech, both harmless. Hornbeam fails the NZ presence check: not on NZTCS, no Flora of New Zealand Online factsheet (redirect only), every GBIF NZ herbarium sheet read is cultivated (F.R.I. nursery and grounds, Auckland Domain, Birkenhead, Virginia Lake Reserve, McLaren Falls Arboretum), and iNaturalist NZ has 7 research-grade observations, all in towns (one Christchurch seedling) — so no entry or card.",
+      "Owner link round 30/11/2026 — cosmetics months empty: the oil is made from dried leaves at any time of year (Permaculture/Kindred: 'Herbal oils can be made any time using dried herbs').",
+      "Owner link round 30/11/2026 — cosmetics added, so the entry is a draft again until the owner reviews it (plannedUses fibre, craft, cosmetics)."
     ],
     "summary" : {
       "sources" : [
@@ -26168,7 +26176,8 @@
         "kind" : "fibre",
         "method" : {
           "sources" : [
-            "Plants For A Future, 'Fagus sylvatica' (Other Uses: 'The leaves are gathered in autumn and used as a stuffing material for mattresses etc'), https://pfaf.org/user/Plant.aspx?LatinName=Fagus+sylvatica, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Fagus sylvatica' (Other Uses: 'The leaves are gathered in autumn and used as a stuffing material for mattresses etc'), https://pfaf.org/user/Plant.aspx?LatinName=Fagus+sylvatica, retrieved 27/11/2026 — restated",
+            "The Lime House (blog), 'The Beech Tree - Uses and Folklore.' (November 2011), https://thelimehouse.blogspot.com/2011/11/beech-tree-uses-and-folklore.html, retrieved 30/11/2026 ('Beech leaves used to be used to fill mattresses as an alternative to straw') — restated"
           ],
           "text" : "The leaves are gathered in autumn and used as a stuffing for mattresses and similar items."
         },
@@ -26211,10 +26220,34 @@
         "warnings" : [
 
         ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes' (extract from Glennie Kindred, 'Walking With Trees'; published 01/08/2022), https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026 (Beech leaf oil; 'Making herbal oils (macerations)') — restated"
+          ],
+          "text" : "Beech leaves infused in oil make an oil for dry skin. Put the leaves in a clear jar and cover them with olive or sunflower oil, or with cold-pressed almond or grapeseed oil, which soaks into the skin more easily. Prod with a chopstick to let out trapped air, then stand the jar in a sunny window for two weeks, shaking or stirring it every few days so mould does not form. Strain through clean muslin into a sterilised dark bottle, and label and date it. For a quicker oil, warm the leaves in the oil in a double boiler over very low heat and leave them to steep for an hour or two. Dried leaves can be used at any time of year. Make only a little at a time, because the oil goes rancid."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes' (extract from Glennie Kindred, 'Walking With Trees'; published 01/08/2022), https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026 ('Beech leaves can be made into a soothing oil or ointment, which is good for dry skin') — restated"
+          ],
+          "text" : "Leaves."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
       }
     ],
     "warnings" : [
-      "Do not eat the nuts in large quantities: large quantities may be toxic."
+      "Do not eat the nuts in large quantities: large quantities may be toxic, and raw nuts can upset the stomach. Roasting the nuts deals with the stomach upset."
     ]
   },
   {
