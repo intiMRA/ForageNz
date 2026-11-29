@@ -26060,7 +26060,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "European beech",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Fagus sylvatica' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Fagus+sylvatica, retrieved 23/11/2026",
@@ -26142,6 +26142,11 @@
         "method" : "Fill a wide-necked jar one-third full with young beech leaves. Add sugar or honey until the jar is half full, then fill it to the top with a good spirit such as brandy, gin or whisky. Shake the jar every few days for three months. Strain off the leaves without squeezing them and pour the liqueur into clean bottles.",
         "sourceURL" : "https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/",
         "title" : "Beech leaf liqueur"
+      },
+      {
+        "method" : "In winter, pick dried brown beech leaves that are still hanging on the tree rather than from the ground. Pour 500 ml boiling water over 5 g of the leaves and leave to steep for 15 minutes; less time and the flavour does not come through. For a lighter tea, try 3 g of leaves steeped for 25 minutes. It tastes like sencha green tea. An experimental recipe: try it at your own risk.",
+        "sourceURL" : "https://www.eatweeds.co.uk/beech-leaf-tea-recipe",
+        "title" : "Aged beech leaf tea"
       }
     ],
     "scientificName" : "Fagus sylvatica",
@@ -26161,7 +26166,9 @@
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (fibre, craft).",
       "Owner link round 30/11/2026 (four links, no instruction). USED: Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes' (extract from Glennie Kindred, 'Walking With Trees'; published 01/08/2022), https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026 — cosmetics written (beech leaf oil 'good for dry skin', made by the page's maceration method; left out: dandruff and 'dry skin conditions', the claim that oils act through the bloodstream, the bruised-leaf poultice for inflamed or infected parts, the tree essence and the skin-washing folklore), the 'Beech leaf liqueur' recipe (its 'Making tree liqueurs' method for beech leaves; young leaves because its leaf-gin note is about the leaves as they first unfurl, as SideCountry's beech-leaf noyau steeps young leaves), and with SideCountry its roasting note for the nut warning (raw nuts in large quantities 'can cause gastric problems', 'Roasting the nuts destroys the toxin'; SideCountry: roasting 'deals with the stomach upsets that large quantities of raw nuts can cause'); its saponin glycoside named by one source only, so not written. The Lime House (blog), 'The Beech Tree - Uses and Folklore.' (November 2011), https://thelimehouse.blogspot.com/2011/11/beech-tree-uses-and-folklore.html, retrieved 30/11/2026 — a second source for the leaf mattress stuffing (fibre); beech-leaf noyau confirms the liqueur; coffee substitute and nut oil already on the page. SideCountry, 'Beech (Fagus sylvatica): identification and uses' (published 23/03/2026), https://sidecountry.co.uk/resources/species/beech/, retrieved 30/11/2026 — leaves worth eating for two or three weeks after they open and nuts best roasted (as already written); its mid-April to May and September–October are British months, not shifted, so months stay empty. Eatweeds, 'The traditional and modern uses of beech' (published 31/07/2017), https://www.eatweeds.co.uk/beech-fagus-sylvatica, retrieved 30/11/2026 — food parts as already written; its pregnancy and breastfeeding caution and the 'Aged beech leaf tea' it links (dried brown leaves; the page calls it experimental and warns it has been used as an abortifacient and to avoid it with kidney problems) are one site's claims, held for the owner. NOT used: wood (furniture, bowls, baskets, utensils, cogs, keels, clogs, writing tablets), creosote and tar, smoking herrings, yule logs and the divining rod (out of scope); the herbal medicine uses; folklore. Lookalike: SideCountry names hornbeam (Carpinus betulus) as the tree people confuse with beech, both harmless. Hornbeam fails the NZ presence check: not on NZTCS, no Flora of New Zealand Online factsheet (redirect only), every GBIF NZ herbarium sheet read is cultivated (F.R.I. nursery and grounds, Auckland Domain, Birkenhead, Virginia Lake Reserve, McLaren Falls Arboretum), and iNaturalist NZ has 7 research-grade observations, all in towns (one Christchurch seedling) — so no entry or card.",
       "Owner link round 30/11/2026 — cosmetics months empty: the oil is made from dried leaves at any time of year (Permaculture/Kindred: 'Herbal oils can be made any time using dried herbs').",
-      "Owner link round 30/11/2026 — cosmetics added, so the entry is a draft again until the owner reviews it (plannedUses fibre, craft, cosmetics)."
+      "Owner link round 30/11/2026 — cosmetics added, so the entry is a draft again until the owner reviews it (plannedUses fibre, craft, cosmetics).",
+      "Owner 30/11/2026 ('1 sure, 2 sure'): Eatweeds' pregnancy and breastfeeding caution added as a warning, with its tea page's abortifacient note as the reason (Eatweeds, 'The traditional and modern uses of beech', https://www.eatweeds.co.uk/beech-fagus-sylvatica, and 'Aged beech leaf tea', https://www.eatweeds.co.uk/beech-leaf-tea-recipe, both retrieved 30/11/2026 — one site); the tea page's kidney caution (tannins in the leaves) added as a warning and its 'Aged beech leaf tea' added as a recipe (5 g dried leaves from the tree, 500 ml boiling water, 15 minutes; 3 g for 25 minutes as the author's next try), keeping the author's 'experimental, at your own risk' note. The tea page's medicinal history is not used.",
+      "Other uses reviewed 30/11/2026, shipped (owner 30/11/2026: '2 sure'): every planned use is written (fibre, craft, cosmetics)."
     ],
     "summary" : {
       "sources" : [
@@ -26247,7 +26254,9 @@
       }
     ],
     "warnings" : [
-      "Do not eat the nuts in large quantities: large quantities may be toxic, and raw nuts can upset the stomach. Roasting the nuts deals with the stomach upset."
+      "Do not eat the nuts in large quantities: large quantities may be toxic, and raw nuts can upset the stomach. Roasting the nuts deals with the stomach upset.",
+      "Avoid beech as food or drink when pregnant or breastfeeding: it has been used to cause miscarriage.",
+      "Do not drink the aged leaf tea if you have kidney problems: the leaves are high in tannins."
     ]
   },
   {
