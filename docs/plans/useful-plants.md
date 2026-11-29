@@ -557,6 +557,22 @@ Leads the fibre pages give for other entries (not written; group by group):
 All retrieved 27/11/2026. The pages also name couch grass, red hot poker, daylily, crocosmia, yellow flag iris and
 Norfolk pine, none of them a catalogue entry.
 
+## Owner link round, poplars and plums (29/11/2026)
+
+The owner pasted sixteen pages on apple and plum bark dye and poplar fibre. Written (all drafts for the use review;
+see each entry's sources line): plum twig dye on European plum and cherry plum (Snapdragon Life, neutral extraction
+only); bark dye on white poplar (Natural Dye Store's bark method with PFAF's yellow from white poplar bark);
+bud-infused oil as cosmetics on black cottonwood, Balm of Gilead poplar and Yunnan poplar, the three whose buds the
+Flora calls very viscid (Rosalee de la Forêt, LearningHerbs; Scott Kloos); seed-cotton spinning as fibre on white
+poplar and Balm of Gilead poplar, the two whose New Zealand trees bear capsules with cottony hairs (Permies). Aspen
+gets nothing (buds not viscid, female trees only in cultivation, no bark-dye record). Balm of Gilead and Yunnan
+poplar were shipped and are drafts again.
+
+Not written: Farm & Folk's apple leaf and bark recipe (no apple entry), washing-soda extractions and iron, copper
+and cream-of-tartar steps (no handling warning on the pages), Propopulus (industrial fibre from wood pulp), Aspen
+Textile (a mill), the aspen inner-bark question, Primitive Technology (unnamed tree), the timber, pulp and medicine
+pages, and the PFAF copies (floralens, Practical Plants, White Rabbit Institute).
+
 ## Recipe leads
 
 Non-food recipes (skin care, soap, dye and craft preparations) that could fill a use once its kind

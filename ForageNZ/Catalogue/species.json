@@ -1993,7 +1993,9 @@
       "Cards 24/11/2026: white poplar ↔ aspen — named confusion: Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 24/11/2026 — key couplets and genus notes, restated key couplets 2–3 ('Lvs hairy at first but soon glabrous and glaucous beneath; plants usually ♂ 7. *tremula' against 'Lvs whitish tomentose beneath, at least when young; plants usually ♀ 3', then 'Lvs persistently white-tomentose beneath 1. *alba'); NZPCN 'Populus tremula' similar taxa ('Leaves hairy at first but soon glabrous and glaucous beneath; plants usually male', NZ Plant Conservation Network, 'Populus tremula' (https://www.nzpcn.org.nz/flora/species/populus-tremula/, all rights reserved, restated), retrieved 24/11/2026). Tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus alba L.' (https://floraseries.landcareresearch.co.nz/taxa/2a19750f-07e0-4b44-811a-0d706c9ebb64), retrieved 24/11/2026 — abbreviations spelled out, restated (shoots white-tomentose; petiole 1.5–5 cm, slightly compressed; lamina on vegetative shoots with 3–5 lobulate or toothed primary lobes, 'always white, loosely tomentose below'; catkins ♀; all naturalised plants ♀ and one clone) and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 24/11/2026 — abbreviations spelled out, restated (shoots dark, slightly hairy at first; buds not viscid, glabrous; petiole 2–7 cm, strongly flattened; lvs hairy at first, soon glabrous, green above and glaucescent or glaucous below; margin coarsely crenate-serrate; catkins ♂; ♀ trees rare and only in cultivation). Both are wild in the South Island (white poplar 'especially E. areas', aspen 'Canterbury'). Risk 'unknown' on the card to aspen (one food record only, doNotEat), 'edible' on the reverse (white poplar is a careRequired famine-food entry). Grey poplar (Populus ×canescens) and American aspen (P. tremuloides) have no entries, so no cards (see the identification text).",
       "Associations round 24/11/2026: Fly agaric (Amanita muscaria) ↔ Aspen (Populus tremula), mycorrhizalPartner — GloBI 'hasEctomycorrhizalHost' record with no study or place given (https://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=Amanita+muscaria&targetTaxon=Populus+tremula; API https://api.globalbioticinteractions.org/interaction?sourceTaxon=Amanita%20muscaria&targetTaxon=Populus%20tremula&fields=source_taxon_name,interaction_type,target_taxon_name,study_citation checked 24/11/2026); Biota of New Zealand associations for Populus tremula (https://biotanz.landcareresearch.co.nz/scientific-names/cc504616-449b-4cd9-b0e4-8ed8cfbb3ecd/associations) list Hebeloma velutipes, Laccaria and Xerocomus bubalinus among New Zealand host records but not Amanita muscaria or A. phalloides, and docs/association-leads.json has 0 Biota records for the pair (checked 24/11/2026), so both notes say 'overseas'. GloBI is the owner's source of truth for leads (23/11/2026); the host was added on the owner's 24/11/2026 word.",
       "Photos 24/11/2026: New Zealand research-grade, not-captive iNaturalist observations of Populus tremula (staged by Tools/fetch_catalogue_photos.py, manifest2645), viewed by eye on a contact sheet and kept by hand: aspen-1 ← staged 4 (https://www.inaturalist.org/observations/277561002, (c) Alex Fergus, some rights reserved (CC BY)); aspen-2 ← staged 2 (https://www.inaturalist.org/observations/114570213, no rights reserved); aspen-3 ← staged 3 (http://naturewatch.org.nz/observations/1161519, (c) Lisa Bennett, some rights reserved (CC BY)); aspen-4 ← staged 5 (https://www.inaturalist.org/observations/18619357, (c) Chris Ecroyd, some rights reserved (CC BY)); aspen-5 ← staged 8 (https://www.inaturalist.org/observations/215435916, (c) Ben Ackerley, some rights reserved (CC BY-NC)). Not kept: staged 1, 6, 7 (garden-side or planted settings, seedlings repeating kept frames, hands or fences filling the frame, or unclear).",
-      "Other uses, lead re-read 27/11/2026: none written. Plants For A Future 'Populus tremula' (Other Uses) gives shelterbelt, soil conditioner, charcoal and wood that 'makes a high quality paper' (no method). Months not applicable."
+      "Other uses, lead re-read 27/11/2026: none written. Plants For A Future 'Populus tremula' (Other Uses) gives shelterbelt, soil conditioner, charcoal and wood that 'makes a high quality paper' (no method). Months not applicable.",
+      "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
+      "Other uses, owner link round 29/11/2026 (genus check): nothing written. Bud oil: the Flora gives aspen's buds as not viscid, and the oil is made from resinous buds. Seed cotton: female aspens are rare in New Zealand and only in cultivation (Flora). Bark dye: the only species-level bark-dye records are P. nigra (Natural Dye Store) and white poplar (Plants For A Future); none for aspen. Permies 'Aspen bark - just a thought...' asks whether aspen inner bark is a usable fibre and gives no method. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), re-read 29/11/2026 — 'Buds not viscid, glabrous'; '♀ trees are rare and only seen in cultivation'."
     ],
     "summary" : {
       "sources" : [
@@ -3119,7 +3121,7 @@
     ],
     "caution" : "doNotEat",
     "commonName" : "Balm of Gilead poplar",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Populus x jackii' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+jackii, retrieved 24/11/2026",
@@ -3199,7 +3201,8 @@
       }
     ],
     "plannedUses" : [
-
+      "cosmetics",
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -3222,7 +3225,9 @@
       "Warnings 24/11/2026: 'No record of balm of Gilead poplar as food was found, so it is not given as food here.'",
       "Associations 24/11/2026: GloBI target-name searches for Populus gileadensis, × gileadensis, candicans, × jackii and × ontariensis, and source-by-source searches of the 50 catalogue fungi against them, returned no row naming a catalogue fungus; Biota's NZ host records (https://biotanz.landcareresearch.co.nz/scientific-names/bc66e557-1300-453b-b30b-83641e8ca3c2/associations) name Chondrostereum purpureum and Melampsora laricis-populina only. No links made.",
       "Cards 24/11/2026: black cottonwood ↔ balm of Gilead poplar — named confusion: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus trichocarpa' (https://floraseries.landcareresearch.co.nz/taxa/a353ec03-5266-4fad-b688-d8d85af48509), retrieved 24/11/2026 — abbreviations spelled out, restated ('Superficially, P. trichocarpa in N.Z. resembles P. × gileadensis, but the latter is a ♀ clone, suckers much more extensively, and has hairy petioles') and the genus key couplet 7 (Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 24/11/2026 — key couplets and genus notes, restated: × gileadensis 'Suckering system well-developed; young shoots ± terete; petiole and lamina veins hairy; plants ♀' against trichocarpa-side 'Suckers few; young shoots angled; petiole and lamina veins glabrous or nearly so; plants ♂'; both under couplet 4 'Buds, young shoots and lvs very viscid, strongly balsam-scented; lvs whitish beneath, without narrow translucent marginal border'). Every other test from the two Flora accounts: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×gileadensis Rouleau' (https://floraseries.landcareresearch.co.nz/taxa/522bff74-48fd-4e28-a9bb-47d81dc990a9), retrieved 24/11/2026 — abbreviations spelled out, restated (suckering extensively; petioles 3.5–7 cm, ± terete, patent hairs, glandular-viscid; lamina hairy on veins above and beneath; catkins ♀ 13–19 cm; 'only known as a ♀ clone') and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus trichocarpa' (https://floraseries.landcareresearch.co.nz/taxa/a353ec03-5266-4fad-b688-d8d85af48509), retrieved 24/11/2026 — abbreviations spelled out, restated (petioles to c. 9 cm, terete, glabrous; veins green above; shoots somewhat angled, brown; catkins ♂ to c. 10 cm; 'All wild plants in N.Z. are ♂'). Owner ruling 24/11/2026: '3 sure'. Risk 'unknown' on the card to balm of Gilead (no food record, doNotEat), 'edible' on the reverse (black cottonwood is a careRequired food entry).",
-      "Photos 24/11/2026: iNaturalist research-grade observations of Populus × ontariensis (staged by Tools/fetch_catalogue_photos.py), viewed by eye on a contact sheet and kept by hand: balm-of-gilead-poplar-1 ← manifest2645 staged 1 (https://www.inaturalist.org/observations/8166432, (c) reinderw, some rights reserved (CC BY-NC), Wigram, Christchurch, New Zealand); balm-of-gilead-poplar-2 ← manifest2646 staged 3 (https://www.inaturalist.org/observations/293250017, (c) Bryan Connolly, some rights reserved (CC BY), Boylston, MA, US); balm-of-gilead-poplar-3 ← manifest2646 staged 6 (https://www.inaturalist.org/observations/252813609, no rights reserved, Michigan, US); balm-of-gilead-poplar-4 ← manifest2646 staged 5 (https://www.inaturalist.org/observations/237071082, (c) guywallbanks, some rights reserved (CC BY), Ripon HG4 1UG, UK). New Zealand has too few research-grade photographs under an accepted licence, so overseas photographs fill the set (staged with --worldwide); the tree looks the same wherever it grows, and these are the catalogue's non-NZ photographs for this entry, each caption naming its country. Other staged frames not kept (repeats, a fence or hand filling the frame, or unclear)."
+      "Photos 24/11/2026: iNaturalist research-grade observations of Populus × ontariensis (staged by Tools/fetch_catalogue_photos.py), viewed by eye on a contact sheet and kept by hand: balm-of-gilead-poplar-1 ← manifest2645 staged 1 (https://www.inaturalist.org/observations/8166432, (c) reinderw, some rights reserved (CC BY-NC), Wigram, Christchurch, New Zealand); balm-of-gilead-poplar-2 ← manifest2646 staged 3 (https://www.inaturalist.org/observations/293250017, (c) Bryan Connolly, some rights reserved (CC BY), Boylston, MA, US); balm-of-gilead-poplar-3 ← manifest2646 staged 6 (https://www.inaturalist.org/observations/252813609, no rights reserved, Michigan, US); balm-of-gilead-poplar-4 ← manifest2646 staged 5 (https://www.inaturalist.org/observations/237071082, (c) guywallbanks, some rights reserved (CC BY), Ripon HG4 1UG, UK). New Zealand has too few research-grade photographs under an accepted licence, so overseas photographs fill the set (staged with --worldwide); the tree looks the same wherever it grows, and these are the catalogue's non-NZ photographs for this entry, each caption naming its country. Other staged frames not kept (repeats, a fence or hand filling the frame, or unclear).",
+      "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
+      "Other uses, owner link round 29/11/2026 (genus check): bud oil written because the Flora gives this poplar very viscid buds and balsam-scented young leaves, and its parents (probably P. deltoides and P. balsamifera) are both in Rosalee de la Forêt's species list; 'balm of Gilead' is also the name she gives the resin. Seed-cotton spinning (Permies) written because the New Zealand clone, though female only, produces capsules and rudimentary seed with long white silky hairs (Flora). Months [] on both: no source dates the buds in New Zealand, and the Flora gives only flowering (September). Plants For A Future's pot-pourri buds are not written (pot-pourri is written only on the owner's approval). Drafted again for the owner's use review; the fibre rests on one page, so not ready to ship."
     ],
     "summary" : {
       "sources" : [
@@ -3237,7 +3242,62 @@
       "text" : "Balm of Gilead poplar is a hybrid poplar of the willow family (Salicaceae), known only as a female clone, whose buds and young leaves are very sticky and smell strongly of balsam. The Flora of New Zealand thinks its parents are probably the North American balsam poplar and eastern cottonwood. iNaturalist files it as Populus × ontariensis; the Flora of New Zealand and NZPCN call it P. × gileadensis, and Biota and DOC call it P. × jackii.\nIn New Zealand: It has been widely planted and, because it suckers so strongly, sometimes forms stands covering large areas from one or a few trees, in rough pastures, along roadsides and near farm boundaries. The Flora records it in Hawke's Bay and Wairarapa in the North Island and the Christchurch area, Albury, Jollie Gorge, Mt Cook Station, the Liebig Range and Central Otago in the South Island. DOC records it on its Weeds database but does not class it as a weed."
     },
     "uses" : [
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Rosalee de la Forêt, 'Cottonwood Uses and Plant Monograph', LearningHerbs, https://learningherbs.com/blog/cottonwood-uses (species covered: Populus balsamifera, P. trichocarpa, P. deltoides, P. fremontii, P. nigra), retrieved 29/11/2026 — restated; the healing uses on the page are not written",
+            "Scott Kloos, 'Black Cottonwood Begins the Yearly Harvest Cycle', The School of Forest Medicine (28/02/2017; monograph from his Pacific Northwest Medicinal Plants), https://forestmedicine.net/ecological-intelligence-blog/2017/2/28/black-cottonwood-begins (names Populus trichocarpa), retrieved 29/11/2026 — restated; its medicinal uses are not written"
+          ],
+          "text" : "Dry the buds for a few days to a week (longer in damp weather). Fill a jar about half full with them and top it up with oil, or use about 1 part dried buds by weight to 10 parts oil by volume; a light oil such as jojoba, apricot kernel or grapeseed suits face creams. Keep the jar somewhere warm for a couple of weeks, then in a cool dark place for several more weeks, up to a year, and strain the oil when it is needed. The resin sticks to hands and everything they touch; a little high-proof alcohol rubbed between the hands takes it off."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Rosalee de la Forêt, 'Cottonwood Uses and Plant Monograph', LearningHerbs, https://learningherbs.com/blog/cottonwood-uses (species covered: Populus balsamifera, P. trichocarpa, P. deltoides, P. fremontii, P. nigra), retrieved 29/11/2026 — restated; the healing uses on the page are not written",
+            "Scott Kloos, 'Black Cottonwood Begins the Yearly Harvest Cycle', The School of Forest Medicine (28/02/2017; monograph from his Pacific Northwest Medicinal Plants), https://forestmedicine.net/ecological-intelligence-blog/2017/2/28/black-cottonwood-begins (names Populus trichocarpa), retrieved 29/11/2026 — restated; its medicinal uses are not written",
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×gileadensis Rouleau' (https://floraseries.landcareresearch.co.nz/taxa/522bff74-48fd-4e28-a9bb-47d81dc990a9), re-read 29/11/2026 — 'Buds very viscid'; 'Young lvs very aromatic (balsam-scented)'; 'only known as a ♀ clone'; 'Capsules and rudimentary seed with long white silky hairs are produced'"
+          ],
+          "text" : "Leaf buds, gathered at the end of winter or the start of spring while still tightly closed, firm and thick with sticky resin; fallen branches are a good source."
+        },
+        "recipes" : [
+          {
+            "method" : "Dried resinous poplar buds, a clean jar and enough oil to fill it (olive oil, or a lighter oil such as jojoba, apricot kernel or grapeseed for face creams). Dry the buds for a few days to a week. Fill the jar about halfway with buds, then fill it to the top with oil. Leave it near a warm place, such as beside a wood burner, for a couple of weeks, then somewhere cool and dark for several more weeks or up to a year. Strain out the buds when you need the oil.",
+            "sourceURL" : "https://learningherbs.com/blog/cottonwood-uses",
+            "title" : "Cottonwood bud oil"
+          }
+        ],
+        "warnings" : [
+          "Poplar buds contain salicylates, the compounds aspirin comes from: anyone allergic to aspirin should not use them."
+        ]
+      },
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×gileadensis Rouleau' (https://floraseries.landcareresearch.co.nz/taxa/522bff74-48fd-4e28-a9bb-47d81dc990a9), re-read 29/11/2026 — 'Buds very viscid'; 'Young lvs very aromatic (balsam-scented)'; 'only known as a ♀ clone'; 'Capsules and rudimentary seed with long white silky hairs are produced'",
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "The long, white, silky hairs on the rudimentary seed, released when the capsules of the female catkins split open."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "No record of balm of Gilead poplar as food was found, so it is not given as food here."
@@ -6004,7 +6064,8 @@
     "plannedUses" : [
       "fibre",
       "dye",
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -6035,7 +6096,9 @@
       "Photos 24/11/2026: New Zealand research-grade, not-captive iNaturalist observations of Populus trichocarpa (staged by Tools/fetch_catalogue_photos.py, manifest2644), viewed by eye and kept by hand: black-cottonwood-1 ← staged 3 (https://www.inaturalist.org/observations/123022663, (c) tori_penfold, some rights reserved (CC BY-NC)); black-cottonwood-2 ← staged 2 (https://www.inaturalist.org/observations/99296917, (c) Selena Chan, some rights reserved (CC BY-NC)); black-cottonwood-3 ← staged 5 (https://www.inaturalist.org/observations/123022663, (c) tori_penfold, some rights reserved (CC BY-NC)); black-cottonwood-4 ← staged 1 (https://www.inaturalist.org/observations/39791033, (c) Chris Ecroyd, some rights reserved (CC BY)). Not kept: staged 4 (a narrow leaf from the same observation as 1; the Flora gives the leaves as usually triangular-egg-shaped). No staged frame shows catkins.",
       "Cards 24/11/2026: black cottonwood ↔ balm of Gilead poplar — named confusion: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus trichocarpa' (https://floraseries.landcareresearch.co.nz/taxa/a353ec03-5266-4fad-b688-d8d85af48509), retrieved 24/11/2026 — abbreviations spelled out, restated ('Superficially, P. trichocarpa in N.Z. resembles P. × gileadensis, but the latter is a ♀ clone, suckers much more extensively, and has hairy petioles') and the genus key couplet 7 (Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 24/11/2026 — key couplets and genus notes, restated: × gileadensis 'Suckering system well-developed; young shoots ± terete; petiole and lamina veins hairy; plants ♀' against trichocarpa-side 'Suckers few; young shoots angled; petiole and lamina veins glabrous or nearly so; plants ♂'; both under couplet 4 'Buds, young shoots and lvs very viscid, strongly balsam-scented; lvs whitish beneath, without narrow translucent marginal border'). Every other test from the two Flora accounts: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×gileadensis Rouleau' (https://floraseries.landcareresearch.co.nz/taxa/522bff74-48fd-4e28-a9bb-47d81dc990a9), retrieved 24/11/2026 — abbreviations spelled out, restated (suckering extensively; petioles 3.5–7 cm, ± terete, patent hairs, glandular-viscid; lamina hairy on veins above and beneath; catkins ♀ 13–19 cm; 'only known as a ♀ clone') and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus trichocarpa' (https://floraseries.landcareresearch.co.nz/taxa/a353ec03-5266-4fad-b688-d8d85af48509), retrieved 24/11/2026 — abbreviations spelled out, restated (petioles to c. 9 cm, terete, glabrous; veins green above; shoots somewhat angled, brown; catkins ♂ to c. 10 cm; 'All wild plants in N.Z. are ♂'). Owner ruling 24/11/2026: '3 sure'. Risk 'unknown' on the card to balm of Gilead (no food record, doNotEat), 'edible' on the reverse (black cottonwood is a careRequired food entry).",
       "Cards 24/11/2026: black cottonwood ↔ Yunnan poplar — named confusion: genus key couplet 8 (Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 24/11/2026 — key couplets and genus notes, restated: yunnanensis 'One year old shoots reddish purple or yellowish brown; lvs reddish brown when unfolding; lamina veins pink above' against trichocarpa 'One year old shoots brown; lvs green when unfolding; lamina veins green above'), and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus yunnanensis Dode' (https://floraseries.landcareresearch.co.nz/taxa/10c804c2-3684-4512-9e9e-bac2d6a439af), retrieved 24/11/2026 — abbreviations spelled out, restated ('distinguished from the other 2 balsam poplars described here by the pink lf veins and very glossy upper lf surface'). Other tests from the two accounts: Yunnan poplar lamina to 18 × 13.5 cm, base subcordate to cordate, glandless, catkins ♂ to 16 cm, petiole to c. 10 cm nearly terete and glabrous; black cottonwood lamina to 13-(18) × 10 cm, base broadly cuneate, truncate or slightly cordate, catkins ♂ to c. 10 cm (as on the black cottonwood entry, Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus trichocarpa' (https://floraseries.landcareresearch.co.nz/taxa/a353ec03-5266-4fad-b688-d8d85af48509), retrieved 24/11/2026 — abbreviations spelled out, restated). Both grow along New Zealand riverbanks (Flora: yunnanensis 'N.: Auckland; S.: Christchurch', 'Riverbanks'; trichocarpa 'S.: Christchurch', 'Riverbanks'). Owner ruling 24/11/2026: '3 sure'. Risk 'unknown' on the card to Yunnan poplar (no food record, doNotEat), 'edible' on the reverse.",
-      "Other uses, sourced leads 27/11/2026: fibre (inner bark shredded and spun with cedar inner bark into twine), craft (wood ash and inner bark as soap substitute; inner bark scouring pad) and cosmetics (wood ash mixed with oil to make soap) from Plants For A Future 'Populus trichocarpa' (Other Uses), re-read 27/11/2026. The cedar species in the twine are those PFAF names. Months [9, 10, 11, 12] on the fibre use are the entry's already-sourced months for the inner bark (spring and early summer, while the sap is running); craft and cosmetics months are left empty because the ash and the dried bark are not tied to those months. The soap-from-ash line is placed under cosmetics because PFAF calls it a soap; PFAF gives no lye warning and none is written (the page does not mention lye). Not used: yellow dye from the leaf buds (no method); bud gum as glue, waterproofing and paint (the gum is not given a preparation); bark containers and food-store lining (no method); string and baskets from the roots (no method); lashings and tying thongs from young branches (no method); seed fluff as pillow stuffing (no method; the entry notes NZ trees are all male, so there is no seed fluff here); rooting hormone, fuel, wood (out of scope). Not used on review: the cosmetics use (soap from wood ash and oil, which makes a caustic lye, and the source gives no handling warning). Not used on review: wood ash as a soap substitute (it makes a caustic lye, and the source gives no handling warning)."
+      "Other uses, sourced leads 27/11/2026: fibre (inner bark shredded and spun with cedar inner bark into twine), craft (wood ash and inner bark as soap substitute; inner bark scouring pad) and cosmetics (wood ash mixed with oil to make soap) from Plants For A Future 'Populus trichocarpa' (Other Uses), re-read 27/11/2026. The cedar species in the twine are those PFAF names. Months [9, 10, 11, 12] on the fibre use are the entry's already-sourced months for the inner bark (spring and early summer, while the sap is running); craft and cosmetics months are left empty because the ash and the dried bark are not tied to those months. The soap-from-ash line is placed under cosmetics because PFAF calls it a soap; PFAF gives no lye warning and none is written (the page does not mention lye). Not used: yellow dye from the leaf buds (no method); bud gum as glue, waterproofing and paint (the gum is not given a preparation); bark containers and food-store lining (no method); string and baskets from the roots (no method); lashings and tying thongs from young branches (no method); seed fluff as pillow stuffing (no method; the entry notes NZ trees are all male, so there is no seed fluff here); rooting hormone, fuel, wood (out of scope). Not used on review: the cosmetics use (soap from wood ash and oil, which makes a caustic lye, and the source gives no handling warning). Not used on review: wood ash as a soap substitute (it makes a caustic lye, and the source gives no handling warning).",
+      "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
+      "Other uses, owner link round 29/11/2026: cosmetics (bud-infused oil for face creams) from Rosalee de la Forêt (species list includes P. trichocarpa) with Scott Kloos's 1 to 10 ratio (names P. trichocarpa); the aspirin warning is Rosalee de la Forêt's. Months [] because the sources date the buds only by northern seasons (end of winter, start of spring) and no New Zealand source dates them. Seed-cotton spinning not written: every wild black cottonwood in New Zealand is male (Flora), so there is no seed cotton. Two pages give the bud oil, but the fibre and craft uses still rest on PFAF alone, so the entry is not ready to ship."
     ],
     "summary" : {
       "sources" : [
@@ -6099,6 +6162,37 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Rosalee de la Forêt, 'Cottonwood Uses and Plant Monograph', LearningHerbs, https://learningherbs.com/blog/cottonwood-uses (species covered: Populus balsamifera, P. trichocarpa, P. deltoides, P. fremontii, P. nigra), retrieved 29/11/2026 — restated; the healing uses on the page are not written",
+            "Scott Kloos, 'Black Cottonwood Begins the Yearly Harvest Cycle', The School of Forest Medicine (28/02/2017; monograph from his Pacific Northwest Medicinal Plants), https://forestmedicine.net/ecological-intelligence-blog/2017/2/28/black-cottonwood-begins (names Populus trichocarpa), retrieved 29/11/2026 — restated; its medicinal uses are not written"
+          ],
+          "text" : "Dry the buds for a few days to a week (longer in damp weather). Fill a jar about half full with them and top it up with oil, or use about 1 part dried buds by weight to 10 parts oil by volume; a light oil such as jojoba, apricot kernel or grapeseed suits face creams. Keep the jar somewhere warm for a couple of weeks, then in a cool dark place for several more weeks, up to a year, and strain the oil when it is needed. The resin sticks to hands and everything they touch; a little high-proof alcohol rubbed between the hands takes it off."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Rosalee de la Forêt, 'Cottonwood Uses and Plant Monograph', LearningHerbs, https://learningherbs.com/blog/cottonwood-uses (species covered: Populus balsamifera, P. trichocarpa, P. deltoides, P. fremontii, P. nigra), retrieved 29/11/2026 — restated; the healing uses on the page are not written",
+            "Scott Kloos, 'Black Cottonwood Begins the Yearly Harvest Cycle', The School of Forest Medicine (28/02/2017; monograph from his Pacific Northwest Medicinal Plants), https://forestmedicine.net/ecological-intelligence-blog/2017/2/28/black-cottonwood-begins (names Populus trichocarpa), retrieved 29/11/2026 — restated; its medicinal uses are not written",
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus trichocarpa' (https://floraseries.landcareresearch.co.nz/taxa/a353ec03-5266-4fad-b688-d8d85af48509), re-read 29/11/2026 — 'Buds and very young shoots very viscid and balsam-scented'; 'All wild plants in N.Z. are ♂ and represent one clone'"
+          ],
+          "text" : "Leaf buds, gathered at the end of winter or the start of spring while still tightly closed, firm and thick with sticky resin; fallen branches are a good source."
+        },
+        "recipes" : [
+          {
+            "method" : "Dried resinous poplar buds, a clean jar and enough oil to fill it (olive oil, or a lighter oil such as jojoba, apricot kernel or grapeseed for face creams). Dry the buds for a few days to a week. Fill the jar about halfway with buds, then fill it to the top with oil. Leave it near a warm place, such as beside a wood burner, for a couple of weeks, then somewhere cool and dark for several more weeks or up to a year. Strain out the buds when you need the oil.",
+            "sourceURL" : "https://learningherbs.com/blog/cottonwood-uses",
+            "title" : "Cottonwood bud oil"
+          }
+        ],
+        "warnings" : [
+          "Poplar buds contain salicylates, the compounds aspirin comes from: anyone allergic to aspirin should not use them."
         ]
       }
     ],
@@ -14678,7 +14772,9 @@
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Prunus cerasifera' (revision 1327184230, https://en.wikipedia.org/w/index.php?title=Prunus_cerasifera&action=raw, retrieved 22/11/2026) is unchanged since 13/12/2025 and still has the preparation sentences kept above.",
       "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
       "Other uses, lead re-read 27/11/2026: none written. Plants For A Future 'Prunus cerasifera' (Other Uses: 'A green dye can be obtained from the leaves. A dark grey to green dye can be obtained from the fruit') names parts but gives no method, so the dyes are not a use. Jenny Dean's 'Some Interesting Dye Sources' (damsons, Prunus sp., reported as a hat and wool dye) and 'Focus on Tannin' (an unnamed cherry bark tried as one of three tannin-rich barks) give no method for this species and name no species, so they are not used. Hedge, shelterbelt and rootstock (PFAF) are out of scope. Months not applicable.",
-      "Planned uses corrected 28/11/2026 (owner: 'I think the Fibre in the resources ... double check'): 'fibre' was planned by Tools/use_leads.py matching a word in a plan lead that is not a fibre use (a textile or paper named as what a dye was used on, clothes or clothing, a stringed instrument, papers to read, or fronds lining a cooking basket); no lead for this entry gives a fibre use, so fibre is no longer planned. Planned uses now: dye, craft."
+      "Planned uses corrected 28/11/2026 (owner: 'I think the Fibre in the resources ... double check'): 'fibre' was planned by Tools/use_leads.py matching a word in a plan lead that is not a fibre use (a textile or paper named as what a dye was used on, clothes or clothing, a stringed instrument, papers to read, or fronds lining a cooking basket); no lead for this entry gives a fibre use, so fibre is no longer planned. Planned uses now: dye, craft.",
+      "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
+      "Other uses, owner link round 29/11/2026: twig dye written from Snapdragon Life, whose orchard plums are not named to species; cherry plum is a plum, and nothing found sets its bark apart, so the method is written here as on European plum (Farm & Folk's author says plum bark gives shades like apple's). Only the neutral extraction is written (no handling warning for the washing soda or ferrous sulphate). Months [] because no source dates the twigs. One page gives the method, so not ready to ship."
     ],
     "summary" : {
       "sources" : [
@@ -14689,7 +14785,35 @@
       "text" : "Cherry plum (Prunus cerasifera), also called myrobalan or purple-leaf plum, is known only as a cultivated or naturalised plant; the wild P. divaricata of south-east Europe and south-west Asia is often taken as the species it came from.\nIn New Zealand it is widespread in cultivation and as a relic, seeds freely and was first recorded naturalised in 1958. It grows wild in Manawatu (Bunnythorpe) and the Hutt Valley, is common from Nelson to south-east Otago, mostly east of the Main Divide, and is recorded at Tapanui, on Stewart Island and on the Chathams. Birds and people spread the seed. Purple-leaved forms with pink flowers and dark crimson fruit, mostly the cultivar 'Pissardii', are common garden trees, and their purple-leaved seedlings sometimes grow wild."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Snapdragon Life, 'Natural Dyes: Dyeing wool with Plum bark' (UK; twigs from the saplings and suckers of a five-tree plum orchard, species not named), https://www.snapdragonlife.com/news/blog/natural-dyes--dyeing-wool-with-plum-bark/, retrieved 29/11/2026 — restated"
+          ],
+          "text" : "Soak the chopped twigs in water for 2–3 days. Heat them in the soaking water to just below simmering for half an hour, let it cool overnight, then take out the twigs and strain the dye. Wet wool mordanted with alum at 8% of its weight and put it in, stirring well; warm it until hand-hot and leave it in for at least two hours or overnight, then rinse well. This neutral bath gives yellow. The colour is fairly fast: wash it in a pH-neutral detergent and keep it out of full sun."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Snapdragon Life, 'Natural Dyes: Dyeing wool with Plum bark' (UK; twigs from the saplings and suckers of a five-tree plum orchard, species not named), https://www.snapdragonlife.com/news/blog/natural-dyes--dyeing-wool-with-plum-bark/, retrieved 29/11/2026 — restated",
+            "Farm & Folk, 'Natural Dyeing with Apple Leaves and Bark' (Sara Buscaglia, 26/08/2025), https://www.farmandfolk.com/blog/2025/8/26/natural-dyeing-with-apple-leaves-and-bark, retrieved 29/11/2026 — the author's reply to a comment ('Plum bark and leaves will give similar shades'), restated"
+          ],
+          "text" : "Twigs and young stems (saplings and suckers), chopped into small pieces."
+        },
+        "recipes" : [
+          {
+            "method" : "Small pieces of plum twig; rainwater, or tap water left to settle overnight; a pail or large tub, dye pan and large sieve kept for dyeing; wool mordanted with alum at 8% of its weight. Soak the twigs in a tub of water for 2–3 days. Put the twigs and water in the dye pan and heat to just below simmering for half an hour, then let it cool overnight. Remove the twigs and strain the dye. Soak the mordanted wool, add it to the pan and stir well. Heat gently until hand-hot, then leave the wool in the pan for at least two hours, or overnight. Lift it out and rinse well.",
+            "sourceURL" : "https://www.snapdragonlife.com/news/blog/natural-dyes--dyeing-wool-with-plum-bark/",
+            "title" : "Plum twig yellow on wool"
+          }
+        ],
+        "warnings" : [
+          "Keep the tubs, pans and sieves you dye with for dyeing only, not for cooking."
+        ]
+      }
     ],
     "warnings" : [
       "The plant (especially the seed and young shoots) contains cyanogenic glycosides, especially amygdalin and prunasin. When ingested, these compounds break down in the digestive tract to release cyanide."
@@ -26101,7 +26225,9 @@
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Prunus domestica' (revision 1330938610, https://en.wikipedia.org/w/index.php?title=Prunus_domestica&action=raw, retrieved 22/11/2026) is unchanged since 03/01/2026; the sentences kept above are still in it.",
       "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
       "Other uses, sourced leads 27/11/2026: cosmetics (ground seeds in face-masks) from Plants For A Future 'Prunus domestica' (Other Uses), re-read 27/11/2026; the cyanide warning is from the same page's Known Hazards (genus-level, 'no specific mention has been seen for this species'). Not used: leaf and fruit dyes (PFAF: green from the leaves, dark grey to green from the fruit, no method) and bark yellow dye (no method); trunk gum as an adhesive (the gum is not given a preparation); seed oil ('No details of its uses'); hard wood for musical instruments (out of scope); Jenny Dean's damson dye and cherry-bark notes (genus-level or unnamed species, no method). Months left empty because the seeds are not dated separately from the entry's fruit months.",
-      "Planned uses corrected 28/11/2026 (owner: 'I think the Fibre in the resources ... double check'): 'fibre' was planned by Tools/use_leads.py matching a word in a plan lead that is not a fibre use (a textile or paper named as what a dye was used on, clothes or clothing, a stringed instrument, papers to read, or fronds lining a cooking basket); no lead for this entry gives a fibre use, so fibre is no longer planned. Planned uses now: dye, craft."
+      "Planned uses corrected 28/11/2026 (owner: 'I think the Fibre in the resources ... double check'): 'fibre' was planned by Tools/use_leads.py matching a word in a plan lead that is not a fibre use (a textile or paper named as what a dye was used on, clothes or clothing, a stringed instrument, papers to read, or fronds lining a cooking basket); no lead for this entry gives a fibre use, so fibre is no longer planned. Planned uses now: dye, craft.",
+      "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
+      "Other uses, owner link round 29/11/2026: twig dye written from Snapdragon Life (orchard plums grown from fallen stones, species not named, so written on European plum and cherry plum, both plums); Plants For A Future's yellow from P. domestica bark agrees with its neutral-bath yellow, and Farm & Folk's author says plum bark gives shades like apple's. Only the neutral extraction is written; the washing-soda extraction (orange and grey) and the ferrous sulphate rinse are not, for want of a handling warning. Months [] because no source dates the twigs. One page gives the method, so by the 27/11/2026 evidence rule it is not ready to ship."
     ],
     "summary" : {
       "sources" : [
@@ -26135,6 +26261,36 @@
         ],
         "warnings" : [
           "Plum seeds belong to a genus that makes hydrogen cyanide, which is a poison; any very bitter seed should not be eaten."
+        ]
+      },
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Snapdragon Life, 'Natural Dyes: Dyeing wool with Plum bark' (UK; twigs from the saplings and suckers of a five-tree plum orchard, species not named), https://www.snapdragonlife.com/news/blog/natural-dyes--dyeing-wool-with-plum-bark/, retrieved 29/11/2026 — restated"
+          ],
+          "text" : "Soak the chopped twigs in water for 2–3 days. Heat them in the soaking water to just below simmering for half an hour, let it cool overnight, then take out the twigs and strain the dye. Wet wool mordanted with alum at 8% of its weight and put it in, stirring well; warm it until hand-hot and leave it in for at least two hours or overnight, then rinse well. This neutral bath gives yellow. The colour is fairly fast: wash it in a pH-neutral detergent and keep it out of full sun."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Snapdragon Life, 'Natural Dyes: Dyeing wool with Plum bark' (UK; twigs from the saplings and suckers of a five-tree plum orchard, species not named), https://www.snapdragonlife.com/news/blog/natural-dyes--dyeing-wool-with-plum-bark/, retrieved 29/11/2026 — restated",
+            "Plants For A Future, 'Prunus domestica' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Prunus+domestica, retrieved 20/11/2026 — Other Uses: a yellow dye from the bark",
+            "Farm & Folk, 'Natural Dyeing with Apple Leaves and Bark' (Sara Buscaglia, 26/08/2025), https://www.farmandfolk.com/blog/2025/8/26/natural-dyeing-with-apple-leaves-and-bark, retrieved 29/11/2026 — the author's reply to a comment ('Plum bark and leaves will give similar shades'), restated"
+          ],
+          "text" : "Twigs and young stems (saplings and suckers), chopped into small pieces."
+        },
+        "recipes" : [
+          {
+            "method" : "Small pieces of plum twig; rainwater, or tap water left to settle overnight; a pail or large tub, dye pan and large sieve kept for dyeing; wool mordanted with alum at 8% of its weight. Soak the twigs in a tub of water for 2–3 days. Put the twigs and water in the dye pan and heat to just below simmering for half an hour, then let it cool overnight. Remove the twigs and strain the dye. Soak the mordanted wool, add it to the pan and stir well. Heat gently until hand-hot, then leave the wool in the pan for at least two hours, or overnight. Lift it out and rinse well.",
+            "sourceURL" : "https://www.snapdragonlife.com/news/blog/natural-dyes--dyeing-wool-with-plum-bark/",
+            "title" : "Plum twig yellow on wool"
+          }
+        ],
+        "warnings" : [
+          "Keep the tubs, pans and sieves you dye with for dyeing only, not for cooking."
         ]
       }
     ],
@@ -88131,7 +88287,8 @@
     ],
     "plannedUses" : [
       "dye",
-      "craft"
+      "craft",
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -88161,7 +88318,9 @@
       "Cards 24/11/2026: white poplar ↔ aspen — named confusion: Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 24/11/2026 — key couplets and genus notes, restated key couplets 2–3 ('Lvs hairy at first but soon glabrous and glaucous beneath; plants usually ♂ 7. *tremula' against 'Lvs whitish tomentose beneath, at least when young; plants usually ♀ 3', then 'Lvs persistently white-tomentose beneath 1. *alba'); NZPCN 'Populus tremula' similar taxa ('Leaves hairy at first but soon glabrous and glaucous beneath; plants usually male', NZ Plant Conservation Network, 'Populus tremula' (https://www.nzpcn.org.nz/flora/species/populus-tremula/, all rights reserved, restated), retrieved 24/11/2026). Tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus alba L.' (https://floraseries.landcareresearch.co.nz/taxa/2a19750f-07e0-4b44-811a-0d706c9ebb64), retrieved 24/11/2026 — abbreviations spelled out, restated (shoots white-tomentose; petiole 1.5–5 cm, slightly compressed; lamina on vegetative shoots with 3–5 lobulate or toothed primary lobes, 'always white, loosely tomentose below'; catkins ♀; all naturalised plants ♀ and one clone) and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 24/11/2026 — abbreviations spelled out, restated (shoots dark, slightly hairy at first; buds not viscid, glabrous; petiole 2–7 cm, strongly flattened; lvs hairy at first, soon glabrous, green above and glaucescent or glaucous below; margin coarsely crenate-serrate; catkins ♂; ♀ trees rare and only in cultivation). Both are wild in the South Island (white poplar 'especially E. areas', aspen 'Canterbury'). Risk 'unknown' on the card to aspen (one food record only, doNotEat), 'edible' on the reverse (white poplar is a careRequired famine-food entry). Grey poplar (Populus ×canescens) and American aspen (P. tremuloides) have no entries, so no cards (see the identification text).",
       "Photos 24/11/2026: New Zealand research-grade, not-captive iNaturalist observations of Populus alba (staged by Tools/fetch_catalogue_photos.py, manifest2645), viewed by eye on a contact sheet and kept by hand: white-poplar-1 ← staged 1 (https://www.inaturalist.org/observations/196724777, (c) Eric Knight, some rights reserved (CC BY)); white-poplar-2 ← staged 6 (https://www.inaturalist.org/observations/69445209, (c) Danielle, some rights reserved (CC BY)); white-poplar-3 ← staged 3 (https://www.inaturalist.org/observations/9911440, (c) hjcjim, some rights reserved (CC BY)); white-poplar-4 ← staged 7 (https://www.inaturalist.org/observations/205486855, no rights reserved); white-poplar-5 ← staged 2 (https://www.inaturalist.org/observations/210036280, (c) Arnim Littek, some rights reserved (CC BY)). Not kept: staged 4, 5, 8 (garden-side or planted settings, seedlings repeating kept frames, hands or fences filling the frame, or unclear).",
       "Months [] kept 24/11/2026 (owner: 'leave', asked whether to borrow black cottonwood's September–December spring window): no source dates the inner-bark harvest for white poplar.",
-      "Other uses, lead re-read 27/11/2026: none written. Plants For A Future 'Populus alba' (Other Uses: 'A yellow dye is obtained from the bark') names a part but gives no method. Months not applicable."
+      "Other uses, lead re-read 27/11/2026: none written. Plants For A Future 'Populus alba' (Other Uses: 'A yellow dye is obtained from the bark') names a part but gives no method. Months not applicable.",
+      "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
+      "Other uses, owner link round 29/11/2026 (genus check): bark dye written from Plants For A Future's yellow dye from white poplar bark with Natural Dye Store's method for barks (its own poplar trial is P. nigra bark). Seed-cotton spinning written from Permies (cottonwood seed cotton; the spinner adds that willow cotton spins too, shorter): New Zealand's white poplars bear capsules with dense, white, cottony hairs (Flora), released in October (Weedbusters), so fibre months [10]. Bud oil not written: the Flora gives white poplar's buds as white-felted and not viscid, and the oil is made from resinous buds. Dye months [] because no source dates the bark. Each use rests on one page with a method, so not ready to ship."
     ],
     "summary" : {
       "sources" : [
@@ -88177,7 +88336,62 @@
       "text" : "White poplar (Populus alba), also called silver poplar, silver-leaf poplar or abele, is a tall poplar of the willow family (Salicaceae) from southern and central Europe, western Asia and north Africa. Its inner bark is a famine food.\nIn New Zealand: It has been planted in many places but is generally regarded as undesirable because it suckers so strongly, which has produced large stands in coastal eastern South Island. It is on DOC's 2024 list of environmental weeds: it forms huge stands that keep native plants out, and its roots can clog watercourses. It spreads by suckers, which move with soil, planting and dumped garden waste; all the naturalised trees here are female and belong to one clone. The Flora of New Zealand records it as naturalised in both islands, especially in eastern areas."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Natural Dye Store, 'Dyeing with Bark Dyes' (Suzanne Dekel, 09/08/2025), https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes, retrieved 29/11/2026 — restated; the method is written for barks in general, and the poplar bark tried is sold as Populus nigra",
+            "Plants For A Future, 'Populus alba' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+alba, retrieved 24/11/2026 — Other Uses: 'A yellow dye is obtained from the bark'"
+          ],
+          "text" : "White poplar bark gives a yellow dye. Use at least half the fibre's weight in bark chips, up to the same weight, and soak them in tepid water for at least 12 hours (up to three days helps the tannins out). Heat the bath with the chips in it, then pour the dye off the chips. For wool or silk, hold it at about 60 °C for an hour and a half and let the fibre cool in the bath overnight; for cotton or linen, keep it at a low simmer for at least an hour and let it cool. Stir often to avoid patches. Bark is rich in tannin, so no mordant is needed. The bath can be reheated and used again, and soaked bark keeps a long while; skim off any mould."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Populus alba' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+alba, retrieved 24/11/2026 — Other Uses: 'A yellow dye is obtained from the bark'",
+            "Natural Dye Store, 'Dyeing with Bark Dyes' (Suzanne Dekel, 09/08/2025), https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes, retrieved 29/11/2026 — restated; the method is written for barks in general, and the poplar bark tried is sold as Populus nigra"
+          ],
+          "text" : "Bark, broken into chips."
+        },
+        "recipes" : [
+          {
+            "method" : "Bark chips at 50–100% of the fibre's dry weight; tepid water; fabric or yarn. Soak the chips in tepid water for at least 12 hours, ideally three days. Heat the bath with the chips in, then decant the dye from the chips. Wool and silk: heat to 60 °C for an hour and a half and let the fibre cool in the bath overnight. Cotton and linen: bring to a low simmer for at least an hour and let it cool. Stir regularly. Reheat the bath to dye more fibre.",
+            "sourceURL" : "https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes",
+            "title" : "Bark dye bath"
+          }
+        ],
+        "warnings" : [
+
+        ]
+      },
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+        },
+        "months" : [
+          10
+        ],
+        "parts" : {
+          "sources" : [
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus alba L.' (https://floraseries.landcareresearch.co.nz/taxa/2a19750f-07e0-4b44-811a-0d706c9ebb64), re-read 29/11/2026 — 'Buds white, with appressed tomentum, not viscid'; female catkins; 'Capsule containing dense, white, cottony hairs'",
+            "Weedbusters, 'White poplar' (https://www.weedbusters.org.nz/weed-information/white-poplar/, restated), retrieved 24/11/2026 — capsules release their seed in October",
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "The white, cottony hairs on the seeds, released when the female catkins' capsules split open in October."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
 
@@ -92547,7 +92761,7 @@
     ],
     "caution" : "doNotEat",
     "commonName" : "Yunnan poplar",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "No food record found for Yunnan poplar (Populus yunnanensis): Plants For A Future has no page for it (https://pfaf.org/user/Plant.aspx?LatinName=Populus+yunnanensis, retrieved 24/11/2026); the Flora of New Zealand, NZPCN, Biota, DOC and FRI Bulletin 124 give none",
@@ -92626,7 +92840,7 @@
       }
     ],
     "plannedUses" : [
-
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -92649,7 +92863,9 @@
       "Warnings 24/11/2026: 'No record of Yunnan poplar as food was found, so it is not given as food here.'",
       "Associations 24/11/2026: GloBI searches for Populus yunnanensis (all rows by target name, and the 50 catalogue fungi against it one by one) name no catalogue fungus (nearest: Omphalina pyxidata hasEctomycorrhizalHost, not in the catalogue); Biota's NZ host records (https://biotanz.landcareresearch.co.nz/scientific-names/c1646f45-62ad-4f71-a6ae-499faefd216b/associations) name Melampsora laricis-populina, Melampsora medusae, Merulius corium and Sphaceloma populi, none a catalogue fungus. No links made.",
       "Cards 24/11/2026: black cottonwood ↔ Yunnan poplar — named confusion: genus key couplet 8 (Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 24/11/2026 — key couplets and genus notes, restated: yunnanensis 'One year old shoots reddish purple or yellowish brown; lvs reddish brown when unfolding; lamina veins pink above' against trichocarpa 'One year old shoots brown; lvs green when unfolding; lamina veins green above'), and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus yunnanensis Dode' (https://floraseries.landcareresearch.co.nz/taxa/10c804c2-3684-4512-9e9e-bac2d6a439af), retrieved 24/11/2026 — abbreviations spelled out, restated ('distinguished from the other 2 balsam poplars described here by the pink lf veins and very glossy upper lf surface'). Other tests from the two accounts: Yunnan poplar lamina to 18 × 13.5 cm, base subcordate to cordate, glandless, catkins ♂ to 16 cm, petiole to c. 10 cm nearly terete and glabrous; black cottonwood lamina to 13-(18) × 10 cm, base broadly cuneate, truncate or slightly cordate, catkins ♂ to c. 10 cm (as on the black cottonwood entry, Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus trichocarpa' (https://floraseries.landcareresearch.co.nz/taxa/a353ec03-5266-4fad-b688-d8d85af48509), retrieved 24/11/2026 — abbreviations spelled out, restated). Both grow along New Zealand riverbanks (Flora: yunnanensis 'N.: Auckland; S.: Christchurch', 'Riverbanks'; trichocarpa 'S.: Christchurch', 'Riverbanks'). Owner ruling 24/11/2026: '3 sure'. Risk 'unknown' on the card to Yunnan poplar (no food record, doNotEat), 'edible' on the reverse.",
-      "Photos 24/11/2026: New Zealand research-grade, not-captive iNaturalist observations of Populus yunnanensis (staged by Tools/fetch_catalogue_photos.py, manifest2645), viewed by eye on a contact sheet and kept by hand: yunnan-poplar-1 ← staged 1 (https://www.inaturalist.org/observations/18406934, no rights reserved); yunnan-poplar-2 ← staged 2 (https://www.inaturalist.org/observations/77867363, (c) John Steel, some rights reserved (CC BY)); yunnan-poplar-3 ← staged 6 (https://www.inaturalist.org/observations/201994886, (c) Michael Morgan, some rights reserved (CC BY-NC)); yunnan-poplar-4 ← staged 5 (https://www.inaturalist.org/observations/145327084, (c) Pat Enright, some rights reserved (CC BY-NC)); yunnan-poplar-5 ← staged 4 (https://www.inaturalist.org/observations/71075762, (c) Svend Hansen, some rights reserved (CC BY)). Not kept: staged 3, 7, 8 (garden-side or planted settings, seedlings repeating kept frames, hands or fences filling the frame, or unclear)."
+      "Photos 24/11/2026: New Zealand research-grade, not-captive iNaturalist observations of Populus yunnanensis (staged by Tools/fetch_catalogue_photos.py, manifest2645), viewed by eye on a contact sheet and kept by hand: yunnan-poplar-1 ← staged 1 (https://www.inaturalist.org/observations/18406934, no rights reserved); yunnan-poplar-2 ← staged 2 (https://www.inaturalist.org/observations/77867363, (c) John Steel, some rights reserved (CC BY)); yunnan-poplar-3 ← staged 6 (https://www.inaturalist.org/observations/201994886, (c) Michael Morgan, some rights reserved (CC BY-NC)); yunnan-poplar-4 ← staged 5 (https://www.inaturalist.org/observations/145327084, (c) Pat Enright, some rights reserved (CC BY-NC)); yunnan-poplar-5 ← staged 4 (https://www.inaturalist.org/observations/71075762, (c) Svend Hansen, some rights reserved (CC BY)). Not kept: staged 3, 7, 8 (garden-side or planted settings, seedlings repeating kept frames, hands or fences filling the frame, or unclear).",
+      "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
+      "Other uses, owner link round 29/11/2026 (genus check): bud oil written because the Flora gives Yunnan poplar very viscid buds and strongly viscid, balsam-scented young shoots, the resinous buds the oil is made from; the species is not in Rosalee de la Forêt's list. Seed-cotton spinning not written: New Zealand's wild Yunnan poplars are male, female clones only in cultivation (Flora). Months [] (no New Zealand source dates the buds). Drafted again for the owner's use review; two pages give the method."
     ],
     "summary" : {
       "sources" : [
@@ -92665,7 +92881,37 @@
       "text" : "Yunnan poplar (Populus yunnanensis), also called Chinese poplar, is a large balsam poplar of the willow family (Salicaceae) from south-west China, with sticky, balsam-scented buds and young shoots.\nIn New Zealand: It has been very commonly planted for amenity, erosion control and windbreaks, especially in the North Island, partly because possums leave its foliage alone. The Flora of New Zealand says it is now often impossible to tell whether trees on riverbanks or by shelter belts were planted, and that it is apparently the balsam poplar most likely to grow wild, although it does not sucker as extensively as balm of Gilead poplar. It has hybridised spontaneously with a black poplar (Populus deltoides) at Waipukurau and Waitotara. DOC records it on its Weeds database but does not class it as a weed."
     },
     "uses" : [
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Rosalee de la Forêt, 'Cottonwood Uses and Plant Monograph', LearningHerbs, https://learningherbs.com/blog/cottonwood-uses (species covered: Populus balsamifera, P. trichocarpa, P. deltoides, P. fremontii, P. nigra), retrieved 29/11/2026 — restated; the healing uses on the page are not written",
+            "Scott Kloos, 'Black Cottonwood Begins the Yearly Harvest Cycle', The School of Forest Medicine (28/02/2017; monograph from his Pacific Northwest Medicinal Plants), https://forestmedicine.net/ecological-intelligence-blog/2017/2/28/black-cottonwood-begins (names Populus trichocarpa), retrieved 29/11/2026 — restated; its medicinal uses are not written"
+          ],
+          "text" : "Dry the buds for a few days to a week (longer in damp weather). Fill a jar about half full with them and top it up with oil, or use about 1 part dried buds by weight to 10 parts oil by volume; a light oil such as jojoba, apricot kernel or grapeseed suits face creams. Keep the jar somewhere warm for a couple of weeks, then in a cool dark place for several more weeks, up to a year, and strain the oil when it is needed. The resin sticks to hands and everything they touch; a little high-proof alcohol rubbed between the hands takes it off."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Rosalee de la Forêt, 'Cottonwood Uses and Plant Monograph', LearningHerbs, https://learningherbs.com/blog/cottonwood-uses (species covered: Populus balsamifera, P. trichocarpa, P. deltoides, P. fremontii, P. nigra), retrieved 29/11/2026 — restated; the healing uses on the page are not written",
+            "Scott Kloos, 'Black Cottonwood Begins the Yearly Harvest Cycle', The School of Forest Medicine (28/02/2017; monograph from his Pacific Northwest Medicinal Plants), https://forestmedicine.net/ecological-intelligence-blog/2017/2/28/black-cottonwood-begins (names Populus trichocarpa), retrieved 29/11/2026 — restated; its medicinal uses are not written",
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus yunnanensis Dode' (https://floraseries.landcareresearch.co.nz/taxa/10c804c2-3684-4512-9e9e-bac2d6a439af), re-read 29/11/2026 — 'Buds very viscid'; 'Young shoots strongly viscid and balsam-scented'; until recently all trees ♂, ♀ clones now in cultivation"
+          ],
+          "text" : "Leaf buds, gathered at the end of winter or the start of spring while still tightly closed, firm and thick with sticky resin; fallen branches are a good source."
+        },
+        "recipes" : [
+          {
+            "method" : "Dried resinous poplar buds, a clean jar and enough oil to fill it (olive oil, or a lighter oil such as jojoba, apricot kernel or grapeseed for face creams). Dry the buds for a few days to a week. Fill the jar about halfway with buds, then fill it to the top with oil. Leave it near a warm place, such as beside a wood burner, for a couple of weeks, then somewhere cool and dark for several more weeks or up to a year. Strain out the buds when you need the oil.",
+            "sourceURL" : "https://learningherbs.com/blog/cottonwood-uses",
+            "title" : "Cottonwood bud oil"
+          }
+        ],
+        "warnings" : [
+          "Poplar buds contain salicylates, the compounds aspirin comes from: anyone allergic to aspirin should not use them."
+        ]
+      }
     ],
     "warnings" : [
       "No record of Yunnan poplar as food was found, so it is not given as food here."
