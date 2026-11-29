@@ -120,8 +120,8 @@ source re-read (licence first) and the plan's rules applied before it is used.
 | Salsify (`salsify`) | Root latex as chewing gum; rabbit fodder. Medicinal (out of scope): latex on cuts | Useful Temperate Plants 'Tragopogon porrifolius'; CONECT-e |
 | Variegated thistle (`variegated-thistle`) | Flower heads and seeds as rennet for cheese; seed oil; bee forage, green manure; fodder. Medicinal (out of scope): silymarin | CONECT-e 'Silybum marianum'; Useful Temperate Plants; EMA HMPC monograph |
 | Beaked hawksbeard (`beaked-hawksbeard`) | Rosettes gathered for pig fodder | CONECT-e 'Crepis vesicaria' (Aceituno-Mata 2010) |
-| Sea celery (`sea-celery`) | After-sun and sensitive-skin care (claimed by a retailer, no source given). Medicinal (out of scope): anti-scorbutic, used by Cook | Warndu 'Sea Parsley – Parsley with a punch!'; Ngā Rauropi Whakaoranga 'Apium prostratum' |
-| Celery (`celery`) | Seed essential oil, used in the perfume industry | Wikipedia 'Celery' |
+| Sea celery (`sea-celery`) | After-sun and sensitive-skin care (claimed by a retailer, no source given; owner link round 30/11/2026: it is Native Extracts' commercial water extract, no home method, declined). Medicinal (out of scope): anti-scorbutic, used by Cook | Warndu 'Sea Parsley – Parsley with a punch!'; Ngā Rauropi Whakaoranga 'Apium prostratum' |
+| Celery (`celery`) | Seed essential oil, used in the perfume industry; commercial seed extract as a fragrance ingredient (Skintique Academy, owner link round 30/11/2026: no home method, declined) | Wikipedia 'Celery' |
 | Nasturtium (`nasturtium`) | Decoy (trap) plant in vegetable gardens: aphids, mites, caterpillars and whiteflies go to it first; a flower-and-leaf brew sprayed on plants against insects (one blog). Medicinal (out of scope): tincture, antibiotic, hair and skin claims | Yates NZ 'How to grow bright, edible and versatile Nasturtium'; Goodness is… 'nasturtiums – a tea, a pesto and a cure'; Practical Self Reliance 'Nasturtium Tincture' |
 | Broadleaf sea lettuce (`broadleaf-sea-lettuce`) | Fishing bait for blackfish (luderick) in New South Wales; Ulva biomass for land-based aquaculture (genus, not this species alone) | Milkwood 'Foraging + Eating Sea Lettuce'; The Forager's Year 'Sea lettuce (Ulva lactuca)'; Lawton et al. 2021, Algal Research 56: 102320 (abstract) |
 | Bog yellow cress (`bog-yellow-cress`) | Medicinal (out of scope): leaves antiscorbutic, possibly the plant de Surville's crew used in 1769; whole plant in traditional Chinese medicine | Useful Temperate Plants 'Rorippa palustris'; Ngā Rauropi Whakaoranga (L'Horne in McNab 1914); Mitochondrial DNA Part B 2024 (PMC11425686) |
@@ -600,6 +600,14 @@ cosmetics (Recreating the Country), and a seed-cleaning dust warning from the sa
 food source. Not written: inner-bark string and trunk-sap adhesive (no method), bark for pain (medical), fish stunning.
 The other three pages (Useful Tropical Plants, PFAF, HerbalGram) are *Dalbergia melanoxylon*, African blackwood, a
 different tropical tree not recorded in New Zealand. Fibre and craft stay planned.
+
+## Owner link round, sea celery and celery (30/11/2026)
+
+Two pages, nothing written. Native Extracts 'Sea Parsley Cellular Extract' is an Australian company's water extract of
+sea parsley sold as a cosmetic ingredient, with skin and hair claims and no home method; it is the retailer behind sea
+celery's after-sun lead, so sea celery's planned cosmetics is cleared and the entry ships again with no use. Skintique
+Academy's 'Apium Graveolens (Celery) Seed Extract' is a commercial seed extract classed as fragrance, with no method;
+celery's cosmetics stays declined.
 
 ## Recipe leads
 
