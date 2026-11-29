@@ -43078,7 +43078,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Kiokio",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Te Ara – the Encyclopedia of New Zealand, Rāwiri Taonui, 'Te ngahere – forest lore – Ground ferns' (page 7; CC BY-NC 3.0 NZ), https://teara.govt.nz/en/te-ngahere-forest-lore/page-7, read via Wayback (https://web.archive.org/web/20250506111825/https://teara.govt.nz/en/te-ngahere-forest-lore/page-7; the live page returns a bot check), retrieved 15/11/2026",
@@ -43152,7 +43152,7 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+
     ],
     "preparation" : {
       "sources" : [
@@ -43182,7 +43182,9 @@
       "Owner decision 15/11/2026 (owner, on Nic Low, Uprising p. 115: 'No, close it'): the book is not available; the Wikipedia citation of it stays unused and kiokio is unchanged.",
       "Ferns re-fill 17/11/2026 (owner /goal \"search the web and fill what you can for Ferns Greens & leaves group. stick to the rules\"): Recipes searched (Sonnet agent): none with amounts exists — only edibility notes (Tararua Tramping Club, PLAN.T, viriar.com; nativeplants.nz not a source). Wikipedia: no field cites it (reviewed 15/11).",
       "Other uses 27/11/2026: nothing written. Ngā Rauropi Whakaoranga 'Blechnum novae-zelandiae. Kiokio.', re-read 27/11/2026, lists the species among the ferns used for wrapping hāngī food; that is a cooking aid, so it is asked about, with no part or method given. Not used: fronds cut as bouquet foliage (ornamental, out of scope; The Style Aesthetic page and the Tararua Tramping Club June 2016 page were not re-read). Months left empty because no use was written.",
-      "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): wrapping hāngī food: Ngā Rauropi Whakaoranga 'Blechnum novae-zelandiae. Kiokio.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/7204cfec-16e6-4d34-989f-6df959aa6b1d, retrieved 27/11/2026 — restated ('Among ferns used for wrapping hangi food'); part not stated beyond the plant, no method. A cooking aid; owner to decide whether it counts as a craft use."
+      "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): wrapping hāngī food: Ngā Rauropi Whakaoranga 'Blechnum novae-zelandiae. Kiokio.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/7204cfec-16e6-4d34-989f-6df959aa6b1d, retrieved 27/11/2026 — restated ('Among ferns used for wrapping hangi food'); part not stated beyond the plant, no method. A cooking aid; owner to decide whether it counts as a craft use.",
+      "Owner link round 30/11/2026 (owner pasted 2 links, no instruction): Tararua Tramping Club, 'In The Hills' 2016-06 ('June in the hills with Barbara Mitcalfe and Chris Horne', first published in the Tararua Tramper vol. 88 no. 5, June 2016), https://www.ttc.org.nz/InTheHills/InTheHills2016-06, re-read 30/11/2026 — already the raw-or-cooked note in preparation; its one new detail, that Māori wrapped vegetables such as kūmara in kiokio fronds to flavour them in the hāngī, is the hāngī wrapping the owner left out on 27/11 and already in the summary; its stipe length (8–70 cm) conflicts with the Flora's 35–1150 mm, so the Flora stays; not used. Auckland Botanic Gardens, 'Blechnum minus' (swamp kiokio), https://www.aucklandbotanicgardens.co.nz/plants-for-auckland/plants/blechnum-minus/, retrieved 30/11/2026 — 'Very similar to Blechnum novae-zelandiae but with smaller, delicate foliage'; a page about another species, no food content. Checked with it: Flora of New Zealand 'Blechnum minus' (most similar to B. novae-zelandiae; separated by spindly form, swampy habitat, sterile laminae 80–1000 mm, 3–27 pinna pairs, concolorous scales), NZPCN 'Parablechnum minus' (2023 Not Threatened; Auckland 2025 Regionally At Risk – Regionally Declining; Northland 2026 Regionally Data Deficient) and Ngā Rauropi Whakaoranga 'Blechnum minus. Swamp kiokio.' (no food or use record), all retrieved 30/11/2026. No source names a foraging confusion; owner decision 30/11/2026: likeness only, no entry or card for swamp kiokio.",
+      "Other uses reviewed 30/11/2026: plannedUses ['craft'] cleared — its only lead was wrapping hāngī food (Ngā Rauropi Whakaoranga), which the owner left out on 27/11/2026; bouquet foliage is ornamental and out of scope. No use written. Kiokio was shipped before (8dc05aa), so it ships again with no use, as sea celery did (7e892a3)."
     ],
     "summary" : {
       "sources" : [
