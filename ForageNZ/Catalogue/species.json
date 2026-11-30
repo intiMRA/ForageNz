@@ -1972,6 +1972,18 @@
         "credit" : "no rights reserved",
         "fileName" : "aspen-6.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/114570213"
+      },
+      {
+        "caption" : "Suckering grove of young trees",
+        "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
+        "fileName" : "aspen-7.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/66509829"
+      },
+      {
+        "caption" : "Smooth, pale trunk",
+        "credit" : "(c) Alex Fergus, some rights reserved (CC BY)",
+        "fileName" : "aspen-8.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/277561002"
       }
     ],
     "plannedUses" : [
@@ -2008,7 +2020,8 @@
       "Cards 30/11/2026: aspen ↔ grey poplar (its hybrid with white poplar), separated at the Flora genus key couplet 2; tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 30/11/2026 — abbreviations spelled out, restated. Risk 'unknown' (doNotEat).",
       "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
       "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), added as a new fibre use; the entry was shipped, so it is a draft again for the use review. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ).",
-      "Other uses reviewed 30/11/2026, shipped (owner 30/11/2026: 'ship?'): shipped before, and every planned use is written (fibre)."
+      "Other uses reviewed 30/11/2026, shipped (owner 30/11/2026: 'ship?'): shipped before, and every planned use is written (fibre).",
+      "Photos 30/11/2026 (owner: 'get some photos that are equivalent to those', after sending a whole-tree photo and a bark close-up that could not be used — CC BY-SA and all rights reserved): a whole-tree and/or bark view added from iNaturalist research-grade, not-captive observations (staged by Tools/fetch_catalogue_photos.py --top-up, manifest2692), viewed by eye and kept by hand: aspen-7 ← staged 23 (https://www.inaturalist.org/observations/66509829, (c) reinderw, some rights reserved (CC BY-NC); Harewood, Christchurch, New Zealand); aspen-8 ← staged 21 (https://www.inaturalist.org/observations/277561002, (c) Alex Fergus, some rights reserved (CC BY); Nelson 7010, New Zealand). New Zealand frames."
     ],
     "summary" : {
       "sources" : [
@@ -93421,6 +93434,12 @@
         "credit" : "(c) Svend Hansen, some rights reserved (CC BY)",
         "fileName" : "yunnan-poplar-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/71075762"
+      },
+      {
+        "caption" : "Grey, fissured bark",
+        "credit" : "(c) Svend Hansen, some rights reserved (CC BY)",
+        "fileName" : "yunnan-poplar-6.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/71075762"
       }
     ],
     "plannedUses" : [
@@ -93454,7 +93473,8 @@
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (cosmetics).",
       "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
       "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), added as a new fibre use; the entry was shipped, so it is a draft again for the use review. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ).",
-      "Other uses reviewed 30/11/2026, shipped (owner 30/11/2026: 'ship?'): shipped before, and every planned use is written (cosmetics, fibre)."
+      "Other uses reviewed 30/11/2026, shipped (owner 30/11/2026: 'ship?'): shipped before, and every planned use is written (cosmetics, fibre).",
+      "Photos 30/11/2026 (owner: 'get some photos that are equivalent to those', after sending a whole-tree photo and a bark close-up that could not be used — CC BY-SA and all rights reserved): a whole-tree and/or bark view added from iNaturalist research-grade, not-captive observations (staged by Tools/fetch_catalogue_photos.py --top-up, manifest2692), viewed by eye and kept by hand: yunnan-poplar-6 ← staged 18 (https://www.inaturalist.org/observations/71075762, (c) Svend Hansen, some rights reserved (CC BY); Champion Street at Windley Street, Cannons Creek, Porirua 5024, New Zealand). New Zealand frame (the same observation as yunnan-poplar-5)."
     ],
     "summary" : {
       "sources" : [
@@ -94018,6 +94038,18 @@
         "credit" : "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
         "fileName" : "necklace-poplar-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/286705318"
+      },
+      {
+        "caption" : "Spreading tree, bare branches",
+        "credit" : "(c) Loïc Mathieu, some rights reserved (CC BY)",
+        "fileName" : "necklace-poplar-7.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/209352849"
+      },
+      {
+        "caption" : "Grey, deeply fissured bark",
+        "credit" : "(c) Veronica Wahl, some rights reserved (CC BY-NC)",
+        "fileName" : "necklace-poplar-8.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/17531667"
       }
     ],
     "plannedUses" : [
@@ -94052,7 +94084,8 @@
       "Cards 30/11/2026: necklace poplar ↔ Canadian poplar — Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated ('Some are more like the European parent, P. nigra and others more like the American parent, P. deltoides'; small wild populations in the Clutha riverbed 'where the putative parents, P. deltoides and P. nigra, grow in close proximity') and the genus key couplet 6, which separates the two on leaf-base glands, leaf-margin hairs and sex. Risk 'unknown' (Canadian poplar doNotEat); 'edible' on the reverse. Not carded: black cottonwood and balm of Gilead poplar (separated at key couplet 4 by very viscid, balsam-scented buds and whitish leaf undersides).",
       "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus deltoides (staged by Tools/fetch_catalogue_photos.py, manifest2677, manifest2678), viewed by eye on a contact sheet and kept by hand: necklace-poplar-1 ← staged 3 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-2 ← staged 4 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-3 ← staged 1 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-4 ← staged 5 (https://www.inaturalist.org/observations/286705318, (c) Sandy Wolkenberg, some rights reserved (CC BY); Webster, NY, US). Not kept: staged 2 (a seedling repeating staged 1), 6 and 8 (an aurora and a phone screen), 7 (fluff on the ground with no tree), 9 and 10 (bark, overseas, not needed). Non-NZ photograph: necklace-poplar-4 is from Webster, New York (the species' native range), kept because only one New Zealand observation is research grade and none shows the fruiting catkins; New Zealand's trees are one female clone of the same northern form (Flora: P. deltoides var. virginiana), and the Flora describes the same capsules with abundant long white hairs and cotton-like fluff here. It is the entry's only non-NZ photograph.",
       "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
-      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ).",
+      "Photos 30/11/2026 (owner: 'get some photos that are equivalent to those', after sending a whole-tree photo and a bark close-up that could not be used — CC BY-SA and all rights reserved): a whole-tree and/or bark view added from iNaturalist research-grade, not-captive observations (staged by Tools/fetch_catalogue_photos.py --top-up, manifest2693), viewed by eye and kept by hand: necklace-poplar-7 ← staged 8 (https://www.inaturalist.org/observations/209352849, (c) Loïc Mathieu, some rights reserved (CC BY); Saint-Hyacinthe, QC J2S 4Z4, Canadá — outside New Zealand); necklace-poplar-8 ← staged 17 (https://www.inaturalist.org/observations/17531667, (c) Veronica Wahl, some rights reserved (CC BY-NC); Alberta, Canada — outside New Zealand). No New Zealand tree or bark frame was left, so both come from the species' native range in Canada; habit and bark are the species' own and match the Flora's 'spreading branches' and 'grey and fissured' bark."
     ],
     "summary" : {
       "sources" : [
@@ -94362,6 +94395,12 @@
         "credit" : "(c) Andrianl, some rights reserved (CC BY-NC)",
         "fileName" : "canadian-poplar-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/330693465"
+      },
+      {
+        "caption" : "Spreading tree, upright branches",
+        "credit" : "(c) Jens Bokelaar, some rights reserved (CC BY-NC)",
+        "fileName" : "canadian-poplar-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/228113742"
       }
     ],
     "plannedUses" : [
@@ -94395,7 +94434,8 @@
       "Shipped 30/11/2026 with no use: a finished entry with no planned or written use cannot stay a draft (CatalogueTests 'Every draft is sourced and unfinished'); its PFAF Other Uses (rooting hormone, shelterbelt, wood, fuel) are all out of scope.",
       "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
       "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), added as a new fibre use; the entry was shipped, so it is a draft again for the use review. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ).",
-      "Other uses reviewed 30/11/2026, shipped (owner 30/11/2026: 'ship?'): shipped before, and every planned use is written (fibre)."
+      "Other uses reviewed 30/11/2026, shipped (owner 30/11/2026: 'ship?'): shipped before, and every planned use is written (fibre).",
+      "Photos 30/11/2026 (owner: 'get some photos that are equivalent to those', after sending a whole-tree photo and a bark close-up that could not be used — CC BY-SA and all rights reserved): a whole-tree and/or bark view added from iNaturalist research-grade, not-captive observations (staged by Tools/fetch_catalogue_photos.py --top-up, manifest2693), viewed by eye and kept by hand: canadian-poplar-5 ← staged 30 (https://www.inaturalist.org/observations/228113742, (c) Jens Bokelaar, some rights reserved (CC BY-NC); Epirus, Epirus and Western Macedonia, GR — outside New Zealand). No New Zealand whole-tree frame was offered, so this one is from Greece; the hybrid is planted widely in Europe and the frame matches the Flora's 'upright to spreading' habit."
     ],
     "summary" : {
       "sources" : [
