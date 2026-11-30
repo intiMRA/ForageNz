@@ -836,3 +836,8 @@ summary already says. The owner's Pinterest screenshot (unsourced 'Detox & Natur
 unwritten on both: Useful Temperate Plants' leaf extract in cosmetics is recorded for *L. virosa* only (a commercial ingredient, no
 home method), so prickly lettuce's planned cosmetics has no lead at all. Both stay drafts (both shipped before, at 8dc05aa).
 Owner chose to clear both (30/11/2026: 'yeah'); prickly and wild lettuce ship again with no use.
+
+**Larches (30/11/2026).** Larch and Japanese larch had planned craft resting only on "tannin" in their plan rows (the 29/11 tannin
+false-tag list); the rows are otherwise forestry (resin for wood preservatives and varnish, timber, shelterbelts, fire-breaks) with no
+home method. Owner agreed they are not relevant and said 'ship': plannedUses cleared on both; larch ships again, Japanese larch ships
+for the first time, both with no use.
