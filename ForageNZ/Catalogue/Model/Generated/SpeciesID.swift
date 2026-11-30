@@ -253,7 +253,6 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case larch = "larch"
     case larchBolete = "larch-bolete"
     case largeSeededCoprosma = "large-seeded-coprosma"
-    case lawsonCypress = "lawson-cypress"
     case leastYellowSorrel = "least-yellow-sorrel"
     case leatherleafMahonia = "leatherleaf-mahonia"
     case lemonBalm = "lemon-balm"
