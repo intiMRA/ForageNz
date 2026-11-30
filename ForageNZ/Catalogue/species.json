@@ -57081,7 +57081,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Pale willow weed",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Polygonum lapathifolium' (https://pfaf.org/user/Plant.aspx?LatinName=Polygonum+lapathifolium, retrieved 11/11/2026; the Persicaria+lapathifolia URL returns an empty record) — one source with Useful Temperate Plants and Useful Tropical Plants (https://tropical.theferns.info/viewtropical.php?id=Persicaria+lapathifolia, retrieved 11/11/2026) — 'Young leaves - raw or cooked' (its refs 105 Tanaka 1976, 177 Kunkel 1984); Useful Tropical Plants adds 'Eaten as a vegetable' (its ref 398, Ruffo, Birnie & Tengnäs 2002, Edible Wild Plants of Tanzania)",
@@ -57159,8 +57159,7 @@
       }
     ],
     "plannedUses" : [
-      "dye",
-      "cosmetics"
+
     ],
     "preparation" : {
       "sources" : [
@@ -57192,7 +57191,8 @@
       "Other uses, leads re-read 27/11/2026: none written. Plants For A Future 'Polygonum lapathifolium' (Other Uses: 'The plant produces a soft white mass, a froth like that of soap. It is used for bathing and washing clothes') names the whole plant and its use but gives no preparation, so the soap froth is recorded as not used (borderline; the owner may decide otherwise). Native American Ethnobotany uses for this species are medicinal and ceremonial only. Jenny Dean's indigo pages are about Persicaria tinctoria, a different species, so they do not apply. Months not applicable.",
       "Planned uses corrected 28/11/2026 (owner: 'I think the Fibre in the resources ... double check'): 'fibre' was planned by Tools/use_leads.py matching a word in a plan lead that is not a fibre use (a textile or paper named as what a dye was used on, clothes or clothing, a stringed instrument, papers to read, or fronds lining a cooking basket); no lead for this entry gives a fibre use, so fibre is no longer planned. Planned uses now: dye, cosmetics.",
       "Owner link round 30/11/2026 (indigo): Botanical Colors, Rebecca Desnos, Natural Dye Store and Ellis Textiles indigo pages read 30/11/2026; their fresh-leaf and vat methods are for Persicaria tinctoria (Japanese indigo), Indigofera and woad, not this species, so nothing written; planned dye unchanged.",
-      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. No dye record found anywhere. The soap froth is still one line with no preparation: Oklahoma Wildflowers 'Pale Smartweed' (16/09/2009, http://oklahomawildflowers.blogspot.com/2009/09/pale-smartweed.html) says the lather 'may be used as soap substitute for washing', uncited; Practical Plants and Useful Tropical Plants copy PFAF, whose froth line sits under medicinal uses (applied to burns, out of scope). Searched with a Sonnet research agent, Mairet checked by hand."
+      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. No dye record found anywhere. The soap froth is still one line with no preparation: Oklahoma Wildflowers 'Pale Smartweed' (16/09/2009, http://oklahomawildflowers.blogspot.com/2009/09/pale-smartweed.html) says the lather 'may be used as soap substitute for washing', uncited; Practical Plants and Useful Tropical Plants copy PFAF, whose froth line sits under medicinal uses (applied to burns, out of scope). Searched with a Sonnet research agent, Mairet checked by hand.",
+      "Other uses reviewed 30/11/2026 (owner: 'yes'): planned dye and cosmetics cleared. No dye record exists, and its soap-froth lead (PFAF, Oklahoma Wildflowers) gives no preparation (search of 30/11/2026). Shipped before it was drafted for uses on 26/11/2026, so it ships again with no use, as blue morning glory did."
     ],
     "summary" : {
       "sources" : [
@@ -84861,7 +84861,7 @@
     ],
     "caution" : "doNotEat",
     "commonName" : "Tūtunawai",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "No New Zealand or Māori food record found (Ngā Rauropi Whakaoranga medicinal only; Knox 2013, NZPCN and the NZ Floras none). Two African famine-food records exist — Useful Temperate Plants, 'Persicaria decipiens' (https://temperate.theferns.info/plant/Persicaria+decipiens, retrieved 11/11/2026; same database as Plants For A Future, one source — https://pfaf.org/user/Plant.aspx?LatinName=Persicaria+decipiens and the Polygonum+decipiens URL return empty records) — leaves raw or cooked (Kunkel 1984), young leaves and shoots boiled and served with a staple (Ruffo et al. 2002, Edible Wild Plants of Tanzania); Useful Tropical Plants (https://tropical.theferns.info/viewtropical.php?id=Persicaria+decipiens, same database) adds 'slimy, coarse and not very popular … mainly eaten as a famine food' citing PROTA; PROTA (Plant Resources of Tropical Africa), 'Persicaria decipiens' (Grubben & Denton eds, Vegetables, 2004), via Pl@ntUse, https://plantuse.plantnet.org/en/Persicaria_decipiens_(PROTA), retrieved 11/11/2026 — 'In Africa and elsewhere, the leaves of Persicaria decipiens are locally eaten as a cooked vegetable, but usually considered a famine food' — and the Flora vol. IV records it as possibly poisonous (Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Polygonum salicifolium Willd.' (https://floraseries.landcareresearch.co.nz/taxa/39b1516a-9112-4a35-b29f-a17e79fb7a42, retrieved 11/11/2026)), so none is given"
@@ -84945,8 +84945,7 @@
       }
     ],
     "plannedUses" : [
-      "dye",
-      "cosmetics"
+
     ],
     "preparation" : {
       "sources" : [
@@ -84972,7 +84971,8 @@
       "Lookalike card to the new willow weed draft (owner 11/11/2026). Named confusion: Massey University, New Zealand Weeds Database, 'Willow weed' (https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/our-research/themes-and-research-strengths/plant-science-research/new-zealand-weeds-database/willow-weed/, retrieved 11/11/2026, all rights reserved, restated) — swamp willow weed (Persicaria decipiens, tūtunāwai), 'Another closely related weed that looks similar to willow weed'. Tests from the Flora of New Zealand vol. IV descriptions of both ('Polygonum salicifolium Willd.', https://floraseries.landcareresearch.co.nz/taxa/39b1516a-9112-4a35-b29f-a17e79fb7a42; 'Polygonum persicaria L.', https://floraseries.landcareresearch.co.nz/taxa/b9be6afd-89f9-4e77-aa7f-68fdbb79a2b9; genus key couplet 13, https://floraseries.landcareresearch.co.nz/taxa/4eb89843-2b12-405d-8562-0002dfe90fde; retrieved 11/11/2026): habit and rooting, habitat, spike length, slenderness and branching; the overlaps (eglandular pink to whitish flowers, dark leaf markings, fringed green or pinkish ochreae, nut size) stated; rooting hedged from Flora of North America ('roots also often arising from proximal nodes') and Massey (scrambles on bare ground). Risk edible: willow weed is careRequired. Note for the lead: the third warning on this page names only water pepper; willow weed could be added there if wanted. Owner link round on tūtunawai 11/11/2026 (lookalike draft, owner 11/11/2026).",
       "Other uses, leads re-read 27/11/2026: none written. Ngā Rauropi Whakaoranga's 'Persicaria decipiens. Tūtunāwai. Swamp willow weed.' search result lists only a medicinal record (roots in decoction, O'Carroll 1884); Plants For A Future 'Persicaria decipiens' (https://pfaf.org/user/Plant.aspx?LatinName=Persicaria+decipiens) returns an empty Other Uses record. The Jenny Dean indigo pages are about Persicaria tinctoria, a different species of the genus, so they do not apply. Months not applicable.",
       "Owner link round 30/11/2026 (indigo): Botanical Colors, Rebecca Desnos, Natural Dye Store and Ellis Textiles indigo pages read 30/11/2026; their fresh-leaf and vat methods are for Persicaria tinctoria (Japanese indigo), Indigofera and woad, not this species, so nothing written; planned dye unchanged.",
-      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. Ngā Rauropi Whakaoranga still lists only the medicinal root decoction (O'Carroll 1884, out of scope); no dye, soap or cosmetic record in any page searched. Searched with a Sonnet research agent, Mairet checked by hand."
+      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. Ngā Rauropi Whakaoranga still lists only the medicinal root decoction (O'Carroll 1884, out of scope); no dye, soap or cosmetic record in any page searched. Searched with a Sonnet research agent, Mairet checked by hand.",
+      "Other uses reviewed 30/11/2026 (owner: 'yes'): planned dye and cosmetics cleared. No dye or cosmetic record exists; Ngā Rauropi Whakaoranga lists only a medicinal use (search of 30/11/2026). Shipped before it was drafted for uses on 26/11/2026, so it ships again with no use, as blue morning glory did."
     ],
     "summary" : {
       "sources" : [
@@ -86902,7 +86902,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Water pepper",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Polygonum hydropiper' (https://pfaf.org/user/Plant.aspx?LatinName=Polygonum+hydropiper, retrieved 11/11/2026; the Persicaria+hydropiper URL returns an empty record) — one source with Useful Temperate Plants — leaves and stems raw or cooked, peppery condiment, very hot; sprouted seeds and seedlings as garnish; seed as pepper substitute",
@@ -86994,8 +86994,7 @@
       }
     ],
     "plannedUses" : [
-      "dye",
-      "cosmetics"
+
     ],
     "preparation" : {
       "sources" : [
@@ -87040,7 +87039,8 @@
       "Pinks group standards check 11/11/2026 (Wikipedia review; Flora of New Zealand vol. IV page re-read 11/11/2026; Knox 2013 searched with the PDF tool — no text on this species): edible parts and preparation — Wikipedia 'Persicaria hydropiper' Uses is cited only for its referenced food records (Sanderson & Renfrew 2005; Moerman 1998; Elias & Dykeman 2009); the Flora gives no food use, only 'Possibly poisonous (Connor 1977)', which is on the page as a warning. Kept.",
       "Other uses, leads re-read 27/11/2026: none written. Plants For A Future 'Polygonum hydropiper' (Other Uses: 'A yellow-gold dye is obtained from the stalks') and Eatweeds 'The traditional and modern uses of water pepper' (Other uses: 'The stalks produce a yellow dye') both name a part (stalks) but give no method, so the dye is not a use. The 2014 review (PMC4009190) records fish poison and natural dye use in Arunachal Pradesh without a method. Jenny Dean's indigo pages are about Persicaria tinctoria, a different species, so they do not apply. Months not applicable.",
       "Owner link round 30/11/2026 (indigo): Botanical Colors, Rebecca Desnos, Natural Dye Store and Ellis Textiles indigo pages read 30/11/2026; their fresh-leaf and vat methods are for Persicaria tinctoria (Japanese indigo), Indigofera and woad, not this species, so nothing written; planned dye unchanged.",
-      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. Species-named but method-less: Mairet, 'A Book on Vegetable Dyes' (Gutenberg 50079, read 30/11/2026) lists 'Polygonum Hydropiper' among yellow dye plants; the Jörlin dissertation article (Hofmann-de Keijzer, Heritage 2023, 403 here) records wool mordanted with alum, no recipe; The Plant Lady 'Natural Dye Table' PDF (https://www.theplantlady.net/resources/Natural%20Dye%20Table.pdf) gives 'Leaves Stems — Yellow' with no mordant or method; Eatweeds already recorded. Japanese and Chinese searches found no species dye method. Searched with a Sonnet research agent, Mairet checked by hand."
+      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. Species-named but method-less: Mairet, 'A Book on Vegetable Dyes' (Gutenberg 50079, read 30/11/2026) lists 'Polygonum Hydropiper' among yellow dye plants; the Jörlin dissertation article (Hofmann-de Keijzer, Heritage 2023, 403 here) records wool mordanted with alum, no recipe; The Plant Lady 'Natural Dye Table' PDF (https://www.theplantlady.net/resources/Natural%20Dye%20Table.pdf) gives 'Leaves Stems — Yellow' with no mordant or method; Eatweeds already recorded. Japanese and Chinese searches found no species dye method. Searched with a Sonnet research agent, Mairet checked by hand.",
+      "Other uses reviewed 30/11/2026 (owner: 'yes'): planned dye and cosmetics cleared. Its dye leads (PFAF and Eatweeds' yellow from the stalks, Mairet's list, the Jörlin dissertation, a dye table's 'leaves stems — yellow') name the species but give no method, and no cosmetic lead exists (search of 30/11/2026). Shipped before it was drafted for uses on 26/11/2026, so it ships again with no use, as blue morning glory did."
     ],
     "summary" : {
       "sources" : [
@@ -91214,7 +91214,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Willow weed",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Polygonum persicaria' (https://pfaf.org/user/Plant.aspx?LatinName=Polygonum+persicaria, retrieved 11/11/2026; the Persicaria+maculosa URL returns an empty record) — one source with Useful Temperate Plants — leaves and young shoots raw or cooked",
@@ -91313,8 +91313,7 @@
       }
     ],
     "plannedUses" : [
-      "dye",
-      "cosmetics"
+
     ],
     "preparation" : {
       "sources" : [
@@ -91357,7 +91356,8 @@
       "Wikipedia review re-confirmed 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): article edit history read at https://en.wikipedia.org/w/index.php?title=<article>&action=history, retrieved 21/11/2026 — 'Persicaria maculosa' was last edited 25/08/2026 (revision 1371184000), before the 11/11/2026 review, so that review was made against today's text. The dated review stands; no change.",
       "Other uses, leads re-read 27/11/2026: none written. Plants For A Future 'Polygonum persicaria' (Other Uses: 'A yellow dye is obtained from the plant when alum is used as a mordant') and Wikipedia 'Persicaria maculosa' ('A yellow dye can be produced from this plant with alum used as a mordant') name a mordant but give no part-by-part preparation (no steps for the dye bath), so the dye is recorded as not used (borderline; the owner may decide otherwise). Jenny Dean's indigo pages are about Persicaria tinctoria, a different species, so they do not apply. Months not applicable.",
       "Owner link round 30/11/2026 (indigo): Botanical Colors, Rebecca Desnos, Natural Dye Store and Ellis Textiles indigo pages read 30/11/2026; their fresh-leaf and vat methods are for Persicaria tinctoria (Japanese indigo), Indigofera and woad, not this species, so nothing written; planned dye unchanged.",
-      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. Species-named but method-less: Ethel Mairet, 'A Book on Vegetable Dyes' (Project Gutenberg 50079, mirrorservice.org copy, read 30/11/2026) lists 'Polygonum Persecaria' among yellow dye plants with no part or method; Hofmann-de Keijzer, 'Plantae tinctoriae: The 1759 Dissertation on Dye Plants by Engelbert Jörlin', Heritage (MDPI) 2023 (https://www.mdpi.com/2571-9408/6/2/81; 403 here, quote via search: P. maculosa and P. hydropiper 'dye woolen cloths, mordanted with alum') gives no weights or times; The Woolery 'Guide to natural dyes' lists it under yellows with only a generic alum step. PFAF's alum-yellow line stays unwritten. Searched with a Sonnet research agent, Mairet checked by hand."
+      "Other uses search 30/11/2026 (owner: 'Persicaria need cosmetic and dye recipes that seem hard to find have a look'; the owner's five links that day were all willow, Salix, not willow weed): no dye method or cosmetic preparation found for this species. Species-named but method-less: Ethel Mairet, 'A Book on Vegetable Dyes' (Project Gutenberg 50079, mirrorservice.org copy, read 30/11/2026) lists 'Polygonum Persecaria' among yellow dye plants with no part or method; Hofmann-de Keijzer, 'Plantae tinctoriae: The 1759 Dissertation on Dye Plants by Engelbert Jörlin', Heritage (MDPI) 2023 (https://www.mdpi.com/2571-9408/6/2/81; 403 here, quote via search: P. maculosa and P. hydropiper 'dye woolen cloths, mordanted with alum') gives no weights or times; The Woolery 'Guide to natural dyes' lists it under yellows with only a generic alum step. PFAF's alum-yellow line stays unwritten. Searched with a Sonnet research agent, Mairet checked by hand.",
+      "Other uses reviewed 30/11/2026 (owner: 'yes'): planned dye and cosmetics cleared. Its dye leads (PFAF's alum yellow, Mairet's list, the 1759 Jörlin dissertation) name the species but give no method, and no cosmetic lead exists (search of 30/11/2026). Shipped before it was drafted for uses on 26/11/2026, so it ships again with no use, as blue morning glory did."
     ],
     "summary" : {
       "sources" : [

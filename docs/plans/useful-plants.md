@@ -860,3 +860,4 @@ bought Teri Dyes), Sóley Organics (*S. phylicifolia* commercial skincare on med
 Persicaria search for the four willow weeds: only species-named lists with no method (Mairet's yellow list; Jörlin 1759 via
 Hofmann-de Keijzer 2023, alum on wool; Plant Lady table 'leaves stems — yellow'); pale willow weed's froth still has no preparation;
 tūtunāwai has only a medicinal record. Nothing written.
+Owner 30/11/2026: 'yes' — planned dye and cosmetics cleared on the four willow weeds; all four ship again with no use.
