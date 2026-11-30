@@ -1887,7 +1887,7 @@
     ],
     "caution" : "doNotEat",
     "commonName" : "Aspen",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Populus tremula' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+tremula, retrieved 24/11/2026",
@@ -1975,7 +1975,7 @@
       }
     ],
     "plannedUses" : [
-
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -2006,7 +2006,8 @@
       "Planned fibre removed 29/11/2026 (owner: 'I think the fiber claims that you have for aspen are false?'): no source gives aspen a fibre use. Plants For A Future, 'Populus tremula' (https://pfaf.org/user/Plant.aspx?LatinName=Populus+tremula, re-read 29/11/2026) lists shelterbelt, clay-soil improvement, wood, paper and charcoal only, and mentions seed fluff only in reader comments; seed-cotton spinning needs female trees, which the Flora gives as rare and only in cultivation here; Permies 'Aspen bark - just a thought...' asks about inner-bark fibre and gives no method. The tag came from the poplar link round's fibre pages, not from an aspen record.",
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (none).",
       "Cards 30/11/2026: aspen ↔ grey poplar (its hybrid with white poplar), separated at the Flora genus key couplet 2; tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 30/11/2026 — abbreviations spelled out, restated. Risk 'unknown' (doNotEat).",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), added as a new fibre use; the entry was shipped, so it is a draft again for the use review. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -2021,7 +2022,32 @@
       "text" : "Aspen (Populus tremula), also called European aspen, is a poplar of the willow family (Salicaceae) from temperate Eurasia, named for its leaves that tremble in the slightest breeze. 'Quaking aspen' is also the usual name of an American species, P. tremuloides.\nIn New Zealand: It is planted occasionally, particularly in the South Island and the colder parts of the North Island. The Flora of New Zealand records it forming dense stands in a few places in Canterbury, in pastures beside old plantations and shrubberies; most of this is suckers from planted trees, and the wild trees are almost all male, because female trees are rare and seen only in cultivation. DOC records it on its Weeds database but does not class it as a weed."
     },
     "uses" : [
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
+        },
+        "months" : [
+          9,
+          10,
+          11
+        ],
+        "parts" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner bark, peeled from living branches in spring while the sap is up."
+        },
+        "recipes" : [
 
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "Too little evidence of aspen as food was found, so it is not given as food here."
@@ -3240,7 +3266,8 @@
       "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
       "Other uses, owner link round 29/11/2026 (genus check): bud oil written because the Flora gives this poplar very viscid buds and balsam-scented young leaves, and its parents (probably P. deltoides and P. balsamifera) are both in Rosalee de la Forêt's species list; 'balm of Gilead' is also the name she gives the resin. Seed-cotton spinning (Permies) written because the New Zealand clone, though female only, produces capsules and rudimentary seed with long white silky hairs (Flora). Months [] on both: no source dates the buds in New Zealand, and the Flora gives only flowering (September). Plants For A Future's pot-pourri buds are not written (pot-pourri is written only on the owner's approval). Drafted again for the owner's use review; the fibre rests on one page, so not ready to ship.",
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (cosmetics, fibre).",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -3290,19 +3317,23 @@
         "kind" : "fibre",
         "method" : {
           "sources" : [
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree.\nInner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
         },
         "months" : [
-
+          9,
+          10,
+          11
         ],
         "parts" : {
           "sources" : [
             "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×gileadensis Rouleau' (https://floraseries.landcareresearch.co.nz/taxa/522bff74-48fd-4e28-a9bb-47d81dc990a9), re-read 29/11/2026 — 'Buds very viscid'; 'Young lvs very aromatic (balsam-scented)'; 'only known as a ♀ clone'; 'Capsules and rudimentary seed with long white silky hairs are produced'",
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "The long, white, silky hairs on the rudimentary seed, released when the capsules of the female catkins split open."
+          "text" : "The long, white, silky hairs on the rudimentary seed, released when the capsules of the female catkins split open. Inner bark, peeled from living branches in spring while the sap is up."
         },
         "recipes" : [
 
@@ -6115,7 +6146,8 @@
       "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
       "Other uses, owner link round 29/11/2026: cosmetics (bud-infused oil for face creams) from Rosalee de la Forêt (species list includes P. trichocarpa) with Scott Kloos's 1 to 10 ratio (names P. trichocarpa); the aspirin warning is Rosalee de la Forêt's. Months [] because the sources date the buds only by northern seasons (end of winter, start of spring) and no New Zealand source dates them. Seed-cotton spinning not written: every wild black cottonwood in New Zealand is male (Flora), so there is no seed cotton. Two pages give the bud oil, but the fibre and craft uses still rest on PFAF alone, so the entry is not ready to ship.",
       "Other uses reviewed 30/11/2026 (owner 30/11/2026: '1 sure' to clearing the unwritten kind and shipping): planned dye cleared — Plants For A Future gives a yellow dye from the buds with no method, and no other lead was found; fibre, craft and cosmetics are written. Shipped before (8dc05aa), so it ships again.",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -6134,9 +6166,10 @@
         "kind" : "fibre",
         "method" : {
           "sources" : [
-            "Plants For A Future, 'Populus trichocarpa' (Other Uses: 'The inner bark has been shredded, spun together with red or yellow cedar inner bark ... and used as a twine'), https://pfaf.org/user/Plant.aspx?LatinName=Populus+trichocarpa, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Populus trichocarpa' (Other Uses: 'The inner bark has been shredded, spun together with red or yellow cedar inner bark ... and used as a twine'), https://pfaf.org/user/Plant.aspx?LatinName=Populus+trichocarpa, retrieved 27/11/2026 — restated",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "The inner bark is shredded and spun together with the inner bark of cedar (red or yellow cedar, Thuja plicata, Juniperus or Chamaecyparis nootkatensis) into a twine."
+          "text" : "The inner bark is shredded and spun together with the inner bark of cedar (red or yellow cedar, Thuja plicata, Juniperus or Chamaecyparis nootkatensis) into a twine.\nInner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
         },
         "months" : [
           9,
@@ -6146,9 +6179,10 @@
         ],
         "parts" : {
           "sources" : [
-            "Plants For A Future, 'Populus trichocarpa' (Other Uses: 'The inner bark has been shredded, spun together with red or yellow cedar inner bark ... and used as a twine'), https://pfaf.org/user/Plant.aspx?LatinName=Populus+trichocarpa, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Populus trichocarpa' (Other Uses: 'The inner bark has been shredded, spun together with red or yellow cedar inner bark ... and used as a twine'), https://pfaf.org/user/Plant.aspx?LatinName=Populus+trichocarpa, retrieved 27/11/2026 — restated",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "Inner bark."
+          "text" : "Inner bark. Inner bark, peeled from living branches in spring while the sap is up."
         },
         "recipes" : [
 
@@ -88857,7 +88891,8 @@
       "Other uses, owner link round 29/11/2026 (genus check): bark dye written from Plants For A Future's yellow dye from white poplar bark with Natural Dye Store's method for barks (its own poplar trial is P. nigra bark). Seed-cotton spinning written from Permies (cottonwood seed cotton; the spinner adds that willow cotton spins too, shorter): New Zealand's white poplars bear capsules with dense, white, cottony hairs (Flora), released in October (Weedbusters), so fibre months [10]. Bud oil not written: the Flora gives white poplar's buds as white-felted and not viscid, and the oil is made from resinous buds. Dye months [] because no source dates the bark. Each use rests on one page with a method, so not ready to ship.",
       "Cards 30/11/2026: white poplar ↔ grey poplar, now that grey poplar has an entry (it replaces the 24/11 note that it had none). Named confusion and tests: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated ('only distinguishable from P. alba by the difference in lf indumentum'); genus key couplet 3. Risk 'unknown' (grey poplar is doNotEat).",
       "Other uses reviewed 30/11/2026 (owner 30/11/2026: '1 sure' to clearing the unwritten kind and shipping): planned craft cleared — its only lead was Plants For A Future's rooting hormone from the shoots, not an approved craft item; dye and fibre are written. Shipped before (8dc05aa), so it ships again.",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -88907,20 +88942,24 @@
         "kind" : "fibre",
         "method" : {
           "sources" : [
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree.\nInner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
         },
         "months" : [
-          10
+          9,
+          10,
+          11
         ],
         "parts" : {
           "sources" : [
             "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus alba L.' (https://floraseries.landcareresearch.co.nz/taxa/2a19750f-07e0-4b44-811a-0d706c9ebb64), re-read 29/11/2026 — 'Buds white, with appressed tomentum, not viscid'; female catkins; 'Capsule containing dense, white, cottony hairs'",
             "Weedbusters, 'White poplar' (https://www.weedbusters.org.nz/weed-information/white-poplar/, restated), retrieved 24/11/2026 — capsules release their seed in October",
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "The white, cottony hairs on the seeds, released when the female catkins' capsules split open in October."
+          "text" : "The white, cottony hairs on the seeds, released when the female catkins' capsules split open in October. Inner bark, peeled from living branches in spring while the sap is up."
         },
         "recipes" : [
 
@@ -93304,7 +93343,7 @@
     ],
     "caution" : "doNotEat",
     "commonName" : "Yunnan poplar",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "No food record found for Yunnan poplar (Populus yunnanensis): Plants For A Future has no page for it (https://pfaf.org/user/Plant.aspx?LatinName=Populus+yunnanensis, retrieved 24/11/2026); the Flora of New Zealand, NZPCN, Biota, DOC and FRI Bulletin 124 give none",
@@ -93383,7 +93422,8 @@
       }
     ],
     "plannedUses" : [
-      "cosmetics"
+      "cosmetics",
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -93410,7 +93450,8 @@
       "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
       "Other uses, owner link round 29/11/2026 (genus check): bud oil written because the Flora gives Yunnan poplar very viscid buds and strongly viscid, balsam-scented young shoots, the resinous buds the oil is made from; the species is not in Rosalee de la Forêt's list. Seed-cotton spinning not written: New Zealand's wild Yunnan poplars are male, female clones only in cultivation (Flora). Months [] (no New Zealand source dates the buds). Drafted again for the owner's use review; two pages give the method.",
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (cosmetics).",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), added as a new fibre use; the entry was shipped, so it is a draft again for the use review. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -93455,6 +93496,32 @@
         ],
         "warnings" : [
           "Poplar buds contain salicylates, the compounds aspirin comes from: anyone allergic to aspirin should not use them."
+        ]
+      },
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
+        },
+        "months" : [
+          9,
+          10,
+          11
+        ],
+        "parts" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner bark, peeled from living branches in spring while the sap is up."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
         ]
       }
     ],
@@ -93757,7 +93824,8 @@
       }
     ],
     "plannedUses" : [
-      "dye"
+      "dye",
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -93785,7 +93853,8 @@
       "Cards 30/11/2026: Lombardy poplar ↔ Canadian poplar (its hybrid with necklace poplar; Flora: some clones 'more like the European parent, P. nigra'), separated at the genus key couplet 5 ('Plant columnar or fastigiate; lvs without glands …; lamina ± rhombic' against 'spreading to almost upright but not columnar … lamina broad-ovate to broadly deltoid'). Risk 'unknown' both ways.",
       "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus nigra (staged by Tools/fetch_catalogue_photos.py, manifest2677), viewed by eye on a contact sheet and kept by hand: lombardy-poplar-1 ← staged 1 (https://www.inaturalist.org/observations/128588353, no rights reserved; Te Waipounamu/South Island, Ward, Marlborough, NZ); lombardy-poplar-2 ← staged 4 (https://www.inaturalist.org/observations/271852928, (c) Island Spirit, some rights reserved (CC BY); Gibbston 9371, New Zealand); lombardy-poplar-3 ← staged 2 (https://www.inaturalist.org/observations/207714180, (c) Huey, some rights reserved (CC BY); Queenstown-Lakes, NZ-OT, NZ); lombardy-poplar-4 ← staged 5 (https://www.inaturalist.org/observations/330806322, no rights reserved; Kawarau Gorge, New Zealand). Not kept: staged 3, 6, 7, 8 (a spreading tree and rounded leaves that argue against the columnar habit and diamond-shaped leaves in the text, and leafy shoots on a trunk).",
       "Other uses 30/11/2026: bark dye written from Natural Dye Store, whose poplar bark trial is the bark it sells as Populus nigra (named species, so the result stays on this entry; the Lombardy clone is P. nigra 'Italica'): 'Poplar gives sunny yellows, and dark ecru with ferrous sulphate'; samples were mordanted with 15% alum (with cream of tartar for protein fibres, aluminium acetate for cellulose), but 'You do not have to mordant anything when dyeing with barks'. Method as on white poplar (soak, heat, decant; 60 °C for wool and silk, low simmer for cotton and linen). Not written: the ferrous sulphate dip, copper sulphate, cream of tartar and aluminium acetate (no handling warning on the page). Months [] because no source dates the bark. Not written either: bud oil (the Flora gives buds as viscid, not very viscid) and seed cotton (only male trees here). One page; draft for the use review.",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus. Apple Oak Fibre Works, 'Hidden colours in the landscape: bark, lichens, wild herbs' (blog), https://appleoakfibreworks.com/blogs/news/hidden-colours-in-the-landscape-bark-lichens-wild-herbs, retrieved 30/11/2026 names black poplar (Populus nigra) bark but leaves the colour open until tested and gives no method (an Irish Schools' Collection record of brown from poplar bark, species unconfirmed); the written Natural Dye Store bark dye stands."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus. Apple Oak Fibre Works, 'Hidden colours in the landscape: bark, lichens, wild herbs' (blog), https://appleoakfibreworks.com/blogs/news/hidden-colours-in-the-landscape-bark-lichens-wild-herbs, retrieved 30/11/2026 names black poplar (Populus nigra) bark but leaves the colour open until tested and gives no method (an Irish Schools' Collection record of brown from poplar bark, species unconfirmed); the written Natural Dye Store bark dye stands.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), added as a new fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -93824,6 +93893,32 @@
             "sourceURL" : "https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes",
             "title" : "Bark dye bath"
           }
+        ],
+        "warnings" : [
+
+        ]
+      },
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
+        },
+        "months" : [
+          9,
+          10,
+          11
+        ],
+        "parts" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner bark, peeled from living branches in spring while the sap is up."
+        },
+        "recipes" : [
+
         ],
         "warnings" : [
 
@@ -93952,7 +94047,8 @@
       "Associations 30/11/2026: none checked beyond Biota's species page; no catalogue fungus is recorded with necklace poplar in New Zealand.",
       "Cards 30/11/2026: necklace poplar ↔ Canadian poplar — Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated ('Some are more like the European parent, P. nigra and others more like the American parent, P. deltoides'; small wild populations in the Clutha riverbed 'where the putative parents, P. deltoides and P. nigra, grow in close proximity') and the genus key couplet 6, which separates the two on leaf-base glands, leaf-margin hairs and sex. Risk 'unknown' (Canadian poplar doNotEat); 'edible' on the reverse. Not carded: black cottonwood and balm of Gilead poplar (separated at key couplet 4 by very viscid, balsam-scented buds and whitish leaf undersides).",
       "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus deltoides (staged by Tools/fetch_catalogue_photos.py, manifest2677, manifest2678), viewed by eye on a contact sheet and kept by hand: necklace-poplar-1 ← staged 3 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-2 ← staged 4 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-3 ← staged 1 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-4 ← staged 5 (https://www.inaturalist.org/observations/286705318, (c) Sandy Wolkenberg, some rights reserved (CC BY); Webster, NY, US). Not kept: staged 2 (a seedling repeating staged 1), 6 and 8 (an aurora and a phone screen), 7 (fluff on the ground with no tree), 9 and 10 (bark, overseas, not needed). Non-NZ photograph: necklace-poplar-4 is from Webster, New York (the species' native range), kept because only one New Zealand observation is research grade and none shows the fruiting catkins; New Zealand's trees are one female clone of the same northern form (Flora: P. deltoides var. virginiana), and the Flora describes the same capsules with abundant long white hairs and cotton-like fluff here. It is the entry's only non-NZ photograph.",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -93972,11 +94068,14 @@
         "kind" : "fibre",
         "method" : {
           "sources" : [
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree.\nInner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
         },
         "months" : [
+          9,
+          10,
           11,
           12
         ],
@@ -93984,9 +94083,10 @@
           "sources" : [
             "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated",
             "Mark Vorderbruggen, Foraging Texas, 'Cottonwood' (2012; Populus deltoides, other Populus species), https://www.foragingtexas.com/2012/08/cottonwood.html, retrieved 30/11/2026",
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "The long white hairs from the capsules of the female catkins, shed as cotton-like fluff in early summer."
+          "text" : "The long white hairs from the capsules of the female catkins, shed as cotton-like fluff in early summer. Inner bark, peeled from living branches in spring while the sap is up."
         },
         "recipes" : [
 
@@ -94119,7 +94219,8 @@
       "Associations 30/11/2026: none; no catalogue fungus recorded with grey poplar in Biota.",
       "Cards 30/11/2026: grey poplar ↔ white poplar — named confusion: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated ('only distinguishable from P. alba by the difference in lf indumentum'), NZPCN 'Populus ×canescens' similar taxa (the same sentence); tests from the Flora species pages and the genus key couplets 2–3. Both wild in Canterbury. Risk 'edible' on the card to white poplar (careRequired famine food), 'unknown' on the reverse. Grey poplar ↔ aspen — the hybrid's other parent, separated at key couplet 2 ('Lvs hairy at first but soon glabrous and glaucous beneath; plants usually ♂' against 'Lvs whitish tomentose beneath, at least when young; plants usually ♀'), the same key basis as the 24/11 white poplar ↔ aspen card; tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 30/11/2026 — abbreviations spelled out, restated. Both wild in Canterbury. Risk 'unknown' both ways.",
       "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus × canescens (staged by Tools/fetch_catalogue_photos.py, manifest2677), viewed by eye on a contact sheet and kept by hand: grey-poplar-1 ← staged 2 (https://www.inaturalist.org/observations/10559792, (c) reinderw, some rights reserved (CC BY-NC); Cashmere, Christchurch, New Zealand); grey-poplar-2 ← staged 1 (https://www.inaturalist.org/observations/157027532, (c) Lisa Bennett, some rights reserved (CC BY); South Wairarapa, Wellington, New Zealand); grey-poplar-3 ← staged 4 (https://www.inaturalist.org/observations/11158511, (c) Pat Enright, some rights reserved (CC BY-NC); Kahutara, New Zealand); grey-poplar-4 ← staged 7 (https://www.inaturalist.org/observations/24354844, (c) reinderw, some rights reserved (CC BY-NC); Cashmere, Christchurch, New Zealand). Not kept: staged 3 (a dog fills the frame), 5 (unclear tangle), 6 (bark repeating staged 7), 8 (leaf repeating staged 4).",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -94139,19 +94240,23 @@
         "kind" : "fibre",
         "method" : {
           "sources" : [
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree.\nInner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
         },
         "months" : [
-
+          9,
+          10,
+          11
         ],
         "parts" : {
           "sources" : [
             "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated",
-            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named",
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
           ],
-          "text" : "The dense, white, cottony hairs in the capsules of the female catkins, released when the capsules split open."
+          "text" : "The dense, white, cottony hairs in the capsules of the female catkins, released when the capsules split open. Inner bark, peeled from living branches in spring while the sap is up."
         },
         "recipes" : [
 
@@ -94171,7 +94276,7 @@
     ],
     "caution" : "doNotEat",
     "commonName" : "Canadian poplar",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Populus x canadensis' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canadensis, retrieved 30/11/2026"
@@ -94255,7 +94360,7 @@
       }
     ],
     "plannedUses" : [
-
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -94283,7 +94388,8 @@
       "Cards 30/11/2026: Canadian poplar ↔ necklace poplar and ↔ Lombardy poplar, its two parents — Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated (clones 'more like the European parent, P. nigra and others more like the American parent, P. deltoides'); genus key couplets 5–6; tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated. Risk 'edible' to necklace poplar, 'unknown' to Lombardy poplar.",
       "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus × canadensis (staged by Tools/fetch_catalogue_photos.py, manifest2677), viewed by eye on a contact sheet and kept by hand: canadian-poplar-1 ← staged 1 (https://www.inaturalist.org/observations/332965933, (c) Archer Lamason, some rights reserved (CC BY-NC); Kapiti Coast, NZ-WG, NZ); canadian-poplar-2 ← staged 2 (https://www.inaturalist.org/observations/330693465, (c) Andrianl, some rights reserved (CC BY-NC); Matakana, New Zealand); canadian-poplar-3 ← staged 3 (https://www.inaturalist.org/observations/332911889, (c) reinderw, some rights reserved (CC BY-NC); 3451344, Islington, Christchurch 8042, New Zealand); canadian-poplar-4 ← staged 4 (https://www.inaturalist.org/observations/330693465, (c) Andrianl, some rights reserved (CC BY-NC); Matakana, New Zealand). Not kept: staged 5 (lobed, felted leaves that look like white or grey poplar).",
       "Shipped 30/11/2026 with no use: a finished entry with no planned or written use cannot stay a draft (CatalogueTests 'Every draft is sourced and unfinished'); its PFAF Other Uses (rooting hormone, shelterbelt, wood, fuel) are all out of scope.",
-      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus."
+      "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
+      "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), added as a new fibre use; the entry was shipped, so it is a draft again for the use review. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ)."
     ],
     "summary" : {
       "sources" : [
@@ -94299,7 +94405,32 @@
       "text" : "Canadian poplar (Populus × canadensis), also called hybrid black poplar, is a large poplar of the willow family (Salicaceae), the hybrid between the European black poplar and the North American necklace poplar (eastern cottonwood). There are many named clones; some look more like the European parent and others more like the American one. In New Zealand it is often called P. × euramericana.\nIn New Zealand: Its clones, mostly male, were the poplars most commonly planted up to 1973, when poplar rusts arrived and hit them badly; rust-resistant poplars have mostly been planted since. The Flora of New Zealand records it as naturalised in scattered places in the South Island, first recorded wild in 1983: in the Clutha riverbed just north of Cromwell it occasionally forms small populations where Lombardy poplar and necklace poplar grow close together, and some clones spread by suckers. It is not classed as a weed."
     },
     "uses" : [
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner-bark cord: peel the bark from living branches in spring while the sap is up (inner bark stripped from weathered dead wood is weaker). Crack off the outer bark, roll the inner bark into coils and soak it in water for several weeks, until the layers separate easily. Wash, pound, buff and scrape it, then store it dry. Wet it before twisting it into cord; bark too brittle to split finer is used as flat ribbons."
+        },
+        "months" : [
+          9,
+          10,
+          11
+        ],
+        "parts" : {
+          "sources" : [
+            "Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — restated; genus named, no species"
+          ],
+          "text" : "Inner bark, peeled from living branches in spring while the sap is up."
+        },
+        "recipes" : [
 
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "No record of Canadian poplar as food was found, so it is not given as food here."

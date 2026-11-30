@@ -884,3 +884,11 @@ mordant recipes — poplar and willow leaves, birch, alder, larch, oak, gorse an
 bark, colour left open, no method; *Usnea* and Iceland moss not in the catalogue), Katie Grove's ash, basswood and elm (not in the
 catalogue), Barbs-Weaving (a raffia necklace for sale). Dated lines on tulip tree, weeping willow and the nine poplars. Tulip tree
 and weeping willow stay drafts (never shipped).
+Owner 30/11/2026 ('Populus cant find the info needed double check', then 'All nine poplars'): a second Populus search found one
+method: Tamara Wilder's 'Cordage Fiber Plants Overview' (2010) gives 'Cottonwood bark, Populus spp' with her tree-bast process
+(peel when the sap is up, crack off outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry). Written on all nine
+poplars as inner-bark cord, from living branches only (trunks left out); merged into the existing fibre use on black cottonwood,
+balm of Gilead, white, necklace and grey poplar; a new fibre use on aspen, Canadian, Yunnan and Lombardy poplar, so aspen, Canadian
+and Yunnan are drafts again for the use review. Not used: Tend, Gather & Grow 'Cottonwood' (dye, buckets, waterproofing with no method;
+bud oil medicinal), Gorski (poplar bark vessels, no method), Mother Earth News (quaking aspen folded basket, lacing from hickory or
+basswood, neither in NZ).
