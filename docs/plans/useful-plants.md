@@ -871,3 +871,16 @@ Aotea kawakawa balm and Phytomed's tincture recipes name tōtara (*P. totara*) o
 Owner 30/11/2026 (tōtara pātua, option C): Downes 1928 (JPS 37) gives the full pātua method (inner bark of young living trees, ends fire-heated
 and folded, pinned and vine-lashed); Te Papa and Buck say steamed. Declined: strips a large sheet from a living tree, no handling warning for
 the fire step, one detailed account. Planned fibre, craft and cosmetics cleared on tōtara; it ships again with no use.
+
+## Owner link round, bark basketry and dyes (30/11/2026)
+Six links. **Tulip tree** gets a fibre use (inner bark for baskets): Matt Tommey's linked page is a video about tulip poplar
+inner bark, and his other pages give the method (fell a smooth-barked young tree in late spring to early summer, razor cut, ring,
+knife under the bark, peel, sun dry, soak or boil to weave; 'once you take the bark off a tree, the tree will die'), with Katie
+Grove Studios' drawknife harvest of a tulip tree that had to be removed — two sources; months Nov–Dec. Tommey's 'poplar' is
+tulip poplar, so nothing goes on *Populus*. **Weeping willow** gets a fibre use from Woodland Ways ('Cordage Basket' and the
+'The Beauty of Bark' post it links: bark spudded off a felled willow log in spring, strips, plaited container and twined pouch;
+willow unnamed, genus rule; one source; months Sep–Nov). Not used: Woolery's guide (Mairet's colour lists, no method, only
+mordant recipes — poplar and willow leaves, birch, alder, larch, oak, gorse and others named), Apple Oak Fibre Works (black poplar
+bark, colour left open, no method; *Usnea* and Iceland moss not in the catalogue), Katie Grove's ash, basswood and elm (not in the
+catalogue), Barbs-Weaving (a raffia necklace for sale). Dated lines on tulip tree, weeping willow and the nine poplars. Tulip tree
+and weeping willow stay drafts (never shipped).
