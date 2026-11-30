@@ -1933,6 +1933,13 @@
         "name" : "White poplar",
         "risk" : "edible",
         "scientificName" : "Populus alba"
+      },
+      {
+        "entry" : "grey-poplar",
+        "howToTell" : "Both sucker into thickets and have buds that are not sticky. Aspen's leaves are hairy only when very young, then smooth and blue-green beneath, on strongly flattened stalks 2–7 cm long that let them tremble in the slightest breeze; its buds are hairless and the trees here are male. Grey poplar's young shoots and leaves are white-felted at first, its leaf stalk is only somewhat flattened, and the trees here are female, with capsules full of cottony hairs. Neither is given as food.",
+        "name" : "Grey poplar",
+        "risk" : "unknown",
+        "scientificName" : "Populus × canescens"
       }
     ],
     "months" : [
@@ -1997,7 +2004,8 @@
       "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
       "Other uses, owner link round 29/11/2026 (genus check): nothing written. Bud oil: the Flora gives aspen's buds as not viscid, and the oil is made from resinous buds. Seed cotton: female aspens are rare in New Zealand and only in cultivation (Flora). Bark dye: the only species-level bark-dye records are P. nigra (Natural Dye Store) and white poplar (Plants For A Future); none for aspen. Permies 'Aspen bark - just a thought...' asks whether aspen inner bark is a usable fibre and gives no method. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), re-read 29/11/2026 — 'Buds not viscid, glabrous'; '♀ trees are rare and only seen in cultivation'.",
       "Planned fibre removed 29/11/2026 (owner: 'I think the fiber claims that you have for aspen are false?'): no source gives aspen a fibre use. Plants For A Future, 'Populus tremula' (https://pfaf.org/user/Plant.aspx?LatinName=Populus+tremula, re-read 29/11/2026) lists shelterbelt, clay-soil improvement, wood, paper and charcoal only, and mentions seed fluff only in reader comments; seed-cotton spinning needs female trees, which the Flora gives as rare and only in cultivation here; Permies 'Aspen bark - just a thought...' asks about inner-bark fibre and gives no method. The tag came from the poplar link round's fibre pages, not from an aspen record.",
-      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (none)."
+      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (none).",
+      "Cards 30/11/2026: aspen ↔ grey poplar (its hybrid with white poplar), separated at the Flora genus key couplet 2; tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 30/11/2026 — abbreviations spelled out, restated. Risk 'unknown' (doNotEat)."
     ],
     "summary" : {
       "sources" : [
@@ -88713,6 +88721,13 @@
         "name" : "Aspen",
         "risk" : "unknown",
         "scientificName" : "Populus tremula"
+      },
+      {
+        "entry" : "grey-poplar",
+        "howToTell" : "Grey poplar, the hybrid of white poplar and aspen, looks almost the same: both are spreading, suckering poplars with white-felted young shoots, hairy buds that are not sticky, and female catkins. Look at the underside of mature leaves: white poplar's stay densely white and woolly all season, and on vigorous shoots they have 3–5 toothed or lobed main lobes; grey poplar's are white-felted only for a time and become smooth beneath, with a few large rounded teeth or small lobes. Grey poplar is not given as food.",
+        "name" : "Grey poplar",
+        "risk" : "unknown",
+        "scientificName" : "Populus × canescens"
       }
     ],
     "months" : [
@@ -88782,7 +88797,8 @@
       "Months [] kept 24/11/2026 (owner: 'leave', asked whether to borrow black cottonwood's September–December spring window): no source dates the inner-bark harvest for white poplar.",
       "Other uses, lead re-read 27/11/2026: none written. Plants For A Future 'Populus alba' (Other Uses: 'A yellow dye is obtained from the bark') names a part but gives no method. Months not applicable.",
       "Owner link round 29/11/2026 (poplars, plums and apple; sixteen links pasted, no instruction), all retrieved 29/11/2026. Written: plum twig dye on European plum and cherry plum (Snapdragon Life, with Farm & Folk's reply that plum bark gives shades like apple's); bark dye on white poplar (Natural Dye Store's bark method, PFAF's yellow from white poplar bark); bud-infused oil (cosmetics) on black cottonwood, Balm of Gilead poplar and Yunnan poplar (Rosalee de la Forêt, LearningHerbs; Scott Kloos, School of Forest Medicine), the three poplars whose buds the Flora calls very viscid and balsam-scented; seed-cotton spinning (fibre) on white poplar and Balm of Gilead poplar (Permies 'Using Cottonwood Fiber'), the two whose New Zealand trees bear capsules with cottony hairs. Not used: Farm & Folk's apple recipe (no apple entry in the catalogue) and its iron modifier; Snapdragon Life's washing-soda (alkali) extraction and ferrous sulphate rinse, and Natural Dye Store's alum with cream of tartar, aluminium acetate, copper sulphate and ferrous sulphate (no handling warning on either page; Natural Dye Store says barks need no mordant); Natural Dye Store's colours for poplar (its bark is P. nigra, no entry) and a commenter's tan from flowering-cherry bark (cherries are not plums); Propopulus 'Poplar: an alternative to cotton?' (industrial cellulose fibre from poplar wood pulp, not a home use); Aspen Textile (a weaving mill, nothing to do with aspen); Permies 'Aspen bark - just a thought...' (a question about aspen inner-bark fibre, no method); Primitive Technology 'Weaving bark fibre' (the tree is unnamed); Oregon Wood Innovation Center 'Black Cottonwood' and EcoTree 'Balsam Poplar' (pulp, timber, planting and medicine); Kloos's bud butter (made for burns and chapped lips) and tincture, and Rosalee de la Forêt's salves, tinctures and bitters (medicine); floralens 'Populus alba' (a plant-ID app restating PFAF), Practical Plants 'Populus alba' (PFAF's own text) and White Rabbit Institute 'White Poplar' (medicine; its dye and wood lines repeat PFAF); Woodland Trust 'White poplar' (windbreak, timber, medicine).",
-      "Other uses, owner link round 29/11/2026 (genus check): bark dye written from Plants For A Future's yellow dye from white poplar bark with Natural Dye Store's method for barks (its own poplar trial is P. nigra bark). Seed-cotton spinning written from Permies (cottonwood seed cotton; the spinner adds that willow cotton spins too, shorter): New Zealand's white poplars bear capsules with dense, white, cottony hairs (Flora), released in October (Weedbusters), so fibre months [10]. Bud oil not written: the Flora gives white poplar's buds as white-felted and not viscid, and the oil is made from resinous buds. Dye months [] because no source dates the bark. Each use rests on one page with a method, so not ready to ship."
+      "Other uses, owner link round 29/11/2026 (genus check): bark dye written from Plants For A Future's yellow dye from white poplar bark with Natural Dye Store's method for barks (its own poplar trial is P. nigra bark). Seed-cotton spinning written from Permies (cottonwood seed cotton; the spinner adds that willow cotton spins too, shorter): New Zealand's white poplars bear capsules with dense, white, cottony hairs (Flora), released in October (Weedbusters), so fibre months [10]. Bud oil not written: the Flora gives white poplar's buds as white-felted and not viscid, and the oil is made from resinous buds. Dye months [] because no source dates the bark. Each use rests on one page with a method, so not ready to ship.",
+      "Cards 30/11/2026: white poplar ↔ grey poplar, now that grey poplar has an entry (it replaces the 24/11 note that it had none). Named confusion and tests: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated ('only distinguishable from P. alba by the difference in lf indumentum'); genus key couplet 3. Risk 'unknown' (grey poplar is doNotEat)."
     ],
     "summary" : {
       "sources" : [
@@ -93594,6 +93610,635 @@
     ],
     "warnings" : [
       "Apple seeds contain amygdalin, which chewing or crushing releases and the stomach turns into cyanide. One or two seeds swallowed by accident are unlikely to cause harm, but a lot of crushed or ground seeds can poison: core the fruit, and take the seeds out before giving apple to young children or pets."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "commonName" : "Lombardy poplar",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+        "Sturtevant's Notes on Edible Plants, ed. U.P. Hedrick (New York Agricultural Experiment Station, J.B. Lyon, Albany, 1919), p. 450, https://archive.org/details/sturtevantsnotes00sturuoft (full text read 24/11/2026; public domain, restated)",
+        "Plants For A Future, 'Populus nigra' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+nigra, retrieved 30/11/2026"
+      ],
+      "text" : "None."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "NZ Plant Conservation Network, 'Populus nigra' (https://www.nzpcn.org.nz/flora/species/populus-nigra/, all rights reserved, restated), retrieved 30/11/2026",
+        "iNaturalist NZ, Populus nigra (taxon 47565, place 6803; API, retrieved 30/11/2026): 575 not-captive (312 research grade), 126 captive observations"
+      ],
+      "text" : "Settled areas, near the shelterbelts and roadside rows it spreads from, and moist ground such as stony riverbeds."
+    },
+    "habitats" : [
+      "disturbed",
+      "wetland"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+
+      ],
+      "text" : "There is no reason to pick this plant for food. You can observe and photograph it without disturbing it."
+    },
+    "id" : "lombardy-poplar",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "NZ Plant Conservation Network, 'Populus nigra' (https://www.nzpcn.org.nz/flora/species/populus-nigra/, all rights reserved, restated), retrieved 30/11/2026"
+      ],
+      "text" : "A tree to about 20 m, narrowly columnar, with its branches held upright close to the trunk. The bark is rough and fissured and the branchlets light grey; young shoots are smooth or finely hairy. The buds and very young leaves are sticky but hairless, and the young leaves have no scent. The leaf stalks are 1.5–6 cm long and flattened. The leaves are 2.5–9 × 2–11 cm, diamond-shaped to diamond-triangular, hairless and green on both sides, with a narrow see-through border along the round-toothed edge, no glands where the blade meets the stalk, and a pointed tip. The catkins are male only, hanging, up to 7 cm long, with crimson anthers, in September. The leaves turn golden in autumn.\nCanadian poplar (P. × canadensis), a cross between black poplar and necklace poplar, is spreading rather than columnar and has broader, broadly triangular leaves."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "canadian-poplar",
+        "howToTell" : "Canadian poplar is a hybrid of black poplar, and some of its clones are more like Lombardy poplar. Both have sticky, hairless buds, unscented young leaves, a narrow see-through leaf edge, male catkins with crimson anthers, and grow in moist ground. Lombardy poplar is narrowly columnar, its branches held upright against the trunk, and its leaves are diamond-shaped, 2.5–9 cm long, with no glands at the leaf base. Canadian poplar is spreading to upright but never columnar, with broad, triangular leaves up to 14 cm long, sometimes with one or two glands at the base. Neither is given as food.",
+        "name" : "Canadian poplar",
+        "risk" : "unknown",
+        "scientificName" : "Populus × canadensis"
+      }
+    ],
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/47565",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Windbreak row, narrow columns",
+        "credit" : "no rights reserved",
+        "fileName" : "lombardy-poplar-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/128588353"
+      },
+      {
+        "caption" : "Roadside column, gold in autumn",
+        "credit" : "(c) Island Spirit, some rights reserved (CC BY)",
+        "fileName" : "lombardy-poplar-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/271852928"
+      },
+      {
+        "caption" : "Autumn gold, upright branches",
+        "credit" : "(c) Huey, some rights reserved (CC BY)",
+        "fileName" : "lombardy-poplar-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/207714180"
+      },
+      {
+        "caption" : "Diamond-shaped leaves",
+        "credit" : "no rights reserved",
+        "fileName" : "lombardy-poplar-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/330806322"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Populus nigra",
+    "sources" : [
+      "New entry 30/11/2026 at the owner's request (asked 'Populus what is missing here?', then 'check' for the presence check and 'yeh' to draft the passers): one of the four poplars the Flora of New Zealand treats as naturalised that had no entry.",
+      "NZ presence 30/11/2026 (checked before drafting; memory rule: iNaturalist wild records, Flora, Biota herbarium): passes, wild. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated — 'N.: occasional in many localities; S.: especially in inland areas', naturalised 1940, 'It often spreads from original plantings because portions of the stem are easily detached and will grow in moist ground', one ♂ clone 'Italica'; Biota of New Zealand, 'Populus nigra L.' (https://biotanz.landcareresearch.co.nz/scientific-names/2b1f4038-ecc9-4f7b-ae7d-7a473308a94c), retrieved 30/11/2026 — Exotic, Wild; vernaculars black poplar, Lombardy poplar; NZ Plant Conservation Network, 'Populus nigra' (https://www.nzpcn.org.nz/flora/species/populus-nigra/, all rights reserved, restated), retrieved 30/11/2026 — Exotic, naturalised 1940, 'Only male clones are present in NZ; the species spreads occasionally by suckering or by detached branches and twigs taking root (West, 1996)'; Department of Conservation, Weeds database 'Populus nigra' (https://weeds.doc.govt.nz/species/populus-nigra, restated), retrieved 30/11/2026 — 404 records, 'Currently classified as a weed: No'; iNaturalist NZ, Populus nigra (taxon 47565, place 6803; API, retrieved 30/11/2026): 575 not-captive (312 research grade), 126 captive observations — e.g. 331271027 Nukutawhiti ('Local in stony riverbed. Spreading from planted trees.'), 271399356 Hāwea Flat ('Suckers from nearby cultivated row in pasture'), 329017151 Jacks Point ('Naturalised.'); GBIF, New Zealand herbarium sheets of Populus nigra (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040227&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 38 sheets), retrieved 30/11/2026; iNaturalist NZ wild Populus species counts (https://api.inaturalist.org/v1/observations/species_counts?place_id=6803&taxon_id=47566&captive=false&verifiable=true&hrank=hybrid, retrieved 30/11/2026): black poplar 552, white poplar 461, black cottonwood 38, Yunnan poplar 28, eastern cottonwood 24, aspen 20, grey poplar 8, balsam poplar 7, Canadian poplar 6. NZTCS (POST https://nztcs.org.nz/rest/nztcsSpecies/findNztcsSpeciesByCriteria, retrieved 30/11/2026) returns no record, as for most exotics, so origin is set from Biota, NZPCN and DOC.",
+      "Origin 'introduced' 30/11/2026: Exotic on Biota and NZPCN; DOC 'Currently classified as a weed: No'.",
+      "Caution doNotEat 30/11/2026: one food record only, so no edible parts (the aspen precedent, 24/11/2026). Inner bark — Sturtevant's Notes on Edible Plants, ed. U.P. Hedrick (New York Agricultural Experiment Station, J.B. Lyon, Albany, 1919), p. 450, https://archive.org/details/sturtevantsnotes00sturuoft (full text read 24/11/2026; public domain, restated) names this species ('Populus alba Linn. … The inner bark of this species, of P. nigra Linn, and P. tremula Linn, is occasionally used in northern Europe and Asia as a substitute for flour in making bread'); Plants For A Future, 'Populus nigra' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+nigra, retrieved 30/11/2026 says the same ('Inner bark - dried, ground then added to flour and used for making bread etc[2]. A famine food, used when all else fails[177]') but cites Hedrick [2], the same Sturtevant lineage, so it is one record. Green Deane, Eat the Weeds and other things, too, 'Populus deltoides: Popular Poplars and Aspens', https://www.eattheweeds.com/populus-deltoides-popular-poplars/ (no date seen; all rights reserved, restated), retrieved 30/11/2026 does not list P. nigra among its edible poplars, and Kuhnlein, H.V. & Turner, N.J. 1991. Traditional Plant Foods of Canadian Indigenous Peoples: Nutrition, Botany and Use. Gordon and Breach (Food and Nutrition in History and Anthropology vol. 8), 'Cottonwood or Balsam Poplar (Populus balsamifera, including ssp. Trichocarpa …)', FAO full text https://openknowledge.fao.org/server/api/core/bitstreams/6b87a644-19ec-461b-90d1-b4e955f8d8c4/content/AI215E06.htm, restated, retrieved 30/11/2026 names North American species only. PFAF Known Hazards 'None known'.",
+      "Months [] 30/11/2026: nothing is harvested for food (doNotEat).",
+      "Warnings 30/11/2026: 'Too little evidence of Lombardy poplar as food was found, so it is not given as food here.' (the single record is Sturtevant's; see the caution line).",
+      "PFAF check 30/11/2026: Plants For A Future, 'Populus nigra' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+nigra, retrieved 30/11/2026 — edible use in the caution line; Known Hazards 'None known'; Other Uses: rooting hormone from a cold-water extract of chopped shoots, windbreak (the Flora and PFAF both say 'Italica' is the usual one; PFAF adds that its branches are fragile and it can collapse from basal rots), a resin from the buds made into a salve for home remedies (medicine, out of scope), bark as a cork substitute for floats, soft light wood. Other Uses go to docs/plans/useful-plants.md.",
+      "Summary, identification and habitat 30/11/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated (description, range, naturalised 1940, the one-clone and spread-by-stem-pieces notes, autumn colour, typical black poplar rarely cultivated); Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated (key couplets 4–5: buds scarcely to moderately viscid, lvs green beneath with narrow translucent border; 'Plant columnar or fastigiate; lvs without glands at junction of lamina and petiole; lamina ± rhombic; plants ♂'); Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated (for the Canadian poplar sentence); NZ Plant Conservation Network, 'Populus nigra' (https://www.nzpcn.org.nz/flora/species/populus-nigra/, all rights reserved, restated), retrieved 30/11/2026 ('Settled areas inland', 'Cool climate (West, 1996)'); Plants For A Future, 'Populus nigra' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+nigra, retrieved 30/11/2026 (native range); Biota of New Zealand, 'Populus nigra L.' (https://biotanz.landcareresearch.co.nz/scientific-names/2b1f4038-ecc9-4f7b-ae7d-7a473308a94c), retrieved 30/11/2026; Department of Conservation, Weeds database 'Populus nigra' (https://weeds.doc.govt.nz/species/populus-nigra, restated), retrieved 30/11/2026; GBIF, New Zealand herbarium sheets of Populus nigra (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040227&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 38 sheets), retrieved 30/11/2026; iNaturalist NZ, Populus nigra (taxon 47565, place 6803; API, retrieved 30/11/2026): 575 not-captive (312 research grade), 126 captive observations (riverbed and pasture-sucker notes for the habitat). Name: the Flora, NZPCN and DOC call the New Zealand plant Lombardy poplar; iNaturalist and Biota give black poplar too, so the summary names both. NZPCN's 'young shoots hairy' is not used; the Flora says glabrous or puberulent.",
+      "Harvest ethics 30/11/2026: the standard sentence for an entry with no food.",
+      "Recipes 30/11/2026: none (no food).",
+      "Associations 30/11/2026: Biota lists only lichens (Rinodina macra, Teloschistes) as New Zealand associates of P. nigra; no catalogue fungus, nothing linked.",
+      "Not added 30/11/2026: balsam poplar (Populus balsamifera) — the Flora of New Zealand does not treat it (its balsam poplar is P. ×gileadensis, the balm of Gilead poplar entry), and of 7 not-captive iNaturalist NZ records 6 need identification beside many unconfirmed black cottonwood records, so it fails the presence threshold.",
+      "Cards 30/11/2026: Lombardy poplar ↔ Canadian poplar (its hybrid with necklace poplar; Flora: some clones 'more like the European parent, P. nigra'), separated at the genus key couplet 5 ('Plant columnar or fastigiate; lvs without glands …; lamina ± rhombic' against 'spreading to almost upright but not columnar … lamina broad-ovate to broadly deltoid'). Risk 'unknown' both ways.",
+      "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus nigra (staged by Tools/fetch_catalogue_photos.py, manifest2677), viewed by eye on a contact sheet and kept by hand: lombardy-poplar-1 ← staged 1 (https://www.inaturalist.org/observations/128588353, no rights reserved; Te Waipounamu/South Island, Ward, Marlborough, NZ); lombardy-poplar-2 ← staged 4 (https://www.inaturalist.org/observations/271852928, (c) Island Spirit, some rights reserved (CC BY); Gibbston 9371, New Zealand); lombardy-poplar-3 ← staged 2 (https://www.inaturalist.org/observations/207714180, (c) Huey, some rights reserved (CC BY); Queenstown-Lakes, NZ-OT, NZ); lombardy-poplar-4 ← staged 5 (https://www.inaturalist.org/observations/330806322, no rights reserved; Kawarau Gorge, New Zealand). Not kept: staged 3, 6, 7, 8 (a spreading tree and rounded leaves that argue against the columnar habit and diamond-shaped leaves in the text, and leafy shoots on a trunk).",
+      "Other uses 30/11/2026: bark dye written from Natural Dye Store, whose poplar bark trial is the bark it sells as Populus nigra (named species, so the result stays on this entry; the Lombardy clone is P. nigra 'Italica'): 'Poplar gives sunny yellows, and dark ecru with ferrous sulphate'; samples were mordanted with 15% alum (with cream of tartar for protein fibres, aluminium acetate for cellulose), but 'You do not have to mordant anything when dyeing with barks'. Method as on white poplar (soak, heat, decant; 60 °C for wool and silk, low simmer for cotton and linen). Not written: the ferrous sulphate dip, copper sulphate, cream of tartar and aluminium acetate (no handling warning on the page). Months [] because no source dates the bark. Not written either: bud oil (the Flora gives buds as viscid, not very viscid) and seed cotton (only male trees here). One page; draft for the use review."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "NZ Plant Conservation Network, 'Populus nigra' (https://www.nzpcn.org.nz/flora/species/populus-nigra/, all rights reserved, restated), retrieved 30/11/2026",
+        "Department of Conservation, Weeds database 'Populus nigra' (https://weeds.doc.govt.nz/species/populus-nigra, restated), retrieved 30/11/2026",
+        "Biota of New Zealand, 'Populus nigra L.' (https://biotanz.landcareresearch.co.nz/scientific-names/2b1f4038-ecc9-4f7b-ae7d-7a473308a94c), retrieved 30/11/2026",
+        "Plants For A Future, 'Populus nigra' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+nigra, retrieved 30/11/2026",
+        "GBIF, New Zealand herbarium sheets of Populus nigra (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040227&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 38 sheets), retrieved 30/11/2026",
+        "iNaturalist NZ, Populus nigra (taxon 47565, place 6803; API, retrieved 30/11/2026): 575 not-captive (312 research grade), 126 captive observations"
+      ],
+      "text" : "Lombardy poplar is a tall, narrow, columnar form of the black poplar (Populus nigra), a poplar of the willow family (Salicaceae) from central and southern Europe, the Mediterranean and temperate Asia. It is thought to be a single male clone, 'Italica', and its upright habit, unusual in a broad-leaved tree, has made it one of the most widely grown poplars in temperate countries. The spreading black poplar of Europe is rarely grown here.\nIn New Zealand: It has been planted throughout settled areas, especially as a windbreak, and its leaves turning gold are a feature of the autumn landscape in many inland areas. Only male trees are present, so it spreads by suckers and by pieces of stem that break off and take root in moist ground, sometimes into stony riverbeds. The Flora of New Zealand records it as naturalised, occasional in many places in the North Island and especially in inland areas of the South Island, first recorded wild in 1940. It is not classed as a weed."
+    },
+    "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Natural Dye Store, 'Dyeing with Bark Dyes' (Suzanne Dekel, 09/08/2025), https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes, retrieved 30/11/2026 — restated; the bark trialled is sold as poplar bark, Populus nigra (https://naturaldyestore.com/products/poplar-bark-populus-nigra)"
+          ],
+          "text" : "Poplar bark of this species gave sunny yellows in a dyer's trial, on samples mordanted with alum. Use at least half the fibre's weight in bark chips, up to the same weight, and soak them in tepid water for at least 12 hours (up to three days helps the tannins out). Heat the bath with the chips in it, then pour the dye off the chips. For wool or silk, hold it at about 60 °C for an hour and a half and let the fibre cool in the bath overnight; for cotton or linen, keep it at a low simmer for at least an hour and let it cool. Stir often to avoid patches. Bark is rich in tannin, so no mordant is needed. The bath can be reheated and used again, and soaked bark keeps a long while; skim off any mould."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Natural Dye Store, 'Dyeing with Bark Dyes' (Suzanne Dekel, 09/08/2025), https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes, retrieved 30/11/2026 — restated; the bark trialled is sold as poplar bark, Populus nigra (https://naturaldyestore.com/products/poplar-bark-populus-nigra)"
+          ],
+          "text" : "Bark, broken into chips."
+        },
+        "recipes" : [
+          {
+            "method" : "Bark chips at 50–100% of the fibre's dry weight; tepid water; fabric or yarn. Soak the chips in tepid water for at least 12 hours, ideally three days. Heat the bath with the chips in, then decant the dye from the chips. Wool and silk: heat to 60 °C for an hour and a half and let the fibre cool in the bath overnight. Cotton and linen: bring to a low simmer for at least an hour and let it cool. Stir regularly. Reheat the bath to dye more fibre.",
+            "sourceURL" : "https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes",
+            "title" : "Bark dye bath"
+          }
+        ],
+        "warnings" : [
+
+        ]
+      }
+    ],
+    "warnings" : [
+      "Too little evidence of Lombardy poplar as food was found, so it is not given as food here."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "careRequired",
+    "commonName" : "Necklace poplar",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+        "Mark Vorderbruggen, Foraging Texas, 'Cottonwood' (2012; Populus deltoides, other Populus species), https://www.foragingtexas.com/2012/08/cottonwood.html, retrieved 30/11/2026",
+        "Green Deane, Eat the Weeds and other things, too, 'Populus deltoides: Popular Poplars and Aspens', https://www.eattheweeds.com/populus-deltoides-popular-poplars/ (no date seen; all rights reserved, restated), retrieved 30/11/2026",
+        "Plants For A Future, 'Populus deltoides' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+deltoides, retrieved 30/11/2026"
+      ],
+      "text" : "The inner bark, the pale layer between the outer bark and the wood, raw or cooked. It is a survival food."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "NZ Plant Conservation Network, 'Populus deltoides' (https://www.nzpcn.org.nz/flora/species/populus-deltoides/, all rights reserved, restated), retrieved 30/11/2026",
+        "Plants For A Future, 'Populus deltoides' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+deltoides, retrieved 30/11/2026"
+      ],
+      "text" : "Moist places such as riverbanks."
+    },
+    "habitats" : [
+      "wetland",
+      "disturbed"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "Mark Vorderbruggen, Foraging Texas, 'Cottonwood' (2012; Populus deltoides, other Populus species), https://www.foragingtexas.com/2012/08/cottonwood.html, retrieved 30/11/2026",
+        "Wild Foods & Wilderness, 'Edible Cambium', https://wildfoodsandwilderness.com/edible-cambium (no date), retrieved 24/11/2026",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated"
+      ],
+      "text" : "Stripping the inner bark wounds the tree, and a strip taken right round the trunk kills it. Take it from branches that have just come down, as soon as possible after they fall, or cut a narrow strip from one side only. Take no suckers or root pieces home: it spreads by suckers."
+    },
+    "id" : "necklace-poplar",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "NZ Plant Conservation Network, 'Populus deltoides' (https://www.nzpcn.org.nz/flora/species/populus-deltoides/, all rights reserved, restated), retrieved 30/11/2026"
+      ],
+      "text" : "A large tree to about 30 m with spreading branches, hardly suckering. The bark is grey and fissured; the shoots are slightly angled when mature and yellowish grey. The winter buds and very young shoots are sticky but hairless, and the young leaves have no scent. The leaf stalks are up to 9 cm long, flattened and hairless. The leaves are 5–10.5 × 4–11 cm, broadly triangular to broad-oval, reddish brown when young and then wholly green, hairless except at the edge, which has a narrow see-through band, curved gland-tipped teeth and, when young, dense fine hairs. Where the blade meets the stalk there are always two glands. The catkins are female, hanging, mostly 15–20 cm long, and the capsules hold plenty of long white hairs; the long catkins hanging among reddish-brown young leaves mark the tree in November and December.\nCanadian poplar (P. × canadensis), its hybrid with black poplar, looks much like it but usually has no glands at the leaf base, fewer hairs on the leaf edge, and male catkins."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "canadian-poplar",
+        "howToTell" : "Canadian poplar is necklace poplar's hybrid with black poplar, and some of its clones look very like it: both are big spreading poplars of riverbeds with sticky, hairless buds, unscented young leaves and broadly triangular leaves with a narrow see-through edge and curved gland-tipped teeth. Look where the leaf blade meets the stalk and at the catkins. Necklace poplar always has two glands there, its young leaf edges are densely fringed with fine hairs, and the trees here are female, with long catkins of cottony capsules in November and December. Canadian poplar usually has no glands there (sometimes one or two), its leaf edges are sparsely to moderately fringed, and the wild trees are male. Canadian poplar is not given as food.",
+        "name" : "Canadian poplar",
+        "risk" : "unknown",
+        "scientificName" : "Populus × canadensis"
+      }
+    ],
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/52119",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Triangular leaf, curved teeth",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "necklace-poplar-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/42284295"
+      },
+      {
+        "caption" : "Leaf on long flattened stalk",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "necklace-poplar-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/42284295"
+      },
+      {
+        "caption" : "Sucker shoot among flax",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "necklace-poplar-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/42284295"
+      },
+      {
+        "caption" : "Capsules shedding cotton",
+        "credit" : "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+        "fileName" : "necklace-poplar-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/286705318"
+      }
+    ],
+    "plannedUses" : [
+      "fibre"
+    ],
+    "preparation" : {
+      "sources" : [
+        "Mark Vorderbruggen, Foraging Texas, 'Cottonwood' (2012; Populus deltoides, other Populus species), https://www.foragingtexas.com/2012/08/cottonwood.html, retrieved 30/11/2026",
+        "Green Deane, Eat the Weeds and other things, too, 'Populus deltoides: Popular Poplars and Aspens', https://www.eattheweeds.com/populus-deltoides-popular-poplars/ (no date seen; all rights reserved, restated), retrieved 30/11/2026",
+        "Plants For A Future, 'Populus deltoides' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+deltoides, retrieved 30/11/2026"
+      ],
+      "text" : "Peel away the thick outer bark to reach the inner bark. Dice it finely so it needs less chewing, and eat it raw or boiled into a porridge; it can also be cut into strips and boiled, or dried, ground and mixed with flour for bread or mush."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Populus deltoides",
+    "sources" : [
+      "New entry 30/11/2026 at the owner's request (asked 'Populus what is missing here?', then 'check' for the presence check and 'yeh' to draft the passers): one of the four poplars the Flora of New Zealand treats as naturalised that had no entry.",
+      "NZ presence 30/11/2026 (checked before drafting): passes, wild. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated — 'N.; S.: occasional throughout', naturalised 1983, 'Moist places such as riverbanks', 'all wild and cultivated N.Z. trees are of one ♀ clone', 'Necklace poplar usually spreads by suckers'; Biota of New Zealand, 'Populus deltoides Marshall' (https://biotanz.landcareresearch.co.nz/scientific-names/a0179e05-41c4-4ad5-8ae3-42a75dfc6af9), retrieved 30/11/2026 — Exotic, Wild (also Exotic, Cultivated); vernaculars cottonwood, necklace poplar; NZ Plant Conservation Network, 'Populus deltoides' (https://www.nzpcn.org.nz/flora/species/populus-deltoides/, all rights reserved, restated), retrieved 30/11/2026 — Exotic, naturalised 1983; Department of Conservation, Weeds database 'Populus deltoides' (https://weeds.doc.govt.nz/species/populus-deltoides, restated), retrieved 30/11/2026 — 63 records, 'Currently classified as a weed: No'; GBIF, New Zealand herbarium sheets of Populus deltoides (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040232&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 52 sheets), retrieved 30/11/2026; iNaturalist NZ, Populus deltoides (taxon 52119, place 6803; API, retrieved 30/11/2026): 24 not-captive (1 research grade), 8 captive observations (only one research grade, so the photos may need help); iNaturalist NZ wild Populus species counts (https://api.inaturalist.org/v1/observations/species_counts?place_id=6803&taxon_id=47566&captive=false&verifiable=true&hrank=hybrid, retrieved 30/11/2026): black poplar 552, white poplar 461, black cottonwood 38, Yunnan poplar 28, eastern cottonwood 24, aspen 20, grey poplar 8, balsam poplar 7, Canadian poplar 6. NZTCS (POST https://nztcs.org.nz/rest/nztcsSpecies/findNztcsSpeciesByCriteria, retrieved 30/11/2026) returns no record, as for most exotics, so origin is set from Biota, NZPCN and DOC.",
+      "Origin 'introduced' 30/11/2026: Exotic on Biota and NZPCN; DOC 'Currently classified as a weed: No'.",
+      "Caution careRequired 30/11/2026: food records for necklace poplar — inner bark: Mark Vorderbruggen, Foraging Texas, 'Cottonwood' (2012; Populus deltoides, other Populus species), https://www.foragingtexas.com/2012/08/cottonwood.html, retrieved 30/11/2026 (species page for P. deltoides: 'What: inner bark', 'How: raw, cooked', 'The cambium is finely diced before eating to lessen the amount of chewing needed. It can be eaten raw or boiled into a porridge', 'Dangers: none') and Green Deane, Eat the Weeds and other things, too, 'Populus deltoides: Popular Poplars and Aspens', https://www.eattheweeds.com/populus-deltoides-popular-poplars/ (no date seen; all rights reserved, restated), retrieved 30/11/2026 (species page for P. deltoides: 'METHOD OF PREPARATION: Inner bark edible raw or cooked'; genus text: 'cut into strips and boiled or dried, ground and mixed with flour to make bread and or mush'): two separate publications that each name this species. Plants For A Future, 'Populus deltoides' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+deltoides, retrieved 30/11/2026 agrees ('Inner bark[105, 161, 177, 257]', 'usually harvested in the spring[257]', citing Moerman among others) — supporting. careRequired: a survival food, and the card to Canadian poplar carries the identification. Not used: seeds, buds and sap (PFAF, with no details; Kuhnlein, H.V. & Turner, N.J. 1991. Traditional Plant Foods of Canadian Indigenous Peoples: Nutrition, Botany and Use. Gordon and Breach (Food and Nutrition in History and Anthropology vol. 8), 'Cottonwood or Balsam Poplar (Populus balsamifera, including ssp. Trichocarpa …)', FAO full text https://openknowledge.fao.org/server/api/core/bitstreams/6b87a644-19ec-461b-90d1-b4e955f8d8c4/content/AI215E06.htm, restated, retrieved 30/11/2026 gives 'The buds, fruiting capsules, and seeds of another cottonwood, P. deltoides, were eaten by the Ojibwa (Reagan, 1928)' with no preparation — one record, and New Zealand trees are one female clone that almost never sets seed); leaves (PFAF's leaf-protein concentrate is not a forage food). PFAF Known Hazards 'None known'.",
+      "Preparation 30/11/2026: Foraging Texas (peel away the thick outer bark; finely dice; raw or boiled into a porridge); Green Deane (strips boiled, or dried, ground and mixed with flour for bread or mush); PFAF ('often dried, ground into a powder' — its own gloss). No amounts or times were found, so none are given. Not used: Foraging Texas's 'source of calories and vitamin C' (one page).",
+      "Months [] 30/11/2026: year-round. Foraging Texas gives 'When: spring, summer, fall, winter' and harvests the inner bark from fallen branches whenever they come down; PFAF's 'usually harvested in the spring[257]' is one source, and no New Zealand source dates the harvest.",
+      "Harvest ethics 30/11/2026: Foraging Texas ('removing this inner bark will likely kill the tree'; 'harvest the bark only in a matter of life or death. However, Cottonwoods shed branches during storms. Harvest the cambium layer from these fallen branches as soon as possible'); Wild Foods & Wilderness, 'Edible Cambium', https://wildfoodsandwilderness.com/edible-cambium (no date), retrieved 24/11/2026 (narrow strip, do not collar the trunk); Flora (spreads by suckers).",
+      "Warnings 30/11/2026: none on the page. careRequired is carried by the card to Canadian poplar. The salicylate point (Foraging Texas: the bark 'can also be used as a source of aspirin') is medicine and one page, so not used.",
+      "Recipes 30/11/2026: none — no recipe with amounts was found for poplar inner bark (see white poplar's and black cottonwood's searches).",
+      "PFAF check 30/11/2026: Plants For A Future, 'Populus deltoides' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+deltoides, retrieved 30/11/2026 — edible uses in the caution line; Known Hazards 'None known'; Other Uses: rooting hormone from a cold-water extract of chopped shoots, 'Various dyes can be obtained from the leaf buds in the spring - green, white, yellow, purple and red have been mentioned[257]' (no method), dune fixing, pioneer species, shelterbelt, biomass, wood for lumber, pulp, crates and veneer. Other Uses go to docs/plans/useful-plants.md.",
+      "Summary, identification and habitat 30/11/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated (description, range, naturalised 1983, habitat, the one-clone, suckering and cotton notes, the November–December catkins, cv. 'Virginiana', hybrid seed with P. nigra and P. yunnanensis); Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated (key couplets 4–6: 'Lvs always with 2 glands at junction of lamina and petiole; lamina margin densely ciliolate, at least when young; plants ♀'); Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated (for the Canadian poplar sentence); NZ Plant Conservation Network, 'Populus deltoides' (https://www.nzpcn.org.nz/flora/species/populus-deltoides/, all rights reserved, restated), retrieved 30/11/2026; Biota of New Zealand, 'Populus deltoides Marshall' (https://biotanz.landcareresearch.co.nz/scientific-names/a0179e05-41c4-4ad5-8ae3-42a75dfc6af9), retrieved 30/11/2026; Department of Conservation, Weeds database 'Populus deltoides' (https://weeds.doc.govt.nz/species/populus-deltoides, restated), retrieved 30/11/2026; Plants For A Future, 'Populus deltoides' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+deltoides, retrieved 30/11/2026 (eastern cottonwood, native range); GBIF, New Zealand herbarium sheets of Populus deltoides (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040232&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 52 sheets), retrieved 30/11/2026; iNaturalist NZ, Populus deltoides (taxon 52119, place 6803; API, retrieved 30/11/2026): 24 not-captive (1 research grade), 8 captive observations. 'Named for the long fruiting catkins … like strings of beads' is the Flora's November–December description; the Flora does not explain the name. Name 'Necklace poplar' follows the Flora, NZPCN, DOC and Biota; iNaturalist and PFAF use eastern cottonwood, given in the summary.",
+      "Other uses 30/11/2026 (genus rule, memory 'verify genus uses, don't ask'): seed-cotton spinning written from Permies (the method white poplar and balm of Gilead poplar carry): New Zealand's necklace poplars are one female clone whose capsules contain 'abundant long white hairs' and release 'an enormous quantity of white cotton-like fluff' (Flora). Months [11, 12]: the Flora marks the tree by its fruiting catkins in November and December, followed by the fluff, and Foraging Texas says cottonwoods produce 'LOTS of the cottony fluff' in early summer. Not written: bud oil (the Flora gives buds as viscid, not very viscid, the test used for the 29/11 bud-oil round); PFAF's leaf-bud dyes (colours only, no method); rooting hormone (not an approved craft item). Draft for the use review.",
+      "Associations 30/11/2026: none checked beyond Biota's species page; no catalogue fungus is recorded with necklace poplar in New Zealand.",
+      "Cards 30/11/2026: necklace poplar ↔ Canadian poplar — Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated ('Some are more like the European parent, P. nigra and others more like the American parent, P. deltoides'; small wild populations in the Clutha riverbed 'where the putative parents, P. deltoides and P. nigra, grow in close proximity') and the genus key couplet 6, which separates the two on leaf-base glands, leaf-margin hairs and sex. Risk 'unknown' (Canadian poplar doNotEat); 'edible' on the reverse. Not carded: black cottonwood and balm of Gilead poplar (separated at key couplet 4 by very viscid, balsam-scented buds and whitish leaf undersides).",
+      "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus deltoides (staged by Tools/fetch_catalogue_photos.py, manifest2677, manifest2678), viewed by eye on a contact sheet and kept by hand: necklace-poplar-1 ← staged 3 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-2 ← staged 4 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-3 ← staged 1 (https://www.inaturalist.org/observations/42284295, (c) Chris Ecroyd, some rights reserved (CC BY); Richmond, New Zealand); necklace-poplar-4 ← staged 5 (https://www.inaturalist.org/observations/286705318, (c) Sandy Wolkenberg, some rights reserved (CC BY); Webster, NY, US). Not kept: staged 2 (a seedling repeating staged 1), 6 and 8 (an aurora and a phone screen), 7 (fluff on the ground with no tree), 9 and 10 (bark, overseas, not needed). Non-NZ photograph: necklace-poplar-4 is from Webster, New York (the species' native range), kept because only one New Zealand observation is research grade and none shows the fruiting catkins; New Zealand's trees are one female clone of the same northern form (Flora: P. deltoides var. virginiana), and the Flora describes the same capsules with abundant long white hairs and cotton-like fluff here. It is the entry's only non-NZ photograph."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "NZ Plant Conservation Network, 'Populus deltoides' (https://www.nzpcn.org.nz/flora/species/populus-deltoides/, all rights reserved, restated), retrieved 30/11/2026",
+        "Department of Conservation, Weeds database 'Populus deltoides' (https://weeds.doc.govt.nz/species/populus-deltoides, restated), retrieved 30/11/2026",
+        "Biota of New Zealand, 'Populus deltoides Marshall' (https://biotanz.landcareresearch.co.nz/scientific-names/a0179e05-41c4-4ad5-8ae3-42a75dfc6af9), retrieved 30/11/2026",
+        "Plants For A Future, 'Populus deltoides' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+deltoides, retrieved 30/11/2026",
+        "GBIF, New Zealand herbarium sheets of Populus deltoides (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040232&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 52 sheets), retrieved 30/11/2026",
+        "iNaturalist NZ, Populus deltoides (taxon 52119, place 6803; API, retrieved 30/11/2026): 24 not-captive (1 research grade), 8 captive observations"
+      ],
+      "text" : "Necklace poplar (Populus deltoides), called eastern cottonwood in North America, is a large poplar of the willow family (Salicaceae) from eastern North America, named for the long fruiting catkins that hang among its young leaves like strings of beads. Its inner bark is a survival food.\nIn New Zealand: It is a very common planted tree in both main islands. Apart from recent introductions, all the trees here, wild and planted, are one female clone, probably 'Virginiana', so it spreads by suckers; any seed almost certainly comes from crosses with other poplars such as Lombardy poplar and Yunnan poplar. After flowering it sheds a huge amount of white, cotton-like fluff that covers the ground. The Flora of New Zealand records it as naturalised, occasional throughout both islands in moist places such as riverbanks, first recorded wild in 1983. It is not classed as a weed."
+    },
+    "uses" : [
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+        },
+        "months" : [
+          11,
+          12
+        ],
+        "parts" : {
+          "sources" : [
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated",
+            "Mark Vorderbruggen, Foraging Texas, 'Cottonwood' (2012; Populus deltoides, other Populus species), https://www.foragingtexas.com/2012/08/cottonwood.html, retrieved 30/11/2026",
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "The long white hairs from the capsules of the female catkins, shed as cotton-like fluff in early summer."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
+    ],
+    "warnings" : [
+
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "commonName" : "Grey poplar",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+        "Plants For A Future, 'Populus x canescens' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canescens, retrieved 30/11/2026"
+      ],
+      "text" : "None."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "iNaturalist NZ, Populus × canescens (taxon 170939, place 6803; API, retrieved 30/11/2026): 8 not-captive (4 research grade), 2 captive observations"
+      ],
+      "text" : "Riverbanks, waste land and farm hedgerows, in suckering thickets near planted trees."
+    },
+    "habitats" : [
+      "wetland",
+      "disturbed",
+      "grassland"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+
+      ],
+      "text" : "There is no reason to pick this plant for food. You can observe and photograph it without disturbing it."
+    },
+    "id" : "grey-poplar",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus alba L.' (https://floraseries.landcareresearch.co.nz/taxa/2a19750f-07e0-4b44-811a-0d706c9ebb64), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "NZ Plant Conservation Network, 'Populus ×canescens' (https://www.nzpcn.org.nz/flora/species/populus-canescens/, all rights reserved, restated), retrieved 30/11/2026"
+      ],
+      "text" : "A large, spreading tree that suckers profusely into shrubby thickets. The bark is grey and rather rough towards the base. Young shoots are roughly round and covered in white felt at first, usually smooth by autumn; the buds are hairy and not sticky, and the young leaves have no scent. The leaf stalks are mostly 2–6 cm long and somewhat flattened. The leaves are 4–11 × 2.5–10 cm, broad-oval to almost triangular, with a few large rounded teeth or small lobes and no see-through border; they are usually white-felted for a time but become smooth beneath, and are soon smooth and dark green above. The catkins are female, hanging, up to 5 cm long when in flower in September, and the capsules hold dense, white, cottony hairs.\nWhite poplar's leaves stay white and woolly beneath, and its leaves on vigorous shoots have 3–5 lobes; aspen's leaves are blue-green beneath on strongly flattened stalks."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "white-poplar",
+        "howToTell" : "The two look almost alike: both are spreading, suckering poplars with white-felted young shoots, hairy buds that are not sticky, and female catkins, so look at the underside of mature leaves. Grey poplar's leaves are white-felted only for a time and become smooth beneath, and they are broad-oval to almost triangular with a few large rounded teeth or small lobes. White poplar's leaves stay densely white and woolly beneath all season, and those on vigorous shoots have 3–5 toothed or lobed main lobes. White poplar's inner bark is a famine food (see its page); grey poplar is not given as food.",
+        "name" : "White poplar",
+        "risk" : "edible",
+        "scientificName" : "Populus alba"
+      },
+      {
+        "entry" : "aspen",
+        "howToTell" : "Both sucker into thickets and have buds that are not sticky, so look at the leaf underside, the stalk and the shoots. Grey poplar's young shoots and leaves are white-felted at first, its leaf stalk is only somewhat flattened, and the trees here are female, with capsules full of cottony hairs. Aspen's leaves are hairy only when very young, soon smooth and blue-green beneath, on strongly flattened stalks 2–7 cm long that make them tremble in the slightest breeze; its buds are hairless and the trees here are male. Neither is given as food.",
+        "name" : "Aspen",
+        "risk" : "unknown",
+        "scientificName" : "Populus tremula"
+      }
+    ],
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/170939",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Grey-barked suckering grove",
+        "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
+        "fileName" : "grey-poplar-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/10559792"
+      },
+      {
+        "caption" : "Leaves with large rounded teeth",
+        "credit" : "(c) Lisa Bennett, some rights reserved (CC BY)",
+        "fileName" : "grey-poplar-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/157027532"
+      },
+      {
+        "caption" : "Leaf underside, smooth when mature",
+        "credit" : "(c) Pat Enright, some rights reserved (CC BY-NC)",
+        "fileName" : "grey-poplar-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/11158511"
+      },
+      {
+        "caption" : "Grey trunk with diamond pores",
+        "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
+        "fileName" : "grey-poplar-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/24354844"
+      }
+    ],
+    "plannedUses" : [
+      "fibre"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Populus × canescens",
+    "sources" : [
+      "New entry 30/11/2026 at the owner's request (asked 'Populus what is missing here?', then 'check' for the presence check and 'yeh' to draft the passers): one of the four poplars the Flora of New Zealand treats as naturalised that had no entry.",
+      "NZ presence 30/11/2026 (checked before drafting): passes, wild. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated — 'N.: Te Awamutu; S.: Canterbury', naturalised 1983, 'Riverbanks, waste land, farm hedgerows, forming large suckering thickets near planted trees'; Biota of New Zealand, 'Populus ×canescens (Aiton) Sm.' (https://biotanz.landcareresearch.co.nz/scientific-names/c29f79a8-bbba-4605-b472-bdd3c1ea1624), retrieved 30/11/2026 — Exotic, Wild; vernacular grey poplar; NZ Plant Conservation Network, 'Populus ×canescens' (https://www.nzpcn.org.nz/flora/species/populus-canescens/, all rights reserved, restated), retrieved 30/11/2026 — Exotic, naturalised 1983; Department of Conservation, Weeds database 'Populus × canescens' (https://weeds.doc.govt.nz/species/populus-canescens, restated), retrieved 30/11/2026 — 12 records, 'Currently classified as a weed: No'; iNaturalist NZ, Populus × canescens (taxon 170939, place 6803; API, retrieved 30/11/2026): 8 not-captive (4 research grade), 2 captive observations — e.g. 24354844 Cashmere, Christchurch ('Very large grove covering roughly 1700m2 and spreading fast by suckers'), 11158511 Kahutara ('A small patch suckering on the Tauherenikau river bank'); GBIF, New Zealand herbarium sheets of Populus × canescens (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040185&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 8 sheets), retrieved 30/11/2026; iNaturalist NZ wild Populus species counts (https://api.inaturalist.org/v1/observations/species_counts?place_id=6803&taxon_id=47566&captive=false&verifiable=true&hrank=hybrid, retrieved 30/11/2026): black poplar 552, white poplar 461, black cottonwood 38, Yunnan poplar 28, eastern cottonwood 24, aspen 20, grey poplar 8, balsam poplar 7, Canadian poplar 6. NZTCS (POST https://nztcs.org.nz/rest/nztcsSpecies/findNztcsSpeciesByCriteria, retrieved 30/11/2026) returns no record, as for most exotics, so origin is set from Biota, NZPCN and DOC.",
+      "Origin 'introduced' 30/11/2026: Exotic on Biota and NZPCN; DOC 'Currently classified as a weed: No'.",
+      "Caution doNotEat 30/11/2026: no food record for grey poplar. Plants For A Future, 'Populus x canescens' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canescens, retrieved 30/11/2026: Edible Uses 'None known', edibility 0 of 5, Known Hazards 'None known'. Sturtevant's Notes on Edible Plants, ed. U.P. Hedrick (New York Agricultural Experiment Station, J.B. Lyon, Albany, 1919), p. 450, https://archive.org/details/sturtevantsnotes00sturuoft (full text read 24/11/2026; public domain, restated) names its parents P. alba and P. tremula but not the hybrid; Green Deane, Eat the Weeds and other things, too, 'Populus deltoides: Popular Poplars and Aspens', https://www.eattheweeds.com/populus-deltoides-popular-poplars/ (no date seen; all rights reserved, restated), retrieved 30/11/2026 and Kuhnlein, H.V. & Turner, N.J. 1991. Traditional Plant Foods of Canadian Indigenous Peoples: Nutrition, Botany and Use. Gordon and Breach (Food and Nutrition in History and Anthropology vol. 8), 'Cottonwood or Balsam Poplar (Populus balsamifera, including ssp. Trichocarpa …)', FAO full text https://openknowledge.fao.org/server/api/core/bitstreams/6b87a644-19ec-461b-90d1-b4e955f8d8c4/content/AI215E06.htm, restated, retrieved 30/11/2026 do not name it. No genus-wide statement was accepted (see aspen's caution line). The balm of Gilead and Yunnan poplar precedent: doNotEat with the standard 'no record' warning, even with a use written.",
+      "Months [] 30/11/2026: nothing is harvested for food (doNotEat).",
+      "Warnings 30/11/2026: 'No record of grey poplar as food was found, so it is not given as food here.'",
+      "Harvest ethics 30/11/2026: the standard sentence for an entry with no food.",
+      "Recipes 30/11/2026: none (no food).",
+      "PFAF check 30/11/2026: Plants For A Future, 'Populus x canescens' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canescens, retrieved 30/11/2026 — no edible uses; Known Hazards 'None known'; Other Uses: shelterbelt tolerant of salt winds, soft wood. Nothing in scope. Other Uses go to docs/plans/useful-plants.md.",
+      "Summary, identification and habitat 30/11/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated (description, hybrid origin, 'The ♀ plant described here shows much more resemblance to silver poplar than to aspen and is only distinguishable from P. alba by the difference in lf indumentum', range, habitat, naturalised 1983, flowering September); Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated (key couplets 1–3: 'Lvs soon glabrous above and glabrous or somewhat hairy below at maturity; tree spreading'); Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus alba L.' (https://floraseries.landcareresearch.co.nz/taxa/2a19750f-07e0-4b44-811a-0d706c9ebb64), retrieved 30/11/2026 — abbreviations spelled out, restated and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 30/11/2026 — abbreviations spelled out, restated (for the white poplar and aspen sentence); NZ Plant Conservation Network, 'Populus ×canescens' (https://www.nzpcn.org.nz/flora/species/populus-canescens/, all rights reserved, restated), retrieved 30/11/2026 (similar taxa); Plants For A Future, 'Populus x canescens' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canescens, retrieved 30/11/2026 (European range); Biota of New Zealand, 'Populus ×canescens (Aiton) Sm.' (https://biotanz.landcareresearch.co.nz/scientific-names/c29f79a8-bbba-4605-b472-bdd3c1ea1624), retrieved 30/11/2026; Department of Conservation, Weeds database 'Populus × canescens' (https://weeds.doc.govt.nz/species/populus-canescens, restated), retrieved 30/11/2026; GBIF, New Zealand herbarium sheets of Populus × canescens (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040185&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 8 sheets), retrieved 30/11/2026; iNaturalist NZ, Populus × canescens (taxon 170939, place 6803; API, retrieved 30/11/2026): 8 not-captive (4 research grade), 2 captive observations. Name 'Grey poplar' follows the Flora, iNaturalist, Biota, DOC and PFAF.",
+      "Other uses 30/11/2026 (genus rule): seed-cotton spinning written from Permies (as on white poplar and balm of Gilead poplar): New Zealand's grey poplar is a female plant whose 'Capsules containing dense, white, cottony hairs' (Flora). Months [] because no source dates the release of its cotton (the Flora gives flowering in September only; white poplar's October comes from Weedbusters' white poplar page and is not borrowed). Not written: bud oil (buds hairy, not viscid). Draft for the use review.",
+      "Associations 30/11/2026: none; no catalogue fungus recorded with grey poplar in Biota.",
+      "Cards 30/11/2026: grey poplar ↔ white poplar — named confusion: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated ('only distinguishable from P. alba by the difference in lf indumentum'), NZPCN 'Populus ×canescens' similar taxa (the same sentence); tests from the Flora species pages and the genus key couplets 2–3. Both wild in Canterbury. Risk 'edible' on the card to white poplar (careRequired famine food), 'unknown' on the reverse. Grey poplar ↔ aspen — the hybrid's other parent, separated at key couplet 2 ('Lvs hairy at first but soon glabrous and glaucous beneath; plants usually ♂' against 'Lvs whitish tomentose beneath, at least when young; plants usually ♀'), the same key basis as the 24/11 white poplar ↔ aspen card; tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus tremula L.' (https://floraseries.landcareresearch.co.nz/taxa/53656c55-d3d4-4c87-991c-fd82b906b9db), retrieved 30/11/2026 — abbreviations spelled out, restated. Both wild in Canterbury. Risk 'unknown' both ways.",
+      "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus × canescens (staged by Tools/fetch_catalogue_photos.py, manifest2677), viewed by eye on a contact sheet and kept by hand: grey-poplar-1 ← staged 2 (https://www.inaturalist.org/observations/10559792, (c) reinderw, some rights reserved (CC BY-NC); Cashmere, Christchurch, New Zealand); grey-poplar-2 ← staged 1 (https://www.inaturalist.org/observations/157027532, (c) Lisa Bennett, some rights reserved (CC BY); South Wairarapa, Wellington, New Zealand); grey-poplar-3 ← staged 4 (https://www.inaturalist.org/observations/11158511, (c) Pat Enright, some rights reserved (CC BY-NC); Kahutara, New Zealand); grey-poplar-4 ← staged 7 (https://www.inaturalist.org/observations/24354844, (c) reinderw, some rights reserved (CC BY-NC); Cashmere, Christchurch, New Zealand). Not kept: staged 3 (a dog fills the frame), 5 (unclear tangle), 6 (bark repeating staged 7), 8 (leaf repeating staged 4)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "NZ Plant Conservation Network, 'Populus ×canescens' (https://www.nzpcn.org.nz/flora/species/populus-canescens/, all rights reserved, restated), retrieved 30/11/2026",
+        "Department of Conservation, Weeds database 'Populus × canescens' (https://weeds.doc.govt.nz/species/populus-canescens, restated), retrieved 30/11/2026",
+        "Biota of New Zealand, 'Populus ×canescens (Aiton) Sm.' (https://biotanz.landcareresearch.co.nz/scientific-names/c29f79a8-bbba-4605-b472-bdd3c1ea1624), retrieved 30/11/2026",
+        "Plants For A Future, 'Populus x canescens' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canescens, retrieved 30/11/2026",
+        "GBIF, New Zealand herbarium sheets of Populus × canescens (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=3040185&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 8 sheets), retrieved 30/11/2026",
+        "iNaturalist NZ, Populus × canescens (taxon 170939, place 6803; API, retrieved 30/11/2026): 8 not-captive (4 research grade), 2 captive observations"
+      ],
+      "text" : "Grey poplar (Populus × canescens) is a large spreading poplar of the willow family (Salicaceae) from Europe, a natural hybrid between white poplar and aspen. Though often treated as a species, it is a cross, and the female tree here looks much more like white poplar than aspen.\nIn New Zealand: It suckers profusely and forms large suckering thickets near planted trees, on riverbanks, waste land and farm hedgerows. The Flora of New Zealand records it as naturalised near Te Awamutu and in Canterbury, first recorded wild in 1983. It is not classed as a weed."
+    },
+    "uses" : [
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "Collect the cotton as clean as possible, and pick out sticks, leaves and seeds. Fallen branches with unopened capsules can be laid or hung in a sheltered place until the capsules open, and loose fluff gathered by hand. Card it with cotton cards or a fine, soft brush for an even yarn, then spin it on a small, light drop spindle or a wheel suited to short-staple, high-twist yarn: enough twist that it holds together, not so much that it turns stiff. Ply it for strength, wash it in lukewarm water and dry it under tension to set the twist. Blending in a little wool makes it easier to spin. Staple length and quality vary from tree to tree."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canescens (Aiton) Sm.' (https://floraseries.landcareresearch.co.nz/taxa/3ad242f2-ee98-415e-b5eb-7142d40815c8), retrieved 30/11/2026 — abbreviations spelled out, restated",
+            "Permies, 'Using Cottonwood Fiber' (plant fibers forum), https://permies.com/t/26904/Cottonwood-Fiber, retrieved 29/11/2026 — posts by Deb Berman (spinning cottonwood seed cotton for years; the eight-step method) and Dale Hodgins (fallen branches hung in shelter until the capsules open), restated; species not named"
+          ],
+          "text" : "The dense, white, cottony hairs in the capsules of the female catkins, released when the capsules split open."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
+    ],
+    "warnings" : [
+      "No record of grey poplar as food was found, so it is not given as food here."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "commonName" : "Canadian poplar",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "Plants For A Future, 'Populus x canadensis' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canadensis, retrieved 30/11/2026"
+      ],
+      "text" : "None."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated"
+      ],
+      "text" : "Riverbeds and open moist ground near rivers, lakes and ponds."
+    },
+    "habitats" : [
+      "wetland",
+      "disturbed"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+
+      ],
+      "text" : "There is no reason to pick this plant for food. You can observe and photograph it without disturbing it."
+    },
+    "id" : "canadian-poplar",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "NZ Plant Conservation Network, 'Populus ×canadensis' (https://www.nzpcn.org.nz/flora/species/populus-canadensis/, all rights reserved, restated), retrieved 30/11/2026"
+      ],
+      "text" : "A large tree to about 30 m, upright to spreading, suckering a little. The bark is grey and strongly fissured; the shoots are roughly round except when young, and yellowish grey. The buds are sticky but hairless, and the young leaves have no scent. The leaf stalks are up to about 9 cm long and flattened. The leaves are up to 14 × 11 cm but often under 10 × 6 cm, broadly triangular or broad-oval, hairless except at the edge and green on both sides; the edge has a very narrow see-through band and curved gland-tipped teeth, with sparse to moderate fine hairs, and the leaf base rarely has glands. The catkins seen wild are male, with crimson anthers, from August to early October.\nNecklace poplar always has two glands where the leaf meets the stalk and female catkins; Lombardy poplar is narrowly columnar with diamond-shaped leaves."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "necklace-poplar",
+        "howToTell" : "Some Canadian poplar clones look very like necklace poplar, one of their parents: both are big spreading poplars of riverbeds with sticky, hairless buds, unscented young leaves and broadly triangular leaves with a narrow see-through edge and curved gland-tipped teeth. Look where the leaf blade meets the stalk and at the catkins. Canadian poplar usually has no glands there (sometimes one or two), its leaf edges are sparsely to moderately fringed with fine hairs, and the wild trees are male. Necklace poplar always has two glands there, its young leaf edges are densely fringed, and the trees here are female, with long catkins of cottony capsules in November and December. Necklace poplar's inner bark is a survival food (see its page).",
+        "name" : "Necklace poplar",
+        "risk" : "edible",
+        "scientificName" : "Populus deltoides"
+      },
+      {
+        "entry" : "lombardy-poplar",
+        "howToTell" : "Lombardy poplar is Canadian poplar's other parent, and some Canadian clones are more like it. Both have sticky, hairless buds, unscented young leaves, a narrow see-through leaf edge, male catkins with crimson anthers, and grow in moist ground. Lombardy poplar is narrowly columnar, its branches held upright against the trunk, and its leaves are diamond-shaped, 2.5–9 cm long, with no glands at the leaf base. Canadian poplar is spreading to upright but never columnar, with broad, triangular leaves up to 14 cm long, sometimes with one or two glands at the base. Neither is given as food.",
+        "name" : "Lombardy poplar",
+        "risk" : "unknown",
+        "scientificName" : "Populus nigra"
+      }
+    ],
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/181684",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Broadly triangular leaves",
+        "credit" : "(c) Archer Lamason, some rights reserved (CC BY-NC)",
+        "fileName" : "canadian-poplar-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/332965933"
+      },
+      {
+        "caption" : "Leaf edge, curved teeth",
+        "credit" : "(c) Andrianl, some rights reserved (CC BY-NC)",
+        "fileName" : "canadian-poplar-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/330693465"
+      },
+      {
+        "caption" : "Sucker in a stony riverbed",
+        "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
+        "fileName" : "canadian-poplar-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/332911889"
+      },
+      {
+        "caption" : "Leaf, no glands at base",
+        "credit" : "(c) Andrianl, some rights reserved (CC BY-NC)",
+        "fileName" : "canadian-poplar-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/330693465"
+      }
+    ],
+    "plannedUses" : [
+
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Populus × canadensis",
+    "sources" : [
+      "New entry 30/11/2026 at the owner's request (asked 'Populus what is missing here?', then 'check' for the presence check and 'yeh' to draft the passers): one of the four poplars the Flora of New Zealand treats as naturalised that had no entry.",
+      "NZ presence 30/11/2026 (checked before drafting): passes, narrowly. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated — 'S.: scattered localities', naturalised 1983, 'Especially riverbeds and open moist ground near rivers, lakes and ponds', 'In the Clutha riverbed just north of Cromwell, C. Otago, Canadian poplar occasionally occurs as small populations', 'occasionally these reproduce naturally by means of suckers'; Biota of New Zealand, 'Populus ×canadensis Moench' (https://biotanz.landcareresearch.co.nz/scientific-names/cc59b78c-3c85-4daf-b405-51d57bfdfad6), retrieved 30/11/2026 — Exotic, Wild (also Exotic, Cultivated, Wilcox 2012); vernaculars Canadian poplar, hybrid black poplar; NZ Plant Conservation Network, 'Populus ×canadensis' (https://www.nzpcn.org.nz/flora/species/populus-canadensis/, all rights reserved, restated), retrieved 30/11/2026 — Exotic, naturalised 1983; Department of Conservation, Weeds database 'Populus × canadensis' (https://weeds.doc.govt.nz/species/populus-canadensis, restated), retrieved 30/11/2026 — 19 records, 'Currently classified as a weed: No'; GBIF, New Zealand herbarium sheets of Populus × canadensis (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=8190077&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 14 sheets), retrieved 30/11/2026; iNaturalist NZ, Populus × canadensis (taxon 181684, place 6803; API, retrieved 30/11/2026): 6 not-captive (3 research grade), 1 captive observations; iNaturalist NZ wild Populus species counts (https://api.inaturalist.org/v1/observations/species_counts?place_id=6803&taxon_id=47566&captive=false&verifiable=true&hrank=hybrid, retrieved 30/11/2026): black poplar 552, white poplar 461, black cottonwood 38, Yunnan poplar 28, eastern cottonwood 24, aspen 20, grey poplar 8, balsam poplar 7, Canadian poplar 6. NZTCS (POST https://nztcs.org.nz/rest/nztcsSpecies/findNztcsSpeciesByCriteria, retrieved 30/11/2026) returns no record, as for most exotics, so origin is set from Biota, NZPCN and DOC. Caveat: few wild records, most planted clones are not recorded wild (Flora).",
+      "Origin 'introduced' 30/11/2026: Exotic on Biota and NZPCN; DOC 'Currently classified as a weed: No'.",
+      "Caution doNotEat 30/11/2026: no food record for Canadian poplar. Plants For A Future, 'Populus x canadensis' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canadensis, retrieved 30/11/2026: Edible Uses 'None known', edibility 0 of 5, Known Hazards 'None known'. Its parents have records (necklace poplar's inner bark is on its page; Lombardy poplar has one record), but no source names the hybrid, and no genus-wide statement was accepted (see aspen's caution line).",
+      "Months [] 30/11/2026: nothing is harvested for food (doNotEat).",
+      "Warnings 30/11/2026: 'No record of Canadian poplar as food was found, so it is not given as food here.'",
+      "Harvest ethics 30/11/2026: the standard sentence for an entry with no food.",
+      "Recipes 30/11/2026: none (no food).",
+      "PFAF check 30/11/2026: Plants For A Future, 'Populus x canadensis' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canadensis, retrieved 30/11/2026 — no edible uses; Known Hazards 'None known'; Other Uses: rooting hormone from a cold-water extract of chopped shoots (not an approved craft item), shelterbelt, wood for barrel staves and woodenware, fuel. Nothing in scope, so no planned use. Other Uses go to docs/plans/useful-plants.md.",
+      "Summary, identification and habitat 30/11/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated (description, parentage, the Clutha populations, clones and rusts since 1973, 'Canadian poplar is frequently called P. × euramericana in N.Z.', '♀ clones … have not been observed fully wild', flowering August–early October); Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated (key couplets 4–6: 'Lvs generally without glands at lamina junction, sometimes with 1-2 glands; lamina margin usually sparsely to moderately ciliolate; plants generally ♂'); Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated (for the necklace and Lombardy poplar sentence); NZ Plant Conservation Network, 'Populus ×canadensis' (https://www.nzpcn.org.nz/flora/species/populus-canadensis/, all rights reserved, restated), retrieved 30/11/2026; Biota of New Zealand, 'Populus ×canadensis Moench' (https://biotanz.landcareresearch.co.nz/scientific-names/cc59b78c-3c85-4daf-b405-51d57bfdfad6), retrieved 30/11/2026 (vernaculars); Department of Conservation, Weeds database 'Populus × canadensis' (https://weeds.doc.govt.nz/species/populus-canadensis, restated), retrieved 30/11/2026; Plants For A Future, 'Populus x canadensis' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canadensis, retrieved 30/11/2026 (P. deltoides × P. nigra); GBIF, New Zealand herbarium sheets of Populus × canadensis (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=8190077&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 14 sheets), retrieved 30/11/2026; iNaturalist NZ, Populus × canadensis (taxon 181684, place 6803; API, retrieved 30/11/2026): 6 not-captive (3 research grade), 1 captive observations. NZPCN's origin 'Europe' is the cross's origin; the summary gives the parents instead. Lamina size sliced from the raw Flora HTML (its '< 10 × 6 cm' is lost to tag-stripping).",
+      "Other uses 30/11/2026: none. Seed cotton not written: '♀ clones are otherwise uncommon in cultivation and have not been observed fully wild' (Flora), so the wild trees give no cotton. Bud oil not written: buds 'viscid', not very viscid.",
+      "Associations 30/11/2026: none; no catalogue fungus recorded with Canadian poplar in Biota.",
+      "Cards 30/11/2026: Canadian poplar ↔ necklace poplar and ↔ Lombardy poplar, its two parents — Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated (clones 'more like the European parent, P. nigra and others more like the American parent, P. deltoides'); genus key couplets 5–6; tests from Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus deltoides Marshall' (https://floraseries.landcareresearch.co.nz/taxa/a8a94d4f-0fc2-40c3-a65b-320b43bc81d0), retrieved 30/11/2026 — abbreviations spelled out, restated and Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus nigra L.' (https://floraseries.landcareresearch.co.nz/taxa/fb3fa0f6-4f0f-49a9-a3ea-532e8ff67dfa), retrieved 30/11/2026 — abbreviations spelled out, restated. Risk 'edible' to necklace poplar, 'unknown' to Lombardy poplar.",
+      "Photos 30/11/2026: iNaturalist research-grade, not-captive observations of Populus × canadensis (staged by Tools/fetch_catalogue_photos.py, manifest2677), viewed by eye on a contact sheet and kept by hand: canadian-poplar-1 ← staged 1 (https://www.inaturalist.org/observations/332965933, (c) Archer Lamason, some rights reserved (CC BY-NC); Kapiti Coast, NZ-WG, NZ); canadian-poplar-2 ← staged 2 (https://www.inaturalist.org/observations/330693465, (c) Andrianl, some rights reserved (CC BY-NC); Matakana, New Zealand); canadian-poplar-3 ← staged 3 (https://www.inaturalist.org/observations/332911889, (c) reinderw, some rights reserved (CC BY-NC); 3451344, Islington, Christchurch 8042, New Zealand); canadian-poplar-4 ← staged 4 (https://www.inaturalist.org/observations/330693465, (c) Andrianl, some rights reserved (CC BY-NC); Matakana, New Zealand). Not kept: staged 5 (lobed, felted leaves that look like white or grey poplar).",
+      "Shipped 30/11/2026 with no use: a finished entry with no planned or written use cannot stay a draft (CatalogueTests 'Every draft is sourced and unfinished'); its PFAF Other Uses (rooting hormone, shelterbelt, wood, fuel) are all out of scope."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Populus ×canadensis Moench' (https://floraseries.landcareresearch.co.nz/taxa/3661ae11-9359-4e36-a467-b09fd14c03a5), retrieved 30/11/2026 — abbreviations spelled out, restated",
+        "Flora of New Zealand vol. IV, genus 'Populus' (https://floraseries.landcareresearch.co.nz/taxa/d7eac1d8-fad9-4b91-976e-8771d385dbf2), retrieved 30/11/2026 — key couplets and genus notes, restated",
+        "NZ Plant Conservation Network, 'Populus ×canadensis' (https://www.nzpcn.org.nz/flora/species/populus-canadensis/, all rights reserved, restated), retrieved 30/11/2026",
+        "Department of Conservation, Weeds database 'Populus × canadensis' (https://weeds.doc.govt.nz/species/populus-canadensis, restated), retrieved 30/11/2026",
+        "Biota of New Zealand, 'Populus ×canadensis Moench' (https://biotanz.landcareresearch.co.nz/scientific-names/cc59b78c-3c85-4daf-b405-51d57bfdfad6), retrieved 30/11/2026",
+        "Plants For A Future, 'Populus x canadensis' (PFAF = Temperate Plants Database, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Populus+x+canadensis, retrieved 30/11/2026",
+        "GBIF, New Zealand herbarium sheets of Populus × canadensis (https://api.gbif.org/v1/occurrence/search?country=NZ&taxonKey=8190077&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 14 sheets), retrieved 30/11/2026",
+        "iNaturalist NZ, Populus × canadensis (taxon 181684, place 6803; API, retrieved 30/11/2026): 6 not-captive (3 research grade), 1 captive observations"
+      ],
+      "text" : "Canadian poplar (Populus × canadensis), also called hybrid black poplar, is a large poplar of the willow family (Salicaceae), the hybrid between the European black poplar and the North American necklace poplar (eastern cottonwood). There are many named clones; some look more like the European parent and others more like the American one. In New Zealand it is often called P. × euramericana.\nIn New Zealand: Its clones, mostly male, were the poplars most commonly planted up to 1973, when poplar rusts arrived and hit them badly; rust-resistant poplars have mostly been planted since. The Flora of New Zealand records it as naturalised in scattered places in the South Island, first recorded wild in 1983: in the Clutha riverbed just north of Cromwell it occasionally forms small populations where Lombardy poplar and necklace poplar grow close together, and some clones spread by suckers. It is not classed as a weed."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "No record of Canadian poplar as food was found, so it is not given as food here."
     ]
   }
 ]
