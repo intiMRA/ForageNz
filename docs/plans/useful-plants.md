@@ -851,3 +851,12 @@ caution, one source each. Four indigo pages (Botanical Colors, Rebecca Desnos, N
 *Persicaria tinctoria*, *Indigofera tinctoria*/*suffruticosa* and woad, none in the catalogue or wild in NZ (no iNaturalist wild
 records; three woad sheets in GBIF, one cultivated); dated lines on the four willow weeds, nothing written.
 Owner 30/11/2026: allergy patch test 'yes' (written as a cosmetics warning), pregnancy caution 'no' (not written).
+
+## Owner link round, willow, and Persicaria search (30/11/2026)
+The five links were willow (*Salix*), not willow weed. Weeping willow gets a leafy-stem dye (sewserena following Jenny Dean's
+*Wild Color*: 1:1, steep overnight, simmer 30 min, yarn boiled then 1 h, overnight, no mordant, soft beige; unnamed willow, so the
+genus rule applies; one source; months Nov–Mar). Not used: UCANR item 167043 (file gone, no Wayback), Go Willow (rods coloured with
+bought Teri Dyes), Sóley Organics (*S. phylicifolia* commercial skincare on medical claims), Botanical Love (generic, already on elder).
+Persicaria search for the four willow weeds: only species-named lists with no method (Mairet's yellow list; Jörlin 1759 via
+Hofmann-de Keijzer 2023, alum on wool; Plant Lady table 'leaves stems — yellow'); pale willow weed's froth still has no preparation;
+tūtunāwai has only a medicinal record. Nothing written.
