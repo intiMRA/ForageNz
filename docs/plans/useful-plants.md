@@ -850,3 +850,4 @@ conditioner not used (generic salve). Held for the owner: La Ferme à Ciel's dai
 caution, one source each. Four indigo pages (Botanical Colors, Rebecca Desnos, Natural Dye Store, Ellis Textiles) are about
 *Persicaria tinctoria*, *Indigofera tinctoria*/*suffruticosa* and woad, none in the catalogue or wild in NZ (no iNaturalist wild
 records; three woad sheets in GBIF, one cultivated); dated lines on the four willow weeds, nothing written.
+Owner 30/11/2026: allergy patch test 'yes' (written as a cosmetics warning), pregnancy caution 'no' (not written).
