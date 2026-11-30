@@ -841,3 +841,12 @@ Owner chose to clear both (30/11/2026: 'yeah'); prickly and wild lettuce ship ag
 false-tag list); the rows are otherwise forestry (resin for wood preservatives and varnish, timber, shelterbelts, fire-breaks) with no
 home method. Owner agreed they are not relevant and said 'ship': plannedUses cleared on both; larch ships again, Japanese larch ships
 for the first time, both with no use.
+
+## Owner link round, calendula salve and indigo (30/11/2026)
+Four calendula salve pages (Homestead and Chill, Wholehearted Eats, Mid-Atlantic Homestead, La Ferme à Ciel) agree with the
+written salve (about 28 g beeswax per 250 ml infused oil); the cold-spoon / chilled-saucer set test (La Ferme à Ciel, Mid-Atlantic
+Homestead) is added to the cosmetics method. Every healing claim left out; Mid-Atlantic Homestead's leftover salve as a wood
+conditioner not used (generic salve). Held for the owner: La Ferme à Ciel's daisy-family allergy patch test and its pregnancy
+caution, one source each. Four indigo pages (Botanical Colors, Rebecca Desnos, Natural Dye Store, Ellis Textiles) are about
+*Persicaria tinctoria*, *Indigofera tinctoria*/*suffruticosa* and woad, none in the catalogue or wild in NZ (no iNaturalist wild
+records; three woad sheets in GBIF, one cultivated); dated lines on the four willow weeds, nothing written.
