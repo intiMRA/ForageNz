@@ -864,3 +864,6 @@ Owner 30/11/2026: 'yes' — planned dye and cosmetics cleared on the four willow
 Owner link round 30/11/2026 (Hall's tōtara: 'Podocarpus laetus don seem to line up with our needs'): Te Papa/Getty pātua (steamed bark basket),
 Aotea kawakawa balm and Phytomed's tincture recipes name tōtara (*P. totara*) or kawakawa only. Planned craft on Hall's tōtara cleared
 (muttonbird packing has no method; timber is out of scope); it ships again with no use.
+Owner 30/11/2026 (tōtara pātua, option C): Downes 1928 (JPS 37) gives the full pātua method (inner bark of young living trees, ends fire-heated
+and folded, pinned and vine-lashed); Te Papa and Buck say steamed. Declined: strips a large sheet from a living tree, no handling warning for
+the fire step, one detailed account. Planned fibre, craft and cosmetics cleared on tōtara; it ships again with no use.
