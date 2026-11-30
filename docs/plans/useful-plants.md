@@ -861,3 +861,6 @@ Persicaria search for the four willow weeds: only species-named lists with no me
 Hofmann-de Keijzer 2023, alum on wool; Plant Lady table 'leaves stems — yellow'); pale willow weed's froth still has no preparation;
 tūtunāwai has only a medicinal record. Nothing written.
 Owner 30/11/2026: 'yes' — planned dye and cosmetics cleared on the four willow weeds; all four ship again with no use.
+Owner link round 30/11/2026 (Hall's tōtara: 'Podocarpus laetus don seem to line up with our needs'): Te Papa/Getty pātua (steamed bark basket),
+Aotea kawakawa balm and Phytomed's tincture recipes name tōtara (*P. totara*) or kawakawa only. Planned craft on Hall's tōtara cleared
+(muttonbird packing has no method; timber is out of scope); it ships again with no use.
