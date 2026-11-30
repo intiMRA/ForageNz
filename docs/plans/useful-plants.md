@@ -689,6 +689,12 @@ creeper's planned fibre (Useful Tropical Plants, no method) and soap (Eat The We
 Naturally Uncommon species no use may go on it anyway; shipped before (`8dc05aa`), it ships again with no use. Blue
 morning glory's planned soap (Useful Tropical Plants, leaves to wash clothes, no preparation) stays unwritten.
 
+Search for more blue morning glory sources (owner, 30/11/2026): the soap claim goes back to Rumphius's *Herbarium
+Amboinense* (1747, vol. 5 p. 432, 'Convolvulus caeruleus', placed under *I. indica* by Merrill 1917): the people of
+Ambon used the leaves instead of soap to wash linen. PROSEA (*I. congesta*, via Heyne 1950) and Useful Tropical Plants
+restate it. One account, no preparation, so still unwritten (and it would be craft, not cosmetics). A science-fair
+wool dye from 'morning glories' and a content-farm flower dye page give no usable method. No fibre or craft source.
+
 ## Recipe leads
 
 Non-food recipes (skin care, soap, dye and craft preparations) that could fill a use once its kind
