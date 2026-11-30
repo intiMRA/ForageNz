@@ -338,7 +338,7 @@ source re-read (licence first) and the plan's rules applied before it is used.
 | Fruit-salad plant (`fruit-salad-plant`) — added 19/11/2026 | Aerial roots, dried or fresh, wound over wooden frames for light 'mimbre' furniture and made into strong baskets (Guatemala); roots used as ropes (Peru) and for baskets (Mexico) | Plants For A Future 'Monstera deliciosa' (Other Uses, retrieved 19/11/2026); Wikipedia 'Monstera deliciosa' (Uses, revision 1385040798) |
 | Kiekie (`kiekie`) — added 19/11/2026 | Leaves stripped, boiled, rinsed and sun-bleached for raranga — fine soft mats for wharenui, tukutuku panels, kete, clothing, kites, belts and hats; the leaves take dyes well; leaves harvested by wrenching a bunch of about 20 from the tuft, which encourages resprouting (tikanga applies — see 'Content and sources'); aerial roots for binding and fish traps | Manaaki Whenua – Landcare Research Weaving plants 'Kiekie'; Zealandia 'Kiekie' (tikanga harvest, May 2022); Useful Temperate Plants 'Freycinetia banksii' (Other Uses); Nelson Natives (aerial roots, NZ nursery — one source) |
 | Blue morning glory (`blue-morning-glory`) — added 21/11/2026 | Leaves used as soap to wash clothes (one source; an Unwanted Organism and NPPA species, so nothing may be planted or spread) | Useful Tropical Plants 'Ipomoea indica' (Other Uses, retrieved 21/11/2026) |
-| Railway creeper / pōwhiwhi (`railway-creeper`) — added 21/11/2026 | Fruit crushed against the skin with water as a soap; stems a local source of fibre; screening ornamental and sand binder (At Risk – Naturally Uncommon; aggressive where planted) | Eat The Weeds 'Ipomoea: Water, Land & See in Gardens' (soap); Useful Tropical Plants 'Ipomoea cairica' (fibre, screens); NZPCN 'Ipomoea cairica' (sand binder) |
+| Railway creeper / pōwhiwhi (`railway-creeper`) — added 21/11/2026; planned fibre and cosmetics cleared 30/11/2026 (no method; owner found nothing more; At Risk, so no use), shipped again | Fruit crushed against the skin with water as a soap; stems a local source of fibre; screening ornamental and sand binder (At Risk – Naturally Uncommon; aggressive where planted) | Eat The Weeds 'Ipomoea: Water, Land & See in Gardens' (soap); Useful Tropical Plants 'Ipomoea cairica' (fibre, screens); NZPCN 'Ipomoea cairica' (sand binder) |
 | Silver birch (`silver-birch`) — added 23/11/2026 | Outer bark (removed without killing the tree) for drinking vessels, canoe skins and roofing; tar-oil from the white bark as a fungicide, insect repellent and shoe polish; inner bark decoction to preserve cordage; also listed for besoms, dye, fibre, paper and wood | Plants For A Future 'Betula pendula' (Other Uses, retrieved 23/11/2026) |
 | European beech (`european-beech`) — added 23/11/2026; extended 30/11/2026 | Seed oil for lamp fuel, as a lubricant and for polishing wood; dried leaf buds as toothpicks; autumn leaves as mattress stuffing; hard, heavy, strong wood; leaves infused in oil for dry skin (cosmetics written 30/11/2026; shipped 30/11/2026) | Plants For A Future 'Fagus sylvatica' (Other Uses, retrieved 23/11/2026); The Lime House blog (mattress stuffing); Permaculture magazine, Glennie Kindred extract (beech leaf oil) |
 | Heather (`heather`) — added 23/11/2026 | Branches for thatch, bedding, mattress stuffing, insulation, baskets, rope and brooms (the name Calluna, 'to brush or clean', comes from its use for brooms); dried branches as fuel; rootstock for musical pipes; a yellow dye from the plant; tannin from the bark | Plants For A Future 'Calluna vulgaris' (Other Uses, retrieved 23/11/2026); NZPCN etymology; Common Weeds of New Zealand (RNZIH) |
@@ -678,6 +678,16 @@ and French broom's planned fibre only on the BioResources *Teline monspessulana*
 hydroxide pulping at 170 °C, no home method. Those kinds are cleared; French broom is left with craft, sweet broom with
 craft and cosmetics, all written, both shipped before (`8dc05aa`) and waiting on the owner's use review. Spanish broom's
 plan gains cosmetics (already written). Owner approved French and sweet broom (30/11/2026: 'yeah'); both ship again.
+
+## Owner link round, morning glories (30/11/2026)
+
+Three soap pages; the owner found nothing for railway creeper. Lovely Greens' indigo soap uses bought *Indigofera
+tinctoria* powder (woad and Japanese indigo *Persicaria tinctoria* mentioned), Rebecca Desnos' interview gives madder,
+calendula, alkanet, clays, mint and poppy seed as soap colourants, and VedaOils' butterfly pea soap stirs bought dried
+flowers into a melt-and-pour base. None names *Ipomoea* or any morning glory, so nothing goes on either entry. Railway
+creeper's planned fibre (Useful Tropical Plants, no method) and soap (Eat The Weeds) are cleared, and as an At Risk –
+Naturally Uncommon species no use may go on it anyway; shipped before (`8dc05aa`), it ships again with no use. Blue
+morning glory's planned soap (Useful Tropical Plants, leaves to wash clothes, no preparation) stays unwritten.
 
 ## Recipe leads
 
