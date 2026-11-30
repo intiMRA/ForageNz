@@ -827,3 +827,11 @@ meaning "can I eat it".
 
 Selling or trading what is gathered, cultivation instructions, medicinal use (unless decision 1
 changes that), and any change to the food content rules.
+
+## Owner link round, prickly lettuce (30/11/2026)
+Ligaya Garden's prickly lettuce decoction (*Lactuca serriola*, boiled down to a bitter 'goo' taken for pain and sleep) is a
+medicinal preparation only: no cosmetic or craft use, so nothing written (no medical claims). NZPCN's factsheet confirms what the
+summary already says. The owner's Pinterest screenshot (unsourced 'Detox & Natural Healing Advocate' infographics, mostly on
+*L. virosa*, and a 48-hour 'lettuce resin' tea video) gives only medicinal uses; declined on both lettuces. Planned cosmetics stays
+unwritten on both: Useful Temperate Plants' leaf extract in cosmetics is recorded for *L. virosa* only (a commercial ingredient, no
+home method), so prickly lettuce's planned cosmetics has no lead at all. Both stay drafts (both shipped before, at 8dc05aa).
