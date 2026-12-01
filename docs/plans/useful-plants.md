@@ -742,7 +742,7 @@ method source, and the report lists them under *Recipe required*.
 | `cow-parsley` | mosquito repellent (from the earlier lead): not on the PFAF Other Uses text re-read today; no source read give | later |
 | `atlas-cedar` | warning for the cosmetics use: the do-not-eat caution needs a handling warning but PFAF gives none ('Known Hazards: None known'); owner to supply one. | yes, once there is a recipe |
 | `japanese-cedar` | insect repellent and room scent: Aroma-Zone 'Japanese cedarwood essential oil', essential oil steam-distilled from the wood, repellent and diffused; page not re-read today, so source, part and method unconfirmed | yes, once there is a recipe |
-| `scotch-broom` | Knox 2013 pp. 72–73 (brooms) and pp. 262–271 (enfleurage, scented oils): book not read, no method confirmed | later |
+| `scotch-broom` | Knox 2013 pp. 262–271 (enfleurage, scented oils): book not read, no method confirmed (pp. 72–73 broom-making dropped, owner 01/12/2026) | later |
 | `wild-fennel` | Knox 2013 pp. 262, 264, 266, 268 names fennel leaves, flowers and seeds for scent tinctures, glycerine extracts, flower pomades and infused oils: add as cosmetics (scent)? Not a lead for this entry. | later |
 | `cleavers` | red root dye: PFAF (root decoction) against Jenny Dean (never achieved it, nor met anyone who has) — write it with a caveat, or leave out? | later |
 | `scarlet-pimpernel` | Scarlet pimpernel is doNotEat; the cosmetics use rests on one PFAF line (Nepal) with the part given only as 'the squeezed plant'. Keep? | later |
@@ -943,3 +943,4 @@ tartar and rhubarb-leaf modifiers left out. Not used: Kallis's video and its You
 pl.lab paper-making and lime bricks (no method), the Permies thread (discussion only; its burning-causes-nicotine-poisoning
 anecdote is out of scope), Landcare Research's biocontrol page (summary only). Knox's brooms (pp. 72–73) stay under
 *Recipe required*.
+Owner 01/12/2026: 'drop the broom-making' (Knox pp. 72–73 removed from *Recipe required*; enfleurage stays), then 'ship' — shipped.
