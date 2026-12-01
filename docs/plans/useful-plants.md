@@ -967,3 +967,13 @@ incense, nasturtium hair rinse and rhus Japan wax declined as too thin. **Shippe
 Owner 02/12/2026: 'keep in plan unless written'. Unwritten leads now live only in this plan: plannedUses cleared of unwritten
 kinds on 89 entries (sources line on each), and the 37 entries that had no written use shipped. Entries with written uses
 stay drafts for the use review.
+
+## Owner link round, plant-fibre cord (01/12/2026)
+Four links. **Tulip tree** gains cord as a second technique in its fibre use: Instructables (phyzome, 2008) names tulip tree
+among 'the best fiber trees' for inner bark taken from fallen branches or dead trees with hanging bark, and gives a reverse
+wrap it says suits any fibre (shown on dogbane; written as a general method); Jared Nally's 'Picking Up the Threads'
+(Aacimohtaatiiyankwi, 2023) names tulip poplar inner bark as an early-season fibre that peels easily in spring and is processed
+for weeks before rolling or spinning. Harvest stays fallen branches, dead trees, or trees felled anyway; months unchanged.
+Not used: the Spathodea campanulata (African tulip tree) cord paper (Kwesi 2021; a different tree; one NZ iNaturalist record, no
+entry), the ResearchGate copy (security check), the Instructables cedar note and comments. Dogbane, milkweed, basswood and slippery
+elm (both pages) are not in the catalogue. Tulip tree stays a draft (never shipped).
