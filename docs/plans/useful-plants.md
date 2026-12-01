@@ -964,3 +964,6 @@ alseuosmia craft, ox-eye daisy cosmetics, reindeer moss dye, rowan fibre, scentl
 craft, Taiwan cherry craft, tree privet dye, turkey tail cosmetics; plus rereti and hound's tongue fern craft (owner's
 27/11 'Leave out'). **Kept as leads (52):** a source names the use but no second part-and-method source; Japanese cedar
 incense, nasturtium hair rinse and rhus Japan wax declined as too thin. **Shipped (11):** every entry left with nothing planned.
+Owner 02/12/2026: 'keep in plan unless written'. Unwritten leads now live only in this plan: plannedUses cleared of unwritten
+kinds on 89 entries (sources line on each), and the 37 entries that had no written use shipped. Entries with written uses
+stay drafts for the use review.
