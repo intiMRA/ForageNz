@@ -446,6 +446,7 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case spanishBroom = "spanish-broom"
     case spanishHeath = "spanish-heath"
     case spindlePouch = "spindle-pouch"
+    case stJohnsWort = "st-johns-wort"
     case staghornSumac = "staghorn-sumac"
     case sterileOat = "sterile-oat"
     case stickyMouseEarChickweed = "sticky-mouse-ear-chickweed"

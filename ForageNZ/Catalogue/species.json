@@ -35237,7 +35237,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Hawthorn",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "de la Forêt, R. Alchemy of Herbs (2017), via LearningHerbs 'Hawthorn Cordial Recipe' (restated)"
@@ -35332,7 +35332,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -35434,7 +35434,8 @@
       "Months 20/11/2026: [1–5, 10–11] kept as set 31/10. Haws: Flora of New Zealand vol. IV 'FT Dec-Apr', NZPCN 'autumn; May onwards', Langlands January–May; iNaturalist NZ research-grade wild observations annotated fruiting (taxon 51147), Jan→Dec: 41, 31, 46, 50, 16, 3, 3, 1, 2, 1, 5, 6. Blossom and young leaves: Flora 'FL Oct-Nov'; annotated flowering October 152, November 130 (retrieved 20/11/2026).",
       "Lookalikes checked 20/11/2026: (1) Rowan — British Berries, 'Foraging Hawthorn Berries (Haws) in the UK' (07/07/2026, https://britishberries.co.uk/blog/foraging-hawthorn-berries-haws-uk/) calls rowan 'the most likely confusion plant'; it is the only source found and a new site, so no card yet — the owner decides. Flora tests if added: hawthorn has spines, simple deeply lobed leaves and dark red haws with usually one stone; rowan is unarmed with pinnate leaves of up to 8 pairs of leaflets and orange to scarlet berries in flatter clusters. (2) NSW DPI WeedWise 'Hawthorn' (https://weeds.dpi.nsw.gov.au/Weed/Hawthorn) says hawthorn looks similar to cotoneasters and firethorns (genus level; both naturalised in NZ); no species named, no catalogue entries — not carded. (3) Midland hawthorn, C. laevigata: Weedbusters calls it similar, but the Flora says wild NZ records were probably errors for C. monogyna and it is grown mainly as double-flowered cultivars (Flora tests: shorter, broader, finely toothed leaf lobes and usually 2 styles); the identification already covers it.",
       "Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard'): recipe amounts given in metric only — imperial equivalents in brackets removed ((1½ lb)), house style.",
-      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept')."
+      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
+      "Other uses, owner link round 01/12/2026 (Snapdragon Life, 'Natural Dyeing with Hawthorn', read 01/12/2026; owner 01/12/2026: '1 a' — write it with washing soda and a sourced handling warning, instead of declining it for want of one): dye written from the page — leaves and twig inner bark in separate washing-soda baths, pH brought back with vinegar, alum-mordanted wool held hand-hot for half an hour; leaf soft golden yellow, bark caramel orange-brown. Hawthorn is the only Crataegus in the catalogue named 'hawthorn' (medlar is not), and the UK self-seeded shrub is not named to species, so it goes here by the common-name rule. Warning from Clark Products (Napier), Safety Data Sheet 'Sodium carbonate' (ref. SCA00439, issued 17/10/2018, version 1.1), https://clarkproducts.co.nz/wp-content/uploads/2021/12/Sodium-Carbonate.pdf, retrieved 01/12/2026 — HSNO 6.3A skin irritant and 6.4A eye irritant; H315, H319, H332; 'Avoid eye contact and skin contact. Avoid inhalation of dust'; eyes: 'hold eyelids apart and flush the eyes continuously with running water … for at least 15 minutes'; restated. Not used: the ferrous sulphate (iron) modifier baths and their green-grey and mid-brown (no handling warning on the page; the owner's answer covered washing soda only). Months [] — the twigs can be cut at any time; the leaves are taken fresh in spring, which the method says, and no New Zealand source dates them. Plants For A Future 'Crataegus monogyna' gives no dye. One source gives the method. Adding the use re-drafts the shipped entry until the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -35446,7 +35447,30 @@
       "text" : "A thorny hedgerow tree with white spring blossom and red autumn haws — mealy fruit that makes a good jelly, so long as the stones are strained out.\nAlso called whitethorn or white hawthorn. Native to Europe, it was brought to New Zealand as an ornamental and planted by early settlers for hedges and fences; it was recorded naturalised in 1899. Birds and possums spread the seed, and it forms dense thickets that keep out native seedlings. It is named on DOC's 2024 list of environmental weeds, and in Auckland it must not be sold, distributed, released or planted. In Southland it is under a site-led programme for Stewart Island/Rakiura: it must not be kept on or taken to Rakiura or the other islands in the site-led area, any found there must be reported to Environment Southland, and it must not be sold, propagated or otherwise spread.\nThe genus name comes from the Greek krataigos, 'flowering thorn', thought to refer to the hardness of the wood."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Snapdragon Life, 'Natural Dyeing with Hawthorn: Four Colours from One Tree' (UK; a self-seeded garden shrub, species not named), https://www.snapdragonlife.com/news/blog/natural-dyeing-with-hawthorn-four-colours-from-one-tree/, retrieved 01/12/2026 — restated"
+          ],
+          "text" : "The leaves grow round the thorns rather than between them, so strip them by holding the main stem and drawing your hand along it. Leaf bath: cover the leaves with just-boiled water, add about half a teaspoon (2.5 ml) of washing soda (sodium carbonate) and simmer for about 20 minutes; let it cool, reheat, cool again, and if you can leave it to steep overnight for a richer colour. Bark bath: cover the bark with boiling water, add about a teaspoon (5 ml) of washing soda and leave it for at least 24 hours. Strain both baths. Check their pH with test strips once they are cold: the bark bath in particular is likely to be around pH 10, so add white vinegar a little at a time until it is neutral or just slightly acidic, never while the liquid is hot. Soak alum-mordanted wool, squeeze it out well and put it in the warm bath; bring it up to hand-hot (not simmering, never boiling) and hold it there for about half an hour. The leaves give a soft golden yellow and the bark a caramel orange-brown."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Snapdragon Life, 'Natural Dyeing with Hawthorn: Four Colours from One Tree' (UK; a self-seeded garden shrub, species not named), https://www.snapdragonlife.com/news/blog/natural-dyeing-with-hawthorn-four-colours-from-one-tree/, retrieved 01/12/2026 — restated"
+          ],
+          "text" : "Leaves and the inner bark of the twigs, kept apart because they give different colours. Take fresh leaves, not tough old ones (end-of-spring leaves are fine). Chop small twigs into pieces; on larger pieces scrape off the outer bark so the inner layer is left."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes."
+        ]
+      }
     ],
     "warnings" : [
       "The stones contain trace amounts of cyanide. Strain them out and never crush them into a preparation.",
@@ -94534,6 +94558,166 @@
     ],
     "warnings" : [
       "No record of Canadian poplar as food was found, so it is not given as food here."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "commonName" : "St John's wort",
+    "draft" : true,
+    "edibleParts" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "group" : "useful",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Hypericum perforatum L.' (https://floraseries.landcareresearch.co.nz/taxa/e425143f-19b1-415a-a297-0ee72e4c6505), retrieved 01/12/2026 — abbreviations spelled out, restated",
+        "Weedbusters, 'St John's wort' weed information sheet (all rights reserved, restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/st-johns-wort/, retrieved 01/12/2026"
+      ],
+      "text" : "A particularly troublesome weed in tussock grasslands, and very common in pastures, on roadsides, riverbeds and waste places, and in many modified open communities.\nIt needs open ground and does not tolerate shade, but copes with cold to hot temperatures, damp to drought, and wind (Weedbusters)."
+    },
+    "habitats" : [
+      "grassland",
+      "disturbed"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Hypericum perforatum' fact sheet (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/hypericum-perforatum/, retrieved 01/12/2026",
+        "Weedbusters, 'St John's wort' weed information sheet (all rights reserved, restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/st-johns-wort/, retrieved 01/12/2026"
+      ],
+      "text" : "An environmental weed. It spreads by seed and by pieces of rhizome carried in soil and water and in dumped green waste, so don't dump the spent dye plants where they could grow."
+    },
+    "id" : "st-johns-wort",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Hypericum perforatum L.' (https://floraseries.landcareresearch.co.nz/taxa/e425143f-19b1-415a-a297-0ee72e4c6505), retrieved 01/12/2026 — abbreviations spelled out, restated",
+        "New Zealand Plant Conservation Network, 'Hypericum perforatum' fact sheet (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/hypericum-perforatum/, retrieved 01/12/2026",
+        "Weedbusters, 'St John's wort' weed information sheet (all rights reserved, restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/st-johns-wort/, retrieved 01/12/2026"
+      ],
+      "text" : "Hairless perennial herb up to 1 m tall, spreading by slender creeping rhizomes. Stems upright, with two lengthwise ridges, woody at the base; the upper branches in opposite pairs. Leaves in opposite pairs, stalkless, 10–27 × 1–8 mm, narrow to oval, with many translucent dots and a few black glands near the margin; apart from the main veins the veins are hard to see. Flowers in dense, many-flowered, flat-topped clusters at the stem tips, star-like, 8–20 mm across, golden yellow; the five petals carry many black dots along their edges and are much longer than the sepals, and the stamens are in three bundles. Sepals 3–6 mm long, narrow and pointed, without black glands or with a few scattered ones (not along the edge). Capsule 6–8 mm long, narrowly egg-shaped and dry. Flowers December to May.\nThe upright flowering stems die in autumn, leaving low, leafy, non-flowering shoots that stay green all winter and often form dense mats.\nOther Hypericum species, introduced and native, grow wild in New Zealand and may be confused with it; the natives lack black glandular dots and are low-growing or mat-forming. From a distance ragwort can look similar."
+    },
+    "lookalikes" : [
+
+    ],
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/56077",
+    "needsBookSource" : false,
+    "origin" : "pest",
+    "photos" : [
+      {
+        "caption" : "Golden star-like flowers",
+        "credit" : "(c) 謝麗霦, some rights reserved (CC BY)",
+        "fileName" : "st-johns-wort-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/333470310"
+      },
+      {
+        "caption" : "Flat-topped cluster of golden flowers",
+        "credit" : "(c) Archie, some rights reserved (CC BY)",
+        "fileName" : "st-johns-wort-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/146585404"
+      },
+      {
+        "caption" : "Flowering plant with paired narrow leaves",
+        "credit" : "(c) naturewatchwidow, some rights reserved (CC BY)",
+        "fileName" : "st-johns-wort-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/105348201"
+      },
+      {
+        "caption" : "Stems with flowers and dry seed capsules",
+        "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
+        "fileName" : "st-johns-wort-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/267663332"
+      },
+      {
+        "caption" : "Plant on bare, dry ground",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "st-johns-wort-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/262347984"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Hypericum perforatum",
+    "sources" : [
+      "New entry 01/12/2026 (owner 01/12/2026: '2 add', to 'St John's wort has no entry … Add it as a new non-food entry with a dye use?' after the owner's link round of the same day). Draft until the owner's use review.",
+      "NZ presence 01/12/2026: passes easily. Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Hypericum perforatum L.' (https://floraseries.landcareresearch.co.nz/taxa/e425143f-19b1-415a-a297-0ee72e4c6505), retrieved 01/12/2026 — abbreviations spelled out, restated — 'N.; S.: very common', 'Europe, W. Asia, N. Africa 1869'; iNaturalist NZ, Hypericum perforatum (taxon 56077), observations in New Zealand retrieved 01/12/2026: 850 not captive, 768 research grade; Department of Conservation, Weeds database, 'Hypericum perforatum' (https://weeds.doc.govt.nz/species/hypericum-perforatum), retrieved 01/12/2026 — 'Currently classified as a weed: Yes', 1019 records, in Environmental Weeds and Canterbury RPMP – Organism of Interest. NZTCS has no record (searched 01/12/2026).",
+      "Origin 'pest' 01/12/2026: Department of Conservation, Weeds database, 'Hypericum perforatum' (https://weeds.doc.govt.nz/species/hypericum-perforatum), retrieved 01/12/2026 — 'Currently classified as a weed: Yes', 1019 records, in Environmental Weeds and Canterbury RPMP – Organism of Interest; New Zealand Plant Conservation Network, 'Hypericum perforatum' fact sheet (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/hypericum-perforatum/, retrieved 01/12/2026 — biostatus Exotic, naturalised 1869, accidental introduction, 'Poisonous plant', 'Environmental Weed (2024)' (one of 386 species on DOC's 2024 list of environmental weeds in New Zealand).",
+      "Name 01/12/2026: scientificName 'Hypericum perforatum' as iNaturalist (taxon 56077) writes it; the Flora and NZPCN have 'Hypericum perforatum L.'; common name St John's wort (Flora, NZPCN, Weedbusters); other names goatweed, Klamath weed, Mother Cameron's weed from Weedbusters, 'St John's wort' weed information sheet (all rights reserved, restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/st-johns-wort/, retrieved 01/12/2026.",
+      "Summary, habitat and identification 01/12/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Hypericum perforatum L.' (https://floraseries.landcareresearch.co.nz/taxa/e425143f-19b1-415a-a297-0ee72e4c6505), retrieved 01/12/2026 — abbreviations spelled out, restated (description; distribution; habitat; 'FL Dec-May'; 'Of all the weeds in N.Z. pastures that are poisonous to stock, this sp. is one of the most toxic. It causes severe photosensitisation symptoms (Connor 1977)'; the erect flowering stems die in autumn, leaving prostrate barren leafy shoots, conspicuous all winter, often forming dense mats); New Zealand Plant Conservation Network, 'Hypericum perforatum' fact sheet (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/hypericum-perforatum/, retrieved 01/12/2026 (plain-English description; Similar taxa: 'may be confused with many other closely related Hypericum spp, 5 adventive and 2 native. The native species lack black glandular dots, and are low to mat forming'); Weedbusters, 'St John's wort' weed information sheet (all rights reserved, restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/st-johns-wort/, retrieved 01/12/2026 (names; the same similar-species note and 'Ragwort can appear similar from a distance'; intolerant of shade, tolerant of cold to hot, damp to drought and wind; 'Poisonous, so stock tend to avoid it'). The Flora's remark 'lvs lacking black glands' is not used: it conflicts with its own description ('scattered intramarginal black glands'), which is followed here.",
+      "Habitats 01/12/2026: grassland (tussock grassland, pasture) and disturbed (roadsides, riverbeds, waste places), from the Flora's habitat line.",
+      "Caution doNotEat and edible parts 'None.' 01/12/2026: the Flora calls it one of the most toxic pasture weeds to stock (severe photosensitisation); Plants For A Future, 'Hypericum perforatum' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Hypericum+perforatum, retrieved 01/12/2026 — Known Hazards: skin contact with the sap or eating the plant can cause photosensitivity in some people; side effects; serotonin syndrome with SSRI antidepressants; reduces the effect of prescription medicines including the contraceptive pill, antidepressants, immune suppressants, HIV medicines, warfarin and digoxin. PFAF's only food uses (the herb and fruit as a tea substitute, the flowers in mead; Edibility 2 of 5) are one source and sit against these hazards, so no part is written as edible.",
+      "Warnings 01/12/2026: 1 from the Flora and PFAF (above); 2 from PFAF and Medsafe Editorial Team, 'Interactions with St. John's Wort (Hypericum perforatum) Preparations', Prescriber Update 20: 42–48 (April 2000), https://www.medsafe.govt.nz/profs/puarticles/sjw.htm, retrieved 01/12/2026 — restated (St John's wort speeds the breakdown of some medicines in the liver and gut, lowering their blood levels and effect, and can add to the serotonin effect of SSRI antidepressants; interactions reported with indinavir and with ciclosporin in two heart-transplant rejections; the April 2000 consumer leaflet, now archived, names transplant, HIV, epilepsy, digoxin and warfarin medicines).",
+      "Harvest ethics 01/12/2026: environmental weed (NZPCN, DOC); spread by seed (wind, minor; possibly livestock) and by rhizomes moved in soil, water and green-waste dumping (Weedbusters, 'St John's wort' weed information sheet (all rights reserved, restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/st-johns-wort/, retrieved 01/12/2026; NZPCN 'Rhizomes via soil and water movement').",
+      "PFAF check 01/12/2026: Plants For A Future, 'Hypericum perforatum' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Hypericum+perforatum, retrieved 01/12/2026 — Known Hazards in the caution line; Edible Uses (tea substitute, mead) not written (see caution line); Other Uses: yellow, gold and brown dyes from the flowers and leaves, a red from the flowers after acidification, a red from the whole plant infused in oil or alcohol, a yellow infused in water, tannin; agroforestry and wildlife notes. The dye parts agree with the use written; the red extractions give no method and are not written.",
+      "Other uses, dye 01/12/2026 (owner's link round 01/12/2026): written from Kathryn Davey, 'St. John's Wort As A Natural Dye' (12/10/2023), https://kathryndavey.com/st-johns-wort-natural-dye/, retrieved 01/12/2026 — restated (flowers and plant tops; gather tops from when the flowers begin to open; equal weight of plant to fibre, two or three times for darker; gentle simmer 1–2 hours, strain, scoured and mordanted fibre simmered until the colour suits, cooled, rinsed; tops gave taupe, brown, pink and yellow, flowers red, maroon, yellow and green) and The Fox & the Knight, 'St John's Wort: Natural dyeing, History and Medicinal uses' (21/06/2022), https://thefoxandtheknight.com/st-johns-wort-natural-dyeing-history-and-medicinal-uses/, retrieved 01/12/2026 — restated; Hypericum perforatum named (about 100 g of flowers to the same weight of fibre; heated without boiling and simmered an hour, left overnight before straining; mordanted fibre in, heated slowly, simmered an hour, left overnight, rinsed in cold water; vivid yellow one year, pale after a severe frost; keep the pot for dyeing only; gloves for straining), with The Fox & the Knight, '5 fun natural dyeing recipes for beginners to become a natural dyer', https://thefoxandtheknight.com/5-fun-natural-dyeing-recipes-for-beginners-to-become-a-natural-dyer/, retrieved 01/12/2026 — the mordant the St John's wort recipe links to (alum at 10% of the fibre's weight, after Jenny Dean), restated. The two pages agree step for step. The cream of tartar assist on the mordant page is not written (no handling warning there), as on earlier rounds. Glove warning: PFAF's photosensitivity from sap on the skin, with The Fox & the Knight's gloves for straining. Months [12, 1, 2, 3, 4, 5] = the flowering months ('FL Dec-May', Flora; NZPCN 'December … May'), the flowers and tops being the part gathered. Not used: The Fox & the Knight's flower oil (a sunburn and skin remedy) and tea (medicinal), Davey's 'take a little from each shrub' (it is a weed here); Survival School, 'Colors of Dye from Plants' (https://survivalschool.com/natural-dye-colors-from-plants/) — a colour list with tin and chrome mordants and an alcohol extraction and no method.",
+      "Knox, A Forager's Treasury (2013), owner's PDF searched 01/12/2026 for 'St John's wort' and 'Hypericum': no match.",
+      "Cards 01/12/2026: none yet. NZPCN and Weedbusters name the confusion with other wild Hypericum species ('5 adventive and 2 native', not named; the Flora treats ten introduced and two native Hypericum) and with ragwort from a distance; none of them has an entry — asked the owner 01/12/2026.",
+      "Photos 01/12/2026: five New Zealand research-grade iNaturalist observations (staging manifest2694), picked by eye: st-johns-wort-1.heic = https://www.inaturalist.org/observations/333470310 (South Island, 瓦納卡, 奧塔哥, NZ, 2026-01-04, 5 agreeing IDs, (c) 謝麗霦, some rights reserved (CC BY)); st-johns-wort-2.heic = https://www.inaturalist.org/observations/146585404 (Careys Hut, 2023-01-12, 3 agreeing IDs, (c) Archie, some rights reserved (CC BY)); st-johns-wort-3.heic = https://www.inaturalist.org/observations/105348201 (Karori, Wellington, New Zealand, 2022-01-22, 3 agreeing IDs, (c) naturewatchwidow, some rights reserved (CC BY)); st-johns-wort-4.heic = https://www.inaturalist.org/observations/267663332 (Trentham, Upper Hutt 5018, New Zealand, 2025-03-30, 3 agreeing IDs, (c) Leon Perrie, some rights reserved (CC BY)); st-johns-wort-5.heic = https://www.inaturalist.org/observations/262347984 (Clarence, New Zealand, 2025/02/11, 4 agreeing IDs, (c) Chris Ecroyd, some rights reserved (CC BY)). Not used: staged frames 3, 5 and 8 (dried or distant plants, hard to read)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Hypericum perforatum L.' (https://floraseries.landcareresearch.co.nz/taxa/e425143f-19b1-415a-a297-0ee72e4c6505), retrieved 01/12/2026 — abbreviations spelled out, restated",
+        "New Zealand Plant Conservation Network, 'Hypericum perforatum' fact sheet (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/hypericum-perforatum/, retrieved 01/12/2026",
+        "Weedbusters, 'St John's wort' weed information sheet (all rights reserved, restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/st-johns-wort/, retrieved 01/12/2026"
+      ],
+      "text" : "St John's wort (Hypericum perforatum) is a hairless perennial herb up to 1 m tall with flat-topped clusters of golden, black-dotted flowers. It comes from Europe, western Asia and North Africa and has been naturalised in New Zealand since 1869; it is very common in the North and South islands, a particularly troublesome weed of tussock grasslands, and one of New Zealand's listed environmental weeds. Of the weeds in New Zealand pastures that poison stock it is one of the most toxic, causing severe photosensitisation, so stock tend to avoid it. It is also called goatweed, Klamath weed and Mother Cameron's weed. Its flowers and flowering tops are gathered to dye wool."
+    },
+    "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Kathryn Davey, 'St. John's Wort As A Natural Dye' (12/10/2023), https://kathryndavey.com/st-johns-wort-natural-dye/, retrieved 01/12/2026 — restated",
+            "The Fox & the Knight, 'St John's Wort: Natural dyeing, History and Medicinal uses' (21/06/2022), https://thefoxandtheknight.com/st-johns-wort-natural-dyeing-history-and-medicinal-uses/, retrieved 01/12/2026 — restated; Hypericum perforatum named",
+            "The Fox & the Knight, '5 fun natural dyeing recipes for beginners to become a natural dyer', https://thefoxandtheknight.com/5-fun-natural-dyeing-recipes-for-beginners-to-become-a-natural-dyer/, retrieved 01/12/2026 — the mordant the St John's wort recipe links to (alum at 10% of the fibre's weight, after Jenny Dean), restated"
+          ],
+          "text" : "Use the same weight of flowers or tops as of fibre, or two to three times as much for darker colours. Cover them with water in a pot kept for dyeing, bring it slowly to a gentle simmer without letting it boil, and keep it there for 1–2 hours. For richer, deeper colour let it cool for several hours or overnight before straining out the plants. Put in wet, mordanted fibre (The Fox & the Knight mordant wool with alum at 10% of the fibre's weight), heat slowly and simmer gently for about an hour, or until you like the colour. Let it cool, leaving the fibre in the bath for several hours or overnight to deepen the colour, then rinse it in cold water and hang it to dry. The flowers give yellows, and also reds, maroons and greens; the tops give taupe, browns, pinks and yellow. The yellow can come out pale after a hard season."
+        },
+        "months" : [
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts" : {
+          "sources" : [
+            "Kathryn Davey, 'St. John's Wort As A Natural Dye' (12/10/2023), https://kathryndavey.com/st-johns-wort-natural-dye/, retrieved 01/12/2026 — restated",
+            "The Fox & the Knight, 'St John's Wort: Natural dyeing, History and Medicinal uses' (21/06/2022), https://thefoxandtheknight.com/st-johns-wort-natural-dyeing-history-and-medicinal-uses/, retrieved 01/12/2026 — restated; Hypericum perforatum named",
+            "Plants For A Future, 'Hypericum perforatum' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Hypericum+perforatum, retrieved 01/12/2026"
+          ],
+          "text" : "Flowers and flowering tops, gathered from when the flowers begin to open; fresh, or dried for later. The roots, leaves and stems also give dye, but the flowers and tops give the best colour."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Wear gloves when gathering the plant and straining the bath: the sap on the skin can make it sensitive to sunlight.",
+          "Keep the dye pot for dyeing only and never cook food in it again."
+        ]
+      }
+    ],
+    "warnings" : [
+      "Do not eat it. It is one of the most poisonous weeds of New Zealand pastures to stock, causing severe photosensitisation; in people, eating it or getting the sap on the skin can make the skin sensitive to sunlight.",
+      "It interferes with many medicines: it can make some less effective, such as warfarin, the contraceptive pill, digoxin, some epilepsy and HIV medicines and transplant drugs, and can add to the effect of some antidepressants."
     ]
   }
 ]
