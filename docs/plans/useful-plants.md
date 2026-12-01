@@ -742,7 +742,6 @@ method source, and the report lists them under *Recipe required*.
 | `cow-parsley` | mosquito repellent (from the earlier lead): not on the PFAF Other Uses text re-read today; no source read give | later |
 | `atlas-cedar` | warning for the cosmetics use: the do-not-eat caution needs a handling warning but PFAF gives none ('Known Hazards: None known'); owner to supply one. | yes, once there is a recipe |
 | `japanese-cedar` | insect repellent and room scent: Aroma-Zone 'Japanese cedarwood essential oil', essential oil steam-distilled from the wood, repellent and diffused; page not re-read today, so source, part and method unconfirmed | yes, once there is a recipe |
-| `scotch-broom` | Knox 2013 pp. 262–271 (enfleurage, scented oils): book not read, no method confirmed (pp. 72–73 broom-making dropped, owner 01/12/2026) | later |
 | `wild-fennel` | Knox 2013 pp. 262, 264, 266, 268 names fennel leaves, flowers and seeds for scent tinctures, glycerine extracts, flower pomades and infused oils: add as cosmetics (scent)? Not a lead for this entry. | later |
 | `cleavers` | red root dye: PFAF (root decoction) against Jenny Dean (never achieved it, nor met anyone who has) — write it with a caveat, or leave out? | later |
 | `scarlet-pimpernel` | Scarlet pimpernel is doNotEat; the cosmetics use rests on one PFAF line (Nepal) with the part given only as 'the squeezed plant'. Keep? | later |
@@ -977,3 +976,16 @@ for weeks before rolling or spinning. Harvest stays fallen branches, dead trees,
 Not used: the Spathodea campanulata (African tulip tree) cord paper (Kwesi 2021; a different tree; one NZ iNaturalist record, no
 entry), the ResearchGate copy (security check), the Instructables cedar note and comments. Dogbane, milkweed, basswood and slippery
 elm (both pages) are not in the catalogue. Tulip tree stays a draft (never shipped).
+
+## Owner link round, broom scents and pomades (02/12/2026)
+Nine links. **Scotch broom's enfleurage lead (Knox pp. 262–271) is declined and leaves *Recipe required*:** Knox p. 72 says sweet
+broom's scent 'distinguishes it from similar-looking brooms, which are unscented', and p. 73 names only Spanish and sweet broom
+for hand-made perfumes; no page names Scotch broom. **Sweet broom and Spanish broom** cosmetics gain a warm enfleurage method
+(Helena Lane Skincare, 'The art of enfleurage', lilacs and wild roses; written as a general method, disclosed) and Knox's
+'Simple balsamic pomade' (pp. 271–272; its variations name fragrant broom) as a variation in the method, with Knox's citrus
+phototoxicity warning (a book recipe has no link, so it cannot be a recipe card). Spanish broom's method notes genêt's honey,
+hay and tea scent (Knox p. 73); Essential Nose 'Broom' (Spanish broom absolute, solvent-extracted, used in traces) confirms it,
+no home method. Not used: four hair-pomade recipes (Anima Mundi, Whole Elise, Eden's Garden, AromaTools — essential-oil
+scented, no broom flowers; swapping in a broom pomade would be invented), Zoe Yoga Lifestyle's cinnamon broom (essential oils
+dripped on a bought broom) and New Directions Aromatics on diluting essential oils (security check, not read). Sweet broom
+goes back to draft for the use review; Spanish broom stays a draft; Scotch broom stays shipped (text unchanged).
