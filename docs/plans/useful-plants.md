@@ -944,3 +944,9 @@ pl.lab paper-making and lime bricks (no method), the Permies thread (discussion 
 anecdote is out of scope), Landcare Research's biocontrol page (summary only). Knox's brooms (pp. 72–73) stay under
 *Recipe required*.
 Owner 01/12/2026: 'drop the broom-making' (Knox pp. 72–73 removed from *Recipe required*; enfleurage stays), then 'ship' — shipped.
+Uses shared between the stinging nettles 01/12/2026 (owner: 'for other uses too?'): dwarf stinging nettle gains **dye**
+(PFAF *U. urens* green from leaves and stems + Desnos's tops method, written for 'the stinging nettle' unnamed); root yellow
+not written (PFAF only); **fibre declined** and dropped from planned (PFAF only; methods need tall stems, this is a 60 cm
+branched annual); fly-repellent stems not carried (PFAF *U. dioica* only). Stinging nettle's craft gains the liquid plant feed
+(PFAF *U. dioica*). Bush nettle (regionally at risk), southern nettle (At Risk) and ongaonga (no use recorded) get none.
+Both drafts for the use review.

@@ -25112,7 +25112,6 @@
       }
     ],
     "plannedUses" : [
-      "fibre",
       "dye",
       "craft"
     ],
@@ -25201,7 +25200,8 @@
       "Greens & leaves standards check 18/11/2026 (owner /goal \"verify Ferns Greens & leaves in up to standard\"): Wikipedia review — current article 'Urtica urens' (action=raw, revision 1365892298, retrieved 18/11/2026; unchanged since the 24/10/2026 check) still carries every Wikipedia statement the entry uses, all kept: the summary lead with its name list (including 'bush nettle', the clash flagged in the entry), the native-distribution and archaeophyte/introduced sentences, 'reputed to sting more strongly than Urtica dioica', and the New Zealand red admiral and yellow admiral food-plant line (also stated by AgPest, a New Zealand source); the end-tooth contrast on the stinging nettle card is also still in the Description. None conflicts with NZPCN ('Common throughout New Zealand', naturalised 1846) or the Flora; the article's 'lower leaves are shorter than their petioles' (Stace) conflicts with the Flora and is not carried.",
       "Other uses, leads checked 27/11/2026 from Plants For A Future 'Urtica urens' (Other Uses), re-read 27/11/2026: stem fibre ('strong flax-like fibre … used for string and cloth … harvested as the plant begins to die down in early autumn') names the part and harvest time but no processing method (the retting in PFAF's Urtica dioica page is a different species, so not carried); green dye from the leaves and stems and yellow dye from the root give no method; so none is written. Hair wash from infused leaves was not a lead and its healing claim would be dropped. Liquid feed, compost and the seed-oil lamp are out of scope. Months not applicable.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q74 craft from Plants For A Future, 'Urtica urens' (Read PFAF 'Urtica urens'. Garden feed and companion planting rather than a household repellent, written because the owner said yes. Left out: hair wash, dyes, oil, compost.)",
-      "Recipes shared between the stinging nettles 01/12/2026 (owner: 'stinging nettles can likely just share the recipes between eachother. doeblecheck that and pply if true'): copied from stinging nettle (Urtica dioica), with that entry's source lines — 'Nettle beer' (Food Urchin, Great British Chefs, https://www.greatbritishchefs.com/recipes/nettle-beer-recipe; the page does not name the species; nettle beer from the young shoots is already in Edible parts from UTP and AgPest); 'Nettle and breadcrumb gnocchi' (https://foragerchef.com/italian-nettle-breadcrumb-gnocchi/) and 'Nettle crêpes with goat cheese' (https://foragerchef.com/spring-nettle-crepes/), Alan Bergo, Forager Chef, 'common stinging nettles', and his nettle guide counts Urtica urens among them. Cap of 10 reached; not copied: 'Nettle pesto', 'Nettle cordial', 'Nettle gimlet' and 'Dock, dandelion and nettle puddings' (puddings written for Urtica dioica as a swap; gimlet has no fixed amounts)."
+      "Recipes shared between the stinging nettles 01/12/2026 (owner: 'stinging nettles can likely just share the recipes between eachother. doeblecheck that and pply if true'): copied from stinging nettle (Urtica dioica), with that entry's source lines — 'Nettle beer' (Food Urchin, Great British Chefs, https://www.greatbritishchefs.com/recipes/nettle-beer-recipe; the page does not name the species; nettle beer from the young shoots is already in Edible parts from UTP and AgPest); 'Nettle and breadcrumb gnocchi' (https://foragerchef.com/italian-nettle-breadcrumb-gnocchi/) and 'Nettle crêpes with goat cheese' (https://foragerchef.com/spring-nettle-crepes/), Alan Bergo, Forager Chef, 'common stinging nettles', and his nettle guide counts Urtica urens among them. Cap of 10 reached; not copied: 'Nettle pesto', 'Nettle cordial', 'Nettle gimlet' and 'Dock, dandelion and nettle puddings' (puddings written for Urtica dioica as a swap; gimlet has no fixed amounts).",
+      "Other uses shared between the stinging nettles 01/12/2026 (owner: 'for other uses too?' after the recipes were shared): dye written from stinging nettle's — Plants For A Future 'Urtica urens' records a green dye from the leaves and stems (part), and Rebecca Desnos's method is written for 'the stinging nettle' without naming a species; checked for this species: the dye comes from the leaves, which this nettle has in the same form, so the method holds. Only Desnos's steps are used; Rosemary and Pines and Elka Textiles name Urtica dioica, so their weights, 80 °C and seasonal colours are not carried. Root yellow not written: Plants For A Future is the only source for this species (stinging nettle's second is Kahikatea Farm, Urtica dioica). Fibre declined and dropped from planned uses: only Plants For A Future records it for this species, and both method pages need tall stems — Belinda Gredig (Ashford blog, Urtica dioica) cuts 'long, straight stems', Jack Raven Bushcraft finds taller nettles mean fewer joins — while this is a branched annual up to 60 cm (Flora of New Zealand). Fly-repellent stems not carried: Plants For A Future records them for Urtica dioica only. Draft for the use review."
     ],
     "summary" : {
       "sources" : [
@@ -25237,6 +25237,33 @@
         ],
         "warnings" : [
           "The stinging hairs cause irritation to the skin."
+        ]
+      },
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Plants For A Future, 'Urtica urens' (Other Uses: 'A green dye is obtained from the leaves and stems'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+urens, retrieved 01/12/2026 — restated",
+            "Rebecca Desnos, 'Dyeing with nettles + bonus herbalist interview' (30/04/2018; 'the stinging nettle', species not named), https://rebeccadesnos.com/blogs/journal/dyeing-with-nettles/, retrieved 01/12/2026 — restated"
+          ],
+          "text" : "Leave the cut tops outside for a few hours so insects can crawl away, and leave out curled leaves, which may hold caterpillars. Put the leaves in a pot with just enough water to cover them and heat very gently, pushing them under as they soften; stop at simmering point and let them steep for some hours. The aim is to coax the colour out, not to cook the leaves. The water turns yellow, then green, then dark grey-green over a day or two; strain when the colour suits, before it starts to smell, through a fine sieve and then cloth so no bits of leaf are left to mark the fabric. Reheat the strained dye gently and add water so the fabric can move freely. Add damp, mordanted fabric, heat gently and simmer, keeping it under the dye and stirring now and then; reheat a couple of times if needed. After a day or so take it out, squeeze it and hang it to dry, and wait a few days before rinsing. An aluminium pot gives brighter colours than stainless steel. Plant fibres come out much lighter than the dye bath, a misty grey-green."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Urtica urens' (Other Uses: 'A green dye is obtained from the leaves and stems'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+urens, retrieved 01/12/2026 — restated",
+            "Rebecca Desnos, 'Dyeing with nettles + bonus herbalist interview' (30/04/2018; 'the stinging nettle', species not named), https://rebeccadesnos.com/blogs/journal/dyeing-with-nettles/, retrieved 01/12/2026 — restated"
+          ],
+          "text" : "Leaves and stems, for a green dye. The top few leaves of young spring plants give the freshest colour."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Stinging hairs: wear thick gloves when picking nettle.",
+          "Keep pots, spoons and sieves for dyeing only, work with good airflow, and keep dye pots away from food, children and pets."
         ]
       }
     ],
@@ -79283,7 +79310,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Stinging nettle",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Wikipedia, 'Urtica dioica' (rev 1381556941, CC BY-SA 4.0)",
@@ -79485,7 +79512,8 @@
       "Other uses reviewed 27/11/2026: shipped on the owner's rule of 27/11/2026 ('do they have solid evidence for uses? compare to the evidence in pinus genus if they have evidence ship if not keep draft'). Every use on this entry rests on at least two independent sources that give the part and the method, or on a Ngā Rauropi Whakaoranga record that cites at least two original accounts; uses resting on one source keep an entry a draft.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q73 craft from Plants For A Future, 'Urtica dioica' (Read PFAF. Warning from Known Hazards (stinging hairs; neutralised by heat or thorough drying).)",
       "Owner link round 01/12/2026 (seven links, no instruction; read 01/12/2026). Dye: the tops method added to the existing use — Rebecca Desnos 'Dyeing with nettles' (top leaves in spring, insects and caterpillars, just cover with water, heat gently only to a simmer then steep, strain finely, aluminium pot brighter, simmer the mordanted fibre and leave a day, dry before rinsing; spring grey-green, later beige/brown; her safety note on dye-only equipment, airflow, food, children and pets is the new warning), Rosemary and Pines Fiber Arts 'How To Dye With Nettles' (Urtica dioica; leaves and stems at equal weight to alum-mordanted wool, boiling water poured over and left overnight, 60 min simmer, 90 min with the yarn, overnight cooling; beige/light yellow with a green undertone; fresh stronger than stored) and Elka Textiles 'Natural dyeing with stinging nettles (Urtica dioica)' (200% weight of fibre strong, 100% pastel; about 80 °C, never a rolling boil; an hour's simmer before and after straining; dry before washing in a neutral detergent; washfast). Iron modifiers (Rosemary and Pines, Desnos's iron and copper pots) left out — no handling warning, as on other entries. Not used from Desnos: the herbalists' interview (nutrition, kidney, anaemia, blood-sugar and seed claims — medical or unsourced) and its hair-rinse infusion (asked, not written); from Elka: the medicinal history, liquid fertiliser (out of scope) and the Second World War camouflage-dye story (no source given). Dye months stay []: the colour shifts with the season rather than closing a window, and the roots have no dated harvest. Fibre (new kind, the pages give part and method; PFAF's 'strong flax-like fibre … retted' backs the part): Belinda Gredig on the Ashford Wheels & Looms blog (Urtica dioica; cut after flowering, leaves off, dew-retted 2–4 weeks or water-retted 5–10 days, peel test, dry, crush, peel from the bottom, remove the wood, knife clean-up, comb, spin; 20 stems 195 g → 11.5 g bast, 9.6 g cleaned, 6.1 g combed) and Jack Raven Bushcraft 'How to make stinging nettle cordage' (green method: snap off leaving the roots, strip the stings upwards, tap the nodes, split, peel the skin from the pith, split in two, hang to dry) with his linked 'Making simple 2-ply natural cordage' as the use's recipe. Fibre months []: Ashford's July–September is Central Europe and Jack Raven's June–August is England; no New Zealand source dates when the stems are ready (Flora of New Zealand flowering Nov–Jan). Not used: Elka's fibre paragraph (bast fibre retted like linen — history, no method); littu.cocoon 'botanical fibres' (a New Zealand weaver's exhibition list; says only that her stinging nettle fibre was not sourced in New Zealand); Hawkers Farm 'Nettle Fibre with Beekay Makes' (2021 workshop notice, no method). Every page names Urtica dioica or the British stinging nettle, so nothing is carried to dwarf stinging nettle (species-named pages stay with their species). Fibre added to planned uses; the entry is a draft again for the use review (shipped before, so it ships on the owner's word).",
-      "Other uses reviewed 02/12/2026: shipped (owner 02/12/2026: 'ship'). Shipped before (8dc05aa); every planned kind is written — dye, craft and fibre. The hair-rinse cosmetics lead (Desnos interview; PFAF) is not planned and stays unwritten."
+      "Other uses reviewed 02/12/2026: shipped (owner 02/12/2026: 'ship'). Shipped before (8dc05aa); every planned kind is written — dye, craft and fibre. The hair-rinse cosmetics lead (Desnos interview; PFAF) is not planned and stays unwritten.",
+      "Other uses shared between the stinging nettles 01/12/2026 (owner: 'for other uses too?' after the recipes were shared): craft gains the liquid plant feed from dwarf stinging nettle's — Plants For A Future 'Urtica dioica' records it for this species too (leaves soaked 7–21 days; insect repellent and foliar feed), the same single-source standard as dwarf nettle's. Draft again for the use review."
     ],
     "summary" : {
       "sources" : [
@@ -79535,18 +79563,20 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Plants For A Future, 'Urtica dioica' (Other Uses: 'a bunch of freshly cut stems has been used as a repellent in food cupboards'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+dioica, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Urtica dioica' (Other Uses: 'a bunch of freshly cut stems has been used as a repellent in food cupboards'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+dioica, retrieved 27/11/2026 — restated",
+            "Plants For A Future, 'Urtica dioica' (Other Uses: 'they can be soaked for 7 - 21 days in water to make a very nutritious liquid feed for plants. This liquid feed is both insect repellent and a good foliar feed'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+dioica, retrieved 01/12/2026 — restated"
           ],
-          "text" : "A bunch of freshly cut stems is kept in food cupboards as a fly repellent."
+          "text" : "A bunch of freshly cut stems is kept in food cupboards as a fly repellent. The leaves are soaked in water for 7 to 21 days to make a liquid that repels insects and also feeds plants as a foliar spray."
         },
         "months" : [
 
         ],
         "parts" : {
           "sources" : [
-            "Plants For A Future, 'Urtica dioica' (Other Uses: 'flies are repelled by the plant so a bunch of freshly cut stems has been used as a repellent in food cupboards'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+dioica, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Urtica dioica' (Other Uses: 'flies are repelled by the plant so a bunch of freshly cut stems has been used as a repellent in food cupboards'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+dioica, retrieved 27/11/2026 — restated",
+            "Plants For A Future, 'Urtica dioica' (Other Uses: 'they can be soaked for 7 - 21 days in water to make a very nutritious liquid feed for plants. This liquid feed is both insect repellent and a good foliar feed'), https://pfaf.org/user/Plant.aspx?LatinName=Urtica+dioica, retrieved 01/12/2026 — restated"
           ],
-          "text" : "Freshly cut stems."
+          "text" : "Freshly cut stems; leaves for the liquid feed."
         },
         "recipes" : [
 
