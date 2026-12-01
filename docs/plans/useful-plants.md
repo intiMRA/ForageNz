@@ -926,4 +926,4 @@ Rosemary and Pines, *Urtica dioica*; Elka Textiles, *U. dioica*), with Desnos's 
 dew- or water-retted stems crushed, peeled, combed and spun (Belinda Gredig, Ashford blog, *U. dioica*), and green-peeled strips dried for two-ply cord
 (Jack Raven Bushcraft, recipe from his linked cord page); PFAF backs the part. Months [] for both. Declined: Elka fibre history, littu.cocoon (exhibition
 list), Hawkers Farm (workshop notice), Desnos's herbalist claims. Nothing carried to dwarf stinging nettle (pages name *U. dioica*). Planned = dye,
-craft, fibre, all written; shipped before, so nettle ships on the owner's word.
+craft, fibre, all written; shipped 02/12/2026 (owner 'ship').
