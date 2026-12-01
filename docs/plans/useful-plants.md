@@ -955,3 +955,12 @@ make cord with more joins; method from Jack Raven + Jon's Bushcraft (species unn
 Woolery (green, *U. dioica and U. urens*). Liquid feed on both nettles restated to the RHS 'Homemade fertilisers'
 (+ Irish Times for *U. dioica*); 'foliar spray' and 'insect repellent' dropped (RHS: never spray homemade feed; repellence
 single-source). Both shipped.
+Trusted-source round 02/12/2026 (owner: 'find the plan use texts if you cant even find a hint that the use exists then remove
+the use from them'), over the 50 entries shipped before the uses feature with no use written (71 planned kinds). **Written (2):**
+olive leaf dye (Tess Young; goldilox; PFAF; High Atlas Foundation — ammonia after-dip left out, no sourced warning) and
+sweet chestnut bark baskets (Jack Raven Bushcraft; Charlie Brunskill; PFAF; Heritage Crafts). **Removed, no hint (15):**
+celery-leaved buttercup dye and cosmetics, fly agaric dye, honey locust craft, Indian strawberry dye and craft, mountain
+alseuosmia craft, ox-eye daisy cosmetics, reindeer moss dye, rowan fibre, scentless chamomile dye, South African ice plant
+craft, Taiwan cherry craft, tree privet dye, turkey tail cosmetics; plus rereti and hound's tongue fern craft (owner's
+27/11 'Leave out'). **Kept as leads (52):** a source names the use but no second part-and-method source; Japanese cedar
+incense, nasturtium hair rinse and rhus Japan wax declined as too thin. **Shipped (11):** every entry left with nothing planned.
