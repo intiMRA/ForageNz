@@ -946,7 +946,12 @@ anecdote is out of scope), Landcare Research's biocontrol page (summary only). K
 Owner 01/12/2026: 'drop the broom-making' (Knox pp. 72–73 removed from *Recipe required*; enfleurage stays), then 'ship' — shipped.
 Uses shared between the stinging nettles 01/12/2026 (owner: 'for other uses too?'): dwarf stinging nettle gains **dye**
 (PFAF *U. urens* green from leaves and stems + Desnos's tops method, written for 'the stinging nettle' unnamed); root yellow
-not written (PFAF only); **fibre declined** and dropped from planned (PFAF only; methods need tall stems, this is a 60 cm
-branched annual); fly-repellent stems not carried (PFAF *U. dioica* only). Stinging nettle's craft gains the liquid plant feed
+not written (PFAF only); fibre first declined (corrected 02/12, below); fly-repellent stems not carried (PFAF *U. dioica* only). Stinging nettle's craft gains the liquid plant feed
 (PFAF *U. dioica*). Bush nettle (regionally at risk), southern nettle (At Risk) and ongaonga (no use recorded) get none.
 Both drafts for the use review.
+Trusted-source round 02/12/2026 (owner: 'find all texts you can from trusted sources first then ship'): dwarf stinging nettle
+**fibre written** — CAMEO (MFA Boston) names *U. urens* among nettle fibres beside PFAF; Jack Raven says short young nettles
+make cord with more joins; method from Jack Raven + Jon's Bushcraft (species unnamed), two-ply cord recipe. Dye gains The
+Woolery (green, *U. dioica and U. urens*). Liquid feed on both nettles restated to the RHS 'Homemade fertilisers'
+(+ Irish Times for *U. dioica*); 'foliar spray' and 'insect repellent' dropped (RHS: never spray homemade feed; repellence
+single-source). Both shipped.
