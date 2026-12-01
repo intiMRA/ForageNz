@@ -988,3 +988,19 @@ no home method. Not used: four hair-pomade recipes (Anima Mundi, Whole Elise, Ed
 scented, no broom flowers; swapping in a broom pomade would be invented), Zoe Yoga Lifestyle's cinnamon broom (essential oils
 dripped on a bought broom) and New Directions Aromatics on diluting essential oils (security check, not read). Sweet broom
 goes back to draft for the use review; Spanish broom stays a draft; Scotch broom stays shipped (text unchanged).
+
+## Owner link round, cow parsley (02/12/2026)
+Four links, written on cow parsley (`2934a12`). Leads for other plants on the same pages, kept here unwritten (owner 02/12/2026
+'yup'); every one names no species, so each needs a species-named page before it can be written.
+
+| Entry | Lead | Source |
+|---|---|---|
+| Broad-leaved dock (`broad-leaved-dock`), curled dock (`curled-dock`) | 'Dock leaves', species not named: chopped leaves and stalks simmered, washed calico with no mordant steeped 24 hours → brown; leaves steeped overnight in just-boiled water, then simmered 30 minutes with alum wool and unmordanted gauze → yellows (UK) | Sarah Burns 'Have a go at Natural Dyeing using common garden plants' (02/05/2020); Helen MacRitchie 'Dyeing around the garden' (06/06/2020) |
+| Weeping willow (`weeping-willow`) | 'Willow leaves', species not named: same unmordanted calico steep → pink | Sarah Burns (as above) |
+| St John's wort (`st-johns-wort`) | 'St Johns Wort stalks … also known as Hypericum', a garden plant with a 'spicy sweet' leaf smell, species not named (may be a garden Hypericum, not *H. perforatum*): same calico steep → browny red | Sarah Burns (as above) |
+| Dandelion (`dandelion`) | Flower heads at about 400% WOF, simmered 45 minutes, strained, alum wool simmered an hour and cooled overnight → yellows (copper-modified greens left out) | Helen MacRitchie 'Getting to know home while I dye' (15/05/2020) |
+| Stinging nettle (`nettle`) | Nettle tips at 300% WOF steeped overnight in water, alum wool left in with no heat → yellow; simmered an hour, strained, alum wool simmered an hour → olive; species not named (UK) | Helen MacRitchie 'Getting to know home while I dye' (15/05/2020) |
+
+No catalogue entry: tulip petals (chartreuse on alum wool), rhubarb root (pinkish brown) and rhubarb leaves as a mordant
+(oxalic acid; mask, gloves, outdoors), and buttercups (pale yellow, species not named) — Helen MacRitchie 'Dyeing around the
+garden'. Meadowsweet and fireweed (*Chamerion angustifolium*) — The Easy Blues.
