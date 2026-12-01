@@ -1004,3 +1004,13 @@ Four links, written on cow parsley (`2934a12`). Leads for other plants on the sa
 No catalogue entry: tulip petals (chartreuse on alum wool), rhubarb root (pinkish brown) and rhubarb leaves as a mordant
 (oxalic acid; mask, gloves, outdoors), and buttercups (pale yellow, species not named) — Helen MacRitchie 'Dyeing around the
 garden'. Meadowsweet and fireweed (*Chamerion angustifolium*) — The Easy Blues.
+
+## Play dough round (02/12/2026)
+Owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible'; '1 yes' to searching
+for pages that name each plant; '2 sure' to a salt warning (National Poisons Centre; Pet First Aid & Training handout).
+Written as craft uses: dandelion (Backwoods Mama), blackberry (Playdough Activities, The Imagination Tree, LittleLife),
+red raspberry, elder and sweet briar rosehip (Playdough Activities). Searched with no plant-specific page: blackcurrant,
+pansy, amaranth, nettle, calendula, nasturtium, red clover, California poppy, hawthorn, rowan, barberry/Oregon grape,
+wild carrot, gorse, broom, cherry guava, red deadnettle. Not used: violets (only 'use the violet tea', no amounts),
+plums (a one-line colour list), garden strawberries (Fragaria × ananassa, not woodland strawberry), red garden rose petals
+(Minieco; no species, so not carried to French rose), lavender (scent only), mulberry (no entry).

@@ -7745,7 +7745,8 @@
       }
     ],
     "plannedUses" : [
-      "dye"
+      "dye",
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -7827,7 +7828,9 @@
       "Wikipedia review 20/11/2026: 'Rubus fruticosus', revision 1358584428 (09/06/2026), CC BY-SA 4.0. Its only use here is the sources line explaining 'agg.'; the current lead still calls Rubus fruticosus L. an ambiguous name with several interpretations, one of them the aggregate, so the line stands (its 'which is why' clause is our gloss). The NZ source agrees: Flora of New Zealand vol. IV treats 'R. fruticosus L. … agg. and related spp.' and accepts '19 naturalised microspp. and 1 hybrid' (https://floraseries.landcareresearch.co.nz/taxa/10a24c18-75dd-4a10-b29b-757623bde62e), retrieved 20/11/2026. No page text rests on Wikipedia.",
       "NZ sources re-checked 20/11/2026: NZPCN's page is at https://www.nzpcn.org.nz/flora/species/rubus-fruticosus-agg/ (the bare /rubus-fruticosus/ slug is a 404): Exotic, naturalised 1867, fruiting November–May, flowering November–March (May); its habitat list matches the habitat's NZPCN paragraph. Flora vol. IV habitat 'Roadsides, hedgerows, farmland, wasteland, scrub, forest margins and clearings, riverbeds, gardens, embankments, swamps.' — covered by the habitat text, no change. Lookalikes: no trusted source names a 'confused with' species for blackberry; Japanese wineberry (R. phoenicolasius) is a red-fruited raspberry-type bramble and is raised on the raspberry entry instead.",
       "Other uses, sourced leads 27/11/2026: dye (tannin mordant from leaves and twigs) from Jenny Dean, 'Anglo-Saxon mordants' (12/07/2011), re-read 27/11/2026, with 'Symplocos leaves as a source of aluminium mordant' (24/07/2017) as a second record of blackberry leaves and shoots as a tannin mordant; the source writes 'bramble/blackberry', which is this aggregate. Not used: purple to dull blue dye from the fruit (Plants For A Future 'Rubus fruticosus', Other Uses; Kahikatea Farm 'Blackberry (Thornless) Black Satin', a cultivar page; Botanical Love 'Natural Plant Based Dyes' (11/07/2026), which lists blackberries among blue-purple dyes but gives its dye-bath method only for dye material in general and for elderberries: no blackberry-specific method); fruit, leaves and stems dyeing fabrics and hair (Kahikatea Farm: no method); stem fibre made into twine (PFAF: no method); Native American rope from the stems (Kahikatea Farm: no method); bramble leaf dye shades (Jenny Dean 'Anglo-Saxon Dye Experiments – Part 2': browns, olive greens with an iron modifier, no recipe for the leaf bath); pioneer species and erosion control (out of scope); medicinal uses (out of scope). Months left empty because no source dates the leaf and twig harvest; the entry's sourced months date the fruit and leaf tips together.",
-      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): fibre, craft, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written."
+      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): fibre, craft, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
+      "Play dough 02/12/2026 (owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible', then '1 yes' to a round searching for play-dough pages that name each plant): craft use with three recipe cards — Ruth Grimes, Playdough Activities (UK), 'Blackberry playdough recipe - making natural dyes from plants' (19/08/2017; 'blackberries', species not named) (burgundy pink, blended raw berries, cooked dough); Anna Ranson, The Imagination Tree (UK), 'Blackberry Play Dough Recipe' (14/08/2024; 'fresh blackberries', species not named) (deep pinky purple, crushed berries in a no-cook dough, 'lasts for months'); LittleLife (UK), 'Little Explorers: Foraging for Blackberry Playdough' (15/09/2016; 'blackberries', species not named) (vibrant purple from squeezed juice). US cups converted (1 cup ≈ 240 ml). Not used: LittleLife's hair-dye and folklore lines (a cure claim), Learning4Kids' version (bought jam), and pages giving only a colour line (Penny Pinchin' Mom, Sun Hats & Wellie Boots). Blackberry pages name no species; the entry is the aggregate. Months [] (no NZ source dates the fruit for this use). Draft (written use awaits the use review).",
+      "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766)."
     ],
     "sourcingNote" : "Owed the sting in the spray warning: the spray window is summer to autumn, which is picking season. Evidence is in this entry's sources; the sentence is a person's to write.",
     "summary" : {
@@ -7861,6 +7864,48 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Blackberry playdough recipe - making natural dyes from plants' (19/08/2017; 'blackberries', species not named), http://www.playdough-activities.com/play-dough-recipes/blackberry-dye-recipe-natural-playdough-colouring.html, retrieved 02/12/2026 — restated",
+            "Anna Ranson, The Imagination Tree (UK), 'Blackberry Play Dough Recipe' (14/08/2024; 'fresh blackberries', species not named), https://theimaginationtree.com/blackberry-play-dough-recipe/, retrieved 02/12/2026 — restated",
+            "LittleLife (UK), 'Little Explorers: Foraging for Blackberry Playdough' (15/09/2016; 'blackberries', species not named), https://www.littlelife.com/blogs/news/little-explorers-foraging-for-blackberry-play-dough, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Blackberries colour home-made play dough a burgundy pink to a deep pinky purple. Either crush the fresh berries to a thick pulp and mix it into freshly made dough, which keeps the seeds in it, or blend or squeeze the berries with water, strain the juice through muslin or an old pair of tights, and use it as the dough's liquid. The juice stains almost everything until the dough is cooked, so cover clothes and surfaces. Stored carefully in a closed container, it can last for months."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Blackberry playdough recipe - making natural dyes from plants' (19/08/2017; 'blackberries', species not named), http://www.playdough-activities.com/play-dough-recipes/blackberry-dye-recipe-natural-playdough-colouring.html, retrieved 02/12/2026 — restated",
+            "Anna Ranson, The Imagination Tree (UK), 'Blackberry Play Dough Recipe' (14/08/2024; 'fresh blackberries', species not named), https://theimaginationtree.com/blackberry-play-dough-recipe/, retrieved 02/12/2026 — restated",
+            "LittleLife (UK), 'Little Explorers: Foraging for Blackberry Playdough' (15/09/2016; 'blackberries', species not named), https://www.littlelife.com/blogs/news/little-explorers-foraging-for-blackberry-play-dough, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Ripe blackberries, including leftover or squashed ones. Wash them well first so any insects can be put back outside."
+        },
+        "recipes" : [
+          {
+            "method" : "70 g of blackberries and 100 ml of water for the dye. Wash the berries, blend them with the water and strain through muslin, squeezing the pulp gently; make the liquid up to 120 ml with water if needed. Then: 150 g plain flour; 120 g salt; 120 ml of the blackberry liquid; 15 ml (1 tablespoon) oil; 15 ml (1 tablespoon) cream of tartar; a few spoonfuls of hand cream, if you like. Put everything except the hand cream in a saucepan and cook over a medium heat, stirring, until it comes together in a ball. Leave it to cool, then knead it until smooth; working in the hand cream makes it softer and more pliable. It comes out a burgundy pink.",
+            "sourceURL" : "http://www.playdough-activities.com/play-dough-recipes/blackberry-dye-recipe-natural-playdough-colouring.html",
+            "title" : "Burgundy-pink blackberry play dough"
+          },
+          {
+            "method" : "475 ml (2 cups) plain flour; 120 ml (½ cup) salt; 30 ml (2 tablespoons) coconut or vegetable oil; 30 ml (2 tablespoons) cream of tartar; a small handful of fresh blackberries; 240 ml (1 cup) boiling water; 2–3 drops of vegetable glycerine, if you like. Mix the dry ingredients in a bowl, stir in the oil, then slowly add the boiling water, mixing until combined. In a small bowl crush the blackberries to a thick, pulpy paste and stir it into the dough. When it is cool enough, knead it until soft, stretchy and smooth, adding the glycerine now for shine and stretch. It comes out a deep pinky purple, with the seeds in it.",
+            "sourceURL" : "https://theimaginationtree.com/blackberry-play-dough-recipe/",
+            "title" : "Pinky-purple no-cook blackberry play dough"
+          },
+          {
+            "method" : "A few handfuls of blackberries, enough for about 350 ml (1½ cups) of deep purple juice once mixed with water; 400 g plain flour; 22 ml (1½ tablespoons) cream of tartar; 100 g salt; 22 ml (1½ tablespoons) vegetable or sunflower oil; a few drops of glycerine, if you have it. Tip the berries into the foot of an old pair of tights, or a muslin, and squeeze the juice into a bowl, then hang it over the bowl to drip. Mix the dry ingredients in a large bowl and stir in the oil. Bring the juice and water to the boil and add it hot, a little at a time, until the dough turns a vibrant purple; add the glycerine now if using. Once it has cooled, knead it for a few minutes until it is no longer sticky.",
+            "sourceURL" : "https://www.littlelife.com/blogs/news/little-explorers-foraging-for-blackberry-play-dough",
+            "title" : "Purple blackberry play dough from squeezed juice"
+          }
+        ],
+        "warnings" : [
+          "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
         ]
       }
     ],
@@ -12275,7 +12320,8 @@
       "Other uses reviewed 27/11/2026: shipped on the owner's rule of 27/11/2026 ('do they have solid evidence for uses? compare to the evidence in pinus genus if they have evidence ship if not keep draft'). Every use on this entry rests on at least two independent sources that give the part and the method, or on a Ngā Rauropi Whakaoranga record that cites at least two original accounts; uses resting on one source keep an entry a draft.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q18 craft from Plants For A Future, 'Calendula officinalis' (Read PFAF. Part and method are only 'growing plant'. Topical-use caution not applied.)",
       "Owner link round 30/11/2026 (eight links, no instruction), pages read 30/11/2026. Calendula: four salve pages. Used: La Ferme à Ciel 'How to Make Calendula Salve: A Simple Farm Recipe' (15/07/2025; 28 g beeswax per 250 ml infused oil, cold-spoon set test, about a year cool and dark) and Mid-Atlantic Homestead 'Simple Soothing Salve Recipe' (15/01/2021; a quarter cup beeswax per cup oil, chilled-saucer set test) for the set test added to the cosmetics method. Confirmed, no change: Homestead and Chill 'How to Make Homemade Calendula Salve' (05/06/2020; 1 cup oil, 3–4 tbsp beeswax pastilles, optional 2 tbsp shea butter, double boiler, cool dark storage) and Wholehearted Eats '2 Ingredient Calendula Salve' (12/09/2017; 1 cup oil, 28 g beeswax or carnauba wax, no preservative so keep spares in the fridge) agree with the Nerdy Farm Wife salve recipe's proportions. Left out: every healing claim on all four pages (eczema, burns, rashes, cuts, bites, scars, nappy rash, anti-inflammatory and similar), Mid-Atlantic Homestead's other herbs and its leftover salve as a wood conditioner (a generic salve, not a calendula use). Held for the owner: La Ferme à Ciel's daisy-family allergy patch test and its 'ask a health care practitioner before use if you are pregnant' (one source each). Indigo: Botanical Colors 'How to dye with fresh indigo', Rebecca Desnos 'Fresh leaf indigo dyeing: the salt rub method', Natural Dye Store 'How to make a hydros indigo vat' and Ellis Textiles 'Fermented indigo vat … basic fermentation vat with soda ash or potash' (23/05/2025) are about Persicaria tinctoria, Indigofera tinctoria, I. suffruticosa and woad (Isatis tinctoria), none of which is in the catalogue or wild in New Zealand (iNaturalist NZ 30/11/2026: no wild records of any of them; GBIF NZ: three woad herbarium sheets, one marked cultivated; NZTCS: no record), so no entry and nothing written.",
-      "Owner answers 30/11/2026 on the held cautions: daisy-family allergy patch test written as a cosmetics warning (owner: 'yes'; La Ferme à Ciel, 'How to Make Calendula Salve: A Simple Farm Recipe' (15/07/2025), https://lafermeaciel.com/blogs/news/calendula-salve-a-gentle-herbal-recipe-for-skin-support, retrieved 30/11/2026 — restated); pregnancy caution ('ask a health care practitioner before use if you are pregnant') not written (owner: 'no')."
+      "Owner answers 30/11/2026 on the held cautions: daisy-family allergy patch test written as a cosmetics warning (owner: 'yes'; La Ferme à Ciel, 'How to Make Calendula Salve: A Simple Farm Recipe' (15/07/2025), https://lafermeaciel.com/blogs/news/calendula-salve-a-gentle-herbal-recipe-for-skin-support, retrieved 30/11/2026 — restated); pregnancy caution ('ask a health care practitioner before use if you are pregnant') not written (owner: 'no').",
+      "General flower bath 02/12/2026 (owner 02/12/2026: 'yeah', asked whether to apply the generic yellow-flower bath to entries whose dye text was only 'boiled for a yellow'): The Easy Blues' lupin bath and alum mordant, the general method already paired with wild fennel, added to the dye method and disclosed in the text as general, since no calendula-specific amounts or times are recorded. The pattern behind it: across the catalogue's yellow-flower dyes (dandelion, gorse, broom, wattles, oxalis, cow parsley, fennel, St John's wort) the flowers are simmered below the boil and alum-mordanted wool is held at about 80 °C for an hour. Entry stays shipped (editing an existing use does not re-draft)."
     ],
     "summary" : {
       "sources" : [
@@ -12291,9 +12337,11 @@
           "sources" : [
             "Plants For A Future, 'Calendula officinalis' (Other Uses: 'A yellow dye is obtained from the boiled flowers'), https://pfaf.org/user/Plant.aspx?LatinName=Calendula+officinalis, retrieved 27/11/2026 — restated",
             "Jenny Dean, 'Memories of Summer' (09/12/2011), https://www.jennydean.co.uk/memories-of-summer/, retrieved 27/11/2026 — restated",
-            "Jenny Dean, 'Solar Dye Pots' (11/10/2016), https://www.jennydean.co.uk/solar-dye-pots/, retrieved 27/11/2026 — restated"
+            "Jenny Dean, 'Solar Dye Pots' (11/10/2016), https://www.jennydean.co.uk/solar-dye-pots/, retrieved 27/11/2026 — restated",
+            "The Easy Blues (Finland), 'Kasvivärjäys: villejä lupiineja' (lupin dye, 11/07/2014), https://theeasyblues.wordpress.com/2014/07/11/kasvivarjays-villeja-lupiineja/, retrieved 01/12/2026 — restated; a general flower bath paired on the owner's word",
+            "The Easy Blues (Finland), 'Natural dyeing: Mordanting' (09/08/2014), https://theeasyblues.wordpress.com/2014/08/09/natural-dyeing-mordanting/, retrieved 01/12/2026 — restated"
           ],
-          "text" : "The flowers are boiled to give a yellow dye. Alternatively, put the flowers in a glass jar with a skein of alum-mordanted wool and an iron nail or spike, leave the jar in the sun until the wool has taken enough colour, then rinse, wash and dry the wool."
+          "text" : "The flowers are boiled to give a yellow dye. No calendula-specific amounts or times are recorded, so use a general flower bath: mordant the wool with alum, 10% of its dry weight, dissolved in lukewarm water, bringing it to the boil and then holding it at about 80 °C, not bubbling, for an hour. Cover the flowers with water and boil them for two hours, then strain. Put the wet wool in the bath, bring it to the boil and hold it at about 80 °C for an hour, stirring now and then. Rinse, and dry it out of the sun. Alternatively, put the flowers in a glass jar with a skein of alum-mordanted wool and an iron nail or spike, leave the jar in the sun until the wool has taken enough colour, then rinse, wash and dry the wool."
         },
         "months" : [
 
@@ -18337,7 +18385,8 @@
       "Other uses reviewed 27/11/2026: shipped on the owner's rule of 27/11/2026 ('do they have solid evidence for uses? compare to the evidence in pinus genus if they have evidence ship if not keep draft'). Every use on this entry rests on at least two independent sources that give the part and the method, or on a Ngā Rauropi Whakaoranga record that cites at least two original accounts; uses resting on one source keep an entry a draft.",
       "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): shoe insulation: PFAF and Wikipedia, leaves used to line shoes to keep feet warm (part leaves, only 'lined' as method)",
       "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): toilet paper: HerbalGram, leaves as 'cowboy toilet paper' (no method)",
-      "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): food wrapping: HerbalGram quoting Gerard, figs wrapped in mullein leaves do not rot (food storage, not clearly craft)"
+      "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): food wrapping: HerbalGram quoting Gerard, figs wrapped in mullein leaves do not rot (food storage, not clearly craft)",
+      "General flower bath 02/12/2026 (owner 02/12/2026: 'yeah', asked whether to apply the generic yellow-flower bath to entries whose dye text was only 'boiled for a yellow'): The Easy Blues' lupin bath and alum mordant, the general method already paired with wild fennel, added to the dye method and disclosed in the text as general, since no mullein-specific amounts or times are recorded. The pattern behind it: across the catalogue's yellow-flower dyes (dandelion, gorse, broom, wattles, oxalis, cow parsley, fennel, St John's wort) the flowers are simmered below the boil and alum-mordanted wool is held at about 80 °C for an hour. Entry stays shipped (editing an existing use does not re-draft)."
     ],
     "summary" : {
       "sources" : [
@@ -18357,9 +18406,11 @@
         "method" : {
           "sources" : [
             "Plants For A Future, 'Verbascum thapsus' (Other Uses: 'A yellow dye is obtained from the flowers by boiling them in water'), https://pfaf.org/user/Plant.aspx?LatinName=Verbascum+thapsus, retrieved 27/11/2026 — restated",
-            "HerbalGram 142, Herb Profile 'Mullein, Verbascum thapsus L.' (American Botanical Council), https://www.herbalgram.org/resources/herbalgram/issues/142/table-of-contents/hg142-herbprofile-mullein/, retrieved 27/11/2026 — restated"
+            "HerbalGram 142, Herb Profile 'Mullein, Verbascum thapsus L.' (American Botanical Council), https://www.herbalgram.org/resources/herbalgram/issues/142/table-of-contents/hg142-herbprofile-mullein/, retrieved 27/11/2026 — restated",
+            "The Easy Blues (Finland), 'Kasvivärjäys: villejä lupiineja' (lupin dye, 11/07/2014), https://theeasyblues.wordpress.com/2014/07/11/kasvivarjays-villeja-lupiineja/, retrieved 01/12/2026 — restated; a general flower bath paired on the owner's word",
+            "The Easy Blues (Finland), 'Natural dyeing: Mordanting' (09/08/2014), https://theeasyblues.wordpress.com/2014/08/09/natural-dyeing-mordanting/, retrieved 01/12/2026 — restated"
           ],
-          "text" : "The flowers are boiled in water to give a yellow dye."
+          "text" : "The flowers are boiled in water to give a yellow dye. No mullein-specific amounts or times are recorded, so use a general flower bath: mordant the wool with alum, 10% of its dry weight, dissolved in lukewarm water, bringing it to the boil and then holding it at about 80 °C, not bubbling, for an hour. Cover the flowers with water and boil them for two hours, then strain. Put the wet wool in the bath, bring it to the boil and hold it at about 80 °C for an hour, stirring now and then. Rinse, and dry it out of the sun."
         },
         "months" : [
 
@@ -22657,7 +22708,8 @@
       "Greens & leaves standards check 18/11/2026 (owner /goal \"verify Ferns Greens & leaves in up to standard\"): Wikipedia review — current article 'Taraxacum officinale' (action=raw, revision 1371025491, retrieved 18/11/2026). No field text is quoted from Wikipedia; the entry-level note records it as corroboration, and every point in that note is still in the article: young leaves and unopened buds eaten raw in salads and older leaves cooked, raw leaves slightly bitter and 'probably closest in character to mustard greens', leaves high in vitamins A and C, native to Eurasia and introduced to New Zealand, growing in lawns, on roadsides, disturbed banks and shores of waterways: kept, and none conflicts with the Flora's description and habitat line. The lookalike cards' Wikipedia points (catsear's forked solid stems against dandelion's unforked hollow stems, catsear all parts edible, milky sap) are still in 'Hypochaeris radicata' (revision 1379588879) and 'Cichorieae' (revision 1370353986). The warnings (dermatitis from latex; conflicting evidence on ragweed allergy) are not Wikipedia text. The edible-parts field has no sources listed at all.",
       "Other uses, sourced leads 27/11/2026: dye (flowers, dried and ground to a yellow powder) from Kahikatea Farm 'Dandelion', re-read 27/11/2026 — a thin method (the powder's preparation only), so flagged for the owner's judgement. Not used: magenta-brown dye from the root (Kahikatea Farm and PFAF 'Taraxacum officinale' give no method, and Jenny Dean, 'A Red from Goose Grass?' (20/07/2009), reports never obtaining the purple/red from the root nor meeting anyone who has); PFAF's distilled water from the 'ligules' for the skin (garbled part, no quantities or method); latex for rubber; compost activator and liquid feed (out of scope). Months left empty because the entry has no sourced harvest months and no source dates the flower harvest for dyeing. Not used on review: the dye use (Kahikatea Farm gives the dried, ground flower powder but no dyeing method).",
       "Clue round 01/12/2026 (owner 01/12/2026: 'follow the clues on websited that we already used for uses and fill what you can for the species missing. stick to our rules' — sites already cited for uses, searched by sitemap and site search for the entries with planned uses still unwritten): dye written from Wool – Tribulations ('Dandelion Flower Dye on Wool and Cotton' 04/2017: flowers five times the wool's weight, 10% alum, soda-ash soak brightens) and Makergardener ('Dyeing fabric with dandelion', names Taraxacum officinale: flower and leaf baths, colour may be fugitive). Soda-ash (sodium carbonate) warning from Clark Products (Napier), Safety Data Sheet 'Sodium carbonate' (ref. SCA00439, issued 17/10/2018, version 1.1), https://clarkproducts.co.nz/wp-content/uploads/2021/12/Sodium-Carbonate.pdf (as on hawthorn and wisteria), restated. Read and agreeing, not cited for numbers: Wool – Tribulations 'A Trial of Dandelion Flower Dye' (04/2015; about 6:1 flowers to fibre, bath lifted to pH 10) and 'Dandelion Flower Dye – One Yellow, Three Greens' (04/2019). Not used: iron and copper modifiers and pre-mordants, aluminium acetate (no handling warnings), and the root reds (Jenny Dean 'A Red from Goose Grass?' already records the doubt). Months [] — fresh flowers; the entry's flowering is not dated by an NZ source for this use.",
-      "Owner link round 02/12/2026 (five links, all read 02/12/2026; Elka Textiles through r.jina.ai's copy, the live page answering 403; Backwoods Mama by plain curl). Dye rebuilt as a general overview with three recipe cards: the Wool – Tribulations method (already the dye source) moved to its own card unchanged; Elka Textiles 'Natural dyeing with dandelions' (24/04/2023, names Taraxacum officinale): 200% WOF flowers, leaves or a 50/50 mix, 80 °C extraction and dye bath, cooled in the pot, primrose yellow on wool, warm yellow on cotton, olive green from leaves on cotton, 400% buttercup yellow, 100% paler, relatively washfast, 30 °C neutral wash, insects left to disperse, roots of little interest, iron modifier (pinch per litre: olive wool, chocolate cotton); FiberArtsy on Instructables (12/05/2016): 2:1 blooms to cotton yarn, 8% alum, 2-hour simmer, soft yellow, wool dyes better (ounces and US cups converted); Rebecca Desnos (30/05/2015): frozen flowers heated an hour and left overnight, light brown bath, caramel on soya-mordanted cotton voile, written as a variation ('left to cure' for a few weeks before dyeing not repeated); Sew Historically (11/05/2016): unmordanted cotton boiled an hour in a flower bath, pale yellow, apparently light- and washfast, written as a single result; Helen MacRitchie 'Getting to know home while I dye' (15/05/2020): about 400% WOF heads, yellows on alum — the dandelion lead from the cow parsley round, now written. Iron is written with Botanical Colors' iron-handling note (as on black alder), since Elka gives only a separate-pot note. Left out: copper modifiers (Wool – Tribulations, MacRitchie), Elka's tannin and mordant amounts (on pages of its site not read), and Desnos' comparison with alder cones. Pages that name no species are used beside the two that name Taraxacum officinale, as Wool – Tribulations has been since 01/12/2026. New craft use, play dough, from Backwoods Mama 'Naturally Dyed Dandelion Play Dough Recipe' (Josée Bergeron, 05/2021; 'dandelion', species not named), restated with US cups converted (1 cup ≈ 240 ml) — owner 02/12/2026: 'the playdough dye can go in each plant that has a fun colour for playdough and is edible'. The page's lemon-juice-instead-of-boiling point is written for dandelion only. Months stay [] for both uses (flowers; no NZ source dates them for these uses). Draft unchanged (written uses await the use review)."
+      "Owner link round 02/12/2026 (five links, all read 02/12/2026; Elka Textiles through r.jina.ai's copy, the live page answering 403; Backwoods Mama by plain curl). Dye rebuilt as a general overview with three recipe cards: the Wool – Tribulations method (already the dye source) moved to its own card unchanged; Elka Textiles 'Natural dyeing with dandelions' (24/04/2023, names Taraxacum officinale): 200% WOF flowers, leaves or a 50/50 mix, 80 °C extraction and dye bath, cooled in the pot, primrose yellow on wool, warm yellow on cotton, olive green from leaves on cotton, 400% buttercup yellow, 100% paler, relatively washfast, 30 °C neutral wash, insects left to disperse, roots of little interest, iron modifier (pinch per litre: olive wool, chocolate cotton); FiberArtsy on Instructables (12/05/2016): 2:1 blooms to cotton yarn, 8% alum, 2-hour simmer, soft yellow, wool dyes better (ounces and US cups converted); Rebecca Desnos (30/05/2015): frozen flowers heated an hour and left overnight, light brown bath, caramel on soya-mordanted cotton voile, written as a variation ('left to cure' for a few weeks before dyeing not repeated); Sew Historically (11/05/2016): unmordanted cotton boiled an hour in a flower bath, pale yellow, apparently light- and washfast, written as a single result; Helen MacRitchie 'Getting to know home while I dye' (15/05/2020): about 400% WOF heads, yellows on alum — the dandelion lead from the cow parsley round, now written. Iron is written with Botanical Colors' iron-handling note (as on black alder), since Elka gives only a separate-pot note. Left out: copper modifiers (Wool – Tribulations, MacRitchie), Elka's tannin and mordant amounts (on pages of its site not read), and Desnos' comparison with alder cones. Pages that name no species are used beside the two that name Taraxacum officinale, as Wool – Tribulations has been since 01/12/2026. New craft use, play dough, from Backwoods Mama 'Naturally Dyed Dandelion Play Dough Recipe' (Josée Bergeron, 05/2021; 'dandelion', species not named), restated with US cups converted (1 cup ≈ 240 ml) — owner 02/12/2026: 'the playdough dye can go in each plant that has a fun colour for playdough and is edible'. The page's lemon-juice-instead-of-boiling point is written for dandelion only. Months stay [] for both uses (flowers; no NZ source dates them for these uses). Draft unchanged (written uses await the use review).",
+      "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766)."
     ],
     "summary" : {
       "sources" : [
@@ -22740,7 +22792,7 @@
           }
         ],
         "warnings" : [
-
+          "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
         ]
       }
     ],
@@ -26344,7 +26396,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Elder (flowers & berries)",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Useful Temperate Plants, 'Sambucus nigra' (CC BY-NC-SA 3.0) — 'Fruit - raw or cooked', 'Flowers - raw or cooked' | Wikipedia, 'Sambucus nigra' (CC BY-SA 4.0) — 'Both the flowers and the berries have a long tradition of culinary use'"
@@ -26428,7 +26480,8 @@
       }
     ],
     "plannedUses" : [
-      "dye"
+      "dye",
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -26498,7 +26551,9 @@
       "Other uses, sourced leads 27/11/2026: dye (berries on alum-mordanted wool) from Botanical Love, 'Natural Plant Based Dyes: Create Your Own at Home NZ' (11/07/2026), re-read 27/11/2026; it names Sambucus nigra. Months are the entry's sourced berry months (December to April) because the part is the same as the food part. Not used: 'different parts of the plant yield various colour dyes' (Kahikatea Farm 'European Elder': no part or method); 'Elderberry — yellow; elderberries — blue' (a common-name list only); elder wood prized for toys (Kahikatea Farm: woodwork, out of scope); medicinal uses (out of scope). Plants For A Future 'Sambucus nigra' is not a named source for this entry and was not used.",
       "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): insect repellent: Kahikatea Farm 'European Elder', leaves made into an insecticidal spray or powdered and dusted around the garden, and rubbed onto skin as a mosquito repellent; part leaves, method as stated, no quantities",
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (dye).",
-      "Owner link round 30/11/2026 (willow round): Botanical Love 'Natural plant based dyes NZ' re-read 30/11/2026 — already used for the berry dye, confirmed, no change."
+      "Owner link round 30/11/2026 (willow round): Botanical Love 'Natural plant based dyes NZ' re-read 30/11/2026 — already used for the berry dye, confirmed, no change.",
+      "Play dough 02/12/2026 (owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible', then '1 yes' to a round searching for play-dough pages that name each plant): craft use from Ruth Grimes, Playdough Activities (UK), 'Elderberry dye recipe for colouring playdough' (21/08/2017; 'elderberries', 'elder tree', species not named) — the berries' 'deep red, purple'ish juice' and its cook-first advice; restated. The page shows the dough's colour only in photos, so no colour is given for the dough. Months [] (the entry's months cover flowers and berries). Re-drafted for the use review (the entry was shipped).",
+      "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766)."
     ],
     "summary" : {
       "sources" : [
@@ -26534,6 +26589,34 @@
         "warnings" : [
           "Keep the dye pot for dyeing only and never cook food in it afterwards.",
           "Wear rubber gloves, and supervise children around hot pots and stoves."
+        ]
+      },
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Elderberry dye recipe for colouring playdough' (21/08/2017; 'elderberries', 'elder tree', species not named), http://www.playdough-activities.com/play-dough-recipes/elderberry-dye-recipe-playdough-colouring-natural-plants-activity.html, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "The berries' deep red-purple juice colours home-made play dough. Cook the berries before blending them: they need cooking to break down the small amount of toxins they hold, even though the dough is not for eating. Simmer them briefly in water, blend, and strain the liquid through muslin to use in the dough."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Elderberry dye recipe for colouring playdough' (21/08/2017; 'elderberries', 'elder tree', species not named), http://www.playdough-activities.com/play-dough-recipes/elderberry-dye-recipe-playdough-colouring-natural-plants-activity.html, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Ripe elderberries, taken off their stalks. Wash them first so any insects can be put back outside."
+        },
+        "recipes" : [
+          {
+            "method" : "50 g of elderberries, taken off their stalks, and 200 ml of water for the dye. Wash the berries and simmer them in the water for 10 minutes, watching that it doesn't evaporate too fast. Take it off the heat, blend, and strain through muslin; make the liquid up to 120 ml if needed. Then: 150 g plain flour; 120 g salt; 120 ml of the elderberry liquid; 15 ml (1 tablespoon) oil; 15 ml (1 tablespoon) cream of tartar; a few spoonfuls of hand cream, if you like. Put everything except the hand cream in a saucepan and cook over a medium heat, stirring, until it comes together in a ball. Leave it to cool, then knead it until smooth; working in the hand cream makes it softer and more pliable.",
+            "sourceURL" : "http://www.playdough-activities.com/play-dough-recipes/elderberry-dye-recipe-playdough-colouring-natural-plants-activity.html",
+            "title" : "Elderberry play dough"
+          }
+        ],
+        "warnings" : [
+          "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
         ]
       }
     ],
@@ -67478,7 +67561,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Red raspberry",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Useful Temperate Plants, 'Rubus idaeus' (CC BY-NC-SA 3.0)"
@@ -67563,7 +67646,7 @@
       }
     ],
     "plannedUses" : [
-
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -67623,7 +67706,9 @@
       "Clue round 01/12/2026 (owner 01/12/2026: 'follow the clues on websited that we already used for uses and fill what you can for the species missing. stick to our rules' — sites already cited for uses, searched by sitemap and site search for the entries with planned uses still unwritten): looked at, not used: Wool – Tribulations 'Berry Dyes and Colour Fastness' (https://wooltribulations.blogspot.com/2013/09/berry-dyes-and-colour-fastness.html), read 01/12/2026: a red raspberry bath faded within a week and no method is given; Annmarie Gianni and Minimalist Beauty raspberry seed-oil pages (bought ingredient, skin claims). Dye, fibre and cosmetics stay planned.",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): fibre: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Ken Fern (cites Bell 1988, Plant Fibres for Papermaking), 'PFAF Rubus idaeus (Other Uses)', https://pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus; Hand Papermaking, 'Common Plants for Paper', https://www.handpapermaking.org/post/common-plants-for-paper | dye: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Ken Fern, 'PFAF Rubus idaeus', https://pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus; KnittyVet, 'Berry Pinks (natural dye for wool)', https://knittyvet.com/2018/02/28/natural-dye-berry-pinks/; Wool - Tribulations of Hand Spinning and Herbal Dyeing, 'Berry Dyes and Colour Fastness', http://wooltribulations.blogspot.com/2013/09/berry-dyes-and-colour-fastness.html | cosmetics: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Ken Fern, 'PFAF Rubus idaeus', https://pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): fibre, dye, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Play dough 02/12/2026 (owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible', then '1 yes' to a round searching for play-dough pages that name each plant): craft use from Ruth Grimes, Playdough Activities (UK), 'Raspberry dye recipe for sensory playdough activities' (23/08/2017; 'raspberries', species not named) — bright pink, simmered and blended berries, cooked dough; restated. Not used: Minieco 'Natural dye for homemade playdough' (Kate, 16/07/2010, also on Instructables) — its raspberry dough's colour is shown only in a photo; the scented-oil option. Months [] (no NZ source dates the fruit for this use). Re-drafted for the use review (the entry was shipped).",
+      "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766)."
     ],
     "summary" : {
       "sources" : [
@@ -67633,7 +67718,34 @@
       "text" : "Raspberry (Rubus idaeus), also called red raspberry, is a red-fruited bramble from the northern temperate regions and East Asia; many variants of it are grown in gardens.\nIn New Zealand it was first recorded wild in 1870. Flora of New Zealand (1988) lists it in the North Island at Hunua, Wellington City and the Hutt Valley, and in the South Island scattered through Canterbury's plains and foothills, Banks Peninsula and Mt Cook, at Gabriels Gully, Beaumont and Skippers in Otago, and in Southland's Eglinton Valley."
     },
     "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Raspberry dye recipe for sensory playdough activities' (23/08/2017; 'raspberries', species not named), http://www.playdough-activities.com/play-dough-recipes/raspberry-dye-recipe-playdough-colouring-activity-natural-fruit-craft.html, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Raspberries colour home-made play dough a bright pink. Simmer the berries briefly in water, watching that it doesn't boil away, let them cool, blend, and strain the liquid through muslin to use in the dough."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Raspberry dye recipe for sensory playdough activities' (23/08/2017; 'raspberries', species not named), http://www.playdough-activities.com/play-dough-recipes/raspberry-dye-recipe-playdough-colouring-activity-natural-fruit-craft.html, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Ripe raspberries, including overripe, squashed or the last berries of the season. Wash them first so any insects can be put back outside."
+        },
+        "recipes" : [
+          {
+            "method" : "70 g of raspberries and 200 ml of water for the dye. Wash the berries and simmer them in the water for up to 10 minutes, watching that it doesn't evaporate too fast. Take it off the heat, let it cool and blend it, then strain through muslin; make the liquid up to 120 ml if needed. Then: 150 g plain flour; 120 g salt; 120 ml of the raspberry liquid; 15 ml (1 tablespoon) oil; 15 ml (1 tablespoon) cream of tartar; a few spoonfuls of hand cream, if you like. Put everything except the hand cream in a saucepan and cook over a medium heat, stirring, until it comes together in a ball. Leave it to cool, then knead it until smooth; working in the hand cream makes it softer and more pliable. It comes out a bright pink.",
+            "sourceURL" : "http://www.playdough-activities.com/play-dough-recipes/raspberry-dye-recipe-playdough-colouring-activity-natural-fruit-craft.html",
+            "title" : "Bright pink raspberry play dough"
+          }
+        ],
+        "warnings" : [
+          "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
+        ]
+      }
     ],
     "warnings" : [
       "Safety of raspberry-leaf tea in pregnancy and breastfeeding has not been established, and its use at those times is not recommended."
@@ -69802,7 +69914,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Rosehip (sweet briar)",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Knox, Johanna. A Forager's Treasury (Allen & Unwin, 2013) (owner's book)",
@@ -69877,7 +69989,7 @@
       }
     ],
     "plannedUses" : [
-
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -69915,7 +70027,9 @@
       "Other uses, sourced leads 27/11/2026: none written. Plants For A Future 'Rosa rubiginosa' (Other Uses: only 'The plant makes a good low hedge') re-read 27/11/2026; the lead ('Rose petals — red, pink', genus level, from a common-name list) is not enough on its own, and no source named for this entry gives a petal or hip dye method. The genus-level rose-water and rose-oil pages named under the Provence rose could not all be read (The English Garden unreachable), so nothing is carried across. Months not applicable.",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): dye: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: ScienceDirect journal article (authors not read; abstract behind captcha), 'Sustainable coloration and analysis of cellulosic viscose fabric incorporating Rosa rubiginosa extraction and pre-mordanting approaches', https://www.sciencedirect.com/science/article/abs/pii/S2352492824000485; Wool - Tribulations, 'Berry Dyes and Colour Fastness', http://wooltribulations.blogspot.com/2013/09/berry-dyes-and-colour-fastness.html",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Play dough 02/12/2026 (owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible', then '1 yes' to a round searching for play-dough pages that name each plant): craft use from Ruth Grimes, Playdough Activities (UK), 'Rosehip dye recipe for colouring playdough' (undated; 'rosehips', from 'sweetbriar rose' plants) — the page's hips came from 'sweetbriar rose' plants (its leftover 'sweetbriar rose seeds'), matching this entry; restated. Not used: the vitamin C and herbal-benefit remarks. Months [] (no NZ source dates the hips for this use). Re-drafted for the use review (the entry was shipped).",
+      "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766)."
     ],
     "summary" : {
       "sources" : [
@@ -69926,7 +70040,34 @@
       "text" : "Autumn fruit of a weedy wild rose, most abundant in the drier east.\nSweet briar (Rosa rubiginosa), also called sweet brier or eglantine, is a wild rose native to Europe and North Africa and by far the commonest naturalised rose in New Zealand. Its leaves smell strongly of apples.\nIn New Zealand it grows in nearly all districts but is often scattered and uncommon in wetter areas in the west of the South Island, and is especially abundant in drier eastern areas from Hawke's Bay south (Flora of New Zealand, restated); it is a major scrub weed in Central Otago and inland Canterbury (Massey University, restated). Introduced as an ornamental, it had become wild by the 1860s (naturalised 1867) and by 1900 was common enough to be regarded as a noxious weed (Flora of New Zealand, restated). It is named on DOC's 2024 list of environmental weeds.\nMarlborough, Canterbury and Central Otago are where it is especially common (Knox)."
     },
     "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Rosehip dye recipe for colouring playdough' (undated; 'rosehips', from 'sweetbriar rose' plants), https://www.playdough-activities.com/play-dough-recipes/rosehip-dye-recipe-making-natural-playdough-dyes-from-plants.html, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Rosehips colour home-made play dough a pretty apricot, with an earthy smell. Simmer the hips in water, watching the level, let them cool, blend, and strain the liquid through muslin to use in the dough."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Ruth Grimes, Playdough Activities (UK), 'Rosehip dye recipe for colouring playdough' (undated; 'rosehips', from 'sweetbriar rose' plants), https://www.playdough-activities.com/play-dough-recipes/rosehip-dye-recipe-making-natural-playdough-dyes-from-plants.html, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Ripe hips. A handful is enough for one batch."
+        },
+        "recipes" : [
+          {
+            "method" : "70 g of rosehips and 150 ml of water for the dye. Simmer the hips for about 10 minutes, watching the water level. Let them cool, blend, and strain through muslin. Then: 150 g plain flour; 120 g salt; 120 ml of the rosehip liquid; 15 ml (1 tablespoon) oil; 15 ml (1 tablespoon) cream of tartar; a few spoonfuls of hand cream, if you like. Put everything except the hand cream in a saucepan and cook over a medium heat, stirring, until it forms a ball with few or no sticky-looking patches. Leave it to cool, then knead it until smooth; working in the hand cream makes it softer and more pliable. It comes out a pretty apricot.",
+            "sourceURL" : "https://www.playdough-activities.com/play-dough-recipes/rosehip-dye-recipe-making-natural-playdough-dyes-from-plants.html",
+            "title" : "Apricot rosehip play dough"
+          }
+        ],
+        "warnings" : [
+          "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
+        ]
+      }
     ],
     "warnings" : [
       "There is a layer of hairs around the seeds just beneath the flesh of the hip. They irritate the mouth and digestive tract if swallowed, and are used as itching powder: remove or strain them out completely."
