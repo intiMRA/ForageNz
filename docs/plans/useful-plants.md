@@ -927,3 +927,19 @@ dew- or water-retted stems crushed, peeled, combed and spun (Belinda Gredig, Ash
 (Jack Raven Bushcraft, recipe from his linked cord page); PFAF backs the part. Months [] for both. Declined: Elka fibre history, littu.cocoon (exhibition
 list), Hawkers Farm (workshop notice), Desnos's herbalist claims. Nothing carried to dwarf stinging nettle (pages name *U. dioica*). Planned = dye,
 craft, fibre, all written; shipped 02/12/2026 (owner 'ship').
+
+## Owner link round, Scotch broom (01/12/2026)
+
+Six links. Every planned kind on Scotch broom (`scotch-broom`) is now written; it shipped before (`8dc05aa`) and stays a
+draft for the owner's use review. Fibre gains a third method, the soda-ash boil (stems bundled, boiled a few hours with
+soda ash, soaked, crushed or trodden, long fibres picked from the chaff, washed, dried, carded, spun), from Sharon
+Kallis's 2012 fibre post and Christa Clay and Chiara Schmitt's pl.lab paper (linked from chiara-schmitt.com/fibres),
+with the Clark Products soda-ash warning. Craft is written from Kallis's 2009 coil-basketry post (fresh stems stitched
+with a vine, a chopstick for an awl, dried on a rod as stacks mould), with the general coiling steps from the Jon's
+Bushcraft page her post links, disclosed as general. Dye gains the direct fresh-flower simmer (Wildcraft Dyeing, with
+amounts → second recipe; An Impartation of Color, blossoms for buttery yellows, green stalk tips for olives), a pod and
+disposal warning, and Snapdragon Life's 'no dye from fresh flowers' becomes one test's result. Iron, copper, cream of
+tartar and rhubarb-leaf modifiers left out. Not used: Kallis's video and its YouTube research link (not watched), the
+pl.lab paper-making and lime bricks (no method), the Permies thread (discussion only; its burning-causes-nicotine-poisoning
+anecdote is out of scope), Landcare Research's biocontrol page (summary only). Knox's brooms (pp. 72–73) stay under
+*Recipe required*.
