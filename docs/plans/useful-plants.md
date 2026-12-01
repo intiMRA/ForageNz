@@ -66,7 +66,7 @@ source re-read (licence first) and the plan's rules applied before it is used.
 
 | Species (entry id) | Use | Where it was seen |
 |---|---|---|
-| Hedge woundwort (`hedge-woundwort`) | Tough stem fibre; yellow dye from the plant | Kahikatea Farm 'Woundwort' (NZ nursery); PFAF 'Stachys sylvatica' |
+| Hedge woundwort (`hedge-woundwort`) | Tough stem fibre; yellow dye from the plant. **Written 01/12/2026 (owner link round):** fibre — stems dried, crushed, split and peeled, the fibre rubbed, combed and twisted into two-ply reverse-wrap cord (generic bast method, The Rike; Sustainable Living Project). Dye still has no method; Fire of Roots declined (unsourced, formulaic) | Kahikatea Farm 'Woundwort' (NZ nursery); PFAF 'Stachys sylvatica'; Whiteknights Biodiversity (Reading) 'Forget the doctor'; The Rike 'Natural Cordage Making'; Sustainable Living Project 'Plant Fibers for Cordage' |
 | Red deadnettle (`red-deadnettle`) | Dye for wool | Grow Forage Cook Ferment; Nerdy Farm Wife |
 | Kōkihi / beach spinach (`beach-spinach`) | Red berries used as a stain and dye (not eaten); coastal ground cover, trained up walls and down cliff faces | Ngā Rauropi Whakaoranga, Tunuku Karetai to Beattie; NZPCN 'Tetragonia trigyna' |
 | Kohia (`kohia`) | Seed oil, fibre, scent | Ngā Rauropi Whakaoranga |
