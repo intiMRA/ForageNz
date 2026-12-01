@@ -917,6 +917,6 @@ Gardenista), Rit Dye (bought colour), Botanical Love (no wisteria), Alienweeds (
 (Japanese wild wisteria). Every planned kind written; shipped before, so wisteria ships on the owner's word.
 Owner link round 01/12/2026 (black locust, 12 links): **dye** written from Sandra Rude (wood chips in alcohol, bright gold, never above 60 °C) with the
 Clark Products methylated-spirits warning; **cosmetics** (new kind) from Forged Mettle Farm's sun-infused flower oil; preparation tips (Forager Chef) and a
-fermented fritter recipe (French Frimousse). Fibre lead (Paleoplanet/Tapatalk cordage thread) unreadable behind a bot check; fibre and craft stay planned.
+fermented fritter recipe (French Frimousse). Fibre lead (Paleoplanet/Tapatalk cordage thread) unreadable behind a bot check; owner 01/12/2026: fibre 'dont worry about it', craft cleared ('yes'). Planned = dye, cosmetics, both written; shipped before, so it ships on the owner's word.
 Declined: Cambridge dye trail (no Robinia), Maiwa logwood (another species), Mother Earth News (posts, firewood), Adena Mound paper (fibre not
 named to species), Youblob (AI page, no black locust), Forged Mettle wine (no amounts).
