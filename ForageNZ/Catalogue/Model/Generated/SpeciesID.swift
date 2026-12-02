@@ -258,6 +258,7 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case lemonBalm = "lemon-balm"
     case lemonwood = "lemonwood"
     case lesserBurdock = "lesser-burdock"
+    case lesserCelandine = "lesser-celandine"
     case libertyCap = "liberty-cap"
     case lillyPilly = "lilly-pilly"
     case linseed = "linseed"
