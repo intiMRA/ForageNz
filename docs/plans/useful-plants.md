@@ -1120,11 +1120,26 @@ Owner 03/12/2026: 'get everything that was previousely shipped ready to ship and
 | Fuchsia ×colensoi | Its only use, blue pollen as a face powder (Plants For A Future) | [NRW 'Fuchsia excorticata'](https://rauropiwhakaoranga.landcareresearch.co.nz/names/aaf2398b-242d-44ad-b9f0-2ed94559ce5e) (Colenso 1881b) | Done 03/12/2026 (owner '1 yes'): removed from the hybrid, written on tree fuchsia (NRW + PFAF's tree-fuchsia page); both shipped |
 | European plum | Fallen or pruned leaf bath, about 100 g leaves to 100 g wool, pale beige to pale pink | [The Fox and the Knight](https://thefoxandtheknight.com/plum-tree-natural-dyeing/) (20/03/2022) | Shop blog, no author, no mordant named |
 | French lavender | Burnable bundles of 12+ stems, 20 cm, natural twine, dried 3–4 weeks | [New Earth Energies](https://newearthenergies.org/home-made-smudge-sticks/) | Reiki shop page, no author, ritual framing |
-| Rose geranium | Geranium vinegar for the bath and as a hair rinse; salt bath bag | [wsmag.net 'Scented Pelargoniums'](https://wsmag.net/the-garden/2014-06-17/scented-pelargoniums/) (17/06/2014) | No byline; the bath bag mixes in peppermint geranium |
+| Rose geranium | Geranium vinegar for the bath and hair | Sue Goetz, wsmag.net (17/06/2014) | Written 03/12/2026: the page metadata names the author; the salt bag (mixes in peppermint geranium) still out |
 | Chickweed | Lip balm, 45 ml infused oil to 15 g beeswax | [Melbourne Foraging Collective](https://www.melbourneforagingcollective.com/post/winner-winner-chickweed-dinner) (30/09/2026) | Business blog, no author |
 | Self-heal | Dye: about 113 g flowers and stems per 450 g alum wool or silk, an hour's simmer, 8 hours' steep, 'a shade of green' | [Herbal Roots Zine](https://herbalrootszine.com/what-heals-all-and-makes-a-great-dye-too/) (Kristine Brown, 27/08/2012) | One method page; Plants For A Future gives part and olive green only |
 | Sweet chestnut | Fibre: inner-bark 2-ply cordage | [Jack Raven Bushcraft](https://www.jackravenbushcraft.co.uk/sweet-chestnut-bark-cordage/) (04/05/2016, + retting post 02/07/2024) | One author; Jon's Bushcraft lists the material without a method |
-| Cherry laurel | Dye: crushed berries in boiling water, cold, on alum wool: uneven blue, brown, grey, lilac; never simmered indoors (cyanide) | Yarn in my Pocket (Alison, 2007, Wayback) | One dyer, no amounts |
+| Cherry laurel | Dye: leaves green on alum wool; berries weaker | Eberhard Prinz; Yarn in my Pocket | Written 03/12/2026: Prinz gives the leaf method (400 g per 100 g wool) |
 | Celery | Children's celery-stalk stamp prints | [Donna Erickson, The Signal](https://signalscv.com/2020/04/donnas-day-print-roses-in-bloom-with-celery-stalk-stamp/) (18/04/2020); [Design in Play](https://designinplay.com/2016/02/01/celery-print-flowers/) | A new craft item (owner approves items); needs a cultivated celery base |
-| Walnut | Hull ink, simmered about two hours and reduced | [Julien Guinet](https://julienguinet.com/en/inks/how-to-make-walnut-ink/) | One page, no amounts |
+| Walnut | Hull ink | Julien Guinet; Julia Bausenhardt; Rose Davies | Written 03/12/2026 (owner '2 no other sources anywhere?'): two more pages naming Juglans regia |
 | Tree of heaven | Bark and leaf paper | Applied Sciences 2023, 13(16), 9185; PFAF | No home method |
+
+**Held-leads follow-up (03/12/2026, owner '2 no other sources anywhere?'):** walnut ink, cherry laurel dye and rose geranium vinegar written (above). Still no second source: European plum leaves, French lavender bundles, chickweed lip balm (only a mixed-herb balm, CT Grant), self-heal dye, sweet chestnut cordage — the shared web-search budget ran out part-way, so self-heal and chestnut were searched only lightly.
+
+## Uses sweep (03/12/2026)
+
+Owner 03/12/2026: 'do another sweep and see if you can find any interesting/useful uses for any of the species in the catalogue'. 282 entries with no use and no at-risk flag split into eight triage batches. The session's web-search budget ran out almost at once, so only batch 1 (fungi) and a few batch 2 species were searched; batches 2–8 need re-running. **Written:** common inkcap ink (Mungo Says Bah; The Mushroom Diary). **Leads found (one source or hint):**
+| Entry | Lead | Source | Why not written |
+|---|---|---|---|
+| Slippery jack | Dye: oven-dried caps' yellow drip; yellow on wool, orange with washing soda, brown with iron | NaKIN blog (30/08/2012) | No amounts; one page |
+| Horse mushroom, field mushroom | Dye: salt water, iron pot, yellow-tan / grey-green, about 340 g per 115 g wool | mushroom-collecting.com chart (Anne Williams) | One chart, no times |
+| Birch bolete | Green dye with a mordant | New Forest NPA | No part or method |
+| Saffron milkcap | Cream, brown with alum, dark brown with iron | Özdemir & Bozok 2020 | Ethanol lab extraction, no home method |
+| White clover | Leaves dyed wool yellow | NordGen plant portrait | No method |
+| Poroporo | Blue dye (Wall & Cranwell 1943) | NRW | No part or method |
+**Re-run first** (from the batch agents' entry and plan checks): California poppy, foxglove, Japanese cedar room scent, great bindweed, ivy-leaved toadflax, red deadnettle, stock, honesty, Himalayan honeysuckle, bell heather, moth mullein, field woundwort, mouse-ear hawkweed, flowering currant, giant and Bohemian knotweed, Oregon grape, Darwin's barberry, water pepper, feijoa, nasturtium, honey locust, tree privet, ornamental cherries, Indian strawberry, rowan. **At risk, skipped:** hard beech, black tree fern, mountain cabbage tree, native ice plant, tūrutu, NZ dock, bush nettle, snowdrop woodsorrel, microseris, bog yellow-cress, shore spleenwort, pōhutukawa, horopito, taupata, scrambling fuchsia, tūtunawai, three coprosmas, snowberries, kohia, pātōtara.
