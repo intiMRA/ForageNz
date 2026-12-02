@@ -1043,8 +1043,8 @@ oregano oil; oat bath; quince-seed hair setting lotion; Norway spruce needle bat
 | Blackberry | Leaf toner, leaf hair rinse, fruit mask | Each from one page, or no species named |
 | Musk mallow | Root decoction as a hair rinse | One general-plant page, no amounts |
 | Horopito | Dried-leaf infused oil | Framed only as a treatment for skin infections |
-| Norway spruce | Avoid the bath with heart weakness or broken skin (Wildwiesenkind) | Single-site safety caution, asked of the owner |
 **None found:** French and topped lavender (Lovely Greens: don't use Spanish/French lavender for oil), pennyroyal (toxic: liver damage,
 contact dermatitis), celery, flowering quince, shining gum, snow gum, Greek fir, Tasmanian blue gum (shop pages only), tōtara, rimu,
 kahikatea (records medicinal), harakeke (no trusted cosmetic record), toropapa, blackcurrant, sea fig, sweet briar (no home method
 naming the species), hops, stock.
+Norway spruce bath caution (Wildwiesenkind: avoid with heart weakness or broken skin) not written — owner 02/12/2026: 'that is medical'.
