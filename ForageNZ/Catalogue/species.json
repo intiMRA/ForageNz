@@ -58950,7 +58950,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -58990,7 +58990,9 @@
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Leatherleaf mahonia card: in-text attribution 'NC State Extension, though, describes' restated plainly 01/11/2026 (verification sweep); claimant stays in sources: NC State Extension Gardener Plant Toolbox, 'Berberis bealei' https://plants.ces.ncsu.edu/plants/berberis-bealei/, retrieved 01/11/2026: 'Fruits are globose berries'.",
       "Berberis NZ-source rewrite 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): summary — Wikipedia's lead ('the Oregon grape, holly-leaved barberry, or Mahonia, is a North American species'), 'an evergreen shrub growing up to 3 metres tall and 1.5 m wide' (the Flora gives 0.5–1–(2) m, so the Flora wins), the leaf, flower and berry sentence (covered by the Flora description in identification) and 'invasive in parts of Western Europe' are replaced by NZPCN's Family 'Berberidaceae', Origin 'British Columbia to Oregon' and Year naturalised '1958', and Flora of New Zealand Online's 'Shrub 0.5–1–(2) m high, many-stemmed and stoloniferous'. Kept from Wikipedia, with reason: edible parts' 'edible raw after the season's first frosts' line and the preparation's Pacific Northwest and salal-jelly lines — no New Zealand source gives food use or preparation for this species.",
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Berberis aquifolium' (revision 1378512308, https://en.wikipedia.org/w/index.php?title=Berberis_aquifolium&action=raw, retrieved 22/11/2026) is unchanged since 22/10/2026; the edible-parts and preparation sentences kept are still in it.",
-      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept')."
+      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: '2 add it then, as a rule weeds should be encoraged to be harverst and controlled', after asking whether digging the roots was a problem): dye written from Paula Burch's PburchDyeing blog, which quotes Furry & Viemont 1935 (hollygrape root on alum wool: buff and light tan, fair fastness; 1 peck chopped root per pound, soaked overnight, boiled 2 hours, made up to 4–4½ gallons, yarn boiled 30 minutes) and Cannon, 'Dye Plants and Dyeing' (roots and stems golden yellow to brownish red, fairly permanent; berries violet-blue in acid). Left out: the potassium dichromate tan (chrome, no handling note). Bloom & Dye 'Dyeing with natural mordants' (28/03/2019) says Mahonia bark acts like Berberis as its own mordant (no method). Plants For A Future lists the same parts.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '2 add it then'). Written use: dye (Paula Burch, quoting Furry & Viemont 1935 and Cannon; card: Buff on alum wool)."
     ],
     "summary" : {
       "sources" : [
@@ -59004,7 +59006,34 @@
       "text" : "Oregon grape, Berberis aquifolium, is a many-stemmed, stoloniferous shrub of the barberry family (Berberidaceae), native to western North America from British Columbia to Oregon. It was recorded naturalised in New Zealand in 1958.\nIn New Zealand (Flora of New Zealand): N.: occasional, particularly in the Wellington area; S.: fairly common but scattered throughout, particularly Canterbury and Otago.\nOregon grape was introduced to N.Z. in the early days of European settlement and is often found around old gardens and churchyards, where it may persist long after the area has been abandoned.\nMost plants grown under this name are casual hybrids with Mahonia repens. This species is easily confused with Mahonia pinnata, with which it also hybridizes.\nIt spreads by stolons into colonies, and a lone plant with no other nearby to pollinate it fruits poorly, if at all (Missouri Botanical Garden, restated)."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Paula Burch, PburchDyeing blog, 'Dyeing with Oregon Grapes (Mahonia Aquifolium)' (20/03/2012), quoting Margaret S. Furry & Bess M. Viemont, 'Home Dyeing with Natural Dyes' (US Department of Agriculture, 1935), and John & Margaret Cannon, 'Dye Plants and Dyeing', http://www.pburch.net/dyeing/dyeblog/C417788512/E20120320101752/index.html, retrieved 03/12/2026 — restated; peck (two US gallons) and gallons converted, pound as 450 g"
+          ],
+          "text" : "The roots and stems hold berberine, a yellow dye, and give fairly lasting golden yellows to brownish reds; on alum-mordanted wool the chopped root has given a buff and a light tan of fair colourfastness. On cotton the colour does not last. The berries, in an acid bath, give violet-blues. Oregon grape is an introduced plant, so digging out whole roots does no harm to native plants. See the recipe."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Paula Burch, PburchDyeing blog, 'Dyeing with Oregon Grapes (Mahonia Aquifolium)' (20/03/2012), quoting Margaret S. Furry & Bess M. Viemont, 'Home Dyeing with Natural Dyes' (US Department of Agriculture, 1935), and John & Margaret Cannon, 'Dye Plants and Dyeing', http://www.pburch.net/dyeing/dyeblog/C417788512/E20120320101752/index.html, retrieved 03/12/2026 — restated; peck (two US gallons) and gallons converted, pound as 450 g"
+          ],
+          "text" : "The bright orange roots and the stems; the berries give a different colour."
+        },
+        "recipes" : [
+          {
+            "method" : "About 7.5 litres of chopped Oregon grape root for every 450 g of wool mordanted with alum. Soak the chopped root overnight in water to cover. In the morning boil it for 2 hours, strain, and add water to make 15 to 17 litres of dye bath. Put in the thoroughly wetted yarn or cloth and boil it for 30 minutes, then rinse and dry. The colour is a buff, of fair fastness on wool.",
+            "sourceURL" : "http://www.pburch.net/dyeing/dyeblog/C417788512/E20120320101752/index.html",
+            "title" : "Buff on alum wool (Furry and Viemont, 1935)"
+          }
+        ],
+        "warnings" : [
+          "Keep the pots for dyeing only, not for cooking."
+        ]
+      }
     ],
     "warnings" : [
       "All parts of the plant contain the alkaloid berberine - this is most concentrated in the roots, stems and inner bark, and least concentrated in the fruits. In small quantities berberine has a range of effective medicinal applications but, in excess, can cause vomiting, lowered blood pressure, reduced heart rate, lethargy, and other ill-effects."
