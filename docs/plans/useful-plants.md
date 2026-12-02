@@ -1117,7 +1117,7 @@ Owner 03/12/2026: 'get everything that was previousely shipped ready to ship and
 **Held for the owner:**
 | Entry | Lead | Source | Why held |
 |---|---|---|---|
-| Fuchsia ×colensoi | Its only use, blue pollen as a face powder (Plants For A Future) | [NRW 'Fuchsia excorticata'](https://rauropiwhakaoranga.landcareresearch.co.nz/names/aaf2398b-242d-44ad-b9f0-2ed94559ce5e) (Colenso 1881b) | NRW records it for tree fuchsia only; PFAF's hybrid line probably copies it. Remove from the hybrid, and/or add to tree fuchsia? |
+| Fuchsia ×colensoi | Its only use, blue pollen as a face powder (Plants For A Future) | [NRW 'Fuchsia excorticata'](https://rauropiwhakaoranga.landcareresearch.co.nz/names/aaf2398b-242d-44ad-b9f0-2ed94559ce5e) (Colenso 1881b) | Done 03/12/2026 (owner '1 yes'): removed from the hybrid, written on tree fuchsia (NRW + PFAF's tree-fuchsia page); both shipped |
 | European plum | Fallen or pruned leaf bath, about 100 g leaves to 100 g wool, pale beige to pale pink | [The Fox and the Knight](https://thefoxandtheknight.com/plum-tree-natural-dyeing/) (20/03/2022) | Shop blog, no author, no mordant named |
 | French lavender | Burnable bundles of 12+ stems, 20 cm, natural twine, dried 3–4 weeks | [New Earth Energies](https://newearthenergies.org/home-made-smudge-sticks/) | Reiki shop page, no author, ritual framing |
 | Rose geranium | Geranium vinegar for the bath and as a hair rinse; salt bath bag | [wsmag.net 'Scented Pelargoniums'](https://wsmag.net/the-garden/2014-06-17/scented-pelargoniums/) (17/06/2014) | No byline; the bath bag mixes in peppermint geranium |
