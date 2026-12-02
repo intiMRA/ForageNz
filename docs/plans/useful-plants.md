@@ -1035,7 +1035,7 @@ oregano oil; oat bath; quince-seed hair setting lotion; Norway spruce needle bat
 | Grand fir | Dried crushed leaves as a body powder (PFAF) | One source, no method |
 | Apple mint | Dried-leaf infused oil and salve (Mayernik Kitchen) | One weak source |
 | Spearmint | Bath herbs (Jeanne Rose), stovetop hydrosol (Shine On Acres) | One source each |
-| Sweet violet | Flower-and-leaf oil, violet vinegar hair rinse, flower bath salts | Pages name V. sororia or 'violets' generally |
+| Sweet violet | **Oil written 02/12/2026 (violet link round: soap and balm).** Still leads: violet vinegar hair rinse, flower bath salts | Pages name V. sororia or 'violets' generally |
 | Japanese honeysuckle | Dried-flower infused oil (Jan Berry, Unruly Gardening) | Second page names no species |
 | Peppermint-scented geranium | Dried leaves for pot-pourri, pillows, bath bags | No method |
 | Pineappleweed | Dried blossoms for perfume and sweat-bath scent | Ethnobotany lines only |
@@ -1057,3 +1057,14 @@ Textiles). Food: Along the Grapevine's sumac molasses and fesenjun added as a re
 medical), Regent Park Naturals (soap shop, healing claims, no amounts). **Lead:** Berry Lake Fiber Arts 'Natural dyeing with
 sumac' — berries simmered about 2 hours, alum and cream of tartar, gold-brown on wool, species not named; CAPTCHA-blocked live
 and on Wayback, seen only as a summary, so nothing written.
+
+## Owner link round, violets (02/12/2026)
+Eleven links (ten distinct). **Sweet violet** cosmetics written: violet leaf or flower infused oil and violet tea as the
+liquid in cold-process soap, from Jan Berry's Herbal Academy 'Violet Leaf Soap Recipe' (2014) and Quinn Veon's 'Wild Violet
+Soap' on Grow Forage Cook Ferment (2020), two recipe cards, the Homestead and Chill balm card and the caustic-soda warning.
+Neither names a species; the genus rule applies (Grow Forage Cook Ferment names *Viola odorata* among its wild violets and
+counts garden violas separately, so garden pansy and wild pansy get nothing). Bought colourants and essential oils left out.
+Not used: the Pinterest pin (of the same soap page), Lovely Greens alkanet soap (bought *Alkanna tinctoria*), Little Green
+Dot (herbal energetics, no method), SincereSkincare (ingredient page), Strawberry Moon Farm (bot check; *V. sororia*, already
+declined 29/11), The Sugar Art and Culinary Solvent food colourings and PixiePlots purple dyes (no *Viola*). Sweet violet's
+craft lead (PFAF's flower litmus, no method) stays a plan lead; its cosmetics round row is marked written.
