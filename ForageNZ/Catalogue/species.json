@@ -1341,16 +1341,16 @@
         "sourceURL" : "http://naturewatch.inaturalist.org/observations/1036486"
       },
       {
-        "caption" : "Leaves with pale woolly undersides",
-        "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
-        "fileName" : "apple-4.heic",
-        "sourceURL" : "https://www.inaturalist.org/observations/64990714"
+        "caption" : "Photo of ripe fruit",
+        "credit" : "(c) chantoya, some rights reserved (CC BY-NC)",
+        "fileName" : "apple-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/76354366"
       },
       {
-        "caption" : "Wild tree fruiting above long grass",
-        "credit" : "(c) derek_onley, some rights reserved (CC BY)",
-        "fileName" : "apple-6.heic",
-        "sourceURL" : "https://www.inaturalist.org/observations/68073246"
+        "caption" : "Tree growing on grass",
+        "credit" : "(c) Oscar Dove, some rights reserved (CC BY)",
+        "fileName" : "apple-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/203413926"
       }
     ],
     "plannedUses" : [
@@ -4039,7 +4039,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -4073,7 +4073,9 @@
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): European barberry card: in-text '(Flora of New Zealand)' removed 01/11/2026 (verification sweep); Flora of New Zealand Series vol. IV (Webb et al. 1988, CC BY-NC-SA 4.0), 'Berberis glaucocarpa' https://floraseries.landcareresearch.co.nz/taxa/a0525a48-5fee-48a8-81a8-b1ae849ef083, retrieved 01/11/2026: 'the short description and diagram in Allan (1940) really refer to'.",
       "Berberis NZ-source rewrite 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): summary first paragraph — Wikipedia's lead ('sometimes called common barberry or simply barberry … native to the western Himalaya in central Asia, to west central Nepal'), 'considered invasive in New Zealand, where it is found in the North and South Island', 'introduced to Great Britain' and 'listed as banned in South Africa' replaced by NZPCN's Family 'Berberidaceae', Origin 'W Himalaya', Reason for introduction 'Ornamental.', Year naturalised '1916' and 'Environmental Weed (2024)', and Flora of New Zealand Online's 'Glabrous, evergreen or semi-deciduous shrub'; the North and South Island range is the Flora's line that follows. Kept from Wikipedia, with reason: the dispersal paragraph (possums, rodents, the four exotic birds, bellbirds ignoring the fruit) — Wikipedia cites New Zealand studies for it (Williams, Karl, Bannister & Lee 2000, Austral Ecology 25: 523–532, and MacFarlane et al.), and NZPCN gives only 'dispersed birds and vertebrates'.",
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Berberis glaucocarpa' (revision 1374130589, https://en.wikipedia.org/w/index.php?title=Berberis_glaucocarpa&action=raw, retrieved 22/11/2026) still has every sentence the summary took; the lead and range sentences are replaced from NZ sources (see the Berberis NZ-source rewrite line), the dispersal paragraph is kept for the reason given there. No other field cites Wikipedia.",
-      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept')."
+      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: '1 yeah', to applying a mahonia stem dye to the mahonias and barberry): dye written from the Birmingham & District Guild of Weavers, Spinners and Dyers' Winterbourne Dye Project (22/06/2015): thick main stems, outer bark peeled, cut 5–6 cm, soaked cold a couple of nights then heated; bright yellow, washing soda gold, vinegar pale lemon, iron water yellow-green; the page names only 'Mahonia'; barberry was added on the owner's word ('1 yeah', to applying it to barberry too), and the text says it is used in the same way. Left out: the copper-mordant green. Washing-soda warning from Clark Products' NZ SDS and iron from Botanical Colors, as on hawthorn and dandelion. The page names no alum mordant for the skeins, so none is written. As a weed, harvesting whole stems is fine (owner 03/12/2026).",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '1 yeah'). Written use: dye (Birmingham & District Guild of Weavers, Spinners and Dyers; Clark Products; Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -4085,7 +4087,32 @@
       "text" : "Barberry, Berberis glaucocarpa, is an evergreen or semi-deciduous shrub of the barberry family (Berberidaceae), native to the western Himalaya. It was brought to New Zealand as an ornamental, was recorded naturalised in 1916, and is on DOC's 2024 list of environmental weeds.\nIn New Zealand (Flora of New Zealand): N.: throughout in modified lowland areas; S.: as far S. as Canterbury and Westland.\nBarberry is very commonly cultivated as a hedge in the lowland parts of N.Z. except for colder parts of the South Island. The plants fruit abundantly and the large branches of glaucous-white frs are a characteristic sight on many farms in autumn. In N.Z. barberry or Himalayan barberry has usually been called B. vulgaris although this name should be applied to a very different sp. in another section of the genus. Thus, the short description and diagram in Allan (1940) really refer to B. glaucocarpa. B. glaucocarpa has also occasionally been called B. aristata in N.Z.; this is a related Himalayan sp.\nThe fruits are spread by birds and mammals, including brush-tailed possums and rodents. The birds which most often spread this plant in New Zealand are themselves exotic frugivores, namely Silvereyes (which self-introduced from Australia), Song Thrush, Common Blackbird, and Common Starling. New Zealand Bellbirds ignore barberry fruits."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no mahonia — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Barberry is related to mahonia and is used here in the same way: the thick main stems dye wool bright yellow: their inner bark is bright yellow. Peeling off the outer bark (a potato peeler works) gives a clearer yellow. Cut the stems into 5–6 cm lengths, soak them in cold water for a couple of nights, then heat them to make the dye bath. Afterwards, a washing-soda (sodium carbonate) bath has turned the yellow a bright gold, a vinegar dip a pale lemon, and an iron-water dip a yellow-green. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The thick main stems, for the yellow inner bark."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes.",
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
 
@@ -42714,7 +42741,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -42756,7 +42783,9 @@
       "Berberis NZ-source rewrite 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): summary first paragraph — Wikipedia's 'a species of flowering plant in the family Berberidaceae, native to Taiwan. Despite the name, it is not native to Japan, though it has been known in cultivation there for centuries.' replaced by NZPCN's Family 'Berberidaceae' and Year naturalised '1983' and Flora of New Zealand Online's 'Arborescent shrub to c. 3 m high; stems few and with terminal crown of leaves'; where it grows wild is the summary's last paragraph (NZPCN, Kew, Bean, Useful Temperate Plants). Kept from Wikipedia, with reason: the paragraph separating it from Berberis bealei (shorter, upright racemes; wider leaflets) — no New Zealand source describes B. bealei.",
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Berberis japonica' (revision 1354951163, https://en.wikipedia.org/w/index.php?title=Berberis_japonica&action=raw, retrieved 22/11/2026) is unchanged since 22/10/2026; first paragraph replaced, the B. bealei paragraph kept, as above.",
       "Preparation 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): 'Eat raw, added to muesli or porridge, or cooked.' from the Useful Temperate Plants text already in edible parts ('Fruit - raw or cooked … rather nice raw especially when added to muesli or porridge'); the field was empty.",
-      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept')."
+      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: '1 yeah', to applying a mahonia stem dye to the mahonias and barberry): dye written from the Birmingham & District Guild of Weavers, Spinners and Dyers' Winterbourne Dye Project (22/06/2015): thick main stems, outer bark peeled, cut 5–6 cm, soaked cold a couple of nights then heated; bright yellow, washing soda gold, vinegar pale lemon, iron water yellow-green; the page names only 'Mahonia', and this is a mahonia (Berberis section Mahonia), so the genus rule applies. Left out: the copper-mordant green. Washing-soda warning from Clark Products' NZ SDS and iron from Botanical Colors, as on hawthorn and dandelion. The page names no alum mordant for the skeins, so none is written. As a weed, harvesting whole stems is fine (owner 03/12/2026).",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '1 yeah'). Written use: dye (Birmingham & District Guild of Weavers, Spinners and Dyers; Clark Products; Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -42771,7 +42800,32 @@
       "text" : "Japanese mahonia, Berberis japonica, is a shrub of the barberry family (Berberidaceae) up to about 3 m tall, its few stems ending in a crown of leaves. It was recorded naturalised in New Zealand in 1983.\nIn New Zealand (Flora of New Zealand): South Island: known from 2 sites only, Botanical Hill (Nelson), just north of Clarence Bridge (coastal Marlborough).\nM. japonica is fairly common in old gardens throughout New Zealand and persists for a long time without cultivation. Wild plants are presumably the result of dispersal of the fruit by birds.\nBerberis bealei, native to mainland China and also widely cultivated, is usually treated as a separate species, but in the past has been listed as a cultivar of Berberis japonica. Its most obvious differences from B. japonica are in shorter, upright flowering racemes and wider leaflets.\nWhere it grows wild is not settled. Kew's Plants of the World Online gives Taiwan; the NZPCN says the origin is uncertain, probably southern China or northern Taiwan; Bean (Trees and Shrubs Online) doubts the Taiwan record, which rests on treating the Taiwanese M. tikushiensis as the same species; and Useful Temperate Plants suggests it may be known only in cultivation."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no mahonia — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "The thick main stems dye wool bright yellow: their inner bark is bright yellow. Peeling off the outer bark (a potato peeler works) gives a clearer yellow. Cut the stems into 5–6 cm lengths, soak them in cold water for a couple of nights, then heat them to make the dye bath. Afterwards, a washing-soda (sodium carbonate) bath has turned the yellow a bright gold, a vinegar dip a pale lemon, and an iron-water dip a yellow-green. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The thick main stems, for the yellow inner bark."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes.",
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
       "All parts of the plant contain the alkaloid berberine - this is most concentrated in the roots, stems and inner bark, and least concentrated in the fruits. In small quantities berberine has a range of effective medicinal applications but, in excess, can cause vomiting, lowered blood pressure, reduced heart rate, lethargy, and other ill-effects."
@@ -46698,7 +46752,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -46740,7 +46794,9 @@
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Recipe 'Mahonia berry oat bars' 01/11/2026 (verification sweep): 'square' cut — the page says 'Line an 8 or 9-inch baking pan' (Gather Victoria, retrieved 01/11/2026).",
       "Berberis NZ-source rewrite 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): no New Zealand source describes this species (Flora of New Zealand Online and NZPCN list it as exotic, NZPCN with family Berberidaceae and the synonym Mahonia bealei; it is not in the Flora of New Zealand Series), so the Wikipedia description, native range, edible-parts and preparation lines stay. Summary trimmed: 'Beale's barberry', 'Both species are widely cultivated in many countries as ornamentals' and the paragraph on the roughly 70 former Mahonia species dropped (the synonym is already given from NZFO and NZPCN in the next line; 'M. Japonica' was a misapplied name); the family is NZPCN's. Identification: US spellings 'colored' and 'grayish' changed to 'coloured' and 'greyish'.",
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Berberis bealei' (revision 1336453533, https://en.wikipedia.org/w/index.php?title=Berberis_bealei&action=raw, retrieved 22/11/2026) is unchanged since the 22/10/2026 fill; every sentence the summary, identification, edible parts and preparation keep is still in it.",
-      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept')."
+      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: '1 yeah', to applying a mahonia stem dye to the mahonias and barberry): dye written from the Birmingham & District Guild of Weavers, Spinners and Dyers' Winterbourne Dye Project (22/06/2015): thick main stems, outer bark peeled, cut 5–6 cm, soaked cold a couple of nights then heated; bright yellow, washing soda gold, vinegar pale lemon, iron water yellow-green; the page names only 'Mahonia', and this is a mahonia (Berberis section Mahonia), so the genus rule applies. Left out: the copper-mordant green. Washing-soda warning from Clark Products' NZ SDS and iron from Botanical Colors, as on hawthorn and dandelion. The page names no alum mordant for the skeins, so none is written. As a weed, harvesting whole stems is fine (owner 03/12/2026).",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '1 yeah'). Written use: dye (Birmingham & District Guild of Weavers, Spinners and Dyers; Clark Products; Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -46752,7 +46808,32 @@
       "text" : "Leatherleaf mahonia, Berberis bealei, is an evergreen shrub of the barberry family (Berberidaceae), native to mainland China. It has been treated as the same species as Berberis japonica, but the two differ consistently in certain floral and leaf characters.\nIn New Zealand: Flora of New Zealand Online and NZPCN list it as exotic, as Berberis bealei with the synonym Mahonia bealei; neither describes it.\nBiota of New Zealand records it as a casual exotic (growing wild but not naturalised), after Heenan, de Lange et al. (2004). In the south-eastern United States it has escaped gardens and naturalised, and North Carolina lists it as invasive; it spreads by seed and by suckers, which can form a colony, and birds eat the fruit."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no mahonia — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "The thick main stems dye wool bright yellow: their inner bark is bright yellow. Peeling off the outer bark (a potato peeler works) gives a clearer yellow. Cut the stems into 5–6 cm lengths, soak them in cold water for a couple of nights, then heat them to make the dye bath. Afterwards, a washing-soda (sodium carbonate) bath has turned the yellow a bright gold, a vinegar dip a pale lemon, and an iron-water dip a yellow-green. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The thick main stems, for the yellow inner bark."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes.",
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
       "All parts of the plant contain the alkaloid berberine - this is most concentrated in the roots, stems and inner bark, and least concentrated in the fruits. In small quantities berberine has a range of effective medicinal applications but, in excess, can cause vomiting, lowered blood pressure, reduced heart rate, lethargy, and other ill-effects.",
@@ -53633,7 +53714,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -53666,7 +53747,9 @@
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Identification (01/11/2026 verification sweep): the Flora of New Zealand note's 'sp.' and 'N.Z.' spelled out, as its source note says abbreviations are; Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV (Flora of New Zealand Series, CC BY-NC-SA 4.0), 'Mahonia japonica', https://floraseries.landcareresearch.co.nz/taxa/761279a9-051c-4bda-8da0-b7ec5f385992, retrieved 01/11/2026.",
       "Berberis NZ-source rewrite 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): summary — Wikipedia's provinces, elevations, South African naturalisation, the Berberis × hortensis cultivar paragraph and the IUCN sentence (which carried an in-text '(Wikipedia)') are dropped as overseas or garden detail not needed here; the family is NZPCN's ('Berberidaceae', biostatus Exotic). Kept from Wikipedia, with reason: the native range in brief (NZPCN gives no origin, and the Flora of New Zealand only calls it 'another Chinese species') and the identification's first line (Flora of New Zealand vol. IV gives only the leaflet pairs, and Flora of New Zealand Online has no description).",
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Berberis oiwakensis' (revision 1325647422, https://en.wikipedia.org/w/index.php?title=Berberis_oiwakensis&action=raw, retrieved 22/11/2026) is unchanged since 22/10/2026; the range and identification sentences kept are still in it.",
-      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept')."
+      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: '1 yeah', to applying a mahonia stem dye to the mahonias and barberry): dye written from the Birmingham & District Guild of Weavers, Spinners and Dyers' Winterbourne Dye Project (22/06/2015): thick main stems, outer bark peeled, cut 5–6 cm, soaked cold a couple of nights then heated; bright yellow, washing soda gold, vinegar pale lemon, iron water yellow-green; the page names only 'Mahonia', and this is a mahonia (Berberis section Mahonia), so the genus rule applies. Left out: the copper-mordant green. Washing-soda warning from Clark Products' NZ SDS and iron from Botanical Colors, as on hawthorn and dandelion. The page names no alum mordant for the skeins, so none is written. As a weed, harvesting whole stems is fine (owner 03/12/2026).",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '1 yeah'). Written use: dye (Birmingham & District Guild of Weavers, Spinners and Dyers; Clark Products; Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -53680,7 +53763,32 @@
       "text" : "Mountain grape, Berberis oiwakensis, is a shrub or small tree of the barberry family (Berberidaceae), native to Taiwan, southern and western China and Myanmar.\nOther names: Mahonia lomariifolia; Flora of New Zealand Online files it as Berberis lomariifolia; Auckland Council calls it Chinese holly grape.\nBiota of New Zealand lists it as exotic and casual, not naturalised, from eight databased collections, all in Canterbury; its English names there include mountain grape and Chinese holly grape. It has been grown in the West since 1931, from seed collected near Tengchong, Yunnan, and raised in England (San Francisco Botanical Garden); birds favour its berries (San Marcos Growers).\nEnvironment Canterbury reported it showing invasive tendencies in Christchurch in 2006; mahonia seed is spread by birds."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no mahonia — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "The thick main stems dye wool bright yellow: their inner bark is bright yellow. Peeling off the outer bark (a potato peeler works) gives a clearer yellow. Cut the stems into 5–6 cm lengths, soak them in cold water for a couple of nights, then heat them to make the dye bath. Afterwards, a washing-soda (sodium carbonate) bath has turned the yellow a bright gold, a vinegar dip a pale lemon, and an iron-water dip a yellow-green. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The thick main stems, for the yellow inner bark."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes.",
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
 
@@ -59020,7 +59128,8 @@
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Berberis aquifolium' (revision 1378512308, https://en.wikipedia.org/w/index.php?title=Berberis_aquifolium&action=raw, retrieved 22/11/2026) is unchanged since 22/10/2026; the edible-parts and preparation sentences kept are still in it.",
       "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
       "Uses sweep 03/12/2026 (owner 03/12/2026: '2 add it then, as a rule weeds should be encoraged to be harverst and controlled', after asking whether digging the roots was a problem): dye written from Paula Burch's PburchDyeing blog, which quotes Furry & Viemont 1935 (hollygrape root on alum wool: buff and light tan, fair fastness; 1 peck chopped root per pound, soaked overnight, boiled 2 hours, made up to 4–4½ gallons, yarn boiled 30 minutes) and Cannon, 'Dye Plants and Dyeing' (roots and stems golden yellow to brownish red, fairly permanent; berries violet-blue in acid). Left out: the potassium dichromate tan (chrome, no handling note). Bloom & Dye 'Dyeing with natural mordants' (28/03/2019) says Mahonia bark acts like Berberis as its own mordant (no method). Plants For A Future lists the same parts.",
-      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '2 add it then'). Written use: dye (Paula Burch, quoting Furry & Viemont 1935 and Cannon; card: Buff on alum wool)."
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '2 add it then'). Written use: dye (Paula Burch, quoting Furry & Viemont 1935 and Cannon; card: Buff on alum wool).",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: '1 yeah'): the Birmingham guild's peeled-stem mahonia dye (Winterbourne Dye Project, 22/06/2015; 'Mahonia') added to the dye as a second method, with the washing-soda and iron warnings. Editing an existing use, so the entry stays shipped."
     ],
     "summary" : {
       "sources" : [
@@ -59038,18 +59147,21 @@
         "kind" : "dye",
         "method" : {
           "sources" : [
-            "Paula Burch, PburchDyeing blog, 'Dyeing with Oregon Grapes (Mahonia Aquifolium)' (20/03/2012), quoting Margaret S. Furry & Bess M. Viemont, 'Home Dyeing with Natural Dyes' (US Department of Agriculture, 1935), and John & Margaret Cannon, 'Dye Plants and Dyeing', http://www.pburch.net/dyeing/dyeblog/C417788512/E20120320101752/index.html, retrieved 03/12/2026 — restated; peck (two US gallons) and gallons converted, pound as 450 g"
+            "Paula Burch, PburchDyeing blog, 'Dyeing with Oregon Grapes (Mahonia Aquifolium)' (20/03/2012), quoting Margaret S. Furry & Bess M. Viemont, 'Home Dyeing with Natural Dyes' (US Department of Agriculture, 1935), and John & Margaret Cannon, 'Dye Plants and Dyeing', http://www.pburch.net/dyeing/dyeblog/C417788512/E20120320101752/index.html, retrieved 03/12/2026 — restated; peck (two US gallons) and gallons converted, pound as 450 g",
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no mahonia — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
           ],
-          "text" : "The roots and stems hold berberine, a yellow dye, and give fairly lasting golden yellows to brownish reds; on alum-mordanted wool the chopped root has given a buff and a light tan of fair colourfastness. On cotton the colour does not last. The berries, in an acid bath, give violet-blues. Oregon grape is an introduced plant, so digging out whole roots does no harm to native plants. See the recipe."
+          "text" : "The roots and stems hold berberine, a yellow dye, and give fairly lasting golden yellows to brownish reds; on alum-mordanted wool the chopped root has given a buff and a light tan of fair colourfastness. On cotton the colour does not last. The berries, in an acid bath, give violet-blues. Oregon grape is an introduced plant, so digging out whole roots does no harm to native plants. Another way, from a weavers' guild: peel the thick main stems, cut them into 5–6 cm lengths, soak them in cold water a couple of nights and heat them for a bright yellow bath; a washing-soda bath afterwards turns it gold, vinegar pale lemon and iron water yellow-green. See the recipe."
         },
         "months" : [
 
         ],
         "parts" : {
           "sources" : [
-            "Paula Burch, PburchDyeing blog, 'Dyeing with Oregon Grapes (Mahonia Aquifolium)' (20/03/2012), quoting Margaret S. Furry & Bess M. Viemont, 'Home Dyeing with Natural Dyes' (US Department of Agriculture, 1935), and John & Margaret Cannon, 'Dye Plants and Dyeing', http://www.pburch.net/dyeing/dyeblog/C417788512/E20120320101752/index.html, retrieved 03/12/2026 — restated; peck (two US gallons) and gallons converted, pound as 450 g"
+            "Paula Burch, PburchDyeing blog, 'Dyeing with Oregon Grapes (Mahonia Aquifolium)' (20/03/2012), quoting Margaret S. Furry & Bess M. Viemont, 'Home Dyeing with Natural Dyes' (US Department of Agriculture, 1935), and John & Margaret Cannon, 'Dye Plants and Dyeing', http://www.pburch.net/dyeing/dyeblog/C417788512/E20120320101752/index.html, retrieved 03/12/2026 — restated; peck (two US gallons) and gallons converted, pound as 450 g",
+            "Birmingham & District Guild of Weavers, Spinners and Dyers, 'Winterbourne Dye Project', June dyeing day (22/06/2015; 'Mahonia', species not named), https://wsdbirmingham.weebly.com/winterbourne-dye-project, retrieved 03/12/2026 — restated"
           ],
-          "text" : "The bright orange roots and the stems; the berries give a different colour."
+          "text" : "The bright orange roots and the stems (the thick main stems, peeled, for their yellow inner bark); the berries give a different colour."
         },
         "recipes" : [
           {
@@ -59059,7 +59171,9 @@
           }
         ],
         "warnings" : [
-          "Keep the pots for dyeing only, not for cooking."
+          "Keep the pots for dyeing only, not for cooking.",
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes.",
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
         ]
       }
     ],
