@@ -1341,22 +1341,10 @@
         "sourceURL" : "http://naturewatch.inaturalist.org/observations/1036486"
       },
       {
-        "caption" : "Yellow fruit on a bare twig",
-        "credit" : "(c) Lisa Bennett, some rights reserved (CC BY)",
-        "fileName" : "apple-3.heic",
-        "sourceURL" : "http://naturewatch.org.nz/observations/1339207"
-      },
-      {
         "caption" : "Leaves with pale woolly undersides",
         "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
         "fileName" : "apple-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/64990714"
-      },
-      {
-        "caption" : "Young green fruit in a cluster",
-        "credit" : "(c) Nathan, some rights reserved (CC BY)",
-        "fileName" : "apple-5.heic",
-        "sourceURL" : "https://www.inaturalist.org/observations/332412465"
       },
       {
         "caption" : "Wild tree fruiting above long grass",
@@ -67813,7 +67801,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -67898,7 +67886,9 @@
       "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): Timber Creek Farm's purple dead nettle wool-dye tutorial (linked from both named pages) is the only method seen; it was not read. Add it as a source?",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): dye: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Janet Garman, Timber Creek Farm, 'Purple Dead Nettle Dye for Wool', https://www.timbercreekfarmer.com/purple-dead-nettle-dye-for-wool/; Janet Garman, Countryside, 'Foraging for Natural Dyes', https://iamcountryside.com/homesteading/foraging-for-natural-dyes; Practical Self Reliance, 'Foraging Purple Dead Nettle (& Ways to Use It)', https://practicalselfreliance.com/purple-dead-nettle/; Ken Fern, 'PFAF Lamium purpureum', https://pfaf.org/user/Plant.aspx?LatinName=Lamium+purpureum",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: '1 add', to Janet Garman's red deadnettle dye, left out unread on 27/11/2026): dye written from Janet Garman, Timber Creek Farm 'Purple Dead Nettle Dye for Wool' (whole plant, 2-gallon bucket, 12% alum, 45-minute gentle simmer, 1 teaspoon ferrous sulphate at about 200 °F for sage to dark green, 150–200 g fibre; strong smell, worked outdoors; stainless pot). One source, on the owner's word. Iron written with Botanical Colors' handling note, as on dandelion. Left out: cream of tartar (no handling note), the rusty-nail iron water, and the allergy aside. Her Countryside article (same author) not counted as a second source.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 '1 add'). Written use: dye (Janet Garman, Timber Creek Farm; Botanical Colors; card: Sage green on alum wool)."
     ],
     "summary" : {
       "sources" : [
@@ -67910,7 +67900,35 @@
       "text" : "Lamium purpureum (from Latin purpureus 'purple'), known as red dead-nettle, purple dead-nettle, or purple archangel, is an annual herbaceous flowering plant in the mint family (Lamiaceae).\nLamium purpureum is native and relatively common to Europe (including Britain and Ireland) and Asia but it can also be found in North America: especially in the western and eastern United States, and Canada.\nThough superficially similar to species of Urtica (true nettles) in appearance, L. purpureum is not related to them, the genus Lamium belonging to the mint family, not the nettle family, the \"dead\" in the name \"dead-nettle\" referring to the inability of Lamium species to sting.\nIn New Zealand it was first recorded wild in 1878 and is now very common throughout the North and South Islands and on Campbell Island. It spread widely only recently: in 1940 it was known only from the northern half of the South Island. It is a weed of gardens and crops in most of the country."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Janet Garman, Timber Creek Farm, 'Purple Dead Nettle Dye for Wool' (26/03/2026; names Lamium purpureum), https://www.timbercreekfarmer.com/purple-dead-nettle-dye-for-wool/, retrieved 03/12/2026 — restated; 2 gallons and 200 °F converted",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no deadnettle — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Simmered gently, the whole plant gives a greenish-yellow bath; a little iron (ferrous sulphate) turns it sage to dark green on alum-mordanted wool. The plant smells strong as it simmers, so it is best done outdoors. Use a stainless steel pot: aluminium changes the colour. See the recipe."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Janet Garman, Timber Creek Farm, 'Purple Dead Nettle Dye for Wool' (26/03/2026; names Lamium purpureum), https://www.timbercreekfarmer.com/purple-dead-nettle-dye-for-wool/, retrieved 03/12/2026 — restated; 2 gallons and 200 °F converted"
+          ],
+          "text" : "The whole plant, fresh; spring plants have given the most colour."
+        },
+        "recipes" : [
+          {
+            "method" : "A bucket of about 7.5 litres of fresh red deadnettle, whole plants; 150–200 g of wool or other animal fibre, mordanted with alum at 12% of its dry weight; 5 ml (1 teaspoon) of iron (ferrous sulphate). Put the plants in a stainless steel pot with enough water for the fibre to float freely once they are strained out. Bring it up and keep it at a gentle simmer, not a hard boil, for at least 45 minutes, then let it cool and strain it through cheesecloth or a coffee filter; the liquid is greenish yellow. Rewarm it to about 93 °C, stir in the iron until it dissolves and, after a few minutes, check a sample in a jar: it should have turned sage or dark green. Squeeze the mordanted fibre out a little, add it and simmer 30 to 45 minutes; if it is too pale, add a tiny bit more iron, but iron weakens wool. Let it cool in the pot (not overnight with iron), then rinse in warm water until it runs clear, rinse again with 125 ml of white vinegar in the water, squeeze out (don't wring) and dry flat.",
+            "sourceURL" : "https://www.timbercreekfarmer.com/purple-dead-nettle-dye-for-wool/",
+            "title" : "Sage green on alum wool"
+          }
+        ],
+        "warnings" : [
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
       "It is a weed of crops and gardens, where it is sprayed with herbicides. Pick from ground you know has not been sprayed, away from roadsides.",
