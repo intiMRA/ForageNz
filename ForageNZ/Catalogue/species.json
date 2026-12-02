@@ -7067,7 +7067,7 @@
       }
     ],
     "plannedUses" : [
-
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -7100,7 +7100,9 @@
       "Nightshades standards check 13/11/2026: Wikipedia review — no field's sources cite Wikipedia; it is cited only in the entry-level warning line. Warning 1 checked against it: green fruit and mature leaves, symptoms 6 to 12 hours after (not on the page), fever, sweating, vomiting, abdominal pain, diarrhoea, confusion, drowsiness, 'rarely fatal' — all in the article (retrieved 13/11/2026, https://en.wikipedia.org/wiki/Solanum_nigrum); 'children worse' is not (cut). Warning 2 ('they look like tiny blackcurrants') is Sykes 2002: 'the ripe black berries, which are similar to black currants'. 'Fully ripe berries are eaten in some cuisines' is PFAF ('cultivated as a food crop, both for its fruit and its leaves, in some parts of the world') and Wikipedia ('the fruit and dish are common in Tamil Nadu'). No NZ source replaces these: Flora of NZ gives no toxicology; Sykes 2002 and Massey's weeds database ('some toxicity … especially with the unripe green berries') agree with the warnings. Identification is Flora of NZ vol. IV (Webb et al. 1988) as quoted in the 13/10/2026 sweep line; habitat's first line ('Gardens, cultivated ground, compost heaps, disturbed soil.') is owner-written and uncontradicted (PFAF: 'a common garden weed').",
       "Nightshades standards check 13/11/2026: months [] — do-not-eat entry with no eaten part (edibleParts 'None.'), so there is no harvest window to date; empty here means nothing is collected, not year-round. NZ evidence for the plant itself: Flora of New Zealand vol. IV 'FL Oct-May-(Sep)' (https://www.nzflora.info/factsheet/Taxon/Solanum-nigrum.html, retrieved 13/11/2026).",
       "Nightshades standards check 13/11/2026: cards, habitat and origin re-checked. Poroporo card (tests vs Flora of NZ: poroporo glabrous soft-wooded shrub c. 3 m, corolla usually 4–5 cm violet, berry 23–30 mm usually yellow or pale orange; black nightshade herb c. 75 cm, corolla 10–13 mm, berry 7–10 mm) and NZPCN's 'violet or white', S. aviculare 'white, lavender, or dark blue' 10–40 mm all match; NZPCN gives poroporo up to 4 m, outside the card's 'about 3 m' but not changing the test. Fat hen card: the confusion is named by Wikipedia 'Chenopodium album' ('Poisonous black nightshade looks similar to this species when young') and Massey's weeds database lists fathen as a similar species (https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/our-research/themes-and-research-strengths/plant-science-research/new-zealand-weeds-database/black-nightshade/, retrieved 13/11/2026). Habitat and distribution match Flora of NZ vol. IV ('Generally abundant, especially in open places such as arable land, waste places, dry riverbeds and roadsides'; 'N.; S.: throughout; K. (Raoul and S. Kermadecs), Ch., C.'; 'Eurasia 1853'). Origin introduced: Flora biostatus Exotic.",
-      "Lookalike card to Velvety nightshade (Solanum chenopodioides) 13/11/2026: Nightshades round 13/11/2026 (lookalike draft, owner 13/11/2026). Confusion named by the Massey University New Zealand Weeds Database page 'Black nightshade' (velvety nightshade is 'one of the more common' other nightshades; it has 'lots of short hairs on the foliage which make the leaves feel a bit like velvet'; 'Black nightshade has almost no hairs on its leaves'); no source uses the word 'confused', see the Velvety nightshade entry's sources for what the card rests on. Tests from Flora of New Zealand Online/vol. IV descriptions of Solanum nigrum and S. chenopodioides and the Flora Solanum key couplets 6–7 and 8–10 (hairs; berry 7–10 mm vs 5–7 mm; height c. 75 cm vs c. 1.5 m; stem ridges). Hairiness hedged because the Flora says black nightshade is 'usually hairy, sometimes nearly glabrous'. Risk 'unknown': no New Zealand source records whether velvety nightshade is edible, and none gives a toxicity record for it; Solanum genus-level caution (Sykes 2002) added."
+      "Lookalike card to Velvety nightshade (Solanum chenopodioides) 13/11/2026: Nightshades round 13/11/2026 (lookalike draft, owner 13/11/2026). Confusion named by the Massey University New Zealand Weeds Database page 'Black nightshade' (velvety nightshade is 'one of the more common' other nightshades; it has 'lots of short hairs on the foliage which make the leaves feel a bit like velvet'; 'Black nightshade has almost no hairs on its leaves'); no source uses the word 'confused', see the Velvety nightshade entry's sources for what the card rests on. Tests from Flora of New Zealand Online/vol. IV descriptions of Solanum nigrum and S. chenopodioides and the Flora Solanum key couplets 6–7 and 8–10 (hairs; berry 7–10 mm vs 5–7 mm; height c. 75 cm vs c. 1.5 m; stem ridges). Hairiness hedged because the Flora says black nightshade is 'usually hairy, sometimes nearly glabrous'. Risk 'unknown': no New Zealand source records whether velvety nightshade is edible, and none gives a toxicity record for it; Solanum genus-level caution (Sykes 2002) added.",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): craft written from one page, Celine Cardineau 'Autumn Purples ~ Black Nightshade Ink' (crushed berries make a purple ink; early-picked berries' juice colourless; the colour fades rapidly); no recipe, so none written. Her medicinal-properties line not used. The handling warning follows the entry's own poison status.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: craft (Celine Cardineau)."
     ],
     "summary" : {
       "sources" : [
@@ -7109,7 +7111,30 @@
       "text" : "A common garden weed with white star flowers and black berries. Its green parts are poisonous, and it is too easily confused with poroporo and fat hen to treat as food.\nNative to Eurasia, it was first recorded naturalised in New Zealand in 1853 and now grows throughout the North and South Islands and on the Kermadec, Chatham and Campbell Islands."
     },
     "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Celine Cardineau, 'Autumn Purples ~ Black Nightshade Ink' (Substack, 08/11/2026; names Solanum nigrum), https://celinecardineau.substack.com/p/autumn-purples-black-nightshade-ink, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Crushed ripe berries give a purple ink for painting or writing with a brush. Use the ink fresh, as the colour fades quickly. No amounts or recipe are recorded."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Celine Cardineau, 'Autumn Purples ~ Black Nightshade Ink' (Substack, 08/11/2026; names Solanum nigrum), https://celinecardineau.substack.com/p/autumn-purples-black-nightshade-ink, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Fully ripe berries: early-picked berries, though black-skinned, can have colourless juice."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "The berries, especially unripe ones, and the leaves can be poisonous: wear gloves, wash your hands and tools afterwards, and keep the berries and ink away from children."
+        ]
+      }
     ],
     "warnings" : [
       "Leaves and green berries contain solanine: vomiting, diarrhoea, drowsiness. Fully ripe berries are eaten in some cuisines, but telling ripe from nearly ripe in the field is not a bet this guide makes.",
@@ -7210,7 +7235,7 @@
       }
     ],
     "plannedUses" : [
-
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -7259,7 +7284,9 @@
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Lookalike cards restated without in-text attribution, 01/11/2026 (verification sweep; brief rule: safety fields and howToTell state facts, the claimant goes in sources): the claims are unchanged and still rest on NZPCN 'Passiflora tarminiana' (https://www.nzpcn.org.nz/flora/species/passiflora-tarminiana/, retrieved 01/11/2026: 'Flower with short tube (up to 6 cm)', 'Fruit slender and fusiform, up to 9 cm long'), Flora of New Zealand Online weed profile 'Passiflora tarminiana' (CC BY 3.0 NZ, retrieved 01/11/2026: 'a tube 6-7 cm long') and Wikipedia 'Passiflora tarminiana' (CC BY-SA 4.0, retrieved 01/11/2026: hypanthium '6–8 × 0.7–1 cm', fruits '10–14 cm long').",
       "Passiflora NZ-source rewrite 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): summary first sentence — Wikipedia's 'commonly known as passion fruit, is a vine species of passion flower native to southern Brazil, through Paraguay, and northern Argentina' replaced by NZPCN's f. edulis page (common name, Origin 'tropical America', 'Agricultural', 1950) and Flora of New Zealand Online's vernaculars and 'Vigorous vine'. Edible parts — Wikipedia's membranous-sac and 'slightly acidic and musky' sentences (with the US spelling 'flavor') replaced by the Flora description already in identification ('pulp orange, sweet'). Kept from Wikipedia, with reason: preparation's second line (sold fresh and tinned in Australia and New Zealand; fruit salads, pavlova, ice cream, cheesecake, vanilla slices) — no New Zealand source read gives these uses. Wikipedia is removed from the summary; edible parts no longer take text from it, so its credit there is removed too.",
       "Wikipedia review 22/11/2026 (Fruit & berries standards check 22/11/2026 (owner /goal 'check Ligustrum Fruit & berries group is upto standard')): current article 'Passiflora edulis' (revision 1380446612, https://en.wikipedia.org/w/index.php?title=Passiflora_edulis&action=raw, retrieved 22/11/2026) is unchanged since 22/10/2026 and still has the preparation sentences kept above.",
-      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept')."
+      "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): craft written from one page, Craft School Oz, which lists passionfruit (Passiflora edulis) among basket vines and gives the general method (coil 30 cm bundles, dry if green, soak until flexible); disclosed in the text as a general vine method. As a pest vine, cutting it is fine (owner 03/12/2026 weed rule). Christine de Beer's 'passion vine' armature (species not given) not used.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: craft (Craft School Oz)."
     ],
     "summary" : {
       "sources" : [
@@ -7270,7 +7297,30 @@
       "text" : "Black passionfruit, Passiflora edulis, also called purple passionfruit and purple granadilla, is a vigorous vine of the passionflower family (Passifloraceae), native to tropical America. It was brought to New Zealand as a crop and was recorded naturalised in 1950.\nThis sp. is the black passionfruit of commerce and is widely cultivated in warmer parts of the country. All wild and virtually all cultivated plants in N.Z. belong to f. edulis, and not the less hardy, yellow-fruited f. flavicarpa Degener which is the usual form grown in tropical Polynesia.\nN.: N. Auckland (plantations at Waitangi and Silverdale), near Auckland (Waitakere Range), Great Barrier Id; K.: well-established on Raoul Id where it grows so abundantly on and near the forest margin in some places that attempts have been made to eliminate it."
     },
     "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Craft School Oz, 'Natural Basket Weaving: Collecting Vines and Basket Making' (25/03/2024; lists 'Passionfruit - Passoflora edulis'), https://www.craftschooloz.com/post/natural-basket-weaving-vines-and-creeper-for-basket-making, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Passionfruit vine prunings can be woven into baskets. Roll the long runners into coils about 30 cm across; if green, let them dry, as they shrink a lot, and the coiling gives the stems a memory so they crack less. Before weaving, soak them until flexible: wrap fine vines in a wet towel, and soak thicker ones for a few hours or overnight. No passionfruit-specific basket is recorded; this is the general vine method."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Craft School Oz, 'Natural Basket Weaving: Collecting Vines and Basket Making' (25/03/2024; lists 'Passionfruit - Passoflora edulis'), https://www.craftschooloz.com/post/natural-basket-weaving-vines-and-creeper-for-basket-making, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Vine prunings, green or dry; long runners are best."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
 
@@ -30989,7 +31039,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -31031,7 +31081,9 @@
       "Clue round 01/12/2026 (owner 01/12/2026: 'follow the clues on websited that we already used for uses and fill what you can for the species missing. stick to our rules' — sites already cited for uses, searched by sitemap and site search for the entries with planned uses still unwritten): looked at, not used: The Knitting Shed 'foxglove' (https://theknittingshed.com/poison/foxglove/), read 01/12/2026: a yarn colourway image only. Dye stays planned.",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): dye: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: An Impartation of Color (dyer's blog), 'Foxglove (Digitalis purpurea) - blossoms', http://animpartationofcolor.blogspot.com/2011/07/foxglove-digitalis-purpurea-blossoms.html; Ken Fern / PFAF, 'Plants For A Future: Digitalis purpurea', https://pfaf.org/user/Plant.aspx?LatinName=Digitalis+purpurea; gardening.org, 'Best dye plants / 25 Best Plants to Grow for Homemade Dye', https://gardening.org/plants-to-grow-for-homemade-dye/",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): dye written from one page, An Impartation of Color ('Foxglove (Digitalis purpurea) - blossoms': caps and stamens removed, boiling water overnight, 1 Tbs alum in the bath, fibres simmered 45 minutes to an hour; 600 g blossoms to a 4 oz skein, pea-pod green; cotton celery green; unheated grey). Left out: its copper-mordant skein. The page's own handling advice (rubber gloves, thorough hand-washing) is the warning, with the entry's poison status.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: dye (An Impartation of Color (blog))."
     ],
     "summary" : {
       "sources" : [
@@ -31047,7 +31099,30 @@
       "text" : "Foxglove is native to western Europe and Morocco and was first recorded wild in New Zealand in 1867. It is a serious weed and one of the commonest naturalised plants in the wetter parts of the country, and it is on the Department of Conservation's 2024 list of environmental weeds. It was once grown in New Zealand as a source of the drug digitalin; its leaves are the source of digitoxin, still used for heart failure. It is still sold here by seed companies and nurseries as a garden flower, and it self-seeds freely. The genus name comes from the Latin digitus, finger, for the shape of the flowers, and purpurea means purple. It is now placed in the plantain family (Plantaginaceae); older New Zealand books put it in the figwort family (Scrophulariaceae).\nIn New Zealand it is very widespread on the North, South and Stewart Islands, but often absent from drier areas, and it is abundant on the West Coast of the South Island (Flora of New Zealand, restated)."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "An Impartation of Color (blog), 'Foxglove (Digitalis purpurea) - blossoms' (07/2011), http://animpartationofcolor.blogspot.com/2011/07/foxglove-digitalis-purpurea-blossoms.html, retrieved 03/12/2026 — restated; 4 oz and 1 Tbs converted"
+          ],
+          "text" : "Foxglove blossoms give greens. Cover the blossoms with boiling water and leave them to steep overnight; strain off the deep pinkish-purple liquid and stir in about a tablespoon of alum dissolved in a little hot water. Simmer the wetted fibre in it for 45 minutes to an hour. About 600 g of blossoms dyed a 110 g skein of alum-mordanted wool a pea-pod green, and cotton T-shirts came out celery green; later fibres in the same bath came out paler. Without heat the result was a disappointing grey. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "An Impartation of Color (blog), 'Foxglove (Digitalis purpurea) - blossoms' (07/2011), http://animpartationofcolor.blogspot.com/2011/07/foxglove-digitalis-purpurea-blossoms.html, retrieved 03/12/2026 — restated; 4 oz and 1 Tbs converted"
+          ],
+          "text" : "The flowers (blossoms), with the green caps and stamens pulled off."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Every part of foxglove is poisonous and can be fatal if eaten: pick and handle the flowers wearing rubber gloves, wash your hands well afterwards, and keep children and pets away from the dye bath."
+        ]
+      }
     ],
     "warnings" : [
       "Every part of this widespread weed and garden plant is very poisonous, to people and to some animals. The leaves, flowers and seeds contain cardiac glycosides (digitoxin and digoxin) that cause a slow pulse, nausea, vomiting and an irregular heartbeat, and can stop the heart.",
@@ -35296,7 +35371,7 @@
       }
     ],
     "plannedUses" : [
-
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -35318,7 +35393,9 @@
       "Months 16/11/2026: left empty (year-round). No NZ source dates the fronds; iNaturalist NZ has only 4 research-grade records (December, March, April, March).",
       "Lookalikes 16/11/2026: card to branching velvetweed, risk 'edible' (branching velvetweed is careRequired with a food record); test from Environment Southland and Dromgoole 1975 (no field test exists), branch width from Environment Southland (introduced) and the NZ Marine Studies Centre (native, 1 cm), and habitat and range from Environment Southland, Wheeler et al. 2021 and Te Papa's specimens of the native subspecies; the ranges overlap in the north (Te Papa and Auckland Museum specimens of the native subspecies from Auckland and Northland harbours). Codium gracile (Wheeler et al.'s third upright velvet weed) is not carded: no source names a confusion with it.",
       "Photos 16/11/2026: chosen by eye from all New Zealand research-grade iNaturalist frames of taxon 414238 'Codium fragile fragile' (4 observations, 7 frames) staged by Tools/fetch_catalogue_photos.py (manifest2346; licence from the API; copied by hand): green-sea-fingers-1.heic = staged 2, http://naturewatch.org.nz/observations/2839722 (no rights reserved; Auckland, Tamaki River Mouth, Tahuna Torea; 2 agreeing identifications); green-sea-fingers-2.heic = staged 3, http://naturewatch.org.nz/observations/5597950 ((c) Clinton Duffy, some rights reserved (CC BY-NC); Rangitoto-Motutapu Island, Hauraki Gulf, New Zealand; 3 agreeing identifications); green-sea-fingers-3.heic = staged 5, http://naturewatch.org.nz/observations/2839722 (no rights reserved; Auckland, Tamaki River Mouth, Tahuna Torea; 2 agreeing identifications); green-sea-fingers-4.heic = staged 1, https://www.inaturalist.org/observations/19406575 (no rights reserved; Auckland, Waitemata Harbour, Kendall Bay; 3 agreeing identifications). Rejected: 4 and 7 (murky underwater frames of one Southland observation, 242082432 — kept out also because that record sits far outside the reported northern range and the subspecies can't be told by eye), 6 (too distant). Photo 4 also shows Neptune's necklace beside it.",
-      "Owner link round 15/11/2026 (two links): (1) Te Papa specimen A032090 (https://collections.tepapa.govt.nz/object/1274526): Codium fragile subsp. fragile collected by Rob Stewart and Roberta D'Archino on 09/02/2010 at Kahuwhera Bay, identified by Wendy Nelson in 2012; GBIF (NMNZ A032090) places Kahuwhera Bay at −35.26, 174.18 in the Bay of Islands, North Auckland. A seaweed collected from the sea can't be a planting, so this is a wild record — inside the existing 'north of the country' range: confirmed, no change. (2) NIMPIS 'Codium fragile ssp fragile' (https://nimpis.marinepests.gov.au/species/species/130; collapsed sections read from its spreadsheet download): used — 'Microscopic examination of thalli is essential for identification of Codium species and subspecies' as a second source for the not-by-eye line in identification and on the branching velvetweed card; 'It is recorded as preventing the re-establishment of native algal species in New Zealand but can not competitively exclude them' restated in the summary; 'Codium fragile ssp fragile and C. f. ssp atlanticum are a food source in the Far East (Eno et al., 1997)' added to edible parts as corroboration. Confirmed, no change: synonymy (synonyms 'Codium fragile ssp tomentosoides') and the common name ('Other common names: green sea-fingers, oyster thief, sea staghorn'); habitat (estuarine to full marine, protected to moderately exposed, intertidal and subtidal, any hard substrate incl. shellfish, wharf pylons and marine farming gear) matches Environment Southland's NZ text, which stays. Not used: Australian distribution and Atlantic temperature, salinity, depth (to 15 m in Nova Scotia), growth and reproduction figures (overseas lab and field data); its seasonality note (fronds annual, dying back in winter in the NW Atlantic) is not carded — no NZ source compares seasonality with the native subspecies; NZ grazers (Turbo smaragdus, Placida dendritica, Elysia maoria) not foraging-relevant; the control section's line that creating a fishery for an introduced species encourages its spread is written for introduced species in general, not this one, and the harvest-ethics spread rules already cover it."
+      "Owner link round 15/11/2026 (two links): (1) Te Papa specimen A032090 (https://collections.tepapa.govt.nz/object/1274526): Codium fragile subsp. fragile collected by Rob Stewart and Roberta D'Archino on 09/02/2010 at Kahuwhera Bay, identified by Wendy Nelson in 2012; GBIF (NMNZ A032090) places Kahuwhera Bay at −35.26, 174.18 in the Bay of Islands, North Auckland. A seaweed collected from the sea can't be a planting, so this is a wild record — inside the existing 'north of the country' range: confirmed, no change. (2) NIMPIS 'Codium fragile ssp fragile' (https://nimpis.marinepests.gov.au/species/species/130; collapsed sections read from its spreadsheet download): used — 'Microscopic examination of thalli is essential for identification of Codium species and subspecies' as a second source for the not-by-eye line in identification and on the branching velvetweed card; 'It is recorded as preventing the re-establishment of native algal species in New Zealand but can not competitively exclude them' restated in the summary; 'Codium fragile ssp fragile and C. f. ssp atlanticum are a food source in the Far East (Eno et al., 1997)' added to edible parts as corroboration. Confirmed, no change: synonymy (synonyms 'Codium fragile ssp tomentosoides') and the common name ('Other common names: green sea-fingers, oyster thief, sea staghorn'); habitat (estuarine to full marine, protected to moderately exposed, intertidal and subtidal, any hard substrate incl. shellfish, wharf pylons and marine farming gear) matches Environment Southland's NZ text, which stays. Not used: Australian distribution and Atlantic temperature, salinity, depth (to 15 m in Nova Scotia), growth and reproduction figures (overseas lab and field data); its seasonality note (fronds annual, dying back in winter in the NW Atlantic) is not carded — no NZ source compares seasonality with the native subspecies; NZ grazers (Turbo smaragdus, Placida dendritica, Elysia maoria) not foraging-relevant; the control section's line that creating a fishery for an introduced species encourages its spread is written for introduced species in general, not this one, and the harvest-ethics spread rules already cover it.",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): craft written from one page, Megan Singleton's 'Making Paper from Seaweed: Papermaking with Atlantic BioInvader Codium Fragile' (invasive Codium fragile on Cape Cod: cut 1 inch, cooked with soda ash, rinsed, blended 30 seconds, sheets pulled, shrink 40%, very strong). No soda ash amounts are given, so none written; soda-ash warning from Clark Products' NZ SDS as on wild carrot. May Babcock's Codium paper (artist statement, no method) not used.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: craft (Megan Singleton, Paperslurry)."
     ],
     "summary" : {
       "sources" : [
@@ -35333,7 +35410,30 @@
       "text" : "Green sea fingers (Codium fragile subsp. fragile, also called subsp. tomentosoides and dead man's fingers) is an introduced green seaweed. It is believed to come from the north-west Pacific around Japan and has spread to coasts around the world. In New Zealand it was first reported from Auckland Harbour in 1975, probably carried on ships' hulls, and in 2021 it was reported as confined to the north of the country.\nNZTCS lists it as Introduced and Naturalised, and Environment Southland treats it as an organism of interest. It spreads fast, from eggs and sperm, free-swimming swarmers and fragments that break off and grow, and can dominate the places it invades. In New Zealand it has been recorded stopping native seaweeds from re-establishing, though it does not crowd them out entirely."
     },
     "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Megan Singleton, Paperslurry, 'Making Paper from Seaweed: Papermaking with Atlantic BioInvader Codium Fragile' (03/07/2013; first posted on Aldo & Leonardo), https://paperslurry.com/blog/2013/07/03/papermaking-with-atlantic-bioinvader-codium-fragile, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Green sea fingers make a strong, slightly waxy, translucent paper. Cut the seaweed into pieces about 2.5 cm long and simmer them with soda ash (sodium carbonate), which separates the cellulose from the rest of the plant; rinse well in fresh water, then blend briefly (about 30 seconds) to a pulp. Pour the pulp into a vat and pull sheets on a papermaking mould and deckle, couch them onto interfacing, press them by hand and dry them, for example rolled onto a glass door or window. Sheets dried without restraint shrink by about 40% and stay very strong."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Megan Singleton, Paperslurry, 'Making Paper from Seaweed: Papermaking with Atlantic BioInvader Codium Fragile' (03/07/2013; first posted on Aldo & Leonardo), https://paperslurry.com/blog/2013/07/03/papermaking-with-atlantic-bioinvader-codium-fragile, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The whole seaweed, sorted from any shells and creatures attached."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Soda ash (washing soda, sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes."
+        ]
+      }
     ],
     "warnings" : [
       "It grows readily in harbours and on wharves, ropes and mussel lines. Harvest only from clean water — never near stormwater drains or sewage or industrial outfalls, or where there is heavy boat traffic."
@@ -78318,7 +78418,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -78392,7 +78492,9 @@
       "Associations round 23/11/2026: Slippery jack (Suillus luteus) ↔ Aleppo pine (Pinus halepensis), mycorrhizalPartner — GloBI 'hasEctomycorrhizalHost' record (its 'symbiontOf' record not counted) (https://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=Suillus+luteus&targetTaxon=Pinus+halepensis, retrieved 23/11/2026); no Biota of New Zealand record names Pinus halepensis for this fungus (Biota's five association rows for the tree, retrieved 23/11/2026, name only Cyclaneusma niveum, Fuscoporia gilva and Dothistroma septosporum). GloBI is the owner's source of truth for leads (23/11/2026; owner rule: link every GloBI host lead of the pasted tree).",
       "Associations round 23/11/2026: Slippery jack (Suillus luteus) ↔ maritime pine (Pinus pinaster), mycorrhizalPartner — Biota of New Zealand names Pinus pinaster as a host of Suillus luteus in PDD (Records from New Zealand) (Biota of New Zealand, 'Pinus pinaster Aiton' (associations via https://biotanz.landcareresearch.co.nz/search?query=Pinus%20pinaster), retrieved 23/11/2026); GloBI's only record for the pair is an untyped 'interactsWith' (https://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=Suillus+luteus&targetTaxon=Pinus+pinaster), not counted.",
       "Associations round 23/11/2026: Slippery jack (Suillus luteus) ↔ Jack pine (Pinus banksiana), mycorrhizalPartner — GloBI 'hasEctomycorrhizalHost' and 'hasHost' records (its 'symbiontOf' record not counted) (https://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=Suillus+luteus&targetTaxon=Pinus+banksiana, retrieved 23/11/2026); Biota of New Zealand, 'Suillus luteus' associations (https://biotanz.landcareresearch.co.nz/scientific-names/1cb1a653-36b9-11d5-9548-00d0592d548c/associations, retrieved 23/11/2026): 'has host Pinus banksiana Lamb.' (Gadgil, P.D. (in association with Dick, M.A.; Hood, I.A.; Pennycook, S.R.) (2005)) and a New Zealand PDD record. GloBI is the owner's source of truth for leads (23/11/2026; owner rule: link every GloBI host lead of the pasted tree).",
-      "Associations round 25/11/2026: Slippery jack (Suillus luteus) ↔ Austrian pine (Pinus nigra subsp. nigra), mycorrhizalPartner — GloBI 'hasHost' record on Pinus nigra, subspecies not given, no study given (API https://api.globalbioticinteractions.org/interaction?sourceTaxon=Suillus%20luteus&targetTaxon=Pinus%20nigra&fields=source_taxon_name,interaction_type,target_taxon_name,study_citation, checked 25/11/2026); Biota of New Zealand, 'Suillus luteus' associations (https://biotanz.landcareresearch.co.nz/scientific-names/1cb1a653-36b9-11d5-9548-00d0592d548c/associations, read 25/11/2026 from the Tools/globi_symbioses.py cache): two New Zealand PDD records 'has host Pinus nigra' (species only). Austrian pine is the nominate subspecies of Pinus nigra, so both notes say the subspecies is not given. This reverses the 23/11/2026 'no links' line for this entry: GloBI decides leads (owner 23/11/2026) and the owner asked on 25/11/2026 for every open lead to be linked."
+      "Associations round 25/11/2026: Slippery jack (Suillus luteus) ↔ Austrian pine (Pinus nigra subsp. nigra), mycorrhizalPartner — GloBI 'hasHost' record on Pinus nigra, subspecies not given, no study given (API https://api.globalbioticinteractions.org/interaction?sourceTaxon=Suillus%20luteus&targetTaxon=Pinus%20nigra&fields=source_taxon_name,interaction_type,target_taxon_name,study_citation, checked 25/11/2026); Biota of New Zealand, 'Suillus luteus' associations (https://biotanz.landcareresearch.co.nz/scientific-names/1cb1a653-36b9-11d5-9548-00d0592d548c/associations, read 25/11/2026 from the Tools/globi_symbioses.py cache): two New Zealand PDD records 'has host Pinus nigra' (species only). Austrian pine is the nominate subspecies of Pinus nigra, so both notes say the subspecies is not given. This reverses the 23/11/2026 'no links' line for this entry: GloBI decides leads (owner 23/11/2026) and the owner asked on 25/11/2026 for every open lead to be linked.",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): dye written from one page, NaKIN 'Mushroom dyeing - Suillus luteus' (liquid dripped from oven-dried wet caps: yellow on unmordanted wool; washing soda orange, acid paler yellow, iron dark brown). Left out: copper water (light brown). Washing-soda and iron warnings as on hawthorn and dandelion. A ResearchGate paper on Suillus luteus wool dye (ethanol extract) not read.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: dye (NaKIN (blog); Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -78401,7 +78503,33 @@
       "text" : "Abundant under pine alongside saffron milk caps, and edible once you peel it."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "NaKIN (blog), 'Mushroom dyeing - Suillus luteus' (30/08/2012), https://sapuhusid.blogspot.com/2012/08/mushroom-dyeing-suillus-luteus.html, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no mushroom — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Slippery jack gives yellows. The bright yellow liquid that dripped from very wet caps drying in the oven dyed wool a strong yellow even without a mordant. Afterwards, a washing-soda (sodium carbonate) soak turned it orange, an acid soak a paler yellow, and iron water dark brown. No amounts are recorded. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "NaKIN (blog), 'Mushroom dyeing - Suillus luteus' (30/08/2012), https://sapuhusid.blogspot.com/2012/08/mushroom-dyeing-suillus-luteus.html, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no mushroom — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "The yellow liquid that drips from very wet caps as they dry in a low oven."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes.",
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
       "The slimy cap skin can upset the stomach of some people. Peeling is not optional.",
@@ -79789,7 +79917,7 @@
       }
     ],
     "plannedUses" : [
-
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -79813,7 +79941,9 @@
       "Shipped 27/11/2026: finished, with no non-food use written or planned, so it is not held as a use-review draft (owner's rule that a finished draft with no use ships, as for bush lily).",
       "Lookalikes 27/11/2026, candelabra aloe ↔ soap aloe (owner 27/11/2026: '2 sure'): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Aloe saponaria' (soap aloe: leaves, spots, teeth, flat-topped racemes, scapes) and PROTA 'Aloe arborescens Mill.' (candelabra aloe: habit, leaves, teeth, racemes, flowers; no spots described), both in the identification sources; ranges overlap (Northland to Canterbury).",
       "Lookalike card to candelabra aloe held 27/11/2026: candelabra aloe is a food draft waiting on the owner, and a shipped card can't open a draft; its text is kept on candelabra aloe's sources.",
-      "Lookalike card to century plant 27/11/2026 (owner 27/11/2026: '2 sure', on cards between the aloes and century plant): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Agave americana L.' and this entry's identification sources; ranges overlap."
+      "Lookalike card to century plant 27/11/2026 (owner 27/11/2026: '2 sure', on cards between the aloes and century plant): no source names one mistaken for the other; the tests are from Flora of New Zealand vol. III 'Agave americana L.' and this entry's identification sources; ranges overlap.",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): craft written from one page, ecomandurban 'Soap Aloe' (the sap from the leaves makes a soapy lather in water; name from Aloe saponaria, 'sapo', soap). Not used: Guildford Cycads (nursery shop, AI-style text, medicinal claims). Filed as craft like the other soap substitutes.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: craft (Environmental Rehabilitation and Indigenous Landscape Design (ecomandurban blog))."
     ],
     "summary" : {
       "sources" : [
@@ -79825,7 +79955,30 @@
       "text" : "A clumping succulent with spotted leaves from southern Africa, grown in gardens and naturalised in New Zealand since 1883. It is called Aloe saponaria in older New Zealand books. It spreads by pieces of plant, usually from dumped garden waste; the Flora lists the Karikari Peninsula (Mt Puheke, Tokerau Beach), Paihia, Auckland, Rangitoto Island and Christchurch, and wild records on iNaturalist now run from Northland to the lower South Island, many of them around Auckland, Wellington and Christchurch. It flowers in November and December and is a regional pest in Auckland. The leaves are not food: they hold a yellow latex that is harmful if eaten."
     },
     "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Environmental Rehabilitation and Indigenous Landscape Design (ecomandurban blog), 'Soap Aloe' (07/2015; names Aloe maculata), http://ecomandurban.blogspot.com/2015/07/soap-aloe.html, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The sap from the leaves makes a soapy lather in water, which gives the plant its name, and has been used as a soap substitute for washing."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Environmental Rehabilitation and Indigenous Landscape Design (ecomandurban blog), 'Soap Aloe' (07/2015; names Aloe maculata), http://ecomandurban.blogspot.com/2015/07/soap-aloe.html, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Leaves."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Soap aloe is poisonous to eat (see the warnings): keep the lather out of your mouth and eyes, and try it on a small patch of skin first."
+        ]
+      }
     ],
     "warnings" : [
       "Do not eat. The leaves are harmful if eaten: the yellow latex under the skin contains anthraquinone glycosides that cause abdominal cramps, diarrhoea and red urine, and it can irritate the skin. Wear gloves when handling."
@@ -82614,7 +82767,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -82668,7 +82821,9 @@
       "Other uses, leads re-read 27/11/2026: Plants For A Future 'Arbutus unedo' (Other Uses: tannin from leaves, bark and fruit; wood for turning; charcoal) and Kahikatea Farm 'Arbutus unedo' (bark for tanning leather). Tanning, tannin, turnery and charcoal are out of scope or give no method. Nothing written.",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): craft: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Ken Fern, 'Plants For A Future 'Arbutus unedo'', https://pfaf.org/user/Plant.aspx?LatinName=Arbutus+unedo; Kahikatea Farm (NZ nursery), 'Arbutus Unedo', https://kahikateafarm.co.nz/product/arbutus-unedo/",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): craft — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): dye written from one page, Cozy Memories (leaves on unmordanted linen, cotton, wool and silk, iron modifier, grey; evergreen so available all year); no amounts, so none written. Iron with Botanical Colors' handling note. Not used: Cambridge University Botanic Garden's fruit recipe (a paint pigment, with tin); Martínez García & Martínez Armero 2013 (not read).",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: dye (Cozy Memories, Naturally Dyeing blog; Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -82683,7 +82838,32 @@
       "text" : "Strawberry tree (Arbutus unedo), also called cane apple or Irish strawberry tree, is an evergreen shrub or small tree of the heath family from the Mediterranean and western Europe. It is widely grown in New Zealand gardens and was first recorded growing wild here in 1958; birds eat the fruit. New Zealand nurseries sell it for specimen and street planting, hedges and coastal shelter, and bees visit the flowers. The fruit takes about a year to ripen, so ripe fruit and the next season's flowers are on the tree together. In Portugal the fruit is distilled into a strong brandy, medronho."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Cozy Memories, Naturally Dyeing blog, 'arbutus unedo, second & successful dye !' (28/01/2013; names Arbutus unedo), http://naturallydyeing.blogspot.com/2013/01/arbutus-unedo-second-successful-dye.html, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no this plant — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "The leaves are rich in tannin. Dyed with the leaves on unmordanted linen, cotton, wool and silk and then modified with iron (ferrous sulphate), they have given a grey. No amounts or times are recorded. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Cozy Memories, Naturally Dyeing blog, 'arbutus unedo, second & successful dye !' (28/01/2013; names Arbutus unedo), http://naturallydyeing.blogspot.com/2013/01/arbutus-unedo-second-successful-dye.html, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no this plant — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Leaves; the tree keeps them all year, so they can be picked in any season."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
       "Eat the fruit in moderation: a lot at once, especially if not fully ripe, can upset the stomach."
