@@ -1066,5 +1066,10 @@ Neither names a species; the genus rule applies (Grow Forage Cook Ferment names 
 counts garden violas separately, so garden pansy and wild pansy get nothing). Bought colourants and essential oils left out.
 Not used: the Pinterest pin (of the same soap page), Lovely Greens alkanet soap (bought *Alkanna tinctoria*), Little Green
 Dot (herbal energetics, no method), SincereSkincare (ingredient page), Strawberry Moon Farm (bot check; *V. sororia*, already
-declined 29/11), The Sugar Art and Culinary Solvent food colourings and PixiePlots purple dyes (no *Viola*). Sweet violet's
-craft lead (PFAF's flower litmus, no method) stays a plan lead; its cosmetics round row is marked written.
+declined 29/11), The Sugar Art and Culinary Solvent food colourings and PixiePlots purple dyes (no *Viola*). Its cosmetics round row is marked written.
+
+Second violet round, same day (five links): **sweet violet craft written** — a violet-flower litmus (petal infusion;
+acid turns it red to magenta, alkali green then yellow), from Herbal Academy's violet ice cubes, Grieve's *A Modern Herbal*
+and Mother Earth News (1984), with baking soda as the base from Dana Lee Ling's general floral-litmus class, disclosed.
+'Violet ice cubes' added as a food recipe. Not used: the Scribd Bougainvillea litmus-paper study (introduction only, no
+*Viola*). Both of sweet violet's planned kinds are now written.
