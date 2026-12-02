@@ -1073,3 +1073,30 @@ acid turns it red to magenta, alkali green then yellow), from Herbal Academy's v
 and Mother Earth News (1984), with baking soda as the base from Dana Lee Ling's general floral-litmus class, disclosed.
 'Violet ice cubes' added as a food recipe. Not used: the Scribd Bougainvillea litmus-paper study (introduction only, no
 *Viola*). Both of sweet violet's planned kinds are now written.
+
+## Owner link round, wattles (02/12/2026)
+
+Six pages, all retrieved 02/12/2026. Written: a phyllode sun dye added to blackwood's existing dye use (owner 02/12/2026
+'Pair on blackwood'). Nothing for gossamer wattle or Sydney golden wattle.
+
+- Dye to Craft, 'Using an Additive when dyeing with Wattle Leaves' (25/03/2024,
+  https://dyetocraft.com/dyeing-with-wattle-leaves/): solar dye from 'wattle leaves' (species not named). Leaves
+  covered with boiling water, a week in a jar outdoors, strained, wet alum- or iron-mordanted wool roving left in it
+  in the sun a week more; a pinch of soda ash dissolved in hot water added to the bath; dried unrinsed, then rinsed in
+  room-temperature baths. Colours only in the photo captions (fresh leaves and alum, half-dried leaves and alum, iron).
+  The page's own photo shows a bipinnate wattle with feathery leaves; blackwood, gossamer wattle and Sydney golden
+  wattle carry phyllodes, so the page's basis does not hold for gossamer and Sydney golden wattle (declined). Blackwood
+  has Woolshed Thurgoona Landcare's '"Leaves" produce lemon-fawn dye with the mordant alum' (part and colour, no
+  method; the candidates row above lists it among PFAF's uses, but PFAF has only the flower and pod dyes) — WRITTEN
+  02/12/2026, paired and disclosed, alum only (iron has no handling note here), soda ash with the Clark Products SDS
+  warning.
+- Youblob, 'Dyeing Golden-Brown with Wattle Bark': AI-generated blueprint (AI images, placeholder materials, no named
+  source), species named are golden, black and silver wattle (none a catalogue entry), and bark from living trees —
+  not a source.
+- Warndu, 'Petal Power! Natural Dyeing with Australian Natives' (11/09/2023): general petal solar extraction in white
+  wine, for test dyeing and painting; names no wattle. Names 'sower sobs' (soursob, Bermuda buttercup) for
+  fluorescent yellow — a lead for `bermuda-buttercup`'s written dye (petals covered with white wine in a 500 ml jar,
+  a sunny spot, shaken for a couple of weeks, up to a month, strained), not written (out of group, no wool method).
+- Bondi Wash 'Wattleseed' (geo-blocked; an archive copy exists from 18/07/2025 but could not be read), Mr Wulf Men
+  'Australian Wattleseed: The Skincare Powerhouse' and Skin Theorie 'Australian Botanicals Skincare': bought-ingredient
+  skincare pages with health claims and no home part or method — not used.
