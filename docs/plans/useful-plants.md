@@ -1014,3 +1014,37 @@ pansy, amaranth, nettle, calendula, nasturtium, red clover, California poppy, ha
 wild carrot, gorse, broom, cherry guava, red deadnettle. Not used: violets (only 'use the violet tea', no amounts),
 plums (a one-line colour list), garden strawberries (Fragaria × ananassa, not woodland strawberry), red garden rose petals
 (Minieco; no species, so not carried to French rose), lavender (scent only), mulberry (no entry).
+
+## Cosmetics and scent round (02/12/2026)
+Owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'.
+55 candidates checked (six research passes; every page behind a written use re-read before writing). **Written** (cosmetics, drafts
+for the use review): common daisy, dandelion and red clover flower oils + salves; elderflower oil, toner and salve; cleavers face wash
+and hair rinse; raspberry leaf toners; pink jasmine cold enfleurage; bay leaf oil and hair rinse; peppermint oil; thyme hair rinse;
+oregano oil; oat bath; quince-seed hair setting lotion; Norway spruce needle bath; kawakawa balm. Balm card on every new oil without its own salve.
+**Leads, unwritten** (one source, part without method, or weak pages only):
+| Species | Lead | Why not written |
+| --- | --- | --- |
+| Miro | Seed oil pressed and infused with fragrant herbs for cosmetic/scent use (Te Māra Reo; NRW Brett's Guide 1883 taramea compound; Te Karaka 30/01/2014 scented body oils) | No amounts or working method; the recorded scent is a compound with taramea |
+| Prickly mingimingi | 'Used for scent' (NRW, Lyall in Best 1942) | No part or method |
+| Wild fennel | Facial steam (fronds or seeds) and seed hair rinse | Only shop blogs and an undated forager line |
+| Olive | Dried-leaf infused oil and leaf clay mask | A herb-shop blog and a mixed-herb salve page only |
+| Wild carrot | Home-distilled hydrosol of the umbels as a toner (Celia Linnemann 20/08/2020) | One source |
+| Nasturtium | Flower/leaf infusion as hair rinse or toner | Health-claim pages only |
+| Loquat | Leaf decoction body wash (Sanae Suzuki 10/12/2020) | One source, medical framing |
+| Japanese cedar | Fresh leaves in a cloth bag or boiled, for a scented bath (two Japanese pages) | Both carry health claims; a kampo shop |
+| Grand fir | Dried crushed leaves as a body powder (PFAF) | One source, no method |
+| Apple mint | Dried-leaf infused oil and salve (Mayernik Kitchen) | One weak source |
+| Spearmint | Bath herbs (Jeanne Rose), stovetop hydrosol (Shine On Acres) | One source each |
+| Sweet violet | Flower-and-leaf oil, violet vinegar hair rinse, flower bath salts | Pages name V. sororia or 'violets' generally |
+| Japanese honeysuckle | Dried-flower infused oil (Jan Berry, Unruly Gardening) | Second page names no species |
+| Peppermint-scented geranium | Dried leaves for pot-pourri, pillows, bath bags | No method |
+| Pineappleweed | Dried blossoms for perfume and sweat-bath scent | Ethnobotany lines only |
+| Feijoa | Fruit-pulp scrub and mask | A skincare shop's blog; NZ soap blog unreadable |
+| Blackberry | Leaf toner, leaf hair rinse, fruit mask | Each from one page, or no species named |
+| Musk mallow | Root decoction as a hair rinse | One general-plant page, no amounts |
+| Horopito | Dried-leaf infused oil | Framed only as a treatment for skin infections |
+| Norway spruce | Avoid the bath with heart weakness or broken skin (Wildwiesenkind) | Single-site safety caution, asked of the owner |
+**None found:** French and topped lavender (Lovely Greens: don't use Spanish/French lavender for oil), pennyroyal (toxic: liver damage,
+contact dermatitis), celery, flowering quince, shining gum, snow gum, Greek fir, Tasmanian blue gum (shop pages only), tōtara, rimu,
+kahikatea (records medicinal), harakeke (no trusted cosmetic record), toropapa, blackcurrant, sea fig, sweet briar (no home method
+naming the species), hops, stock.

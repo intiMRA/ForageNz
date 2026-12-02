@@ -4171,7 +4171,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -4214,7 +4215,8 @@
       "Cherry laurel card 20/11/2026: last sentence changed from 'do not eat any part of it' after the owner made cherry laurel careRequired (ripe fruit flesh) on 20/11/2026; risk kept 'toxic' because its leaves and seeds are poisonous (yew precedent).",
       "Other uses, sourced leads 27/11/2026: nothing written. PFAF 'Laurus nobilis' (Other Uses) gives an essential oil from the fruit used in soap making (no method), dried leaves that keep weevils out of stored grain and beans, a strewing herb and friction sticks from the wood. The yellow dye is on a common-name-only list. Months left empty because no use was written.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q38 craft from Plants For A Future, 'Laurus nobilis' (PFAF read. Both written. The 'antiseptic' wording in the strewing sentence left out (medical word). No hazards listed.)",
-      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written."
+      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. Balm card from Deanna Talerico, Homestead and Chill, 'How to Make Salve or Balms 101: Simple Flexible Recipe' (22/02/2023, https://homesteadandchill.com/make-salve-or-balms-recipe-101/) — balm card, a general method naming no plant (owner 02/12/2026: 'add the balm from now on every time we have an oil recipe'); bought essential oils, vitamin E and healing wording left out, retrieved 02/12/2026."
     ],
     "summary" : {
       "sources" : [
@@ -4248,6 +4250,40 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Maria Christodoulou, LearningHerbs, 'Bay Laurel Uses and Plant Profile' (https://www.learningherbs.com/blog/bay-laurel-uses) — names Laurus nobilis; restated, US cups converted, wound-healing and liniment claims left out, retrieved 02/12/2026",
+            "Rita Heikenfeld, Countryside, 'Reap Bay Leaf Benefits in Teas, Oils, Foods' (13/02/2019, https://www.iamcountryside.com/self-reliance/reap-bay-leaf-benefits/) — bay laurel; restated, US cups converted, muscle and headache claims left out, retrieved 02/12/2026",
+            "Sue Cartwright, Spiral Leaf, 'A Healing Herb (Bay)' (19/03/2025, https://www.spiralleaf.co.uk/a-healing-herb-bay-by-sue-cartwright) — bay leaves; restated (its rinse also has rosemary, which is optional here), dandruff claim left out, retrieved 02/12/2026",
+            "The Wonky Pot Apothecary, 'Bay Leaf' (13/04/2018, https://thewonkypotapothecary.wordpress.com/2018/04/13/bay-leaf/) — names Laurus nobilis; restated, dandruff claim left out, retrieved 02/12/2026"
+          ],
+          "text" : "Infused oil: pound or chop about 30 ml (2 heaped tablespoons) fresh bay leaves, put them in a clean, dry jar and cover with 250 ml (1 cup) extra virgin olive or almond oil. Leave in a cool place for a few weeks; for a stronger oil, strain after two weeks, add the same amount of fresh leaves again and leave another two weeks. Strain, throwing away any watery layer at the bottom of the jar, which would go mouldy, and keep it cool for up to six months. Massage it into the body, or rub a little into the scalp before shampooing for shiny hair. Hair rinse: simmer a handful of bay leaves, dry or fresh (with the same amount of rosemary if you like), in water on low heat for 10 to 15 minutes, or cover crushed leaves with boiling water and leave overnight; strain, keep in the fridge for up to a week, and spray or pour it onto the hair and scalp."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Maria Christodoulou, LearningHerbs, 'Bay Laurel Uses and Plant Profile' (https://www.learningherbs.com/blog/bay-laurel-uses) — names Laurus nobilis; restated, US cups converted, wound-healing and liniment claims left out, retrieved 02/12/2026",
+            "Rita Heikenfeld, Countryside, 'Reap Bay Leaf Benefits in Teas, Oils, Foods' (13/02/2019, https://www.iamcountryside.com/self-reliance/reap-bay-leaf-benefits/) — bay laurel; restated, US cups converted, muscle and headache claims left out, retrieved 02/12/2026",
+            "Sue Cartwright, Spiral Leaf, 'A Healing Herb (Bay)' (19/03/2025, https://www.spiralleaf.co.uk/a-healing-herb-bay-by-sue-cartwright) — bay leaves; restated (its rinse also has rosemary, which is optional here), dandruff claim left out, retrieved 02/12/2026",
+            "The Wonky Pot Apothecary, 'Bay Leaf' (13/04/2018, https://thewonkypotapothecary.wordpress.com/2018/04/13/bay-leaf/) — names Laurus nobilis; restated, dandruff claim left out, retrieved 02/12/2026"
+          ],
+          "text" : "Leaves, fresh for the oil (pounded or chopped to release their oil), fresh or dried for a rinse."
+        },
+        "recipes" : [
+          {
+            "method" : "A general salve method for any infused oil; the page names no plant. Use the infused oil made as above. For a standard salve, about 240 ml (1 cup) infused oil to 28 g (¼ cup) beeswax pastilles or shavings; use 3 parts oil to 1 of beeswax by volume for a firm balm, 4 for a standard salve and up to 5 for a soft one. A tablespoon or two of shea, cocoa or mango butter makes it creamier and a little softer. Put the oil, wax and any butter in the top of a double boiler, or a heatproof bowl over a pan, with enough water in the lower pan to touch its base, and heat, stirring now and then, until everything has melted. Leave it uncovered: condensation dripping in spoils the salve. Take it off the heat and pour it while hot into tins or jars, re-warming it if it starts to set. Leave it to cool and harden for several hours or overnight before putting the lids on. Makes just over 250 ml. If the oil was made with fresh leaves, let the strained oil settle overnight in a tall jar before making the balm and pour it off carefully, leaving the bottom 1 cm behind, where water from the leaves collects; fresh plant material can also carry botulism spores, which matters most for a lip balm.",
+            "sourceURL" : "https://homesteadandchill.com/make-salve-or-balms-recipe-101/",
+            "title" : "Bay leaf balm"
+          }
+        ],
+        "warnings" : [
+          "Be sure it is bay laurel (Laurus nobilis): cherry laurel (Prunus laurocerasus) and other laurel hedges have poisonous leaves."
         ]
       }
     ],
@@ -16284,7 +16320,7 @@
     ],
     "caution" : "straightforward",
     "commonName" : "Cleavers",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
 
@@ -16347,7 +16383,8 @@
     ],
     "plannedUses" : [
       "craft",
-      "dye"
+      "dye",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -16408,7 +16445,8 @@
       "Clue round 01/12/2026 (owner 01/12/2026: 'follow the clues on websited that we already used for uses and fill what you can for the species missing. stick to our rules' — sites already cited for uses, searched by sitemap and site search for the entries with planned uses still unwritten): looked at, not used: Jenny Dean 'A Red from Goose Grass?' (https://www.jennydean.co.uk/a-red-from-goose-grass/), re-read 01/12/2026: the deep roots are said to give red, but the author never got it and gives no method (already in the plan). Dye stays planned.",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
       "Owner link round 02/12/2026 (four links on cleavers and bedstraw root dye, pages read 02/12/2026). Dye written, settling the open question in docs/plans/useful-plants.md (PFAF's red root dye against Jenny Dean, who never obtained it): two dyers got colour from the roots. Used: Wildcraft Dyeing, 'Galium aparine: aka Common Bedstraw or Cleavers' (20/06/2021; names Galium aparine; 14.3 g roots to 5.9 g wool, 242% WOF, alum 16% WOF, 2-litre jar simmered in a double boiler for an hour, coral red within 10 minutes), https://wildcraftdyeing.com/blog/galium-aparine-common-bedstraw — restated; Inconsequential Blogger, 'Dyeing with cleavers root and pokeberries' (09/2011; 'cleavers', scientific name not given; 4 oz roots to 2 oz wool, bath kept under 180 °F, wool held at 150–160 °F, salmon), https://inconsequentialblogger.blogspot.com/2011/09/dyeing-with-cleavers-root-and.html — restated, US ounces and Fahrenheit converted; its temperature advice is secondhand ('I read'), so it is written as 'is thought to'; Jenny Dean, 'A Red from Goose Grass?' (20/07/2009; Galium aparine), https://www.jennydean.co.uk/a-red-from-goose-grass/ — re-read: the deep roots, and her doubt that a true red is possible, both kept in the method. Left out: Wildcraft's washing-soda after-dip (pH 11, dark coral; the plain bath is written instead, house rule where a page has a neutral bath) and the Inconsequential Blogger's ¼ teaspoon cream of tartar in the mordant (no handling warning on the page). Not used for this species: Lil Fish Studios, 'dyeing with bedstraw – galium boreale' (05/06/2012), https://lilfishstudios.blogspot.com/2012/06/dyeing-with-bedstraw-galium-boreale.html — northern bedstraw, a different species (iNaturalist New Zealand: 0 observations, retrieved 02/12/2026; no entry); its note that catchweed works as a sieve is already the craft use (PFAF). Months []: the use's root harvest is dated only overseas (June in British Columbia, September in the USA), and the entry's months date the young shoots. plannedUses now lists craft and dye, the written kinds. Stays a draft for the use review.",
-      "Other uses reviewed 02/12/2026: the craft use (tinder, removing pitch from hands, a stem sieve) and the dye use (root dye, two recipe cards) are reviewed; shipped (owner 02/12/2026: 'apply the script, then ship all'). Cleavers was shipped before the uses feature, so it ships again."
+      "Other uses reviewed 02/12/2026: the craft use (tinder, removing pitch from hands, a stem sieve) and the dye use (root dye, two recipe cards) are reviewed; shipped (owner 02/12/2026: 'apply the script, then ship all'). Cleavers was shipped before the uses feature, so it ships again.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -16480,6 +16518,32 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Cotswold Herb Centre, 'Cleavers' (https://cotswoldherbcentre.uk/cleavers) — names Galium aparine; restated, eczema, psoriasis, burn and dandruff claims left out, retrieved 02/12/2026",
+            "Bibi Therapy, 'Secrets of a Sticky Weed' (27/09/2019, https://bibitherapy.com.au/2019/09/27/secrets-of-a-sticky-weed/) — names Galium aparine; restated, anti-wrinkle claim left out, retrieved 02/12/2026"
+          ],
+          "text" : "Pour recently boiled water over a handful of fresh cleavers, leave to infuse for about ten minutes and strain; or steep about 80 ml (⅓ cup) dried cleavers in 500 ml boiling water for about an hour. Use the cooled infusion to wash the face, several times a week, or as a final rinse after shampooing and conditioning to improve the hair's texture and shine."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Cotswold Herb Centre, 'Cleavers' (https://cotswoldherbcentre.uk/cleavers) — names Galium aparine; restated, eczema, psoriasis, burn and dandruff claims left out, retrieved 02/12/2026",
+            "Bibi Therapy, 'Secrets of a Sticky Weed' (27/09/2019, https://bibitherapy.com.au/2019/09/27/secrets-of-a-sticky-weed/) — names Galium aparine; restated, anti-wrinkle claim left out, retrieved 02/12/2026"
+          ],
+          "text" : "The whole green plant (stems and leaves), fresh, or dried."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "The scratchy hairs can irritate sensitive skin when you gather it."
         ]
       }
     ],
@@ -17648,7 +17712,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -17715,7 +17780,8 @@
       "Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard'): recipe amount given in metric only — 'About 6–8 oz (about 170–225 g) of' → 'About 170–225 g of' (metric first, house style).",
       "Other uses 27/11/2026: nothing written. Plants For A Future 'Bellis perennis' (Other Uses), re-read 27/11/2026, gives a leaf-infusion insect-repellent spray (asked about, not written) and daisy chains for children's games with no part or method. Not used: medicinal uses (out of scope). The CONECT-e page returned nothing today. Months left empty because no use was written.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q13 craft from Plants For A Future, 'Bellis perennis' (Read PFAF. Known Hazards: None known. Daisy-chain line not asked.)",
-      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written."
+      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out."
     ],
     "summary" : {
       "sources" : [
@@ -17752,6 +17818,38 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Cueilleurs Sauvages, 'Common daisy-infused oil: a treasure for the skin' (16/04/2025, https://cueilleurs-sauvages.ch/en/blog/common-daisy-infused-oil-a-treasure-for-the-skin/) — names Bellis perennis; restated, retrieved 02/12/2026",
+            "Nat Mady, Hackney Herbal, 'Spring Remedies - Daisy infused oil' (https://www.hackneyherbal.com/blog/2025/4/8/spring-remedies-daisy-infused-oil) — names Bellis perennis; restated, bruise framing left out, retrieved 02/12/2026",
+            "Amanda Cook, 'Daisy Salve Recipe' (https://amandacook.me/daisy-salve-recipe/) — names Bellis perennis; restated, bruise framing and bought essential oil left out, retrieved 02/12/2026"
+          ],
+          "text" : "Infused oil: pick the flower heads, chop them if you like, and leave them to wilt for a few hours or overnight on a tea towel so they lose some moisture. Fill a clean jar with them and cover them with olive oil, stirring out the air; the next day top it up so the flowers stay covered by about 1 cm. Keep the jar in a paper bag in a warm, sunny spot, below 40 °C, for 2 to 6 weeks, then strain it through a coffee filter. For a quicker oil, warm the flowers in the oil in a bain-marie very gently for about an hour. Kept cool and dark it lasts a long time. The oil is used as a light face oil before a cream, or made into a salve (see the recipe)."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Cueilleurs Sauvages, 'Common daisy-infused oil: a treasure for the skin' (16/04/2025, https://cueilleurs-sauvages.ch/en/blog/common-daisy-infused-oil-a-treasure-for-the-skin/) — names Bellis perennis; restated, retrieved 02/12/2026",
+            "Nat Mady, Hackney Herbal, 'Spring Remedies - Daisy infused oil' (https://www.hackneyherbal.com/blog/2025/4/8/spring-remedies-daisy-infused-oil) — names Bellis perennis; restated, bruise framing left out, retrieved 02/12/2026",
+            "Amanda Cook, 'Daisy Salve Recipe' (https://amandacook.me/daisy-salve-recipe/) — names Bellis perennis; restated, bruise framing and bought essential oil left out, retrieved 02/12/2026"
+          ],
+          "text" : "Flower heads, fresh, wilted for a few hours or overnight."
+        },
+        "recipes" : [
+          {
+            "method" : "Use 4 parts daisy oil to 1 part beeswax: for example 200 ml daisy oil and 50 ml beeswax. Warm them together gently, stirring until the wax has melted, then pour into tins or jars and leave to set. Patch-test on the inner arm and wait 24 hours before using it more widely.",
+            "sourceURL" : "https://amandacook.me/daisy-salve-recipe/",
+            "title" : "Daisy salve"
+          }
+        ],
+        "warnings" : [
+          "The common daisy is in the daisy family: if you are allergic to ragweed, chrysanthemums, daisies or chamomile, don't use it on your skin, and patch-test on a small area first if unsure."
         ]
       }
     ],
@@ -22489,7 +22587,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Dandelion",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
 
@@ -22601,7 +22699,8 @@
     ],
     "plannedUses" : [
       "dye",
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -22711,7 +22810,8 @@
       "Clue round 01/12/2026 (owner 01/12/2026: 'follow the clues on websited that we already used for uses and fill what you can for the species missing. stick to our rules' — sites already cited for uses, searched by sitemap and site search for the entries with planned uses still unwritten): dye written from Wool – Tribulations ('Dandelion Flower Dye on Wool and Cotton' 04/2017: flowers five times the wool's weight, 10% alum, soda-ash soak brightens) and Makergardener ('Dyeing fabric with dandelion', names Taraxacum officinale: flower and leaf baths, colour may be fugitive). Soda-ash (sodium carbonate) warning from Clark Products (Napier), Safety Data Sheet 'Sodium carbonate' (ref. SCA00439, issued 17/10/2018, version 1.1), https://clarkproducts.co.nz/wp-content/uploads/2021/12/Sodium-Carbonate.pdf (as on hawthorn and wisteria), restated. Read and agreeing, not cited for numbers: Wool – Tribulations 'A Trial of Dandelion Flower Dye' (04/2015; about 6:1 flowers to fibre, bath lifted to pH 10) and 'Dandelion Flower Dye – One Yellow, Three Greens' (04/2019). Not used: iron and copper modifiers and pre-mordants, aluminium acetate (no handling warnings), and the root reds (Jenny Dean 'A Red from Goose Grass?' already records the doubt). Months [] — fresh flowers; the entry's flowering is not dated by an NZ source for this use.",
       "Owner link round 02/12/2026 (five links, all read 02/12/2026; Elka Textiles through r.jina.ai's copy, the live page answering 403; Backwoods Mama by plain curl). Dye rebuilt as a general overview with three recipe cards: the Wool – Tribulations method (already the dye source) moved to its own card unchanged; Elka Textiles 'Natural dyeing with dandelions' (24/04/2023, names Taraxacum officinale): 200% WOF flowers, leaves or a 50/50 mix, 80 °C extraction and dye bath, cooled in the pot, primrose yellow on wool, warm yellow on cotton, olive green from leaves on cotton, 400% buttercup yellow, 100% paler, relatively washfast, 30 °C neutral wash, insects left to disperse, roots of little interest, iron modifier (pinch per litre: olive wool, chocolate cotton); FiberArtsy on Instructables (12/05/2016): 2:1 blooms to cotton yarn, 8% alum, 2-hour simmer, soft yellow, wool dyes better (ounces and US cups converted); Rebecca Desnos (30/05/2015): frozen flowers heated an hour and left overnight, light brown bath, caramel on soya-mordanted cotton voile, written as a variation ('left to cure' for a few weeks before dyeing not repeated); Sew Historically (11/05/2016): unmordanted cotton boiled an hour in a flower bath, pale yellow, apparently light- and washfast, written as a single result; Helen MacRitchie 'Getting to know home while I dye' (15/05/2020): about 400% WOF heads, yellows on alum — the dandelion lead from the cow parsley round, now written. Iron is written with Botanical Colors' iron-handling note (as on black alder), since Elka gives only a separate-pot note. Left out: copper modifiers (Wool – Tribulations, MacRitchie), Elka's tannin and mordant amounts (on pages of its site not read), and Desnos' comparison with alder cones. Pages that name no species are used beside the two that name Taraxacum officinale, as Wool – Tribulations has been since 01/12/2026. New craft use, play dough, from Backwoods Mama 'Naturally Dyed Dandelion Play Dough Recipe' (Josée Bergeron, 05/2021; 'dandelion', species not named), restated with US cups converted (1 cup ≈ 240 ml) — owner 02/12/2026: 'the playdough dye can go in each plant that has a fun colour for playdough and is edible'. The page's lemon-juice-instead-of-boiling point is written for dandelion only. Months stay [] for both uses (flowers; no NZ source dates them for these uses). Draft unchanged (written uses await the use review).",
       "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766).",
-      "Other uses reviewed 02/12/2026: dye use (3 recipe cards) and craft use (play dough) (1 recipe card) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature)."
+      "Other uses reviewed 02/12/2026: dye use (3 recipe cards) and craft use (play dough) (1 recipe card) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature).",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -22795,6 +22895,41 @@
         ],
         "warnings" : [
           "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Homespun Seasonal Living, 'Dandelion Salve Recipe' (https://homespunseasonalliving.com/dandelion-salve/) — names Taraxacum officinale; restated, US cups converted, retrieved 02/12/2026",
+            "Montana Homestead Harvest, 'How to Make Dandelion Salve' (https://montanahomesteadharvest.com/how-to-make-dandelion-salve/) — names Taraxacum officinale; restated, US cups and ounces converted, healing and antimicrobial claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Infused oil, quick: warm the fresh flower heads in olive oil in the top of a double boiler for about 30 minutes, keeping it warm but never frying, then strain. Slow: wilt the flowers until no moisture remains, pack them into a jar, cover with oil so they stay submerged, and leave in a cool, dark cupboard for about 4 weeks, shaking now and then, then strain. The oil is a massage oil for dry skin, or melted with beeswax into a salve (see the recipes). Use it within a year."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Homespun Seasonal Living, 'Dandelion Salve Recipe' (https://homespunseasonalliving.com/dandelion-salve/) — names Taraxacum officinale; restated, US cups converted, retrieved 02/12/2026",
+            "Montana Homestead Harvest, 'How to Make Dandelion Salve' (https://montanahomesteadharvest.com/how-to-make-dandelion-salve/) — names Taraxacum officinale; restated, US cups and ounces converted, healing and antimicrobial claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Flower heads, fresh, picked from unsprayed ground away from roads; for a jar infusion wilt them first until no moisture remains."
+        },
+        "recipes" : [
+          {
+            "method" : "125 ml (½ cup) olive oil; 60 ml (¼ cup) fresh dandelion flower heads; 15 ml (1 tablespoon) beeswax pastilles. Put the flowers and oil in the top of a double boiler over simmering water and keep them warm, not frying, for 30 minutes. Strain, return the oil to the double boiler, add the beeswax and heat until it melts. Pour into tins and leave to set. Use within a year.",
+            "sourceURL" : "https://homespunseasonalliving.com/dandelion-salve/",
+            "title" : "Quick dandelion salve"
+          },
+          {
+            "method" : "Pick about 250 ml (1 cup) fresh dandelion flowers and leave them to wilt until no moisture remains. Put them in a 1-litre jar and cover with about 375 ml (1½ cups) carrier oil, making sure they stay submerged. Keep in a cool, dark cupboard for 4 weeks, shaking now and then, then strain. For each 250 ml (1 cup) of infused oil, stir in about 28 g beeswax and 14 g shea butter over very low heat until melted, then pour into tins or jars and leave to set.",
+            "sourceURL" : "https://montanahomesteadharvest.com/how-to-make-dandelion-salve/",
+            "title" : "Dandelion salve with shea butter"
+          }
+        ],
+        "warnings" : [
+          "Dandelion is in the daisy family: if you are allergic to ragweed, chrysanthemums, daisies or chamomile, don't use it on your skin, and patch-test on a small area first if unsure."
         ]
       }
     ],
@@ -26398,7 +26533,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Elder (flowers & berries)",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Useful Temperate Plants, 'Sambucus nigra' (CC BY-NC-SA 3.0) — 'Fruit - raw or cooked', 'Flowers - raw or cooked' | Wikipedia, 'Sambucus nigra' (CC BY-SA 4.0) — 'Both the flowers and the berries have a long tradition of culinary use'"
@@ -26483,7 +26618,8 @@
     ],
     "plannedUses" : [
       "dye",
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -26556,7 +26692,8 @@
       "Owner link round 30/11/2026 (willow round): Botanical Love 'Natural plant based dyes NZ' re-read 30/11/2026 — already used for the berry dye, confirmed, no change.",
       "Play dough 02/12/2026 (owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible', then '1 yes' to a round searching for play-dough pages that name each plant): craft use from Ruth Grimes, Playdough Activities (UK), 'Elderberry dye recipe for colouring playdough' (21/08/2017; 'elderberries', 'elder tree', species not named) — the berries' 'deep red, purple'ish juice' and its cook-first advice; restated. The page shows the dough's colour only in photos, so no colour is given for the dough. Months [] (the entry's months cover flowers and berries). Re-drafted for the use review (the entry was shipped).",
       "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766).",
-      "Other uses reviewed 02/12/2026: dye use and craft use (play dough) (1 recipe card) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature)."
+      "Other uses reviewed 02/12/2026: dye use and craft use (play dough) (1 recipe card) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature).",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -26620,6 +26757,46 @@
         ],
         "warnings" : [
           "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Vladka Merva, Simply Beyond Herbs, 'Powerful Elderflower infusion oil to soften your skin' (https://simplybeyondherbs.com/elderflower-infusion-oil/) — names Sambucus nigra; restated, acne and sunburn claims left out, retrieved 02/12/2026",
+            "Sharon Falsetto, National Association for Holistic Aromatherapy, 'Elder (Sambucus nigra) in Aromatherapy' (27/01/2020, https://naha.org/naha-blog/elder-sambucus-nigra-in-aromatherapy/) — restated; its salve's bought essential oils and hydrosols not used, retrieved 02/12/2026",
+            "Kim Walker and Vicky Chown, The Simple Things, 'Elderflower toner' (26/05/2018, https://www.thesimplethings.com/blog/elderflower-toner) — elderflowers; restated, retrieved 02/12/2026",
+            "Plants For A Future, 'Sambucus nigra' (https://pfaf.org/user/Plant.aspx?LatinName=Sambucus+nigra) — one source with Useful Temperate Plants — 'The flowers are used in skin lotions, oils and ointments'; 'The leaves and stems are poisonous', retrieved 02/12/2026"
+          ],
+          "text" : "Infused oil: fill a clean jar with dried elderflowers and cover them completely with sweet almond or sunflower oil. Close it and leave it for 3 to 4 weeks, in a cool dark place or on a sunny windowsill, shaking it often, then strain through muslin. For a quicker oil, stand the open jar in a pan of water kept no hotter than 50 °C for about 5 hours. The oil softens dry skin and goes into balms (see the recipes). Toner: elderflowers steeped in boiling water and cooled (see the recipe)."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Vladka Merva, Simply Beyond Herbs, 'Powerful Elderflower infusion oil to soften your skin' (https://simplybeyondherbs.com/elderflower-infusion-oil/) — names Sambucus nigra; restated, acne and sunburn claims left out, retrieved 02/12/2026",
+            "Sharon Falsetto, National Association for Holistic Aromatherapy, 'Elder (Sambucus nigra) in Aromatherapy' (27/01/2020, https://naha.org/naha-blog/elder-sambucus-nigra-in-aromatherapy/) — restated; its salve's bought essential oils and hydrosols not used, retrieved 02/12/2026",
+            "Kim Walker and Vicky Chown, The Simple Things, 'Elderflower toner' (26/05/2018, https://www.thesimplethings.com/blog/elderflower-toner) — elderflowers; restated, retrieved 02/12/2026",
+            "Plants For A Future, 'Sambucus nigra' (https://pfaf.org/user/Plant.aspx?LatinName=Sambucus+nigra) — one source with Useful Temperate Plants — 'The flowers are used in skin lotions, oils and ointments'; 'The leaves and stems are poisonous', retrieved 02/12/2026"
+          ],
+          "text" : "Flowers only, without their stalks; dried for an oil (fresh ones hold moisture that can make the oil go mouldy), fresh or dried for a toner."
+        },
+        "recipes" : [
+          {
+            "method" : "Makes about 200 ml. 1 head of fresh elderflowers (or 2 teaspoons dried); 200 ml boiling water; 5 ml glycerine (optional). Take the tiny flowers off their stalks into a mug or heatproof bowl, pour over the boiling water, cover with a plate and leave until cool. Strain, then stir in the glycerine if using. Soak a cotton pad or muslin cloth in it and wipe over the face as a toner or simple cleanser once make-up is off. Keep in the fridge for up to three days.",
+            "sourceURL" : "https://www.thesimplethings.com/blog/elderflower-toner",
+            "title" : "Elderflower toner"
+          },
+          {
+            "method" : "Use 4 parts elderflower infused oil to 1 part beeswax: the page uses 4 oz (about 115 g) oil and 1 oz (28 g) beeswax. Melt the beeswax in a double boiler, add the elderflower oil and stir until combined, then pour into tins or jars and leave to set.",
+            "sourceURL" : "https://naha.org/naha-blog/elder-sambucus-nigra-in-aromatherapy/",
+            "title" : "Elderflower salve"
+          }
+        ],
+        "warnings" : [
+          "Use the flowers only: the leaves and stems are poisonous.",
+          "Stop using it if your skin becomes irritated."
         ]
       }
     ],
@@ -44167,7 +44344,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Kawakawa",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga, 'Macropiper excelsum. Kawakawa.' (Manaaki Whenua – Landcare Research), https://rauropiwhakaoranga.landcareresearch.co.nz/names/df6c4669-4a57-4473-8b3f-ce49593273a2, retrieved 04/11/2026; Wikipedia contributors, 'Piper excelsum' (CC BY-SA 4.0), https://en.wikipedia.org/wiki/Piper_excelsum, retrieved 04/11/2026; Te Papa Collections Online, topic 'kawakawa' (citing Crowe 2004, A Field Guide to the Native Edible Plants of New Zealand), https://collections.tepapa.govt.nz/topic/2991, retrieved 04/11/2026; Flora of New Zealand Series vol. I, Allan 1961, 'Macropiper excelsum' (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), https://floraseries.landcareresearch.co.nz/taxa/e2776175-a5a7-4e8d-be9a-873aa4414fe7, retrieved 04/11/2026"
@@ -44236,7 +44413,7 @@
       }
     ],
     "plannedUses" : [
-
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -44293,7 +44470,8 @@
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Months (04/11/2026): left empty (year-round) — the leaves are evergreen and the fruit is available all year: Flora of New Zealand Series vol. I, Allan 1961, 'Macropiper excelsum' (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), https://floraseries.landcareresearch.co.nz/taxa/e2776175-a5a7-4e8d-be9a-873aa4414fe7, retrieved 04/11/2026: 'FL. and FT. in all seasons.'; NZPCN, 'Piper excelsum subsp. excelsum' fact sheet (de Lange; all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/, retrieved 04/11/2026: Fruiting 'Throughout the year'; NZ Flora Online 'Piper excelsum' factsheet (CC BY 3.0 NZ), https://www.nzflora.info/factsheet/Taxon/Piper-excelsum.html: 'Fruiting: Jan.–Dec.' (Wikipedia's 'Ripening period is January and February' is not used: the NZ floras disagree).",
       "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): origin set to endemic and the name narrowed to the mainland subspecies, on the owner's word: NZTCS (record 6455, 'Piper excelsum subsp. excelsum') gives biostatus Endemic, and NZ Flora Online and NZPCN agree; the species-level 'Non-endemic' (NZOR) reflects only subsp. psittacorum of the Kermadecs, Lord Howe and Norfolk Islands. NZTCS, https://nztcs.org.nz, retrieved 04/11/2026.",
       "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): warning 'Avoid during pregnancy and while breastfeeding.' removed on the owner's word: no trusted source was found for it (only retailer, blog and herbal-monograph pages saying its safety is unstudied).",
-      "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): preparation 'use fresh leaves to wrap food' kept on the owner's word. Research 04/11/2026 found no page describing kawakawa leaves as a wrap for food; the recorded uses closest to it are a thick bed of leaves under food steamed in a hāngī (Ngā Rauropi Whakaoranga, 'Macropiper excelsum. Kawakawa.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/df6c4669-4a57-4473-8b3f-ce49593273a2, retrieved 04/11/2026: 'placed on thick layer of leaves for steaming') and fish stuffed with torn leaves (The Fishing Website, 'Whole Fish Stuffed with Fresh Kawakawa', https://www.fishing.net.nz/fishing-advice/seafood-recipes/whole-fish-stuffed-with-fresh-kawakawa/, retrieved 04/11/2026)."
+      "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): preparation 'use fresh leaves to wrap food' kept on the owner's word. Research 04/11/2026 found no page describing kawakawa leaves as a wrap for food; the recorded uses closest to it are a thick bed of leaves under food steamed in a hāngī (Ngā Rauropi Whakaoranga, 'Macropiper excelsum. Kawakawa.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/df6c4669-4a57-4473-8b3f-ce49593273a2, retrieved 04/11/2026: 'placed on thick layer of leaves for steaming') and fish stuffed with torn leaves (The Fishing Website, 'Whole Fish Stuffed with Fresh Kawakawa', https://www.fishing.net.nz/fishing-advice/seafood-recipes/whole-fish-stuffed-with-fresh-kawakawa/, retrieved 04/11/2026).",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -44302,7 +44480,36 @@
       "text" : "New Zealand's native pepper tree — a rongoā plant first and a flavouring second.\nIn New Zealand it is common from Te Paki south to about Ōkārito, North Canterbury and Banks Peninsula, and also grows on the Chatham Islands."
     },
     "uses" : [
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Monique Goodson with Mike Stone, NZ Association of Science Educators, 'Making kawakawa balm' (06/08/2021, https://nzase.org.nz/wp-content/uploads/2021/08/2021-08-Making-kawakawa-balm-NZASE-resource.pdf) — names Piper excelsum; restated, healing and pain claims left out, retrieved 02/12/2026",
+            "Lauren Glucina, Ascension Kitchen, 'How to make kawakawa balm' (23/11/2020, https://ascensionkitchen.com/kawakawa-balm/) — names Macropiper excelsum; restated, healing, eczema and nerve-pain claims left out, retrieved 02/12/2026",
+            "Eleanor Ozich, NZ Herald Viva, 'How To Make Homemade Kawakawa & Lavender Balm' (12/12/2019, https://www.nzherald.co.nz/viva/beauty/how-to-make-homemade-kawakawa-lavender-balm/52OXXWHWFWP4RP4RISJWAB24JU/) — kawakawa; restated, US cups converted, healing claims and bought essential oils left out, retrieved 02/12/2026",
+            "Tanya Anderson, Lovely Greens, '7 Ways to Make Infused Oil for Skin, Salves, and Soap' (03/12/2024, https://lovelygreens.com/herb-infused-oil-for-skincare-salves/) — general fresh-material settling step and botulism note; restated, retrieved 02/12/2026"
+          ],
+          "text" : "Kawakawa balm: infuse fresh leaves in oil, about a packed cupful (around 20 leaves) to 250 ml olive or sweet almond oil. Leave them in a jar on a warm shelf for 1 to 3 weeks; or keep them in a pot in a 50 °C oven for 6 hours, or over simmering water in a double boiler for about 3 hours; or pour oil heated until almost steaming over about 10 leaves in a thermos and leave 8 hours. Strain. Melt beeswax into the infused oil over simmering water — about 28 g beeswax (or 3 tablespoons grated) to 250 ml oil, with a little shea butter if you like. To check the set, chill a spoonful in the fridge: if it is too soft heat in more wax, if too firm add more oil. Pour into tins or jars and leave to set."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Monique Goodson with Mike Stone, NZ Association of Science Educators, 'Making kawakawa balm' (06/08/2021, https://nzase.org.nz/wp-content/uploads/2021/08/2021-08-Making-kawakawa-balm-NZASE-resource.pdf) — names Piper excelsum; restated, healing and pain claims left out, retrieved 02/12/2026",
+            "Lauren Glucina, Ascension Kitchen, 'How to make kawakawa balm' (23/11/2020, https://ascensionkitchen.com/kawakawa-balm/) — names Macropiper excelsum; restated, healing, eczema and nerve-pain claims left out, retrieved 02/12/2026",
+            "Eleanor Ozich, NZ Herald Viva, 'How To Make Homemade Kawakawa & Lavender Balm' (12/12/2019, https://www.nzherald.co.nz/viva/beauty/how-to-make-homemade-kawakawa-lavender-balm/52OXXWHWFWP4RP4RISJWAB24JU/) — kawakawa; restated, US cups converted, healing claims and bought essential oils left out, retrieved 02/12/2026"
+          ],
+          "text" : "Leaves, fresh and whole."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "As with any home-made cosmetic, test it on a small patch of sensitive skin before using it more widely.",
+          "The oil is made with fresh leaves: after straining, let it settle overnight and pour it off above the bottom 1 cm, where water from the leaves collects; fresh plant material can carry botulism spores."
+        ]
+      }
     ],
     "warnings" : [
       "Kawakawa essential oil contains myristicin, a deliriant when consumed in high concentrations. Because of potential toxicity, be careful how much you drink as tea."
@@ -56888,7 +57095,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Norway spruce",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Picea abies' (PFAF = Temperate Plants Database, one source; all rights reserved, restated), https://pfaf.org/user/Plant.aspx?LatinName=Picea+abies, retrieved 24/11/2026",
@@ -56990,7 +57197,7 @@
       }
     ],
     "plannedUses" : [
-
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -57059,7 +57266,8 @@
       "Other uses, lead re-read 27/11/2026: none written. Plants For A Future 'Picea abies' (Other Uses) gives pitch (Burgundy pitch), turpentine, adhesive and varnish (resin products, out of scope), bark tannin for tanning (out of scope), wood, pulp, shelterbelt and ground cover (out of scope); the only in-kind line, 'An essential oil from the leaves is used in perfumery', gives no method. Months not applicable.",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): fibre: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Bushcraft Survival UK, 'Uses for Norway Spruce in Bushcraft (via search summary, page not reachable)', https://www.bushcraftsurvivaluk.com/post/uses-for-norway-spruce-in-bushcraft | craft: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Katie Grove Studios, 'Digging Into Roots: How to Harvest Spruce Roots for Basketry', http://www.katiegrovestudios.com/wild-basketry-tutorials/digging-into-roots-how-to-harvest-spruce-roots-for-basketry/; Hedgewitch Kat, 'Harvesting & Preparing Spruce Roots for Cordage', https://hedgewitchadventures.com/2023/02/28/harvesting-preparing-spruce-roots-for-cordage/; Nicole DeRushie, 'Spruce, Norway - Woodland Bushcraft', https://www.woodlandbushcraft.com/spruce-norway",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): fibre, craft — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -57073,7 +57281,32 @@
       "text" : "Norway spruce (Picea abies) is a tall evergreen of the pine family (Pinaceae) from northern and central Europe. Its soft new spring tips are used for tea, syrups, salt and desserts.\nIn New Zealand: It is commonly planted and several forms are grown, doing better in the colder parts of both main islands. It has been collected wild on White Horse Hill in Mount Cook National Park, where it had spread only to a very limited extent from planted trees, and saplings grow in exotic forest at Hanmer Springs. Most records are of planted trees. DOC records it on its Weeds database but does not class it as a weed."
     },
     "uses" : [
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Kräuterpfarrer Benedikt, 'Waldesduft für die Seele' (19/09/2025, https://blog.kraeuterpfarrer.at/2025/09/19/waldesduft-fuer-die-seele/) — names Picea abies; translated and restated; breathing claim and lavender-oil rub left out, retrieved 02/12/2026",
+            "Wildwiesenkind, 'Die Fichte' (17/11/2021, https://wildwiesenkind.de/die-fichte/) — names Picea abies; translated and restated; cold, lumbago and rheumatism claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Spruce needle bath: put the needles in a pot of cold water, bring to the boil and boil about 10 minutes, then (for fresh needles) leave covered another 10 minutes; strain and add the liquid to a warm bath, and soak for about 15 minutes. Amounts vary between sources, from about 50 g dried needles per litre of water to 200–300 g fresh needles per litre."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Kräuterpfarrer Benedikt, 'Waldesduft für die Seele' (19/09/2025, https://blog.kraeuterpfarrer.at/2025/09/19/waldesduft-fuer-die-seele/) — names Picea abies; translated and restated; breathing claim and lavender-oil rub left out, retrieved 02/12/2026",
+            "Wildwiesenkind, 'Die Fichte' (17/11/2021, https://wildwiesenkind.de/die-fichte/) — names Picea abies; translated and restated; cold, lumbago and rheumatism claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Needles, fresh or dried."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "Yew, a deadly poisonous conifer, can be mistaken for a conifer you want to eat. Check every tree before you pick (see the lookalikes).",
@@ -57251,7 +57484,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Oat",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Useful Temperate Plants, Ken Fern, temperate.theferns.info (CC BY-NC-SA 3.0)"
@@ -57337,7 +57570,7 @@
       }
     ],
     "plannedUses" : [
-
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -57383,7 +57616,8 @@
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Recipe 'Oatstraw infusion' (04/11/2026): 'keeps about three days in the fridge' cut — it comes from the Herbal Academy page, not this recipe's page (Kami McBride, https://kamimcbride.com/oatstraw-infusion-recipe/, retrieved 04/11/2026), which ends 'Strain out the herbs and drink throughout the day.'",
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Recipe 'Avena latte' (04/11/2026): amounts reconverted at the NZ 250 ml cup (1½ cups milk = 375 ml, ¾ cup infusion = 190 ml; the method had used US cups) and the page's ¼ tsp maca powder restored — The Herbal Academy, '4 Tasty Avena Sativa Recipes', https://theherbalacademy.com/blog/4-tasty-avena-sativa-recipes/, retrieved 04/11/2026: '3⁄4 cup oatstraw infusion', '1 1⁄2 cups milk of your choice (almond, dairy, soy)', '1⁄4 teaspoon maca powder'.",
       "Shipped-entries sweep 01/11/2026 (owner /goal \"do that for all shipped entries and fix wrongs or inconsistencies\"): Lookalike card to Wild oat (04/11/2026): hybrid sentence appended, restated from Flora of New Zealand Series vol. V, Edgar & Connor 2000, 'Avena fatua' (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), https://floraseries.landcareresearch.co.nz/taxa/5a4220c4-99a1-429b-ae43-377108c03ebb, retrieved 04/11/2026: 'Occasional hybrids A. fatua × A. sativa may occur within an oat crop, or where oats have been grown. The two spp. are strongly self-fertilising and few hybrids are found.'",
-      "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): edible parts: oat-straw tea added on the owner's word. Kami McBride, 'Oatstraw Infusion Recipe', https://kamimcbride.com/oatstraw-infusion-recipe/, retrieved 04/11/2026; Herbal Academy, '4 Tasty Avena sativa Recipes', https://theherbalacademy.com/blog/4-tasty-avena-sativa-recipes/, retrieved 04/11/2026; Plants For A Future, https://pfaf.org/user/Plant.aspx?LatinName=Avena+sativa, retrieved 04/11/2026: 'Oat straw and the grain are prescribed to treat general debility'."
+      "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): edible parts: oat-straw tea added on the owner's word. Kami McBride, 'Oatstraw Infusion Recipe', https://kamimcbride.com/oatstraw-infusion-recipe/, retrieved 04/11/2026; Herbal Academy, '4 Tasty Avena sativa Recipes', https://theherbalacademy.com/blog/4-tasty-avena-sativa-recipes/, retrieved 04/11/2026; Plants For A Future, https://pfaf.org/user/Plant.aspx?LatinName=Avena+sativa, retrieved 04/11/2026: 'Oat straw and the grain are prescribed to treat general debility'.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "sourcingNote" : "",
     "summary" : {
@@ -57394,7 +57628,32 @@
       "text" : "The oat (Avena sativa), sometimes called the common oat, is a species of cereal grass (Avena) grown for fodder and for its seed, which is known by the same name (usually in the plural).\n\nOats tolerate cold winters less well than cereals such as wheat, barley, and rye, but need less summer heat and more rain, making them important in areas such as Northwest Europe that have cool, wet summers. They can tolerate low-nutrient and acid soils. Oats grow thickly and vigorously, allowing them to outcompete many weeds, and compared to other cereals are relatively free from diseases.\n\nIn New Zealand (Flora of New Zealand): N.; S.; Foveaux Strait on Pig Id; St.; C. Naturalised from Eurasia."
     },
     "uses" : [
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Plants For A Future, 'Avena sativa' (https://pfaf.org/user/Plant.aspx?LatinName=Avena+sativa) — one source with Useful Temperate Plants — 'A handful of the grains, thrown into the bath water, will help to keep the skin soft', retrieved 02/12/2026",
+            "Herbal Reality, 'Oats (Avena sativa): Benefits, Safety, Use' (https://www.herbalreality.com/herb/wild-oats/) — names Avena sativa; restated, skin-condition claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Oat bath: tie a generous handful of oats into a muslin cloth and drop the bag into the bath water. Squeeze the milky liquid out of the bag into the water or straight onto the skin; it keeps the skin soft."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Avena sativa' (https://pfaf.org/user/Plant.aspx?LatinName=Avena+sativa) — one source with Useful Temperate Plants — 'A handful of the grains, thrown into the bath water, will help to keep the skin soft', retrieved 02/12/2026",
+            "Herbal Reality, 'Oats (Avena sativa): Benefits, Safety, Use' (https://www.herbalreality.com/herb/wild-oats/) — names Avena sativa; restated, skin-condition claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Grain (oats)."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "Claviceps purpurea is an ergot fungus that grows on the ears of rye and related cereal and forage plants. Consumption of grains or seeds contaminated with the survival structure of this fungus, the ergot sclerotium, can cause ergotism in humans and other mammals. It affects oats only rarely.",
@@ -58237,7 +58496,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -58317,7 +58577,8 @@
       "Other uses, leads re-read 27/11/2026: Plants For A Future 'Origanum vulgare' (Other Uses: 'A red or purple dye is obtained from the flowering tops … neither brilliant nor durable'; oil 'used as a food flavouring, in soaps and perfumery'; the herb 'makes good herbal pillows and baths'; formerly a strewing herb; oil used against lice; 'repels ants') names parts and products but no method for any, so none is written. Jeremy Bartlett's LET IT GROW post and the Auckland Botanic Gardens page give no non-food use beyond companion planting and beneficial insects (out of scope). The One Hundred Dollars list's 'Oregano — black' is a common name only. Months not applicable.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q53 craft from Plants For A Future, 'Origanum vulgare' (PFAF read; no method for any use.)",
       "Clue round 01/12/2026 (owner 01/12/2026: 'follow the clues on websited that we already used for uses and fill what you can for the species missing. stick to our rules' — sites already cited for uses, searched by sitemap and site search for the entries with planned uses still unwritten): looked at, not used: Green Goddess 'Homemade Infused Oregano Oil' (https://greengoddess.co.nz/blogs/blog/homemade-infused-oregano-oil) and Annmarie Gianni 'Oregano oil', read 01/12/2026: medicinal uses (infections, wound healing) and a bought ingredient. Dye and cosmetics stay planned.",
-      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written."
+      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. Balm card from Deanna Talerico, Homestead and Chill, 'How to Make Salve or Balms 101: Simple Flexible Recipe' (22/02/2023, https://homesteadandchill.com/make-salve-or-balms-recipe-101/) — balm card, a general method naming no plant (owner 02/12/2026: 'add the balm from now on every time we have an oil recipe'); bought essential oils, vitamin E and healing wording left out, retrieved 02/12/2026."
     ],
     "summary" : {
       "sources" : [
@@ -58354,6 +58615,36 @@
         ],
         "warnings" : [
           "The essential oil can cause skin irritation."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Sherra V., The Lost Herbs, 'Oregano' (https://thelostherbs.com/oregano/) — names Origanum vulgare; restated, infection, wound and skin-condition claims left out, retrieved 02/12/2026",
+            "Simply Beyond Herbs, 'How to make Oregano Oil at home' (https://simplybeyondherbs.com/how-to-make-oregano-oil/) — names Origanum vulgare; restated, medical uses and its pregnancy line left out, retrieved 02/12/2026"
+          ],
+          "text" : "Infused oil: put dried oregano leaves in a clean, sterile glass jar, about 1 part leaves to 3 parts olive oil, making sure the leaves are completely covered. Leave it 1 to 2 weeks in a warm, sunny spot, shaking gently every day, or 2 to 4 weeks somewhere cool and dark, then strain through a cloth or fine sieve. Fresh leaves should be dried or wilted first. Use it on the skin or in salves."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Sherra V., The Lost Herbs, 'Oregano' (https://thelostherbs.com/oregano/) — names Origanum vulgare; restated, infection, wound and skin-condition claims left out, retrieved 02/12/2026",
+            "Simply Beyond Herbs, 'How to make Oregano Oil at home' (https://simplybeyondherbs.com/how-to-make-oregano-oil/) — names Origanum vulgare; restated, medical uses and its pregnancy line left out, retrieved 02/12/2026"
+          ],
+          "text" : "Leaves, dried; fresh leaves are wilted first."
+        },
+        "recipes" : [
+          {
+            "method" : "A general salve method for any infused oil; the page names no plant. Use the infused oil made as above. For a standard salve, about 240 ml (1 cup) infused oil to 28 g (¼ cup) beeswax pastilles or shavings; use 3 parts oil to 1 of beeswax by volume for a firm balm, 4 for a standard salve and up to 5 for a soft one. A tablespoon or two of shea, cocoa or mango butter makes it creamier and a little softer. Put the oil, wax and any butter in the top of a double boiler, or a heatproof bowl over a pan, with enough water in the lower pan to touch its base, and heat, stirring now and then, until everything has melted. Leave it uncovered: condensation dripping in spoils the salve. Take it off the heat and pour it while hot into tins or jars, re-warming it if it starts to set. Leave it to cool and harden for several hours or overnight before putting the lids on. Makes just over 250 ml.",
+            "sourceURL" : "https://homesteadandchill.com/make-salve-or-balms-recipe-101/",
+            "title" : "Oregano balm"
+          }
+        ],
+        "warnings" : [
+          "Patch-test a small amount on the skin and wait 24 hours: itching or hives mean you are sensitive to it."
         ]
       }
     ],
@@ -60009,7 +60300,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -60106,7 +60398,8 @@
       "Owner photo swap 12/11/2026: peppermint-3 (observation 205494160, bergamot mint form) removed and -1 and -2 replaced, and -6 added, by the owner; checked against the iNaturalist API (12/11/2026), all research grade, wild (not captive), New Zealand, taxon Mentha × piperita, licence as credited: -6 = observation 290290344 (CC0, Lake Ōkareka, Rotorua, 17/06/2025); -1 = observation 198867677 (Alice Shanks, CC BY, The Groynes, Christchurch, 10/02/2024, 'Smells of pepermint (not spearmint or mint- mint)'); -2 = observation 41807184 (Chris Ecroyd, CC BY, Richmond, 10/04/2020, 'Very common along this stream bank'). Captions written for -6, -1 and -2 from what each shows; the rounded heads in -2 are not given a variety, as the observation is at species level. The 04/11/2026 photo line describes the earlier set.",
       "Other uses, leads re-read 27/11/2026: Plants For A Future 'Mentha x piperita vulgaris' (Other Uses: oil 'an ingredient of oral hygiene preparations, toiletries', leaves 'an ingredient of pot-pourri', formerly a strewing herb, 'repels insects, rats') and Kahikatea Farm 'Mint Peppermint' (grown near grain stores and chook runs against rodents) give no part-and-method, so none is written. The One Hundred Dollars list's 'Peppermint — green' is a common name with no part or method and is not enough. The planned dye kind is not supported. Months not applicable.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q51 craft from Plants For A Future, 'Mentha x piperita vulgaris'; Kahikatea Farm (PFAF and Kahikatea Farm read (Kahikatea also: a pot on the seed bench deters mice; not used).)",
-      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye — kept as leads in docs/plans/useful-plants.md, off the entry until written."
+      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. Balm card from Deanna Talerico, Homestead and Chill, 'How to Make Salve or Balms 101: Simple Flexible Recipe' (22/02/2023, https://homesteadandchill.com/make-salve-or-balms-recipe-101/) — balm card, a general method naming no plant (owner 02/12/2026: 'add the balm from now on every time we have an oil recipe'); bought essential oils, vitamin E and healing wording left out, retrieved 02/12/2026."
     ],
     "summary" : {
       "sources" : [
@@ -60143,6 +60436,36 @@
         ],
         "warnings" : [
           "In large quantities, especially as the extracted essential oil, this plant can cause miscarriage and should not be used by pregnant women."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Vanessa Dixon, Simply Natural Nessa, 'How to Make Peppermint Infused Oil for Skin' (https://simplynaturalnessa.com/peppermint-infused-oil/) — peppermint; restated, US cups converted; acne, eczema, bite and muscle claims and the bought essential oil left out, retrieved 02/12/2026",
+            "Tamara White, Homestead How-To, 'Homemade Peppermint Infused Oil' (https://homesteadhow-to.com/homemade-peppermint-infused-oil/) — peppermint; restated, headache and muscle claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Infused oil: crush about 125 ml (½ cup) dried peppermint leaves gently with the back of a spoon, put them in a glass jar and cover them completely with about 500 ml olive oil (or a jar half full of leaves, topped up with oil). Seal it and leave it on a warm windowsill for 2 to 4 weeks, shaking it every few days, then strain through a cloth and squeeze out the rest. It is a scented infused oil, not an essential oil, and keeps about a year. Use it on the skin or as the base of salves and creams."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Vanessa Dixon, Simply Natural Nessa, 'How to Make Peppermint Infused Oil for Skin' (https://simplynaturalnessa.com/peppermint-infused-oil/) — peppermint; restated, US cups converted; acne, eczema, bite and muscle claims and the bought essential oil left out, retrieved 02/12/2026",
+            "Tamara White, Homestead How-To, 'Homemade Peppermint Infused Oil' (https://homesteadhow-to.com/homemade-peppermint-infused-oil/) — peppermint; restated, headache and muscle claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Leaves, dried."
+        },
+        "recipes" : [
+          {
+            "method" : "A general salve method for any infused oil; the page names no plant. Use the infused oil made as above. For a standard salve, about 240 ml (1 cup) infused oil to 28 g (¼ cup) beeswax pastilles or shavings; use 3 parts oil to 1 of beeswax by volume for a firm balm, 4 for a standard salve and up to 5 for a soft one. A tablespoon or two of shea, cocoa or mango butter makes it creamier and a little softer. Put the oil, wax and any butter in the top of a double boiler, or a heatproof bowl over a pan, with enough water in the lower pan to touch its base, and heat, stirring now and then, until everything has melted. Leave it uncovered: condensation dripping in spoils the salve. Take it off the heat and pour it while hot into tins or jars, re-warming it if it starts to set. Leave it to cool and harden for several hours or overnight before putting the lids on. Makes just over 250 ml.",
+            "sourceURL" : "https://homesteadandchill.com/make-salve-or-balms-recipe-101/",
+            "title" : "Peppermint balm"
+          }
+        ],
+        "warnings" : [
+
         ]
       }
     ],
@@ -61903,7 +62226,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Pink jasmine",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Knox, Johanna. A Forager's Treasury (2013), pp. 96–97 'Jasmine' (common and pink jasmine), restated",
@@ -61981,7 +62304,7 @@
       }
     ],
     "plannedUses" : [
-
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -62032,7 +62355,8 @@
       "Lamiales round 12/11/2026: star jasmine warning added (it travels with the tea claim from the same source). Knox 2013, p. 98, 'Star jasmine — a warning' (the owner's book, restated): 'not a true jasmine … a member of the dogbane family — Apocynaceae. It's not known to be edible, and may be toxic. Don't confuse it with jasmine'; Devon Young, Nitty Gritty Life (cited above) also tells readers to choose Jasminum species, not 'confederate jasmine' (Trachelospermum jasminoides). No lookalike draft: the owner ordered one (12/11/2026), but it fails the NZ presence threshold — iNaturalist NZ 32 research-grade non-captive records, all at street addresses or suburbs (garden plantings); herbarium sheets (CHR 526594 powerpole at a driveway, CHR 480902 cultivated courtyard, AK/NMNZ from grounds and suburban addresses) none wild; Flora of New Zealand vol. IV mentions Trachelospermum only as cultivated. Retrieved 12/11/2026.",
       "Owner decision 12/11/2026 (Lamiales standards check): the star jasmine warning stays (owner chose 'Keep the warning').",
       "Nightshades fill round 13/11/2026: reverse card on pink-jasmine, risk 'unknown' → 'edible': Japanese honeysuckle is careRequired (flowers eaten), so eating it in error is the 'edible' risk. Owner decision.",
-      "Wikipedia review re-confirmed 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): article edit history read at https://en.wikipedia.org/w/index.php?title=<article>&action=history, retrieved 21/11/2026 — 'Jasminum polyanthum' was last edited 12/06/2026 (revision 1358948112), before the 12/11/2026 review, so that review was made against today's text. The dated review stands; no change."
+      "Wikipedia review re-confirmed 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): article edit history read at https://en.wikipedia.org/w/index.php?title=<article>&action=history, retrieved 21/11/2026 — 'Jasminum polyanthum' was last edited 12/06/2026 (revision 1358948112), before the 12/11/2026 review, so that review was made against today's text. The dated review stands; no change.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -62048,7 +62372,32 @@
       "text" : "Jasminum polyanthum (Chinese: 多花素馨; pinyin: Duōhuāsùxīn), the many-flowered jasmine, pink jasmine, or white jasmine, is a species of flowering plant in the olive family Oleaceae, native to China and Myanmar.\nThe plant is native to the mountainous areas of Southwest China, particularly Guizhou, Sichuan and Yunnan, as well as Myanmar.\nIt lives in valleys and forests at elevations between 1,400 and 3,000 m.\nIn New Zealand it is naturalised in the North Island: North Auckland, Auckland, Bay of Plenty (Opotiki district), Gisborne. Jasminum polyanthum is now the most commonly cultivated species in New Zealand and thrives in all but the colder North Island and South Island areas. The vines are often very rampant and layer themselves extensively, and so spread over some distance, e.g., about a hectare of low forest between Waiwera and Warkworth is reported to be mostly covered by this species. However, unlike the Italian jasmine, Jasminum polyanthum is intolerant of more than a few degrees of frost and only grows vigorously in warm areas.\nThis species of jasmine spreads rapidly as it can grow from any small section of stem material. The stems layer profusely and runners spread long distances. It is highly shade tolerant and can flower under a full canopy. It forms dense ground cover, preventing the growth of native seedlings, and smothers all other vegetation up to mid-canopy level.\nAuckland's Regional Pest Management Plan lists it for sustained control across the whole region (Auckland Council, restated).\nOther names in New Zealand: jasmine, climbing jasmine (NZPCN, Biota of New Zealand); nurseries also sell it as winter jasmine, a name used for other jasmines too.\nIt was recorded as naturalised in New Zealand in 1980 and can live 15 to 20 years in the wild (Bay of Plenty Regional Council). Seed was once rare here but is now found on plants in some areas, and birds spread it (NZPCN); most spread is from stem pieces dumped in green waste from gardens, roadsides, vacant land, cemeteries and bush tracks (Bay of Plenty Regional Council, restated). Bush or a backyard full of it does not support native birds and other wildlife (Pest Free Kaipātiki).\nThe Bay of Plenty lists it as an advisory pest: the council does not enforce its control, which is left to landowners (Bay of Plenty Regional Council, restated)."
     },
     "uses" : [
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Jane Wrigglesworth, NZ Lifestyle Block, 'How to turn garden plants and weeds into perfume' (https://ourwayoflife.co.nz/turn-garden-plants-weeds-perfume/) — names Jasminum polyanthum; restated (Hermitage Oils' account of a cold enfleurage, and NZ perfumers on enfleurage and on picking the flowers to slow the weed's spread); the alcohol washing step not used, retrieved 02/12/2026",
+            "Roxana Villa, Illuminated Perfume, 'Jasmine Enfleurage' (02/03/2012, https://journal.illuminatedperfume.com/2012/03/jasmine-enfleurage.html) — names Jasminum polyanthum; restated, retrieved 02/12/2026"
+          ],
+          "text" : "Scented fat (pomade) by cold enfleurage: spread a very thin layer of shea butter, or set coconut oil, over a tray or shallow glass dish. Lay the dry flowers face down on it and cover the dish to hold in the scent. After 1 to 3 days, when the flowers are spent, lift them off and lay on fresh ones, and keep repeating — up to about 20 changes — until the fat smells strongly of jasmine. No heat is used, because heat spoils the delicate scent. The pomade is used as it is, or worked into a body butter. It takes a lot of time and flowers; picking the flowers also helps slow the spread of this weed."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Jane Wrigglesworth, NZ Lifestyle Block, 'How to turn garden plants and weeds into perfume' (https://ourwayoflife.co.nz/turn-garden-plants-weeds-perfume/) — names Jasminum polyanthum; restated (Hermitage Oils' account of a cold enfleurage, and NZ perfumers on enfleurage and on picking the flowers to slow the weed's spread); the alcohol washing step not used, retrieved 02/12/2026",
+            "Roxana Villa, Illuminated Perfume, 'Jasmine Enfleurage' (02/03/2012, https://journal.illuminatedperfume.com/2012/03/jasmine-enfleurage.html) — names Jasminum polyanthum; restated, retrieved 02/12/2026"
+          ],
+          "text" : "Freshly opened flowers, picked in the evening when the scent is strongest, and quite dry."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "Its record as food is thin: two sources give the flowers for scenting tea, and no toxicity study of this species was found. It is also described as not edible, and as able to cause stomach problems when used for tea; neither claim is backed by a study. Jasmine tea is usually made with Arabian jasmine (Jasminum sambac), a different species. Use the flowers only to scent tea, not as a food in their own right.",
@@ -65706,7 +66055,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Quince",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Useful Temperate Plants, 'Cydonia oblonga' (Ken Fern, CC BY-NC-SA, restated)",
@@ -65807,7 +66156,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -65905,7 +66255,8 @@
       "Other uses 27/11/2026: Plants For A Future 'Cydonia oblonga' and Useful Temperate Plants re-read: seed-coat mucilage 'used as a gum arabic substitute to add gloss to material' and leaf tannin give no extraction method; aromatic fruit in pot-pourri gives none either. Wikipedia and CONECT-e not re-read for further uses. Months n/a.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q25 craft from Useful Temperate Plants (Read Useful Temperate Plants (temperate.theferns.info). Only pot-pourri use found; no method and no wardrobe/moth statement, so none written. Seed poison hazard concerns eating seed, not applied.)",
       "Card 29/11/2026: quince ↔ apple (new entry), each test from the Flora of New Zealand vol. IV descriptions of both species; full citations on the apple entry's cards line.",
-      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (craft)."
+      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (craft).",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -65940,6 +66291,32 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Sew Historically, 'DIY Quince Seed Hair Gel – Victorian Bandoline' (https://www.sewhistorically.com/diy-quince-seed-hair-gel-victorian-bandoline/) — quince seeds; restated, including its quotation of the Encyclopedia of Practical Receipts and Processes (1872) and the author's own trial; drachm and imperial pint converted; recipes with bought cologne not used, retrieved 02/12/2026",
+            "Gardenherbs.org, 'Quince' in Herb Simples (https://www.gardenherbs.org/simples/quince.htm) — 'The Quince (Cydonia)'; restated, retrieved 02/12/2026"
+          ],
+          "text" : "Hair setting lotion (bandoline): boil about 4 g (1 drachm) quince seeds in about 280 ml (½ pint) water for about 10 minutes, until the liquid thickens into a mucilage, and strain. Or soak 1 part seeds in 10 parts water overnight in the fridge, or simmer them about 5 minutes. Touch a very little onto the hair to hold it in place. It goes off quickly, so make only small amounts. Results vary: in one test it held curls no better than water and left a white residue after brushing."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Sew Historically, 'DIY Quince Seed Hair Gel – Victorian Bandoline' (https://www.sewhistorically.com/diy-quince-seed-hair-gel-victorian-bandoline/) — quince seeds; restated, including its quotation of the Encyclopedia of Practical Receipts and Processes (1872) and the author's own trial; drachm and imperial pint converted; recipes with bought cologne not used, retrieved 02/12/2026",
+            "Gardenherbs.org, 'Quince' in Herb Simples (https://www.gardenherbs.org/simples/quince.htm) — 'The Quince (Cydonia)'; restated, retrieved 02/12/2026"
+          ],
+          "text" : "Seeds."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "The seeds are poisonous: use the mucilage on the hair only, never swallow it, and keep it and the seeds away from children."
         ]
       }
     ],
@@ -66810,7 +67187,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Red clover",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Trifolium pratense' (https://pfaf.org/user/Plant.aspx?LatinName=Trifolium+pratense, retrieved 09/11/2026; one source with Useful Temperate Plants; facts restated); Knox, Johanna, A Forager's Treasury (Allen & Unwin, 2013), p. 74, 'Clover' (alsike, red and white clover) — facts restated"
@@ -66939,7 +67316,7 @@
       }
     ],
     "plannedUses" : [
-
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -67052,7 +67429,8 @@
       "Other uses, leads re-read 27/11/2026: nothing written. Plants For A Future 'Trifolium pratense' (Other Uses: 'A yellow dye is obtained from the flowers') names the part but gives no method. Green manure, soil reclamation and undersowing are out of scope. Months left empty because no use was written.",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): dye: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Ken Fern / PFAF, 'Plants For A Future, Trifolium pratense (Other Uses)', https://pfaf.org/user/Plant.aspx?LatinName=Trifolium+pratense; Leena, Riihivilla blog, 'Dyeing with yarrow and its lightfastness', https://riihivilla.blogspot.com/2012/04/dyeing-with-yarrow-and-its.html; Last Minute Laura (no author), 'How to Dye Yarn with Turkey Tail Mushrooms and Wildflowers', https://lastminutelaura.ca/articles/yarn-dyeing-turkey-tail-mushrooms-wildflowers/; The Plant Lady, 'Natural Dye Table', https://www.theplantlady.net/resources/Natural%20Dye%20Table.pdf",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -67061,7 +67439,41 @@
       "text" : "Red clover (Trifolium pratense) is a perennial clover of the pea family (Fabaceae), native from Europe to western Asia and North Africa, and naturalised in New Zealand.\nIn New Zealand: North Island; South Island: common to abundant throughout; Stewart Island: Halfmoon Bay, South-West Muttonbird Islands; Kermadec, Chatham and Campbell Islands. Naturalised from Europe to western Asia and North Africa, first recorded in 1867. Red clover is widely cultivated and there are several described varieties and many cultivars. There is some variability within New Zealand naturalised material in hairiness, leaflet shape, flower colour, and calyx teeth length."
     },
     "uses" : [
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Homespun Seasonal Living, 'How to Make Your Own Red Clover Salve' (https://homespunseasonalliving.com/red-clover-lip-balm/) — names Trifolium pratense; restated, ounces and US cups converted, retrieved 02/12/2026",
+            "Hawk Point HomeStead, 'Red Clover Salve Recipe - Plus Many Benefits for the Skin' (https://hawkpointhomestead.com/red-clover-salve-recipe-plus-many-benefits-for-the-skin/) — red clover; restated, US cups converted, skin-benefit claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Infused oil: crumble dried blossoms into a clear glass jar, cover them with oil so they stay submerged, close it and leave in a cupboard for 4 to 6 weeks, shaking now and then, then strain. For a quicker oil, warm the jar of flowers and oil in a double boiler on low for about 2 hours. Fresh blossoms can be used instead (about a third more by volume), but watch closely for mould. The oil is melted with beeswax and shea butter into a salve (see the recipes). Use within a year."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Homespun Seasonal Living, 'How to Make Your Own Red Clover Salve' (https://homespunseasonalliving.com/red-clover-lip-balm/) — names Trifolium pratense; restated, ounces and US cups converted, retrieved 02/12/2026",
+            "Hawk Point HomeStead, 'Red Clover Salve Recipe - Plus Many Benefits for the Skin' (https://hawkpointhomestead.com/red-clover-salve-recipe-plus-many-benefits-for-the-skin/) — red clover; restated, US cups converted, skin-benefit claims left out, retrieved 02/12/2026"
+          ],
+          "text" : "Flower heads (blossoms), dried and crumbled; fresh ones can be used but go mouldy more easily."
+        },
+        "recipes" : [
+          {
+            "method" : "Infuse 60 ml (¼ cup) crumbled dried red clover blossoms in 125 ml (½ cup) oil for 4 to 6 weeks, then strain. Weigh 57 g of the infused oil, 28 g shea butter and 21 g beeswax into a double boiler and warm gently until everything has melted, then pour into tins or jars and leave to set. Use within a year.",
+            "sourceURL" : "https://homespunseasonalliving.com/red-clover-lip-balm/",
+            "title" : "Red clover salve"
+          },
+          {
+            "method" : "For each 250 ml (1 cup) red clover infused oil, add 30 ml (2 tablespoons) beeswax and 15 ml (1 tablespoon) shea butter. Warm in a double boiler, stirring until the beeswax and shea butter have melted, then pour into small tins and leave to set.",
+            "sourceURL" : "https://hawkpointhomestead.com/red-clover-salve-recipe-plus-many-benefits-for-the-skin/",
+            "title" : "Soft red clover salve"
+          }
+        ],
+        "warnings" : [
+          "Don't use it if you are allergic to red clover in any form."
+        ]
+      }
     ],
     "warnings" : [
       "Red clover may slow blood clotting. Take care with it if you have a bleeding disorder or take medicines that slow clotting.",
@@ -67574,7 +67986,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Red raspberry",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Useful Temperate Plants, 'Rubus idaeus' (CC BY-NC-SA 3.0)"
@@ -67659,7 +68071,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -67722,7 +68135,8 @@
       "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
       "Play dough 02/12/2026 (owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible', then '1 yes' to a round searching for play-dough pages that name each plant): craft use from Ruth Grimes, Playdough Activities (UK), 'Raspberry dye recipe for sensory playdough activities' (23/08/2017; 'raspberries', species not named) — bright pink, simmered and blended berries, cooked dough; restated. Not used: Minieco 'Natural dye for homemade playdough' (Kate, 16/07/2010, also on Instructables) — its raspberry dough's colour is shown only in a photo; the scented-oil option. Months [] (no NZ source dates the fruit for this use). Re-drafted for the use review (the entry was shipped).",
       "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766).",
-      "Other uses reviewed 02/12/2026: craft use (play dough) (1 recipe card) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature)."
+      "Other uses reviewed 02/12/2026: craft use (play dough) (1 recipe card) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature).",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review."
     ],
     "summary" : {
       "sources" : [
@@ -67758,6 +68172,41 @@
         ],
         "warnings" : [
           "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Apothecary Greens, 'DIY: Raspberry Leaf facial toner' (07/2014, https://apothecarygreens.blogspot.com/2014/07/diy-raspberry-leaf-facial-toner.html) — red raspberry leaves; restated, US cups converted, scar and sunburn claims left out, retrieved 02/12/2026",
+            "Janice Cox, Natural Beauty at Home, 'Natural Beauty with Rubus' (04/08/2021, https://www.naturalbeautyathome.com/single-post/natural-beauty-with-rubus) — 'Raspberry Leaf Astringent'; restated, US cups converted, retrieved 02/12/2026"
+          ],
+          "text" : "Leaf toner: leaves steeped in boiling water or in cider vinegar, strained and kept in a bottle, then wiped over the face with a cotton pad after cleansing; it suits oily skin (see the recipes)."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Apothecary Greens, 'DIY: Raspberry Leaf facial toner' (07/2014, https://apothecarygreens.blogspot.com/2014/07/diy-raspberry-leaf-facial-toner.html) — red raspberry leaves; restated, US cups converted, scar and sunburn claims left out, retrieved 02/12/2026",
+            "Janice Cox, Natural Beauty at Home, 'Natural Beauty with Rubus' (04/08/2021, https://www.naturalbeautyathome.com/single-post/natural-beauty-with-rubus) — 'Raspberry Leaf Astringent'; restated, US cups converted, retrieved 02/12/2026"
+          ],
+          "text" : "Leaves, fresh or dried."
+        },
+        "recipes" : [
+          {
+            "method" : "Put 250 ml (1 cup) dried or fresh red raspberry leaves in a heatproof jar, pour over 250 ml boiling water and stir, then add 60 ml vodka or cider vinegar to keep it. Leave in a dark place for at least 4 hours and up to a week, then strain through muslin into small dark bottles. Wipe over the face with a cloth or cotton pad after cleansing, let it dry, then use moisturiser and sunscreen as usual. With vodka it keeps up to 2 years; with vinegar, about half as long.",
+            "sourceURL" : "https://apothecarygreens.blogspot.com/2014/07/diy-raspberry-leaf-facial-toner.html",
+            "title" : "Raspberry leaf toner"
+          },
+          {
+            "method" : "Makes about 120 ml. 30 ml (2 tablespoons) dried raspberry leaves or 80 ml (⅓ cup) fresh; 60 ml cider vinegar; 60 ml rose water or distilled water. Leave the leaves in the vinegar in a glass or ceramic bowl overnight. In the morning strain out the leaves, stir in the rose water and bottle it. Apply with a clean cotton ball after cleansing, then splash with cool water and pat dry.",
+            "sourceURL" : "https://www.naturalbeautyathome.com/single-post/natural-beauty-with-rubus",
+            "title" : "Raspberry leaf astringent"
+          }
+        ],
+        "warnings" : [
+
         ]
       }
     ],
@@ -93497,7 +93946,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -93590,7 +94040,8 @@
       "Other uses, leads re-read 27/11/2026: nothing written. Plants For A Future and Useful Temperate Plants 'Thymus vulgaris' (one database) give essential oil used in perfumery, soaps, toothpastes and mouthwashes (no method), leaves dried for pot-pourri (drying only, no method for making it), dried flowers to repel moths (put to the owner), and fungicide, mildew and varroa uses (out of scope). Auckland Botanic Gardens 'Thymus vulgaris' (re-read) is a garden description with no craft use; the NZ Geographic page returned almost no text and the Wild Dispensary page could not be reached. Months left empty because no use was written.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q68 craft from Plants For A Future, 'Thymus vulgaris' (Read PFAF 'Thymus vulgaris' as named in the question (garden thyme, not the wild-thyme species itself). Known Hazards cover oil and internal use only, so no warning for this use. Left out: pot-pourri, essential oil, fungicide and cabbage root fly lines.)",
       "Planned uses corrected 28/11/2026 (owner: 'I think the Fibre in the resources ... double check'): 'fibre' was planned by Tools/use_leads.py matching a word in a plan lead that is not a fibre use (a textile or paper named as what a dye was used on, clothes or clothing, a stringed instrument, papers to read, or fronds lining a cooking basket); no lead for this entry gives a fibre use, so fibre is no longer planned. Planned uses now: craft, cosmetics.",
-      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written."
+      "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
+      "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out."
     ],
     "summary" : {
       "sources" : [
@@ -93631,6 +94082,32 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Nature & Garden, 'Thyme health benefits: infusions, gargles and cautions' (https://www.nature-and-garden.com/health/thyme-health-benefits.html) — names Thymus vulgaris; restated, retrieved 02/12/2026",
+            "Mary, Beauty Cooks Kisses, 'Want a DIY Thyme Hair Rinse Remedy for Dandruff?' (2011, https://www.beautycookskisses.com/2011/08/want-natural-homemade-remedy-for.html) — thyme; restated, US cups converted, dandruff claim left out, retrieved 02/12/2026"
+          ],
+          "text" : "Hair rinse: boil a generous handful of dried thyme (or about 60 ml / 4 heaped tablespoons; twice that of fresh) in about 500 ml water, simmer uncovered until reduced by about half, then strain and cool. After shampooing pour about a cupful through the hair and massage it into the scalp, and leave it in until the next wash. Make it fresh each time; leftovers keep in the fridge a day or two."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Nature & Garden, 'Thyme health benefits: infusions, gargles and cautions' (https://www.nature-and-garden.com/health/thyme-health-benefits.html) — names Thymus vulgaris; restated, retrieved 02/12/2026",
+            "Mary, Beauty Cooks Kisses, 'Want a DIY Thyme Hair Rinse Remedy for Dandruff?' (2011, https://www.beautycookskisses.com/2011/08/want-natural-homemade-remedy-for.html) — thyme; restated, US cups converted, dandruff claim left out, retrieved 02/12/2026"
+          ],
+          "text" : "Leafy sprigs, fresh or dried."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Anyone sensitive to mint-family plants (oregano, rosemary, mint) may react to thyme. Patch-test on a small area of skin first and wait a day before using it more widely."
         ]
       }
     ],
