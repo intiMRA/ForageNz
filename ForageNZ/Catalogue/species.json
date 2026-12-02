@@ -35596,7 +35596,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -35666,7 +35666,9 @@
       "Lamiales standards check 12/11/2026: habitat — doubled space after 'wasteland.' removed (typo; the double space is in Wikipedia's source text).",
       "Lamiales standards check 12/11/2026: summary — Wikipedia's North American weed sentences ('aggressive invasive weed of woodlands and lawns in some parts of North America … invasive in some U.S. states … choking out native wildflowers') cut: they are an overseas account and read as New Zealand pest status, which is not true here (NZ Organisms Register 28/10/2026: exotic, present, not on DOC's weeds list (SfC 340) or in any regional pest management plan). The New Zealand paragraph (Flora of New Zealand, Biota of New Zealand) already covers New Zealand. The next sentence ('Part of the reason for its wide distribution is its rhizomatous method of reproduction.') stays. Prefer-NZ-sources rule.",
       "Wikipedia review 12/11/2026: Wikipedia 'Glechoma hederacea' re-read (raw, retrieved 12/11/2026). It is cited on summary, habitat, edibleParts and preparation (and the horse and pulegone warnings). summary — the first sentence, 'European settlers carried it around the world…' and the rhizome sentence are still in the article; the North American weed sentences are proposed for cutting (see fix; NZ status is covered by Flora and the NZOR line). habitat — 'thrives in moist shaded areas, but also tolerates sun very well. It is a common plant in grasslands and wooded areas or wasteland. It also thrives in lawns and around buildings, since it survives mowing.' is still in the article; Flora of New Zealand ('Usually in shady places below trees and around buildings.') covers the shade, trees and buildings but not sun tolerance, grassland, waste ground or lawns, so it stays (it backs the grassland, disturbed and urban tags); nothing contradicts it. edibleParts and preparation — 'The pre-bloom leaves can be cooked as a vegetable or made into tea' is still in the article and agrees with Useful Temperate Plants, Unruly Gardening, Totally Wild UK and NatureGate; no NZ source covers it. warnings — 'believed to be toxic to livestock, particularly horses' and the 1/30th pulegone figure (Barnes et al. 2002) are still in the article, with USDA NRCS naming horses only. Recheck notes: PFAF 'Glechoma hederacea' re-read 12/11/2026 — 'Known Hazards' (caution; might be toxic to horses; avoid if pregnant as abortifacient; epilepsy; kidney disease) and Edible Uses still match the existing PFAF lines on edibleParts and warnings, so no new PFAF line; Herbal Reality independently gives the pregnancy/breast-feeding advice (see the warnings line), so the pregnancy warning is not single-source; iNaturalist NZ research-grade wild counts re-fetched 12/11/2026 unchanged in pattern (every month present), months [] (evergreen leaves) stands.",
-      "Wikipedia review re-confirmed 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): article edit history read at https://en.wikipedia.org/w/index.php?title=<article>&action=history, retrieved 21/11/2026 — 'Glechoma hederacea' was last edited 01/09/2026 (revision 1372702576), before the 12/11/2026 review, so that review was made against today's text. The dated review stands; no change."
+      "Wikipedia review re-confirmed 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): article edit history read at https://en.wikipedia.org/w/index.php?title=<article>&action=history, retrieved 21/11/2026 — 'Glechoma hederacea' was last edited 01/09/2026 (revision 1372702576), before the 12/11/2026 review, so that review was made against today's text. The dated review stands; no change.",
+      "Uses sweep 03/12/2026 (owner 03/12/2026: 'yeah add it find the info', to the ground ivy dye found in the sweep): dye written from two pages naming Glechoma hederacea — KnittyVet 'Dye Project #3: Creeping Charlie (part 1/2)' (a little over 2 oz of flowering leaves and stems, stainless pot, simmered covered half an hour, left about 5 hours; a few splashes of iron water gave olive green in 15 minutes; baking soda gave light yellow) and Lisa Ackerman, Lil Fish Studios (alum on all fibres: subtle minty green on cotton, slightly yellow-green on wool and silk). KnittyVet's mordant and dye temperatures are only in a photographed journal page, so they are not written. Iron written with Botanical Colors' handling note. KnittyVet's part 2 was not found.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'yeah add it'). Written use: dye (KnittyVet; Lisa Ackerman, Lil Fish Studios; Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -35678,7 +35680,33 @@
       "text" : "Glechoma hederacea is an aromatic, perennial, evergreen creeper of the mint family Lamiaceae.\nEuropean settlers carried it around the world, and it has become a well-established introduced and naturalized plant in a wide variety of localities. Part of the reason for its wide distribution is its rhizomatous method of reproduction.\nIn New Zealand it was first recorded wild in 1878 and grows locally in many places in the southern North Island and the South Island, and at Halfmoon Bay on Stewart Island. It is commonly grown in gardens, often as a variegated form, which occasionally grows wild too. No seed has been found on New Zealand plants.\nIt is also called alehoof, gill-over-the-ground, field balm and run-away robin, and creeping Charlie; the brewing names come from its use in ale before hops. Seed rarely forms even where it is native: a patch may be a single plant spread by its runners, and the flowers need pollen from another plant."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "KnittyVet, 'Dye Project #3: Creeping Charlie (part 1/2)' (18/05/2017; names Glechoma hederacea, 'ground ivy'), https://knittyvet.com/2017/05/18/dye-project-3-creeping-charlie-part-12/, retrieved 03/12/2026 — restated; 2 oz converted",
+            "Lisa Ackerman, Lil Fish Studios, 'dyeing with Creeping Charlie - glechoma hederacea' (05/2012), https://lilfishstudios.blogspot.com/2012/05/dyeing-with-creeping-charlie-glechoma.html, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no ground ivy — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Ground ivy gives soft greens. On alum-mordanted fibre it has given a slightly yellow-green on wool and silk and a subtle minty green on cotton. Cover the leaves and stems with water in a stainless steel pot, simmer them covered for half an hour and leave them to stand for about 5 hours, then strain. In one test about 60 g of the plant dyed a small skein; a few splashes of iron water in the bath turned it olive green within 15 minutes, and a pinch of baking soda turned a sample light yellow. Keep the pot for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "KnittyVet, 'Dye Project #3: Creeping Charlie (part 1/2)' (18/05/2017; names Glechoma hederacea, 'ground ivy'), https://knittyvet.com/2017/05/18/dye-project-3-creeping-charlie-part-12/, retrieved 03/12/2026 — restated; 2 oz converted",
+            "Lisa Ackerman, Lil Fish Studios, 'dyeing with Creeping Charlie - glechoma hederacea' (05/2012), https://lilfishstudios.blogspot.com/2012/05/dyeing-with-creeping-charlie-glechoma.html, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Leaves and stems, picked as the plant flowers or is about to."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
       "It is poisonous to horses that eat a lot of it, fresh or in hay: they sweat, drool, breathe with difficulty and sometimes get fluid on the lungs. Keep horses off it. No other livestock are known to be affected.",
