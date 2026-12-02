@@ -1143,3 +1143,23 @@ Owner 03/12/2026: 'do another sweep and see if you can find any interesting/usef
 | White clover | Leaves dyed wool yellow | NordGen plant portrait | No method |
 | Poroporo | Blue dye (Wall & Cranwell 1943) | NRW | No part or method |
 **Re-run first** (from the batch agents' entry and plan checks): California poppy, foxglove, Japanese cedar room scent, great bindweed, ivy-leaved toadflax, red deadnettle, stock, honesty, Himalayan honeysuckle, bell heather, moth mullein, field woundwort, mouse-ear hawkweed, flowering currant, giant and Bohemian knotweed, Oregon grape, Darwin's barberry, water pepper, feijoa, nasturtium, honey locust, tree privet, ornamental cherries, Indian strawberry, rowan. **At risk, skipped:** hard beech, black tree fern, mountain cabbage tree, native ice plant, tūrutu, NZ dock, bush nettle, snowdrop woodsorrel, microseris, bog yellow-cress, shore spleenwort, pōhutukawa, horopito, taupata, scrambling fuchsia, tūtunawai, three coprosmas, snowberries, kohia, pātōtara.
+
+**Sweep finished 03/12/2026** (waves 1, aa–an and four re-runs of budget-skipped species; reports in the session scratchpad). Written along the way: red deadnettle dye, Oregon grape root dye, ground ivy dye, mahonia stem dye (Japanese mahonia, leatherleaf mahonia, mountain grape, barberry, Oregon grape). **Further leads, one source or hint only (not written):**
+| Entry | Lead | Source | Why not written |
+|---|---|---|---|
+| Strawberry tree | Leaves on unmordanted fibre, iron → grey; fruit with iron → black-grey | Cozy Memories, Naturally Dyeing (28/01/2013); Cambridge University Botanic Garden 'Botanic Dyes' (fruit pigment) | No amounts; the Cambridge recipe is a paint pigment |
+| Foxglove | Petals, about 600 g per skein, overnight steep, alum → pea-pod green | An Impartation of Color | One dyer, another could not repeat it; poisonous |
+| Japanese cedar | Sugidama ball of leaf tips | sake-world.com; SAKETIMES | No amounts |
+| Flowering currant | Berries + alum → purple paint | Cambridge University Botanic Garden | A pigment, not a fabric dye |
+| Great bindweed | Stems coiled, dried, soaked for basketry | Shane Waltener, weeklyweaves (2012) | 'Bindweed', species not named |
+| Green sea fingers | Seaweed paper (cut, cooked with soda ash, pulped, pulled) | Megan Singleton, Paperslurry (03/07/2013) | One method page |
+| Black passionfruit | Vine prunings coiled, dried and soaked for baskets | Craft School Oz (25/03/2024) | Generic vine method |
+| Black nightshade | Crushed ripe berries → purple ink that fades | Celine Cardineau (Substack) | One page, no recipe |
+| Brush cherry | Pruned leaves boiled 2 h → yellow/gold paper | tuesday63 LiveJournal (19/09/2009) | Anonymous |
+| Soap aloe | Leaf sap lathers as a soap substitute | ecomandurban; Guildford Cycads | Authorless pages |
+| Slippery jack | Oven-dried caps' yellow drip; yellow, orange with washing soda, brown with iron | NaKIN blog (30/08/2012) | No amounts |
+| White clover | Pale yellow on alum wool | Morning Chores; NordGen; Jefferson Patterson Park | No method |
+| Herb robert | Whole plant, greenish gold | Cozy Memories (12/05/2011) | No amounts; colour conflicts with PFAF brown |
+| Shining karamū, karamū | Yellow from bark or wood, no mordant | NRW (Hamilton 1899); Herb Federation | No method |
+| Tūtū | Blue-black bark and wood dye | NRW | No method; toxic |
+| Antarctic beech | Leaves, flowers, bark used as dyes in Patagonia | Tandfonline 2023 (Salinas & Uribe 2021) | Not read; no method |
