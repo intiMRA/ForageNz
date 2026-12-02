@@ -1048,3 +1048,12 @@ contact dermatitis), celery, flowering quince, shining gum, snow gum, Greek fir,
 kahikatea (records medicinal), harakeke (no trusted cosmetic record), toropapa, blackcurrant, sea fig, sweet briar (no home method
 naming the species), hops, stock.
 Norway spruce bath caution (Wildwiesenkind: avoid with heart weakness or broken skin) not written — owner 02/12/2026: 'that is medical'.
+
+## Owner link round, sumac (02/12/2026)
+Seven links. **Staghorn sumac** dye gains an eco-print: Made by Barb (Canada, 2022) steeps dried staghorn sumac leaves as a tannin
+bath and pairs it with iron-dipped cotton (recipe card; iron warning in the black alder wording, utensil note from Shepherd
+Textiles). Food: Along the Grapevine's sumac molasses and fesenjun added as a recipe card (8 of 10). Not used: Botanical Colors
+(bought *Rhus coriaria* bark), Shepherd Textiles (bought *R. chinensis* gall extract), Healthline (poison sumac, not in NZ;
+medical), Regent Park Naturals (soap shop, healing claims, no amounts). **Lead:** Berry Lake Fiber Arts 'Natural dyeing with
+sumac' — berries simmered about 2 hours, alum and cream of tartar, gold-brown on wool, species not named; CAPTCHA-blocked live
+and on Wayback, seen only as a summary, so nothing written.
