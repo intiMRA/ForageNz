@@ -1,0 +1,74 @@
+{
+ "releaseURL": "https://github.com/intiMRA/ForageNz/releases/download/identifier-models-v1/",
+ "files": [
+  {
+   "asset": "BioCLIP2.mlpackage.Data.com.apple.CoreML.model.mlmodel",
+   "path": "BioCLIP2.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+   "bytes": 244311,
+   "sha256": "bf4c6b0a358b956551fb7dcb28fac35acdf310f4b632836e64c8e6333ed11572"
+  },
+  {
+   "asset": "BioCLIP2.mlpackage.Data.com.apple.CoreML.weights.weight.bin",
+   "path": "BioCLIP2.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "bytes": 305877184,
+   "sha256": "545e232d4f3f22ead748145b726fd817319a6c96acc5ad1c3d76f84d689f4946"
+  },
+  {
+   "asset": "BioCLIP2.mlpackage.Manifest.json",
+   "path": "BioCLIP2.mlpackage/Manifest.json",
+   "bytes": 617,
+   "sha256": "223c30afe7eadc32b0e86eff4a7e0435ada04f5124e13d4a7211125138627017"
+  },
+  {
+   "asset": "bioclip2-names.f16",
+   "path": "bioclip2-names.f16",
+   "bytes": 12880896,
+   "sha256": "110b6bc00a515e201ca806fa2065facbf1a8a2fafb8d887d31a09a3f918c2625"
+  },
+  {
+   "asset": "bioclip2-classes.json",
+   "path": "bioclip2-classes.json",
+   "bytes": 1049058,
+   "sha256": "0c0e13475736a5c4389c2b9af4c9913ce837e458ca49aa02d1fc5dde084e2a09"
+  },
+  {
+   "asset": "Waikato.mlpackage.Data.com.apple.CoreML.model.mlmodel",
+   "path": "Waikato.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+   "bytes": 307637,
+   "sha256": "da3b1016f5504e1de1d6dbcff9e4e0666842881b574d0bab73d130a6d4c2d352"
+  },
+  {
+   "asset": "Waikato.mlpackage.Data.com.apple.CoreML.weights.weight.bin",
+   "path": "Waikato.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+   "bytes": 157238464,
+   "sha256": "46ee1ed2b7c12a752d6113574028df18c8dd335636b40a84b3563402b07a3623"
+  },
+  {
+   "asset": "Waikato.mlpackage.Manifest.json",
+   "path": "Waikato.mlpackage/Manifest.json",
+   "bytes": 617,
+   "sha256": "91dc285d716efc7c2423e9974a0ca47d4d57e11c8c1b2f7200c4f1bc37cbb024"
+  },
+  {
+   "asset": "waikato-classes.json",
+   "path": "waikato-classes.json",
+   "bytes": 1067633,
+   "sha256": "017d07f5cafd38a9dee721518b5ab08fcd107f384faf2107527316015f31d8d5"
+  }
+ ],
+ "bioclip": {
+  "package": "BioCLIP2.mlpackage",
+  "names": "bioclip2-names.f16",
+  "classes": "bioclip2-classes.json",
+  "embeddingSize": 768,
+  "logitScale": 100.00000762939453,
+  "resizeShorterEdge": 224,
+  "cropSize": 224
+ },
+ "waikato": {
+  "package": "Waikato.mlpackage",
+  "classes": "waikato-classes.json",
+  "resizeShorterEdge": 416,
+  "cropSize": 384
+ }
+}

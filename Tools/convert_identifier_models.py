@@ -5,6 +5,8 @@ Plan: docs/plans/plantnet.md, "Implementation steps", step 1. Runs on the Mac on
 
     .venv-bakeoff/bin/python Tools/convert_identifier_models.py convert   # writes .identifier-build/
     .venv-bakeoff/bin/python Tools/convert_identifier_models.py check     # the equivalence gate
+    .venv-bakeoff/bin/python Tools/convert_identifier_models.py release   # release assets + the app's list
+    .venv-bakeoff/bin/python Tools/convert_identifier_models.py phone-cases  # photos for the app's own check
 
 Outputs (gitignored `.identifier-build/`, later uploaded as a ForageNZ GitHub release):
   * BioCLIP2.mlpackage — image (224 x 224 RGB, already resized and centre-cropped) → `embedding`, the
@@ -42,6 +44,15 @@ OUT = ROOT / ".identifier-build"
 GATE_PHOTOS = 300
 GATE_SEED = 20261204
 GATE_TOP1 = 0.99
+# Float16 compute gives an all-zero embedding in the iOS Simulator, and Metal cannot compile the
+# 8-bit weights with Float32 compute (an MLIR assertion that aborts), so BioCLIP 2 runs on the CPU.
+BIOCLIP_COMPUTE_UNITS = "cpuOnly"
+BIOCLIP_RESIZE, BIOCLIP_CROP = 224, 224
+WAIKATO_RESIZE, WAIKATO_CROP = 416, 384
+RELEASE_TAG = "identifier-models-v1"
+RELEASE_URL = f"https://github.com/intiMRA/ForageNz/releases/download/{RELEASE_TAG}/"
+APP_RELEASE_FILE = ROOT / "ForageNZ" / "Identifier" / "identifier-models.json"
+PHONE_CASES = 20
 KINGDOMS = {"Plantae", "Fungi", "Chromista"}
 NAMES_FILE = "bioclip2-names.f16"
 SHA256_SCHEME = ("file: SHA-256 of its bytes; package folder: SHA-256 over its files in sorted relative-path "
@@ -121,14 +132,14 @@ def bioclip_encoder(clf):
     return Encoder(clf.model.visual.float()).eval()
 
 
-def convert_bioclip(weights: str) -> dict:
+def convert_bioclip(weights: str, precision: str) -> dict:
     import coremltools as ct
     import numpy as np
 
     clf, txt, classes = bioclip_names()
     ml = ct.convert(trace(bioclip_encoder(clf), 224), inputs=image_input(224),
                     outputs=[ct.TensorType(name="embedding")], minimum_deployment_target=ct.target.iOS17,
-                    compute_precision=ct.precision.FLOAT16)
+                    compute_precision=ct.precision.FLOAT16 if precision == "fp16" else ct.precision.FLOAT32)
     if weights == "int8":
         config = ct.optimize.coreml.OpLinearQuantizerConfig(mode="linear_symmetric")
         ml = ct.optimize.coreml.linear_quantize_weights(ml, ct.optimize.coreml.OptimizationConfig(config))
@@ -139,6 +150,7 @@ def convert_bioclip(weights: str) -> dict:
     (OUT / NAMES_FILE).write_bytes(np.ascontiguousarray(txt.T).astype("<f2").tobytes())
     save("bioclip2-classes.json", classes)
     return {"file": path.name, "names": NAMES_FILE, "classes": "bioclip2-classes.json", "weights": weights,
+            "precision": precision, "compute_units": BIOCLIP_COMPUTE_UNITS,
             "embedding_size": int(txt.shape[0]), "logit_scale": float(clf.model.logit_scale.exp()),
             "input": {"size": 224, "orientation": "EXIF applied first",
                       "resize": "shorter edge to 224, bicubic, antialiased", "crop": "centre 224",
@@ -207,7 +219,7 @@ def convert_waikato(precision: str) -> dict:
 
 def cmd_convert(args) -> None:
     OUT.mkdir(exist_ok=True)
-    manifest = {"bioclip2": convert_bioclip(args.bioclip_weights), "waikato": convert_waikato(args.waikato_precision)}
+    manifest = {"bioclip2": convert_bioclip(args.bioclip_weights, args.bioclip_precision), "waikato": convert_waikato(args.waikato_precision)}
     for entry in manifest.values():
         for key in ("file", "names", "classes"):
             if key in entry:
@@ -270,7 +282,7 @@ def bioclip_scorers(manifest: dict):
     scale = manifest["logit_scale"]
     shipped = np.frombuffer((OUT / manifest["names"]).read_bytes(), dtype="<f2").astype("float32")
     shipped = shipped.reshape(len(classes), manifest["embedding_size"])
-    model = ct.models.MLModel(str(OUT / manifest["file"]))
+    model = ct.models.MLModel(str(OUT / manifest["file"]), compute_units=ct.ComputeUnit.CPU_ONLY)
 
     def reference(path: Path) -> list[str]:
         with torch.no_grad():
@@ -332,14 +344,78 @@ def cmd_check(_args) -> None:
         sys.exit(f"gate failed: same top-1 must be at least {GATE_TOP1:.0%} for both models")
 
 
+def release_assets(manifest: dict) -> list[tuple[str, str]]:
+    """(release asset name, path under the install folder) for every file the app downloads. A
+    release is flat, so a package's files are named after the package and their path inside it."""
+    assets = []
+    for key in ("bioclip2", "waikato"):
+        package = OUT / manifest[key]["file"]
+        for f in sorted(p for p in package.rglob("*") if p.is_file()):
+            relative = f.relative_to(OUT).as_posix()
+            assets.append((f"{package.name}.{f.relative_to(package).as_posix().replace('/', '.')}", relative))
+        for extra in ("names", "classes"):
+            if extra in manifest[key]:
+                assets.append((manifest[key][extra], manifest[key][extra]))
+    return assets
+
+
+def cmd_release(_args) -> None:
+    """Copies the files to .identifier-build/release/ under their asset names and writes the list the
+    app checks every download against (asset, install path, size, SHA-256) plus the models' settings."""
+    manifest = json.loads((OUT / "manifest.json").read_text())
+    if not all(manifest[k]["gate"]["passed"] for k in ("bioclip2", "waikato")):
+        sys.exit("the equivalence gate has not passed; run check first")
+    staging = OUT / "release"
+    shutil.rmtree(staging, ignore_errors=True)
+    staging.mkdir()
+    files = []
+    for asset, relative in release_assets(manifest):
+        source = OUT / relative
+        shutil.copyfile(source, staging / asset)
+        files.append({"asset": asset, "path": relative, "bytes": source.stat().st_size, "sha256": sha256(source)})
+    bioclip, waikato = manifest["bioclip2"], manifest["waikato"]
+    app = {
+        "releaseURL": RELEASE_URL,
+        "files": files,
+        "bioclip": {"package": bioclip["file"], "names": bioclip["names"], "classes": bioclip["classes"],
+                    "embeddingSize": bioclip["embedding_size"], "logitScale": bioclip["logit_scale"],
+                    "resizeShorterEdge": BIOCLIP_RESIZE, "cropSize": BIOCLIP_CROP},
+        "waikato": {"package": waikato["file"], "classes": waikato["classes"],
+                    "resizeShorterEdge": WAIKATO_RESIZE, "cropSize": WAIKATO_CROP},
+    }
+    APP_RELEASE_FILE.write_text(json.dumps(app, indent=1) + "\n")
+    total = sum(f["bytes"] for f in files) / 1e6
+    print(f"{len(files)} assets ({total:.1f} MB) in {staging.relative_to(ROOT)}; "
+          f"upload them to the {RELEASE_TAG} release. Wrote {APP_RELEASE_FILE.relative_to(ROOT)}")
+
+
+def cmd_phone_cases(_args) -> None:
+    """Writes .identifier-build/phone-cases.json: bake-off photos with the Mac Core ML top 5 of each
+    model, which the app's inference test (run on the simulator, which can read Mac paths) compares
+    against to catch a resize, crop or scoring difference on the phone side."""
+    manifest = json.loads((OUT / "manifest.json").read_text())
+    photos = [p for p in bake.load_json("photos.json") if (bake.PHOTOS / f"{p['obs']}.jpg").exists()]
+    sample = [bake.PHOTOS / f"{p['obs']}.jpg" for p in random.Random(GATE_SEED + 1).sample(photos, PHONE_CASES)]
+    cases = [{"photo": str(path)} for path in sample]
+    for key, scorers in (("bioclip2", bioclip_scorers), ("waikato", waikato_scorers)):
+        _, converted = scorers(manifest[key])
+        for case, path in zip(cases, sample):
+            case[key] = converted(path)
+    save("phone-cases.json", {"cases": cases})
+    print(f"wrote {len(cases)} cases to {(OUT / 'phone-cases.json').relative_to(ROOT)}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="cmd", required=True)
     convert = sub.add_parser("convert")
     convert.add_argument("--bioclip-weights", choices=["fp16", "int8"], default="int8")
+    convert.add_argument("--bioclip-precision", choices=["fp16", "fp32"], default="fp32")
     convert.add_argument("--waikato-precision", choices=["fp16", "fp32"], default="fp32")
     convert.set_defaults(func=cmd_convert)
     sub.add_parser("check").set_defaults(func=cmd_check)
+    sub.add_parser("release").set_defaults(func=cmd_release)
+    sub.add_parser("phone-cases").set_defaults(func=cmd_phone_cases)
     args = parser.parse_args()
     args.func(args)
 

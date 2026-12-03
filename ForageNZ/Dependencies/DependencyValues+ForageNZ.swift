@@ -43,6 +43,16 @@ extension DependencyValues {
         get { self[ListSymbolRepositoryKey.self] }
         set { self[ListSymbolRepositoryKey.self] = newValue }
     }
+
+    var identifierModelStore: any IdentifierModelStore {
+        get { self[IdentifierModelStoreKey.self] }
+        set { self[IdentifierModelStoreKey.self] = newValue }
+    }
+
+    var photoIdentifierLoader: any PhotoIdentifierLoader {
+        get { self[PhotoIdentifierLoaderKey.self] }
+        set { self[PhotoIdentifierLoaderKey.self] = newValue }
+    }
 }
 
 private enum SpeciesRepositoryKey: DependencyKey {
@@ -67,4 +77,12 @@ private enum FindsRepositoryKey: DependencyKey {
 
 private enum ListSymbolRepositoryKey: DependencyKey {
     static let liveValue: any ListSymbolRepository = BundledListSymbolRepository()
+}
+
+private enum IdentifierModelStoreKey: DependencyKey {
+    static let liveValue: any IdentifierModelStore = LiveIdentifierModelStore()
+}
+
+private enum PhotoIdentifierLoaderKey: DependencyKey {
+    static let liveValue: any PhotoIdentifierLoader = CoreMLPhotoIdentifierLoader()
 }

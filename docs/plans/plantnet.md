@@ -106,6 +106,25 @@ photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no
    (both Core ML packages + name files), SHA-256 checked, stored in Application Support, excluded
    from backup; offline afterwards; progress and failure states; Vision/Core ML inference off the
    main thread; EXIF stripped, nothing leaves the phone.
+   **Done 04/12/2026, release not yet uploaded** (`ForageNZ/Identifier/`: `IdentifierModelStore`,
+   `ModelFileDownloader`, `PhotoIdentifier`, `PhotoPreparation`, `IdentifierScoring`; tests in
+   `IdentifierModelStoreTests.swift` and `IdentifierInferenceTests.swift`). The release is tag
+   `identifier-models-v1` on intiMRA/ForageNz (public, no key; owner 04/12). A release holds flat
+   files, so each package's three files are separate assets; `Tools/convert_identifier_models.py
+   release` stages the 9 assets (478.7 MB) and writes the bundled `identifier-models.json` (asset,
+   install path, size, SHA-256, model settings) that every download is checked against. Files land
+   in `partial/`, move to `downloads/` once size and hash match, so a retry fetches only what is
+   missing; both packages are compiled on the phone and then deleted, so one copy of each model is
+   kept; the folder is excluded from backup; `installed.json` ties an install to the release.
+   **BioCLIP 2 changed to Float32 compute, CPU only** (8-bit weights kept, 306 MB): the Float16
+   build gives an all-zero embedding in the iOS Simulator (8-bit and Float16-weight builds alike,
+   with or without the final normalisation), and Metal cannot compile the 8-bit/Float32 build (an
+   MLIR assertion that aborts), so the CPU is the one place it runs correctly everywhere we can
+   test. Gate re-run on CPU: same top-1 299/300 (BioCLIP 2), 300/300 (Waikato). The app's own
+   pipeline (Core Graphics resize and crop, Float32 scoring) on 20 more bake-off photos, in the
+   simulator, against the Mac's Core ML answers: same top-1 19/20 and 18/20 (resize differences
+   from PIL); run it with `TEST_RUNNER_IDENTIFIER_BUILD_DIR=<repo>/.identifier-build`. Speed on a
+   real phone not yet measured.
 4. **Screens:** "Suggest from a photo" on Field guide and In season; full-page warning every time;
    1–3 photo capture (camera or library); results "Possible matches" with the fixed banner, danger
    banner, mushroom warning, no percentages, rows opening the species page at its lookalikes; "No

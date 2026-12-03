@@ -144,7 +144,7 @@ nonisolated struct SuggestionRules: Sendable {
     }
 }
 
-private extension Sequence {
+extension Sequence {
     /// Highest first; equal scores keep their input order, so a model's own ranking breaks ties.
     nonisolated func stableSorted(descendingBy score: (Element) -> Double) -> [Element] {
         enumerated()
