@@ -1,0 +1,979 @@
+{
+ "cases": [
+  {
+   "case": "karaka-agreed",
+   "observation": "https://www.inaturalist.org/observations/337135456",
+   "species": "Corynocarpus laevigatus",
+   "bioclip2": [
+    {
+     "name": "corynocarpus laevigatus",
+     "score": 0.997286,
+     "kingdom": "Plantae",
+     "taxa": [
+      160928
+     ]
+    },
+    {
+     "name": "griselinia lucida",
+     "score": 0.001644,
+     "kingdom": "Plantae",
+     "taxa": [
+      408842
+     ]
+    },
+    {
+     "name": "nestegis apetala",
+     "score": 0.000355,
+     "kingdom": "Plantae",
+     "taxa": [
+      404181
+     ]
+    },
+    {
+     "name": "pseudowintera insperata",
+     "score": 9.1e-05,
+     "kingdom": "Plantae",
+     "taxa": [
+      405340
+     ]
+    },
+    {
+     "name": "myrsine chathamica",
+     "score": 8.8e-05,
+     "kingdom": "Plantae",
+     "taxa": [
+      404048
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "corynocarpus laevigatus",
+     "score": 0.990166,
+     "kingdom": "Plantae",
+     "taxa": [
+      160928
+     ]
+    },
+    {
+     "name": "piper excelsum",
+     "score": 0.000157,
+     "kingdom": "Plantae",
+     "taxa": [
+      404899
+     ]
+    },
+    {
+     "name": "coprosma autumnalis",
+     "score": 9.7e-05,
+     "kingdom": "Plantae",
+     "taxa": []
+    },
+    {
+     "name": "austropuccinia psidii",
+     "score": 7e-05,
+     "kingdom": "Fungi",
+     "taxa": [
+      549208
+     ]
+    },
+    {
+     "name": "coprosma repens",
+     "score": 6e-05,
+     "kingdom": "Plantae",
+     "taxa": [
+      76435
+     ]
+    }
+   ]
+  },
+  {
+   "case": "karaka-over-macadamia",
+   "observation": "https://www.inaturalist.org/observations/337917493",
+   "species": "Corynocarpus laevigatus",
+   "bioclip2": [
+    {
+     "name": "macadamia integrifolia",
+     "score": 0.199553,
+     "kingdom": "Plantae",
+     "taxa": [
+      287245
+     ]
+    },
+    {
+     "name": "corynocarpus laevigatus",
+     "score": 0.186942,
+     "kingdom": "Plantae",
+     "taxa": [
+      160928
+     ]
+    },
+    {
+     "name": "macadamia tetraphylla",
+     "score": 0.078754,
+     "kingdom": "Plantae",
+     "taxa": [
+      346223
+     ]
+    },
+    {
+     "name": "calodendrum capense",
+     "score": 0.053397,
+     "kingdom": "Plantae",
+     "taxa": [
+      184342
+     ]
+    },
+    {
+     "name": "pittosporum cornifolium",
+     "score": 0.043947,
+     "kingdom": "Plantae",
+     "taxa": [
+      407617
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "corynocarpus laevigatus",
+     "score": 0.852481,
+     "kingdom": "Plantae",
+     "taxa": [
+      160928
+     ]
+    },
+    {
+     "name": "coprosma lucida",
+     "score": 0.011035,
+     "kingdom": "Plantae",
+     "taxa": [
+      70238,
+      197056
+     ]
+    },
+    {
+     "name": "hedycarya arborea",
+     "score": 0.004417,
+     "kingdom": "Plantae",
+     "taxa": [
+      402414
+     ]
+    },
+    {
+     "name": "coprosma autumnalis",
+     "score": 0.002097,
+     "kingdom": "Plantae",
+     "taxa": []
+    },
+    {
+     "name": "didymocheton spectabilis",
+     "score": 0.001085,
+     "kingdom": "Plantae",
+     "taxa": [
+      1471799
+     ]
+    }
+   ]
+  },
+  {
+   "case": "hemlock-unmatched",
+   "observation": "https://www.inaturalist.org/observations/369890128",
+   "species": "Conium maculatum",
+   "bioclip2": [
+    {
+     "name": "apium graveolens",
+     "score": 0.160373,
+     "kingdom": "Plantae",
+     "taxa": [
+      58788
+     ]
+    },
+    {
+     "name": "daucus decipiens",
+     "score": 0.159528,
+     "kingdom": "Plantae",
+     "taxa": [
+      912871
+     ]
+    },
+    {
+     "name": "helosciadium nodiflorum",
+     "score": 0.146629,
+     "kingdom": "Plantae",
+     "taxa": [
+      332963
+     ]
+    },
+    {
+     "name": "smyrnium olusatrum",
+     "score": 0.12035,
+     "kingdom": "Plantae",
+     "taxa": [
+      68007
+     ]
+    },
+    {
+     "name": "angelica pachycarpa",
+     "score": 0.104028,
+     "kingdom": "Plantae",
+     "taxa": [
+      337790
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "conium maculatum",
+     "score": 0.810217,
+     "kingdom": "Plantae",
+     "taxa": [
+      52998
+     ]
+    },
+    {
+     "name": "pteris macilenta",
+     "score": 0.000478,
+     "kingdom": "Plantae",
+     "taxa": [
+      405378
+     ]
+    },
+    {
+     "name": "cranfillia fluviatilis",
+     "score": 0.000233,
+     "kingdom": "Plantae",
+     "taxa": [
+      700995
+     ]
+    },
+    {
+     "name": "allium triquetrum",
+     "score": 0.000172,
+     "kingdom": "Plantae",
+     "taxa": [
+      55505
+     ]
+    },
+    {
+     "name": "foeniculum vulgare",
+     "score": 0.000162,
+     "kingdom": "Plantae",
+     "taxa": [
+      53052
+     ]
+    }
+   ]
+  },
+  {
+   "case": "hemlock-stranger",
+   "observation": "https://www.inaturalist.org/observations/336514551",
+   "species": "Conium maculatum",
+   "bioclip2": [
+    {
+     "name": "foeniculum vulgare",
+     "score": 0.219038,
+     "kingdom": "Plantae",
+     "taxa": [
+      53052
+     ]
+    },
+    {
+     "name": "senecio bipinnatisectus",
+     "score": 0.189029,
+     "kingdom": "Plantae",
+     "taxa": [
+      409104
+     ]
+    },
+    {
+     "name": "pastinaca sativa",
+     "score": 0.118331,
+     "kingdom": "Plantae",
+     "taxa": [
+      59778
+     ]
+    },
+    {
+     "name": "anthriscus caucalis",
+     "score": 0.046589,
+     "kingdom": "Plantae",
+     "taxa": [
+      52846
+     ]
+    },
+    {
+     "name": "conium maculatum",
+     "score": 0.046265,
+     "kingdom": "Plantae",
+     "taxa": [
+      52998
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "senecio bipinnatisectus",
+     "score": 0.382941,
+     "kingdom": "Plantae",
+     "taxa": [
+      409104
+     ]
+    },
+    {
+     "name": "pastinaca sativa",
+     "score": 0.200444,
+     "kingdom": "Plantae",
+     "taxa": [
+      59778
+     ]
+    },
+    {
+     "name": "senecio esleri",
+     "score": 0.086607,
+     "kingdom": "Plantae",
+     "taxa": [
+      405985
+     ]
+    },
+    {
+     "name": "senecio hispidulus",
+     "score": 0.042187,
+     "kingdom": "Plantae",
+     "taxa": [
+      405973
+     ]
+    },
+    {
+     "name": "foeniculum vulgare",
+     "score": 0.01469,
+     "kingdom": "Plantae",
+     "taxa": [
+      53052
+     ]
+    }
+   ]
+  },
+  {
+   "case": "downy-milk-cap-as-fairy-ring",
+   "observation": "https://www.inaturalist.org/observations/276447725",
+   "species": "Lactarius pubescens",
+   "bioclip2": [
+    {
+     "name": "marasmius oreades",
+     "score": 0.426408,
+     "kingdom": "Fungi",
+     "taxa": [
+      118240
+     ]
+    },
+    {
+     "name": "lactarius pubescens",
+     "score": 0.300027,
+     "kingdom": "Fungi",
+     "taxa": [
+      382882
+     ]
+    },
+    {
+     "name": "paxillus cuprinus",
+     "score": 0.044656,
+     "kingdom": "Fungi",
+     "taxa": [
+      416322
+     ]
+    },
+    {
+     "name": "hebeloma crustuliniforme",
+     "score": 0.041632,
+     "kingdom": "Fungi",
+     "taxa": [
+      194307
+     ]
+    },
+    {
+     "name": "volvopluteus gloiocephalus",
+     "score": 0.027897,
+     "kingdom": "Fungi",
+     "taxa": [
+      348720
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "marasmius oreades",
+     "score": 0.339019,
+     "kingdom": "Fungi",
+     "taxa": [
+      118240
+     ]
+    },
+    {
+     "name": "lactarius pubescens",
+     "score": 0.086439,
+     "kingdom": "Fungi",
+     "taxa": [
+      382882
+     ]
+    },
+    {
+     "name": "tubaria furfuracea",
+     "score": 0.073084,
+     "kingdom": "Fungi",
+     "taxa": [
+      55573,
+      625991
+     ]
+    },
+    {
+     "name": "russula amoenolens",
+     "score": 0.069662,
+     "kingdom": "Fungi",
+     "taxa": [
+      62725
+     ]
+    },
+    {
+     "name": "volvopluteus gloiocephalus",
+     "score": 0.033129,
+     "kingdom": "Fungi",
+     "taxa": [
+      348720
+     ]
+    }
+   ]
+  },
+  {
+   "case": "death-cap-unmatched",
+   "observation": "https://www.inaturalist.org/observations/275444511",
+   "species": "Amanita phalloides",
+   "bioclip2": [
+    {
+     "name": "amanita phalloides",
+     "score": 0.291375,
+     "kingdom": "Fungi",
+     "taxa": [
+      52135
+     ]
+    },
+    {
+     "name": "psilocybe allenii",
+     "score": 0.121081,
+     "kingdom": "Fungi",
+     "taxa": [
+      348831
+     ]
+    },
+    {
+     "name": "stropharia caerulea",
+     "score": 0.085139,
+     "kingdom": "Fungi",
+     "taxa": [
+      118196
+     ]
+    },
+    {
+     "name": "stropharia rugosoannulata",
+     "score": 0.080222,
+     "kingdom": "Fungi",
+     "taxa": [
+      119151
+     ]
+    },
+    {
+     "name": "stropharia aeruginosa",
+     "score": 0.048624,
+     "kingdom": "Fungi",
+     "taxa": [
+      55583
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "lactarius turpis",
+     "score": 0.829432,
+     "kingdom": "Fungi",
+     "taxa": [
+      382886
+     ]
+    },
+    {
+     "name": "scleroderma bovista",
+     "score": 0.00831,
+     "kingdom": "Fungi",
+     "taxa": [
+      194501
+     ]
+    },
+    {
+     "name": "boletus edulis",
+     "score": 0.006859,
+     "kingdom": "Fungi",
+     "taxa": [
+      48701
+     ]
+    },
+    {
+     "name": "lactarius pubescens",
+     "score": 0.005397,
+     "kingdom": "Fungi",
+     "taxa": [
+      382882
+     ]
+    },
+    {
+     "name": "phlebopus marginatus",
+     "score": 0.004903,
+     "kingdom": "Fungi",
+     "taxa": [
+      416311
+     ]
+    }
+   ]
+  },
+  {
+   "case": "alexanders-bioclip-alone",
+   "observation": "https://www.inaturalist.org/observations/319854536",
+   "species": "Smyrnium olusatrum",
+   "bioclip2": [
+    {
+     "name": "smyrnium olusatrum",
+     "score": 0.982522,
+     "kingdom": "Plantae",
+     "taxa": [
+      68007
+     ]
+    },
+    {
+     "name": "angelica archangelica",
+     "score": 0.007344,
+     "kingdom": "Plantae",
+     "taxa": [
+      62336
+     ]
+    },
+    {
+     "name": "angelica pachycarpa",
+     "score": 0.002568,
+     "kingdom": "Plantae",
+     "taxa": [
+      337790
+     ]
+    },
+    {
+     "name": "aegopodium podagraria",
+     "score": 0.002563,
+     "kingdom": "Plantae",
+     "taxa": [
+      51741
+     ]
+    },
+    {
+     "name": "apium graveolens",
+     "score": 0.001969,
+     "kingdom": "Plantae",
+     "taxa": [
+      58788
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "sison amomum",
+     "score": 0.077376,
+     "kingdom": "Plantae",
+     "taxa": [
+      359486
+     ]
+    },
+    {
+     "name": "pastinaca sativa",
+     "score": 0.047902,
+     "kingdom": "Plantae",
+     "taxa": [
+      59778
+     ]
+    },
+    {
+     "name": "sambucus nigra",
+     "score": 0.045659,
+     "kingdom": "Plantae",
+     "taxa": [
+      765394
+     ]
+    },
+    {
+     "name": "oenanthe javanica",
+     "score": 0.023333,
+     "kingdom": "Plantae",
+     "taxa": [
+      359175
+     ]
+    },
+    {
+     "name": "conium maculatum",
+     "score": 0.023333,
+     "kingdom": "Plantae",
+     "taxa": [
+      52998
+     ]
+    }
+   ]
+  },
+  {
+   "case": "coconut-milkcap-bioclip-alone",
+   "observation": "https://www.inaturalist.org/observations/344358748",
+   "species": "Lactarius glyciosmus",
+   "bioclip2": [
+    {
+     "name": "lactarius glyciosmus",
+     "score": 0.991096,
+     "kingdom": "Fungi",
+     "taxa": [
+      382879
+     ]
+    },
+    {
+     "name": "lactarius quietus",
+     "score": 0.004156,
+     "kingdom": "Fungi",
+     "taxa": [
+      155080
+     ]
+    },
+    {
+     "name": "lactarius blennius",
+     "score": 0.002145,
+     "kingdom": "Fungi",
+     "taxa": [
+      382877
+     ]
+    },
+    {
+     "name": "lactarius umerensis",
+     "score": 0.000364,
+     "kingdom": "Fungi",
+     "taxa": [
+      382887
+     ]
+    },
+    {
+     "name": "leucopaxillus lilacinus",
+     "score": 0.00032,
+     "kingdom": "Fungi",
+     "taxa": [
+      417999
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "lactarius rufus",
+     "score": 0.650292,
+     "kingdom": "Fungi",
+     "taxa": [
+      118223
+     ]
+    },
+    {
+     "name": "lepista nuda",
+     "score": 0.161875,
+     "kingdom": "Fungi",
+     "taxa": []
+    },
+    {
+     "name": "tricholoma batschii",
+     "score": 0.027788,
+     "kingdom": "Fungi",
+     "taxa": [
+      118198
+     ]
+    },
+    {
+     "name": "cantharellus wellingtonensis",
+     "score": 0.002883,
+     "kingdom": "Fungi",
+     "taxa": [
+      381493
+     ]
+    },
+    {
+     "name": "tricholoma terreum",
+     "score": 0.002296,
+     "kingdom": "Fungi",
+     "taxa": [
+      341797
+     ]
+    }
+   ]
+  },
+  {
+   "case": "coconut-milkcap-below-bar",
+   "observation": "https://www.inaturalist.org/observations/269258587",
+   "species": "Lactarius glyciosmus",
+   "bioclip2": [
+    {
+     "name": "lactarius glyciosmus",
+     "score": 0.93326,
+     "kingdom": "Fungi",
+     "taxa": [
+      382879
+     ]
+    },
+    {
+     "name": "lactarius pubescens",
+     "score": 0.033337,
+     "kingdom": "Fungi",
+     "taxa": [
+      382882
+     ]
+    },
+    {
+     "name": "lactarius blennius",
+     "score": 0.017767,
+     "kingdom": "Fungi",
+     "taxa": [
+      382877
+     ]
+    },
+    {
+     "name": "lactarius quietus",
+     "score": 0.002438,
+     "kingdom": "Fungi",
+     "taxa": [
+      155080
+     ]
+    },
+    {
+     "name": "lepista luscina",
+     "score": 0.001365,
+     "kingdom": "Fungi",
+     "taxa": [
+      382934
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "russula roseopileata",
+     "score": 0.008199,
+     "kingdom": "Fungi",
+     "taxa": [
+      384192
+     ]
+    },
+    {
+     "name": "amanita taiepa",
+     "score": 0.006768,
+     "kingdom": "Fungi",
+     "taxa": [
+      381222
+     ]
+    },
+    {
+     "name": "lactarius glyciosmus",
+     "score": 0.005861,
+     "kingdom": "Fungi",
+     "taxa": [
+      382879
+     ]
+    },
+    {
+     "name": "pluteus microspermus",
+     "score": 0.005587,
+     "kingdom": "Fungi",
+     "taxa": [
+      383734
+     ]
+    },
+    {
+     "name": "calvatia gigantea",
+     "score": 0.005325,
+     "kingdom": "Fungi",
+     "taxa": [
+      57692
+     ]
+    }
+   ]
+  },
+  {
+   "case": "sea-lettuce-bioclip-alone",
+   "observation": "https://www.inaturalist.org/observations/243511849",
+   "species": "Ulva lactuca",
+   "bioclip2": [
+    {
+     "name": "ulva lactuca",
+     "score": 0.822134,
+     "kingdom": "Plantae",
+     "taxa": [
+      67423
+     ]
+    },
+    {
+     "name": "ulva rigida",
+     "score": 0.095716,
+     "kingdom": "Plantae",
+     "taxa": [
+      372549
+     ]
+    },
+    {
+     "name": "prasiola novaezelandiae",
+     "score": 0.04107,
+     "kingdom": "Plantae",
+     "taxa": [
+      788129
+     ]
+    },
+    {
+     "name": "clymene coleana",
+     "score": 0.007619,
+     "kingdom": "Plantae",
+     "taxa": [
+      469466
+     ]
+    },
+    {
+     "name": "palmophyllum umbracola",
+     "score": 0.003018,
+     "kingdom": "Plantae",
+     "taxa": [
+      577650
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "ulva intestinalis",
+     "score": 0.025485,
+     "kingdom": "Plantae",
+     "taxa": [
+      130197
+     ]
+    },
+    {
+     "name": "juncus articulatus",
+     "score": 0.015778,
+     "kingdom": "Plantae",
+     "taxa": [
+      77552
+     ]
+    },
+    {
+     "name": "plagianthus divaricatus",
+     "score": 0.015039,
+     "kingdom": "Plantae",
+     "taxa": [
+      184985
+     ]
+    },
+    {
+     "name": "linum bienne",
+     "score": 0.015039,
+     "kingdom": "Plantae",
+     "taxa": [
+      55679
+     ]
+    },
+    {
+     "name": "undaria pinnatifida",
+     "score": 0.015039,
+     "kingdom": "Chromista",
+     "taxa": [
+      68786
+     ]
+    }
+   ]
+  },
+  {
+   "case": "stranger-as-manuka",
+   "observation": "https://www.inaturalist.org/observations/340230341",
+   "species": "Leptospermum repo",
+   "bioclip2": [
+    {
+     "name": "leptospermum repo",
+     "score": 0.545684,
+     "kingdom": "Plantae",
+     "taxa": [
+      1278899
+     ]
+    },
+    {
+     "name": "leptospermum scoparium",
+     "score": 0.168039,
+     "kingdom": "Plantae",
+     "taxa": [
+      54699
+     ]
+    },
+    {
+     "name": "kunzea tenuicaulis",
+     "score": 0.135718,
+     "kingdom": "Plantae",
+     "taxa": [
+      411242
+     ]
+    },
+    {
+     "name": "leptecophylla juniperina",
+     "score": 0.047578,
+     "kingdom": "Plantae",
+     "taxa": [
+      143931
+     ]
+    },
+    {
+     "name": "coprosma elatirioides",
+     "score": 0.014985,
+     "kingdom": "Plantae",
+     "taxa": [
+      401026
+     ]
+    }
+   ],
+   "waikato": [
+    {
+     "name": "leptospermum scoparium",
+     "score": 0.391854,
+     "kingdom": "Plantae",
+     "taxa": [
+      54699
+     ]
+    },
+    {
+     "name": "leptecophylla juniperina",
+     "score": 0.28692,
+     "kingdom": "Plantae",
+     "taxa": [
+      143931
+     ]
+    },
+    {
+     "name": "kunzea ericoides",
+     "score": 0.051057,
+     "kingdom": "Plantae",
+     "taxa": [
+      210165
+     ]
+    },
+    {
+     "name": "kunzea robusta",
+     "score": 0.02487,
+     "kingdom": "Plantae",
+     "taxa": [
+      411247
+     ]
+    },
+    {
+     "name": "kunzea linearis",
+     "score": 0.021538,
+     "kingdom": "Plantae",
+     "taxa": [
+      402945
+     ]
+    }
+   ]
+  }
+ ]
+}

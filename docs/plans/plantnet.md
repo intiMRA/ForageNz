@@ -62,7 +62,7 @@ Size after conversion: about 478 MB (step 1).
 photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no better than BioCLIP 2
 + Waikato. Not chosen; re-test if a smaller version appears.
 
-**Implementation steps (owner: "implement next" starts step 1; step 1 done 04/12/2026, nothing in the app yet):**
+**Implementation steps (owner: "implement next" starts step 1; steps 1–2 done 04/12/2026, nothing on screen yet):**
 1. **Core ML conversion, Mac** (`Tools/convert_identifier_models.py`, `.venv-bakeoff`): BioCLIP 2 image
    encoder (open_clip `hf-hub:imageomics/bioclip-2`, ViT-L/14, 224 px) via coremltools, fp16 then try
    8-bit; NZ name embeddings (labels.json species with the 344 blank columns recomputed, as in
@@ -90,6 +90,18 @@ photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no
    In-season ordering (out-of-season after, labelled). Thresholds in one settings type. Tests from
    recorded model outputs (fixture JSON exported by the bake-off tool, including the hemlock,
    death cap and downy milk cap cases).
+   **Done 04/12/2026** (`ForageNZ/Identifier/`, `ForageNZTests/IdentifierRulesTests.swift`; fixtures
+   from `Tools/model_bakeoff.py fixtures`, 11 recorded photos). Choices made on the way: models agree
+   on a species when the folded names match or they share an iNaturalist taxon; when they agree only
+   on plants the guide lacks, the answer is "no confident match" and BioCLIP 2 does not answer alone
+   (else a stranger both models recognise would be handed the nearest guide entry); a model name
+   stands for every subspecies entry of that species (Corsican and Austrian pine, both green sea
+   fingers); the bar for BioCLIP 2 alone comes from the guide's group when the guess is an entry, else
+   from the model's kingdom (BioCLIP 2 files the fungus *Clavulina rugosa* under Chromista); drafts
+   are never suggested, even with the debug drawer showing them; danger warnings are not moved by
+   season. Re-running the rules on the bake-off results gives a guide-entry list for 79.7% of photos,
+   right 95.1% of the time, and a guide entry for 20 of 500 strangers (the 83% / 93% / 22 above came
+   from an earlier analysis that counted lists of non-guide names too: 81.8% / 92.9% that way).
 3. **Model download + inference, app:** optional first-run download from a ForageNZ GitHub release
    (both Core ML packages + name files), SHA-256 checked, stored in Application Support, excluded
    from backup; offline afterwards; progress and failure states; Vision/Core ML inference off the

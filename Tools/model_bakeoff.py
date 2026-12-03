@@ -6,6 +6,7 @@ nothing here ships in the app. Needs the separate `.venv-bakeoff` (torch, pybioc
     .venv-bakeoff/bin/python Tools/model_bakeoff.py fetch            # photo sets + NZ name list
     .venv-bakeoff/bin/python Tools/model_bakeoff.py run bioclip2     # also: bioclip1
     .venv-bakeoff/bin/python Tools/model_bakeoff.py report           # writes docs/model-bakeoff.md
+    .venv-bakeoff/bin/python Tools/model_bakeoff.py fixtures         # the app's identifier test cases
 
 Photo sets (fixed seed, so a run repeats):
   * catalogue set: per catalogue entry, up to PER_ENTRY random iNaturalist observations — New Zealand,
@@ -80,6 +81,24 @@ WAIKATO_LABELS = ("https://raw.githubusercontent.com/Waikato/aotearoa-species-cl
 WAIKATO_SHA256 = "1905b995f53f58cfab8c611c388ff670bab2dcb5019e8cceec0937e9f0291e68"
 WAIKATO_TEMPERATURE = 1.3034  # wit-app/lib/globals.dart, per the release notes
 EDIBLE = {"straightforward", "careRequired"}
+
+# Recorded top-5 lists of both models for photos the app's identifier rules are tested on
+# (ForageNZTests/IdentifierRulesTests.swift). Each case is one bake-off photo, chosen for the rule
+# it exercises; the test states what the rules must answer for it.
+FIXTURES = ROOT / "ForageNZTests/Fixtures/identifier-cases.json"
+FIXTURE_CASES = {
+    "karaka-agreed": 337135456,          # both models sure of karaka, a do-not-eat entry
+    "karaka-over-macadamia": 337917493,  # BioCLIP 2 prefers macadamia; only karaka is shared
+    "hemlock-unmatched": 369890128,      # BioCLIP 2 says celery at 0.16; hemlock only in Waikato's top 5
+    "hemlock-stranger": 336514551,       # both agree on a non-guide ragwort; hemlock in BioCLIP's top 5
+    "downy-milk-cap-as-fairy-ring": 276447725,  # shared fairy ring; the milk cap misses the 0.2 cut
+    "death-cap-unmatched": 275444511,    # no shared name; death cap only in BioCLIP's top 5 at 0.29
+    "alexanders-bioclip-alone": 319854536,   # BioCLIP 2 at 0.98, Waikato unsure; hemlock in Waikato's top 5
+    "coconut-milkcap-bioclip-alone": 344358748,  # mushroom above the 0.95 bar
+    "coconut-milkcap-below-bar": 269258587,      # mushroom at 0.93, under the 0.95 bar
+    "sea-lettuce-bioclip-alone": 243511849,  # seaweed at 0.82, over the 0.8 bar
+    "stranger-as-manuka": 340230341,     # Leptospermum repo, not in the guide, named as mānuka
+}
 DANGER = {"doNotEat"}
 
 session = requests.Session()
@@ -665,6 +684,29 @@ def cmd_report(_args) -> None:
     print(f"wrote {REPORT.relative_to(ROOT)}")
 
 
+def cmd_fixtures(_args) -> None:
+    """Writes FIXTURE_CASES with each name's kingdom from the shipped class lists, which the
+    identifier's mushroom/plant/seaweed thresholds read."""
+    build = ROOT / ".identifier-build"
+    photos = {p["obs"]: p for p in load_json("photos.json")}
+    cases = []
+    for model in ("bioclip2", "waikato"):
+        kingdoms = {c["folded"]: c["kingdom"] for c in json.loads((build / f"{model}-classes.json").read_text())}
+        results = {r["obs"]: r["top"] for r in load_json(f"results-{model}-all.json")["results"]}
+        for i, (case, obs) in enumerate(FIXTURE_CASES.items()):
+            if model == "bioclip2":
+                p = photos[obs]
+                cases.append({"case": case, "observation": p["url"], "species": p["name"]})
+            missing = [t["name"] for t in results[obs] if t["name"] not in kingdoms]
+            if missing:
+                sys.exit(f"{case}: {model} names not in its class list: {missing}")
+            cases[i][model] = [{"name": t["name"], "score": round(t["score"], 6), "kingdom": kingdoms[t["name"]],
+                                "taxa": t["taxa"]} for t in results[obs]]
+    FIXTURES.parent.mkdir(exist_ok=True)
+    FIXTURES.write_text(json.dumps({"cases": cases}, indent=1, ensure_ascii=False) + "\n")
+    print(f"wrote {len(cases)} cases to {FIXTURES.relative_to(ROOT)}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -674,8 +716,10 @@ def main() -> None:
     run.add_argument("--labels", choices=LABEL_SETS, default="all")
     sub.add_parser("labels")
     sub.add_parser("report")
+    sub.add_parser("fixtures")
     args = ap.parse_args()
-    {"fetch": cmd_fetch, "labels": cmd_labels, "run": cmd_run, "report": cmd_report}[args.cmd](args)
+    {"fetch": cmd_fetch, "labels": cmd_labels, "run": cmd_run, "report": cmd_report,
+     "fixtures": cmd_fixtures}[args.cmd](args)
 
 
 if __name__ == "__main__":
