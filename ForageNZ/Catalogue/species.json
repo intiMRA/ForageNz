@@ -93324,18 +93324,21 @@
       "sources" : [
         "Biota of New Zealand, 'Laetiporus portentosus (Berk.) Rajchenb. 1995' (Manaaki Whenua – Landcare Research; description from Gadgil 2005, Fungi on trees and shrubs in New Zealand, restated), retrieved 27/11/2026, https://biotanz.landcareresearch.co.nz/scientific-names/1cb19023-36b9-11d5-9548-00d0592d548c",
         "Marlborough Online, 'Laetiporus portentosus (putawa)' (Marlborough District Council; photo © Christopher Cookson; all rights reserved, restated), retrieved 27/11/2026, https://www.marlboroughonline.co.nz/marlborough/information/natural-history/fungi/laetiporus-portentosus/",
-        "Wikipedia contributors, 'Laetiporus portentosus' (CC BY-SA 4.0), retrieved 27/11/2026, https://en.wikipedia.org/wiki/Laetiporus_portentosus"
+        "Wikipedia contributors, 'Laetiporus portentosus' (CC BY-SA 4.0), retrieved 27/11/2026, https://en.wikipedia.org/wiki/Laetiporus_portentosus",
+        "Hidden Forest, 'Laetiporus portentosus' (NZ fungi site), https://www.hiddenforest.co.nz/fungi/family/laetiporaceae/laeti01.htm, retrieved 03/12/2026 — restated"
       ],
-      "text" : "Native forest, on the trunks of living southern beech (Nothofagus); in New Zealand's indigenous forests it is recorded only on beech (red, black and hard beech are the hosts in Landcare Research's records). It is also recorded on Eucalyptus and once on a pear tree. The brackets are often several metres above the ground."
+      "text" : "Native forest, on the trunks of living southern beech (Nothofagus); in New Zealand's indigenous forests it is recorded only on beech (red, black and hard beech are the hosts in Landcare Research's records). It is also recorded on Eucalyptus and once on a pear tree. The brackets are often several metres above the ground.\nFallen brackets are often found on the forest floor below, where they decay very slowly and turn soft like a wet sponge."
     },
     "habitats" : [
       "forest"
     ],
     "harvestEthics" : {
       "sources" : [
-        "New Zealand Threat Classification System (DOC, https://nztcs.org.nz), searched for 'Laetiporus portentosus' retrieved 27/11/2026: species record 37543, biostatus Non-endemic, no threat assessment listed (not assessed); no NZPCN page (fungi have no regional statuses)."
+        "New Zealand Threat Classification System (DOC, https://nztcs.org.nz), searched for 'Laetiporus portentosus' retrieved 27/11/2026: species record 37543, biostatus Non-endemic, no threat assessment listed (not assessed); no NZPCN page (fungi have no regional statuses).",
+        "Kahutoi Te Kanawa, 'Māori weaving and tukutuku – te raranga me te whatu', page 5 'Revival of Māori fibre work', Te Ara – the Encyclopedia of New Zealand, published 22/10/2014 (CC BY-NC 3.0 NZ, restated), https://teara.govt.nz/en/maori-weaving-and-tukutuku-te-raranga-me-te-whatu/page-5 (read from the Wayback Machine copy of 13/04/2024), retrieved 27/11/2026: 'the traditions and tikanga (protocols) and the stories and designs unique to each iwi'; 'The kaitiaki (guardians) of tikanga (customs) associated with weaving uphold these traditions as they apply them through the processes of making.'",
+        "Department of Conservation, 'Conservation General Policy', https://www.doc.govt.nz/about-us/our-policies-and-plans/conservation-general-policy/, retrieved 27/11/2026 — customary use is the 'Gathering and use of natural resources by tangata whenua according to tikanga' and may be authorised case by case; collection of indigenous species from public conservation lands is by application. DOC, 'Eco-sourcing, collecting and propagating seeds', https://www.doc.govt.nz/nature/native-plants/native-plant-restoration/ecosourcing-collecting-and-propagating-seeds/, retrieved 27/11/2026: 'you will need to apply for a permit from DOC if planning to collect from public conservation land'."
       ],
-      "text" : "Be mindful when foraging. Take only what you need."
+      "text" : "Be mindful when foraging. Take only what you need. Gathering it is guided by tikanga (Māori customs), which the kaitiaki (guardians) of each craft uphold and which differ between iwi, so be mindful of them; on public conservation land, get permission from the Department of Conservation before taking any."
     },
     "id" : "putawa",
     "identification" : {
@@ -93348,7 +93351,7 @@
     "lookalikes" : [
 
     ],
-    "maoriName" : "Pūtawa, roke-atua, puku tawai",
+    "maoriName" : "Pūtawa, roke-atua, puku tawai, porotawa",
     "months" : [
 
     ],
@@ -93402,7 +93405,8 @@
       "Edibility: nothing eaten: NRW has no food field for this fungus, Biota and NZ sources record no food use and no poisoning; Wikipedia's page has no edibility claim. Caution 'notFood'. No sourced fire-safety warning was found, so none is written.",
       "Entry months left empty: nothing on it is eaten, and no New Zealand source dates collecting the brackets (iNaturalist NZ research-grade records fall in every month).",
       "Lookalikes: none written; no NZ source found names a confusion species.",
-      "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2669.json, 8 staged) and picked by eye against the entry's identification text: staged frames 5, 7, 6, 8 kept; the others not used (seedlings, blurred or unclear frames, garden settings)."
+      "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2669.json, 8 staged) and picked by eye against the entry's identification text: staged frames 5, 7, 6, 8 kept; the others not used (seedlings, blurred or unclear frames, garden settings).",
+      "Owner link round 03/12/2026 (7 links). Hidden Forest 'Laetiporus portentosus' (NZ fungi site, retrieved 03/12/2026, https://www.hiddenforest.co.nz/fungi/family/laetiporaceae/laeti01.htm): description matches the identification text (Gadgil wording); 'Edible: No' confirms caution 'notFood'; 'often found on the forest floor after falling', decaying slowly like a wet sponge — added to habitat. Not used: 'Saprobic, on decaying wood' (Biota and Marlborough Online give living beech trunks, and Biota outranks it), 'Season: Autumn to early winter' (the use is the dried bracket and iNaturalist NZ records fall in every month, so months stay empty), common name 'Smoky Bracket' (garbled on the page, 'NoneSmoky Bracket'). Biota of New Zealand (retrieved 03/12/2026): Indigenous, non-endemic; hosts Eucalyptus, Nothofagus fusca, N. solandri var. solandri, N. truncata; Māori names Pangu, Poia, Popoia-atua, Popoia-hakeke, Pop-tawai, Puku, Puku tawa, Putaua, Putawa — confirms, no change. Marlborough Online (retrieved 03/12/2026): native forest on living beech, also Eucalyptus, Northland to Otago, fire making and carrying — confirms, no change; its medicinal remarks not used. Ngā Rauropi Whakaoranga (retrieved 03/12/2026): adds the name porotawa (Beever 1991), added to Māori names; fire use (Buchanan, Stewart, Jacob 2017) confirms the written craft use; wound use not used (medicinal); 'a fungus which grows on tree trunks' (Best 1942) confirms. Atlas of Living Australia 'Laetiporus portentosus' (page 403; read via https://api.ala.org.au/species/species/https://id.biodiversity.org.au/name/fungi/60027949, retrieved 03/12/2026): accepted name, author (Berk.) Rajchenb. — confirms the name, Australian records not used. Australian National Botanic Gardens, 'Fungi used by Aborigines' (https://www.anbg.gov.au/fungi/aboriginal.html, retrieved 03/12/2026): 'probably this species' eaten in Tasmania, 'possibly as an emergency food', and 'a fungus, sounding like this one' as tinder — hedged, Australian, and Biota treats the NZ taxon as related to but not the same as the Australian one; not used, caution stays 'notFood'. Meaning of Trees, 'Māori & Mushrooms: Fungi in Aotearoa' (05/09/2016, https://meaningoftrees.com/2016/09/05/of-maori-mushrooms-fungi-in-aotearoa/, retrieved 03/12/2026): tinder and carrying fire — confirms, no change; medicinal remarks not used. Rule applied: the tikanga and DOC-permission sentence for native entries with a Māori customary craft was missing from harvest ethics; added with the same Te Ara and DOC sources as the other entries. Entry stays draft."
     ],
     "summary" : {
       "sources" : [
