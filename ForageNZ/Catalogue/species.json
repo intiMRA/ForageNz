@@ -34071,7 +34071,8 @@
       "Fabaceae standards check 14/11/2026: Wikipedia review (every field and warning crediting Wikipedia checked against the current article, raw wikitext retrieved 14/11/2026, and against the New Zealand sources already on the entry) — no field's sources cite Wikipedia; it appears only in dated round lines recording what was looked at and not used, or what was replaced. Nothing to review.",
       "Other uses, sourced leads 27/11/2026: dye (flowers) from Jenny Dean's Wild Colour 'Dyeing with gorse' (flowers at about 200% with alum on wool and silk) and Plants For A Future 'Ulex europaeus' (Other Uses: yellow, or orange in another report, dye from the flowers), both re-read 27/11/2026; craft (soap from the ash of the burnt wood, mixed with vegetable oil or with clay) from Plants For A Future 'Ulex europaeus' (Other Uses), re-read 27/11/2026 (filed as craft; the reviewer may prefer cosmetics because the product is a soap). Not used: twigs and flowers dyed at a lower weight (Jenny Dean gives no colour or method for them); windbreak hedge, soil stabilisation, nurse plant for woodland (out of scope; Knox 2013 p. 75 not re-read, a book); potash ash as fertiliser (out of scope); kindling and fuel (no processing method; asked below); soaked seed against fleas (asked below). Dye months follow the entry's flower months (4-11); soap months left empty because the ash is not a dated harvest. Not used on review: the craft use (soap from the potassium-rich ash, which makes a caustic lye, and the source gives no handling warning).",
       "Other uses reviewed 27/11/2026: shipped on the owner's rule of 27/11/2026 ('do they have solid evidence for uses? compare to the evidence in pinus genus if they have evidence ship if not keep draft'). Every use on this entry rests on at least two independent sources that give the part and the method, or on a Ngā Rauropi Whakaoranga record that cites at least two original accounts; uses resting on one source keep an entry a draft.",
-      "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q71 craft from Plants For A Future, 'Ulex europaeus' (Read PFAF. Ash soap line left out (lye-type handling, no sourced warning). Known Hazards on the page: 'None known'.); q72 craft from Plants For A Future, 'Ulex europaeus' (Read PFAF. PFAF's Known Hazards reads 'None known' and gives no soaking time; the warning is restated from the entry's own sourced warning (Britannica 1911 and others, owner 04/11/2026).)"
+      "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q71 craft from Plants For A Future, 'Ulex europaeus' (Read PFAF. Ash soap line left out (lye-type handling, no sourced warning). Known Hazards on the page: 'None known'.); q72 craft from Plants For A Future, 'Ulex europaeus' (Read PFAF. PFAF's Known Hazards reads 'None known' and gives no soaking time; the warning is restated from the entry's own sourced warning (Britannica 1911 and others, owner 04/11/2026).)",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'; 'add and then next batch'): dye gains Kathryn Davey's gorse petal card ('Natural Dyeing with Gorse Petals': twice the fibre's weight in petals, 1–2 hours' gentle simmer, fibre simmered until the colour suits; shoots give greens and browns). Her page names no mordant, so the card says none; the written alum method stays. Snapdragon Life (no author) not used."
     ],
     "summary" : {
       "sources" : [
@@ -34084,9 +34085,10 @@
         "kind" : "dye",
         "method" : {
           "sources" : [
-            "Jenny Dean's Wild Colour, 'Dyeing with gorse' (20/04/2020), https://www.jennydean.co.uk/dyeing-with-gorse/, retrieved 27/11/2026 — restated"
+            "Jenny Dean's Wild Colour, 'Dyeing with gorse' (20/04/2020), https://www.jennydean.co.uk/dyeing-with-gorse/, retrieved 27/11/2026 — restated",
+            "Kathryn Davey, 'Natural Dyeing with Gorse Petals' (22/03/2023), https://kathryndavey.com/natural-dyeing-with-gorse-flowers/, retrieved 03/12/2026 — restated"
           ],
-          "text" : "The flowers are used on their own in the dye pot, at about 200% of the weight of the fibre, with an alum mordant. On wool and silk they give a bright yellow, and the pot smells of coconut."
+          "text" : "The flowers are used on their own in the dye pot, at about 200% of the weight of the fibre, with an alum mordant. On wool and silk they give a bright yellow, and the pot smells of coconut. The young shoots give greens and browns."
         },
         "months" : [
           4,
@@ -34106,7 +34108,11 @@
           "text" : "Flowers, picked without stalks or leaves."
         },
         "recipes" : [
-
+          {
+            "method" : "Gorse flowers at twice the weight of what you are dyeing (300 g of flowers for a 150 g T-shirt), picked off the prickly stems. Put the petals in a pot, cover with water and heat; simmer gently for 1 to 2 hours. Strain out the petals, add your fibre and simmer gently until you like the colour, then lift it out, rinse and hang it to dry. The flowers give buttery yellows straight from the pot; more flowers give stronger colours.",
+            "sourceURL" : "https://kathryndavey.com/natural-dyeing-with-gorse-flowers/",
+            "title" : "Gorse flower yellow"
+          }
         ],
         "warnings" : [
           "Gorse is very thorny; wear gloves when picking the flowers."
@@ -36579,7 +36585,8 @@
     ],
     "plannedUses" : [
       "fibre",
-      "craft"
+      "craft",
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -36617,7 +36624,9 @@
       "Wikipedia review 21/11/2026 (Greens & leaves standards check 21/11/2026 (owner /goal 'check Dianella Greens & leaves group is up to standard')): no field cites Wikipedia; its earlier lines record Wikipedia text replaced by New Zealand sources, a missing article or Wikipedia points looked at and not used. Nothing on the page rests on Wikipedia, so there is no article text to check. No change.",
       "Other uses, sourced leads 27/11/2026: fibre (leaves; muka scraped with a shell, pounded, washed, twisted, plaited or woven; split leaves plaited or woven; paper pulp from flax soaked in alum) from Te Ara (Swarbrick 2009, read via a Wayback capture because the live page is behind a bot check) and Ngā Rauropi Whakaoranga 'Phormium tenax. Harakeke.'; craft (tow paintbrush) from the same Ngā Rauropi Whakaoranga record (Best 1925), re-read 27/11/2026. Not used: PFAF 'Phormium tenax' paper method (leaves scraped, soaked 2 hours, cooked 24 hours with lye, beaten 4 hours; see scope question) and its brown flower, terra-cotta seed-pod and mauve dyes (no method); root juice as ink (no method); leaf-base gum as paper glue and sealing wax (no preparation beyond using it); korari pith as tinder (no preparation); dry flower stalks as rafts and floats (watercraft, out of scope); Jenny Dean's madder and indigo dyeing of flax basketry material (dyes the fibre with other plants' dyes, not a dye from harakeke); mud (paruparu) dye (mud, not the plant); medicinal records; Knox 2013 p. 294 (owner's book, not accessible to this run). The leaf-harvest warning comes from Te Ara and the DOC page (https://www.doc.govt.nz/nature/native-plants/harakeke-flax/, read 27/11/2026). Months left empty because no New Zealand source dates leaf harvest for fibre (PFAF's 'summer' is a UK-based statement) and the entry's food months are for nectar.",
       "Other uses reviewed 27/11/2026: shipped on the owner's rule of 27/11/2026 ('do they have solid evidence for uses? compare to the evidence in pinus genus if they have evidence ship if not keep draft'). Every use on this entry rests on at least two independent sources that give the part and the method, or on a Ngā Rauropi Whakaoranga record that cites at least two original accounts; uses resting on one source keep an entry a draft.",
-      "Other uses, owner's scope answers 27/11/2026: recipe required (owner: 'I'll find a recipe for it'; listed under Recipe required in docs/plans/useful-plants.md): paper by lye cook: Plants For A Future 'Phormium tenax' (Other Uses): leaves scraped, soaked in water 2 hours, cooked 24 hours with lye, then beaten in a ball mill for 4 hours to make a cream paper. Fibre kind (paper), but the page gives no lye handling advice, so the rule that a lye method needs a source-stated warning cannot be met. Owner to decide whether to add it with a warning of their own."
+      "Other uses, owner's scope answers 27/11/2026: recipe required (owner: 'I'll find a recipe for it'; listed under Recipe required in docs/plans/useful-plants.md): paper by lye cook: Plants For A Future 'Phormium tenax' (Other Uses): leaves scraped, soaked in water 2 hours, cooked 24 hours with lye, then beaten in a ball mill for 4 hours to make a cream paper. Fibre kind (paper), but the page gives no lye handling advice, so the rule that a lye method needs a source-stated warning cannot be met. Owner to decide whether to add it with a warning of their own.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'; 'add and then next batch'): new dye use from two New Zealand weavers' pages naming Phormium tenax — Isla Fabu 'Natural dyeing with Harakeke seed pods' (20 steps: chop pods, ferment about two days, simmer an hour, strain twice, fibres simmered an hour and cooled overnight; never take all of a plant's pods) and Frances, Kate Alberta Weaving 'Dyeing with Harakeke Seedpods' (fresh or dried pods, a couple of days' ferment, 15 minutes to an hour's simmer, no mordant, wool best; dark brown, red-brown, then pale brown on reuse). Neither weighs anything. Isla Fabu's note that her pot had seen rust and iron vinegar is left out.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next batch'). Written uses: fibre, craft (existing); dye (Isla Fabu; Kate Alberta Weaving)."
     ],
     "summary" : {
       "sources" : [
@@ -36672,6 +36681,32 @@
             "Ngā Rauropi Whakaoranga 'Phormium tenax. Harakeke.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/f7dbd5a8-9779-451f-ad75-72f1866c6e1b, retrieved 27/11/2026 — restated (Colenso 1868a, 1868b; Taylor 1855; Best 1912, 1925; Te Rangi Hiroa 1924 and others)"
           ],
           "text" : "Tow, the fibre waste left from dressing the leaves."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      },
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Isla Fabu, 'Natural dyeing with Harakeke seed pods' (28/02/2018; names Phormium tenax), https://www.islafabu.com/blog/natural-dyeing-with-harakeke-seed-pods, retrieved 03/12/2026 — restated",
+            "Frances, Kate Alberta Weaving (Waiuku), 'Dyeing with Harakeke Seedpods' (02/02/2023; names phormium tenax), https://katealbertaweaving.com/2023/02/02/dyeing-with-harakeke-seedpods/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Harakeke seed pods give browns to red-browns, used without a mordant. Chop the pods into small pieces, fill a pot about halfway with them and add water to about three-quarters full. Cover and leave in a warm spot for about two days to ferment, until it foams when stirred and the liquid looks yellowish. Bring it to the boil and simmer for an hour, leave it to cool overnight, then strain it through a sieve and again through a cotton cloth. Soak clean fibre for about 10 minutes in warm water with a drop of detergent, put it into the cool bath and bring it slowly to a very gentle simmer for 15 minutes to an hour, stirring now and then; let it cool overnight in the bath. Squeeze it out, dry it in the shade, then rinse until the water runs clear. Wool takes the colour best. The bath can be reused for a few days: the first fibres come out dark brown, later ones red-brown, then pale brown. Keep the pot for dyeing only."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Isla Fabu, 'Natural dyeing with Harakeke seed pods' (28/02/2018; names Phormium tenax), https://www.islafabu.com/blog/natural-dyeing-with-harakeke-seed-pods, retrieved 03/12/2026 — restated",
+            "Frances, Kate Alberta Weaving (Waiuku), 'Dyeing with Harakeke Seedpods' (02/02/2023; names phormium tenax), https://katealbertaweaving.com/2023/02/02/dyeing-with-harakeke-seedpods/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Seed pods, fresh in summer (dried also work), whole with their seeds and stems. Never take every pod from a plant; leave some for birds and other creatures. Reddish pods give the richest red-browns."
         },
         "recipes" : [
 
@@ -42650,7 +42685,8 @@
       }
     ],
     "plannedUses" : [
-      "fibre"
+      "fibre",
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -42736,7 +42772,9 @@
       "Other uses, sourced leads 27/11/2026: none written. Plants For A Future 'Reynoutria japonica' (Other Uses: 'Industrial Crop: fiber') re-read 27/11/2026: it records only that the stem is grown as an experimental industrial fibre crop, with no part gathered or method. Huzhang in traditional Chinese medicine is medicinal and out of scope. Months not applicable.",
       "Use warning sources 01/12/2026 (fibre): Virgile Durando, 'The Knotweed Workshop', Future Materials Bank, 'Japanese knotweed by Virgile Durando' (https://www.futurematerialsbank.com/material/japanese-knotweed-4/, text submitted by the maker, retrieved 01/12/2026) — restated; names Japanese knotweed; Auckland Council, Tiaki Tāmaki Makaurau, 'Asiatic / Japanese knotweed' (https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/reyjap/, retrieved 11/11/2026, all rights reserved, restated); Weedbusters, 'Asiatic knotweed' (https://www.weedbusters.org.nz/all-about-weeds/weed-list/asiatic-knotweed/, retrieved 11/11/2026, restated) — dead canes only (Durando collects only where the stems have died); fragments of stem and rhizome grow into new plants, never compost, burn or bag for a transfer station (Auckland Council and Weedbusters, as in the entry's warnings).",
       "Owner link round 01/12/2026 (five links, all read 01/12/2026 via r.jina.ai). USED: Virgile Durando, 'The Knotweed Workshop', Future Materials Bank, 'Japanese knotweed by Virgile Durando' (https://www.futurematerialsbank.com/material/japanese-knotweed-4/, text submitted by the maker, retrieved 01/12/2026) — restated; names Japanese knotweed — the only page with a part and a home method: dead stems collected as they die off, dried, split with a bamboo-type splitter, pith removed with a knife, worked with bamboo and basketry techniques (weaving, bending, assembling with other fibres or leather strips), finished with natural oil or wax; written as the fibre use. Lucie Havel, 'How I Fell In Love With The Enemy: Japanese knotweed in-depth research' (https://www.luciehavel.nl/how-i-fell-in-love-with-the-enemy, retrieved 01/12/2026) — restated; names Fallopia japonica — adds one step to the method ('To shape them, the stems first need to be soaked in water'). Its other trials are not written: pigment only from the rhizome (digging rhizome disturbs the plant, illegal in the Waikato, and no method given), inks with iron citrate and acetate, paper and cardboard pulps ('freezing the plant first or boiling it in an alkaline solution', no amounts), plant leather (epidermis soaked in glycerine) and rope, each shown in photographs without a method; the kombucha is named without a recipe. DECLINED: Biobased Materials, 'Japanese knotweed material' (https://www.biobasedmaterials.org/material/japanese-knotweed-material/) — Why Knot's interior products from contractor-harvested, industrially shredded fibre with a binder, no home method; Mojca Klančnik, 'Printing with Natural Dye Extract from Japanese Knotweed Leaves', Fibers and Polymers (2024, https://link.springer.com/article/10.1007/s12221-024-00760-9) — a laboratory ethanol extract (National Institute of Chemistry, Ljubljana) in an acrylic screen-printing paste, with copper and aluminium sulphates; no home method; Nica, Fiberhouse Collective, 'Meeting 4: Knotweed Paper + Pigment' (07/05/2022, https://fiberhousecollective.com/blogs/notebook/meeting-4-knotweed-paper-pigment) — leaf dye (yellows and greens 'with the addition of a touch of iron') and stalk dye (pink/peach on kudzu fibre) with no process or amounts, so no dye is written; its paper (early-growth knotweed boiled 2 hours with washing soda, blended to pulp) is not written because the page gives no handling warning for washing soda (house convention, as for Bermuda buttercup and the plums) and it cuts living stems. Planned dye not added: no page gives a home dye method. The pages name Japanese knotweed only, so giant and Bohemian knotweed are unchanged. Months [] — Durando's March–May is a Netherlands season and no New Zealand source dates when the dead canes stand; the New Zealand pages say only that the stems die back in winter.",
-      "Other uses reviewed 01/12/2026, shipped (owner 01/12/2026: 'yeh' to 'Ship Japanese knotweed?'): shipped before, and the one planned use is written (fibre: dead-cane split-cane work, Virgile Durando's Knotweed Workshop with Lucie Havel's soaking step). The method rests on one page that names the species."
+      "Other uses reviewed 01/12/2026, shipped (owner 01/12/2026: 'yeh' to 'Ship Japanese knotweed?'): shipped before, and the one planned use is written (fibre: dead-cane split-cane work, Virgile Durando's Knotweed Workshop with Lucie Havel's soaking step). The method rests on one page that names the species.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'; 'add and then next batch'): new dye use, leaves only, from Elke, Flora und Farbe 'Färben mit Staudenknöterich' (leaves and thin stems; acidic bath pale; a very small amount of washing soda gave bright warm yellow, then rust tones, on silk and cotton) and Lost in Colours (leaves and stems vivid yellow; roots golden yellow to pink-reds with pH, on unmordanted wool). Roots and stems left out because digging or moving living rhizome or stem spreads an Unwanted Organism (the entry's own fibre rule takes dead canes only); spread-prevention warning adapted from the fibre use; washing-soda SDS warning as on hawthorn. Owner's word ('add') on two pages without amounts.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add'). Written uses: fibre (existing); dye (Flora und Farbe; Lost in Colours)."
     ],
     "summary" : {
       "sources" : [
@@ -42776,6 +42814,33 @@
         ],
         "warnings" : [
           "Even small pieces of stem or rhizome grow into new plants. Take dead canes only, never a living stem or root, and never put offcuts or pith in compost or garden waste: burn them, or bag them securely for a refuse transfer station or landfill."
+        ]
+      },
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Elke, Flora und Farbe, 'Färben mit Staudenknöterich' (English version, 30/08/2023), https://www.floraundfarbe.de/english/faerben-mit-staudenknoeterich/, retrieved 03/12/2026 — restated",
+            "Lost in Colours, 'Japanese Knotweed: A Potential Natural Dye and Pigment Source' (22/02/2024; names Fallopia japonica), https://www.lostincolours.com/japanese-knotweed-a-potential-natural-dye-and-pigment-source/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Knotweed leaves give yellows. The plain bath is acidic (the plant is rich in oxalic acid) and dyes only a pale colour; a very small amount of washing soda (sodium carbonate) to raise the pH turned silk and cotton a bright warm yellow, and later baths gave rust tones. Leaves on wool have given a vivid yellow. No amounts are recorded. The roots and stems also dye (the roots golden yellow, turning to soft pink-reds at a higher pH) but are left out here: digging the rhizome or carrying living stems spreads this Unwanted Organism."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Elke, Flora und Farbe, 'Färben mit Staudenknöterich' (English version, 30/08/2023), https://www.floraundfarbe.de/english/faerben-mit-staudenknoeterich/, retrieved 03/12/2026 — restated",
+            "Lost in Colours, 'Japanese Knotweed: A Potential Natural Dye and Pigment Source' (22/02/2024; names Fallopia japonica), https://www.lostincolours.com/japanese-knotweed-a-potential-natural-dye-and-pigment-source/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Fresh leaves, stripped from the stems where the plant is being cut back under your council's rules."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Even small pieces of stem or rhizome grow into new plants: strip only the leaves, leave stems and roots where they are, and never put leaves, spent dye matter or offcuts in compost or garden waste — burn them, or bag them securely for a refuse transfer station or landfill. Check your regional council's rules first (see the harvest notes).",
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes."
         ]
       }
     ],
@@ -44909,7 +44974,8 @@
       }
     ],
     "plannedUses" : [
-      "cosmetics"
+      "cosmetics",
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -44968,7 +45034,9 @@
       "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): warning 'Avoid during pregnancy and while breastfeeding.' removed on the owner's word: no trusted source was found for it (only retailer, blog and herbal-monograph pages saying its safety is unstudied).",
       "Shipped-entries sweep 04/11/2026 (owner answers to batch 11): preparation 'use fresh leaves to wrap food' kept on the owner's word. Research 04/11/2026 found no page describing kawakawa leaves as a wrap for food; the recorded uses closest to it are a thick bed of leaves under food steamed in a hāngī (Ngā Rauropi Whakaoranga, 'Macropiper excelsum. Kawakawa.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/df6c4669-4a57-4473-8b3f-ce49593273a2, retrieved 04/11/2026: 'placed on thick layer of leaves for steaming') and fish stuffed with torn leaves (The Fishing Website, 'Whole Fish Stuffed with Fresh Kawakawa', https://www.fishing.net.nz/fishing-advice/seafood-recipes/whole-fish-stuffed-with-fresh-kawakawa/, retrieved 04/11/2026).",
       "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review.",
-      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — cosmetics (Kawakawa balm: infuse fresh leaves in oil, about a packed cupful (around 20 leaves) to 250 ml olive or sweet almond oil). The entry was shipped before the uses feature, so it ships again."
+      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — cosmetics (Kawakawa balm: infuse fresh leaves in oil, about a packed cupful (around 20 leaves) to 250 ml olive or sweet almond oil). The entry was shipped before the uses feature, so it ships again.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): new dye use from Pirihira James '#52weeksofBotanicals: Dyeing with Kawakawa leaves: May 2017' (leaves from trimmed overhanging branches, simmered an hour and steeped overnight, twice; soy-milk-treated linen, cotton-linen and muka held just below a simmer an hour and steeped up to two days; light mushroom colour). No amounts on the page, so none written. One named-author NZ page. The entry's tikanga harvest line covers the gathering.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next batch'). Written uses: cosmetics (existing); dye (Pirihira James)."
     ],
     "summary" : {
       "sources" : [
@@ -45005,6 +45073,30 @@
         "warnings" : [
           "As with any home-made cosmetic, test it on a small patch of sensitive skin before using it more widely.",
           "The oil is made with fresh leaves: after straining, let it settle overnight and pour it off above the bottom 1 cm, where water from the leaves collects; fresh plant material can carry botulism spores."
+        ]
+      },
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Pirihira James, '#52weeksofBotanicals: Dyeing with Kawakawa leaves: May 2017' (01/06/2017), https://www.pirihirajames.com/blog/52weeksofbotanicals-dyeing-with-kawakawa-leaves-may-2017, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Kawakawa leaves give a light mushroom colour on plant fibres. Cover the leaves with rainwater, heat gently to a simmer and simmer for an hour, then leave them to steep overnight. Strain, cut the leaves smaller and repeat the heating and steeping. Strain the bath through a sieve lined with a double layer of muslin. Put in fabric or muka pre-treated with home-made soy milk, heat it to just below a simmer and hold it there for an hour, stirring now and then, then let it cool and steep in the bath (overnight, or up to two days). Dry it in the shade, leave it a week, then rinse it in water with a little mild soap and dry it again. Linen comes out slightly lighter than a cotton-linen blend, and muka keeps its silky sheen. Keep the pot for dyeing only."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Pirihira James, '#52weeksofBotanicals: Dyeing with Kawakawa leaves: May 2017' (01/06/2017), https://www.pirihirajames.com/blog/52weeksofbotanicals-dyeing-with-kawakawa-leaves-may-2017, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Leaves, cut from overhanging branches trimmed back."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
         ]
       }
     ],
