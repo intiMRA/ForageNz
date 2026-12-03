@@ -14,6 +14,7 @@ Not tested (37 entries: no iNaturalist taxon, or no qualifying photo since 2024-
 | bioclip2 (field labels) | 72.7% | 91.4% | 66 | 51 | 3.2% | 2.2% |
 | bioclip1 (all labels) | 46.0% | 72.1% | 136 | 56 | 6.0% | 4.8% |
 | bioclip1 (field labels) | 46.2% | 72.1% | 136 | 61 | 6.6% | 5.2% |
+| bioclip25 (all labels) | 76.4% | 93.3% | 48 | 39 | 3.4% | 2.4% |
 | waikato (all labels) | 73.9% | 86.2% | 103 | 58 | 9.0% | 6.8% |
 
 ## bioclip2 (all labels)
@@ -7302,6 +7303,1759 @@ Catalogue photos whose species this model can name at all: 97.5%.
 | small-flowered-cranesbill | doNotEat | 1 | 100.0% | 100.0% | – |
 | snowflake | doNotEat | 10 | 100.0% | 100.0% | – |
 | south-african-ice-plant | careRequired | 10 | 100.0% | 100.0% | – |
+
+## bioclip25 (all labels)
+
+Catalogue photos whose species this model can name at all: 99.8%.
+
+### By group
+
+| Group | Photos | Top-1 | Top-5 |
+|---|---|---|---|
+| fruit | 792 | 75.0% | 93.1% |
+| fungi | 390 | 79.5% | 93.8% |
+| greens | 2571 | 75.5% | 93.1% |
+| herbs | 348 | 85.1% | 96.0% |
+| nuts | 82 | 72.0% | 93.9% |
+| seaweed | 138 | 63.8% | 86.2% |
+| useful | 116 | 86.2% | 98.3% |
+
+### By origin
+
+| Origin | Photos | Top-1 | Top-5 |
+|---|---|---|---|
+| introduced | 2111 | 75.3% | 93.2% |
+| native/endemic | 1449 | 78.3% | 94.8% |
+| pest | 877 | 75.7% | 91.0% |
+
+### By caution
+
+| Caution | Photos | Top-1 | Top-5 |
+|---|---|---|---|
+| careRequired | 3027 | 76.0% | 93.2% |
+| doNotEat | 1031 | 77.4% | 93.7% |
+| notFood | 80 | 83.8% | 98.8% |
+| psychoactive | 33 | 69.7% | 97.0% |
+| straightforward | 266 | 75.2% | 91.4% |
+
+### Model confidence (top-1 score, quartiles)
+
+| Top-1 was | Photos | 25% / median / 75% | Share scored ≥ 0.5 |
+|---|---|---|---|
+| right | 3389 | 0.96 / 1.00 / 1.00 | 98.0% |
+| wrong | 1048 | 0.54 / 0.76 / 0.95 | 80.5% |
+
+### Deadly confusions, one by one (either direction)
+
+| Photo of | Caution | Model's top-1 | Its caution | Score | Observation |
+|---|---|---|---|---|---|
+| field-woundwort | doNotEat | red-deadnettle | careRequired | 1.00 | https://www.inaturalist.org/observations/354115727 |
+| gossamer-wattle | doNotEat | sydney-golden-wattle | careRequired | 1.00 | https://www.inaturalist.org/observations/233380984 |
+| stinking-chamomile | doNotEat | roman-chamomile | careRequired | 1.00 | https://www.inaturalist.org/observations/260461776 |
+| gossamer-wattle | doNotEat | sydney-golden-wattle | careRequired | 1.00 | https://www.inaturalist.org/observations/394858394 |
+| kermadec-pohutukawa | doNotEat | pohutukawa | careRequired | 1.00 | https://www.inaturalist.org/observations/275516365 |
+| shasta-daisy | doNotEat | ox-eye-daisy | careRequired | 1.00 | https://www.inaturalist.org/observations/298051641 |
+| solanders-geranium | careRequired | turnip-rooted-geranium | doNotEat | 1.00 | https://www.inaturalist.org/observations/347159248 |
+| canadian-fleabane | doNotEat | horseweed | careRequired | 1.00 | https://www.inaturalist.org/observations/340880266 |
+| australian-orache | doNotEat | creeping-saltbush | careRequired | 1.00 | https://www.inaturalist.org/observations/392810643 |
+| willow-weed | careRequired | tutunawai | doNotEat | 1.00 | https://www.inaturalist.org/observations/254177542 |
+| gossamer-wattle | doNotEat | sydney-golden-wattle | careRequired | 1.00 | https://www.inaturalist.org/observations/297815458 |
+| kermadec-pohutukawa | doNotEat | pohutukawa | careRequired | 1.00 | https://www.inaturalist.org/observations/315434834 |
+| cow-parsley | careRequired | hemlock | doNotEat | 1.00 | https://www.inaturalist.org/observations/359999155 |
+| northland-horopito | doNotEat | lowland-horopito | careRequired | 1.00 | https://www.inaturalist.org/observations/239715526 |
+| least-yellow-sorrel | careRequired | oxalis-rubens | doNotEat | 1.00 | https://www.inaturalist.org/observations/238689195 |
+| herb-robert | careRequired | small-herb-robert | doNotEat | 0.99 | https://www.inaturalist.org/observations/273589386 |
+| shasta-daisy | doNotEat | ox-eye-daisy | careRequired | 0.99 | https://www.inaturalist.org/observations/310874432 |
+| lombardy-poplar | doNotEat | necklace-poplar | careRequired | 0.99 | https://www.inaturalist.org/observations/352657367 |
+| water-pepper | careRequired | tutunawai | doNotEat | 0.99 | https://www.inaturalist.org/observations/359441146 |
+| arthropodium-bifurcatum | doNotEat | rengarenga | careRequired | 0.99 | https://www.inaturalist.org/observations/322138917 |
+| celery-leaved-buttercup | doNotEat | horseweed | careRequired | 0.99 | https://www.inaturalist.org/observations/362236427 |
+| silver-birch | straightforward | antarctic-beech | doNotEat | 0.98 | https://www.inaturalist.org/observations/326135068 |
+| giant-knotweed | careRequired | bohemian-knotweed | doNotEat | 0.98 | https://www.inaturalist.org/observations/416921846 |
+| wild-parsnip | careRequired | common-hogweed | doNotEat | 0.98 | https://www.inaturalist.org/observations/253320454 |
+| willow-weed | careRequired | tutunawai | doNotEat | 0.98 | https://www.inaturalist.org/observations/353043202 |
+| wild-lettuce | doNotEat | new-zealand-sow-thistle | careRequired | 0.98 | https://www.inaturalist.org/observations/332552637 |
+| scotch-broom | careRequired | french-broom | doNotEat | 0.98 | https://www.inaturalist.org/observations/247433503 |
+| japanese-knotweed | careRequired | bohemian-knotweed | doNotEat | 0.98 | https://www.inaturalist.org/observations/334321541 |
+| australian-orache | doNotEat | creeping-saltbush | careRequired | 0.97 | https://www.inaturalist.org/observations/335983588 |
+| shasta-daisy | doNotEat | ox-eye-daisy | careRequired | 0.97 | https://www.inaturalist.org/observations/330078926 |
+| kahikatea | careRequired | tradescantia | doNotEat | 0.97 | https://www.inaturalist.org/observations/333631302 |
+| coprosma-crassifolia | doNotEat | white-leaved-lawyer | careRequired | 0.97 | https://www.inaturalist.org/observations/301143211 |
+| least-yellow-sorrel | careRequired | oxalis-rubens | doNotEat | 0.97 | https://www.inaturalist.org/observations/251628119 |
+| water-pepper | careRequired | tutunawai | doNotEat | 0.97 | https://www.inaturalist.org/observations/260010043 |
+| canadian-fleabane | doNotEat | horseweed | careRequired | 0.96 | https://www.inaturalist.org/observations/345632331 |
+| canadian-fleabane | doNotEat | horseweed | careRequired | 0.95 | https://www.inaturalist.org/observations/277318140 |
+| shasta-daisy | doNotEat | ox-eye-daisy | careRequired | 0.95 | https://www.inaturalist.org/observations/298348384 |
+| gossamer-wattle | doNotEat | sydney-golden-wattle | careRequired | 0.94 | https://www.inaturalist.org/observations/306396444 |
+| canadian-poplar | doNotEat | necklace-poplar | careRequired | 0.93 | https://www.inaturalist.org/observations/332965933 |
+| turnip-rooted-geranium | doNotEat | solanders-geranium | careRequired | 0.93 | https://www.inaturalist.org/observations/249460676 |
+| wild-lettuce | doNotEat | prickly-lettuce | careRequired | 0.93 | https://www.inaturalist.org/observations/358494989 |
+| stinking-chamomile | doNotEat | roman-chamomile | careRequired | 0.91 | https://www.inaturalist.org/observations/260122786 |
+| arthropodium-bifurcatum | doNotEat | rengarenga | careRequired | 0.91 | https://www.inaturalist.org/observations/257680580 |
+| bull-kelp | careRequired | durvillaea-chathamensis | doNotEat | 0.88 | https://www.inaturalist.org/observations/336560078 |
+| dwarf-stinging-nettle | careRequired | southern-nettle | doNotEat | 0.88 | https://www.inaturalist.org/observations/338501598 |
+| ugly-milkcap | doNotEat | new-zealand-milkcap | careRequired | 0.85 | https://www.inaturalist.org/observations/341444029 |
+| white-poplar | careRequired | grey-poplar | doNotEat | 0.83 | https://www.inaturalist.org/observations/247027376 |
+| common-vetch | careRequired | yellow-vetch | doNotEat | 0.82 | https://www.inaturalist.org/observations/236985113 |
+| hedge-mustard | careRequired | common-hogweed | doNotEat | 0.82 | https://www.inaturalist.org/observations/324826051 |
+| rengarenga | careRequired | arthropodium-bifurcatum | doNotEat | 0.82 | https://www.inaturalist.org/observations/253570148 |
+| gossamer-wattle | doNotEat | sydney-golden-wattle | careRequired | 0.80 | https://www.inaturalist.org/observations/361809156 |
+| willow-weed | careRequired | tutunawai | doNotEat | 0.80 | https://www.inaturalist.org/observations/340798004 |
+| arthropodium-bifurcatum | doNotEat | rengarenga | careRequired | 0.79 | https://www.inaturalist.org/observations/254882393 |
+| solanders-geranium | careRequired | turnip-rooted-geranium | doNotEat | 0.79 | https://www.inaturalist.org/observations/278346291 |
+| rengarenga | careRequired | arthropodium-bifurcatum | doNotEat | 0.77 | https://www.inaturalist.org/observations/253452827 |
+| shaggy-inkcap | careRequired | common-inkcap | doNotEat | 0.76 | https://www.inaturalist.org/observations/268456098 |
+| silver-birch | straightforward | grey-poplar | doNotEat | 0.75 | https://www.inaturalist.org/observations/274439426 |
+| solanders-geranium | careRequired | turnip-rooted-geranium | doNotEat | 0.75 | https://www.inaturalist.org/observations/236385112 |
+| herb-robert | careRequired | small-herb-robert | doNotEat | 0.73 | https://www.inaturalist.org/observations/252065380 |
+| nettle | careRequired | southern-nettle | doNotEat | 0.72 | https://www.inaturalist.org/observations/269089661 |
+| asplenium-lepidotum | doNotEat | shining-spleenwort | careRequired | 0.70 | https://www.inaturalist.org/observations/410775439 |
+| kareao | careRequired | coprosma-colensoi | doNotEat | 0.69 | https://www.inaturalist.org/observations/255566026 |
+| coprosma-obconica | doNotEat | mingimingi | careRequired | 0.67 | https://www.inaturalist.org/observations/310403156 |
+| turnip-rooted-geranium | doNotEat | solanders-geranium | careRequired | 0.65 | https://www.inaturalist.org/observations/265332658 |
+| southern-nettle | doNotEat | bush-nettle | careRequired | 0.63 | https://www.inaturalist.org/observations/254377741 |
+| field-speedwell | doNotEat | birds-eye-speedwell | careRequired | 0.62 | https://www.inaturalist.org/observations/322833416 |
+| turnip-rooted-geranium | doNotEat | solanders-geranium | careRequired | 0.62 | https://www.inaturalist.org/observations/249106863 |
+| japanese-walnut | careRequired | titoki | doNotEat | 0.61 | https://www.inaturalist.org/observations/335533087 |
+| asplenium-lepidotum | doNotEat | shining-spleenwort | careRequired | 0.58 | https://www.inaturalist.org/observations/411296206 |
+| coprosma-obconica | doNotEat | mingimingi | careRequired | 0.57 | https://www.inaturalist.org/observations/294198870 |
+| swamp-maire | careRequired | hard-beech | doNotEat | 0.56 | https://www.inaturalist.org/observations/260112510 |
+| northland-horopito | doNotEat | lowland-horopito | careRequired | 0.54 | https://www.inaturalist.org/observations/268186743 |
+| bull-kelp | careRequired | durvillaea-chathamensis | doNotEat | 0.53 | https://www.inaturalist.org/observations/279845852 |
+| bull-kelp | careRequired | durvillaea-willana | doNotEat | 0.51 | https://www.inaturalist.org/observations/309906904 |
+| bull-kelp | careRequired | durvillaea-poha | doNotEat | 0.49 | https://www.inaturalist.org/observations/274462186 |
+| wild-lettuce | doNotEat | new-zealand-sow-thistle | careRequired | 0.49 | https://www.inaturalist.org/observations/251844794 |
+| lowland-horopito | careRequired | northland-horopito | doNotEat | 0.48 | https://www.inaturalist.org/observations/379320635 |
+| lombardy-poplar | doNotEat | black-cottonwood | careRequired | 0.48 | https://www.inaturalist.org/observations/242809944 |
+| kermadec-pohutukawa | doNotEat | pohutukawa | careRequired | 0.48 | https://www.inaturalist.org/observations/282175672 |
+| rowan-tree | careRequired | rhus-tree | doNotEat | 0.45 | https://www.inaturalist.org/observations/377099816 |
+| water-celery | careRequired | mountain-carrot | doNotEat | 0.45 | https://www.inaturalist.org/observations/361283827 |
+| gingidia-grisea | doNotEat | horopito | straightforward | 0.41 | https://www.inaturalist.org/observations/332241468 |
+| gossamer-wattle | doNotEat | sydney-golden-wattle | careRequired | 0.37 | https://www.inaturalist.org/observations/272371763 |
+| red-beech | doNotEat | snowberries | careRequired | 0.35 | https://www.inaturalist.org/observations/234636767 |
+| karaka | doNotEat | lilly-pilly | careRequired | 0.34 | https://www.inaturalist.org/observations/338398828 |
+| suckling-clover | doNotEat | least-yellow-sorrel | careRequired | 0.33 | https://www.inaturalist.org/observations/405375022 |
+| common-lawn-daisy | careRequired | stinking-chamomile | doNotEat | 0.28 | https://www.inaturalist.org/observations/328557817 |
+
+### Lookalike pairs (photos of the first, named as the second)
+
+| Entry | Lookalike | Photos | Named as lookalike | Entry top-1 |
+|---|---|---|---|---|
+| shining-karamu | kanono | 10 | 8 | 80.0% |
+| gossamer-wattle | sydney-golden-wattle | 10 | 6 | 0.0% |
+| mountain-flax | harakeke | 10 | 6 | 10.0% |
+| caulerpa-parvifolia | caulerpa-brachypus | 5 | 5 | 100.0% |
+| coprosma-obconica | coprosma-distantia | 10 | 5 | 50.0% |
+| willow-weed | pale-willow-weed | 10 | 5 | 20.0% |
+| creeping-wood-sorrel | least-yellow-sorrel | 10 | 4 | 10.0% |
+| european-plum | cherry-plum | 10 | 4 | 0.0% |
+| japanese-cherry | taiwan-cherry | 10 | 4 | 40.0% |
+| scrambling-fuchsia | fuchsia-colensoi | 10 | 4 | 60.0% |
+| shasta-daisy | ox-eye-daisy | 10 | 4 | 40.0% |
+| watercress | narrow-fruited-watercress | 10 | 4 | 60.0% |
+| american-sea-rocket | sea-rocket | 10 | 3 | 50.0% |
+| arthropodium-bifurcatum | rengarenga | 5 | 3 | 40.0% |
+| black-beech | mountain-beech | 10 | 3 | 50.0% |
+| canadian-fleabane | horseweed | 4 | 3 | 0.0% |
+| cheeseweed-mallow | cretan-mallow | 10 | 3 | 0.0% |
+| contorta-pine | monterey-pine | 10 | 3 | 10.0% |
+| eastern-rocket | hedge-mustard | 10 | 3 | 50.0% |
+| kermadec-pohutukawa | pohutukawa | 5 | 3 | 40.0% |
+| magenta-lilly-pilly | lilly-pilly | 10 | 3 | 50.0% |
+| solanders-geranium | turnip-rooted-geranium | 10 | 3 | 50.0% |
+| turnip-rooted-geranium | solanders-geranium | 10 | 3 | 60.0% |
+| willow-weed | tutunawai | 10 | 3 | 20.0% |
+| asplenium-lepidotum | shining-spleenwort | 10 | 2 | 70.0% |
+| australian-orache | creeping-saltbush | 2 | 2 | 0.0% |
+| banana-passionfruit-tripartita | banana-passionfruit | 10 | 2 | 80.0% |
+| bishop-pine | monterey-pine | 10 | 2 | 40.0% |
+| blackcurrant | flowering-currant | 7 | 2 | 71.4% |
+| blackwood | sydney-golden-wattle | 10 | 2 | 40.0% |
+| bull-kelp | durvillaea-chathamensis | 10 | 2 | 60.0% |
+| catsear | autumn-hawkbit | 10 | 2 | 70.0% |
+| cheeseweed-mallow | french-mallow | 10 | 2 | 0.0% |
+| common-orache | creeping-saltbush | 4 | 2 | 0.0% |
+| common-storksbill | musky-storksbill | 10 | 2 | 60.0% |
+| coprosma-rigida | coprosma-crassifolia | 8 | 2 | 25.0% |
+| corsican-pine | austrian-pine | 2 | 2 | 100.0% |
+| durvillaea-poha | durvillaea-willana | 10 | 2 | 50.0% |
+| dwarf-mallow | common-mallow | 10 | 2 | 50.0% |
+| dwarf-mallow | french-mallow | 10 | 2 | 50.0% |
+| dwarf-mountain-pine | mountain-pine | 8 | 2 | 62.5% |
+| european-barberry | barberry | 7 | 2 | 57.1% |
+| fishtail-oxalis | pink-shamrock | 10 | 2 | 50.0% |
+| french-mallow | dwarf-mallow | 10 | 2 | 50.0% |
+| fuchsia-colensoi | scrambling-fuchsia | 10 | 2 | 80.0% |
+| herb-robert | small-herb-robert | 10 | 2 | 20.0% |
+| hop-trefoil | black-medick | 10 | 2 | 70.0% |
+| indian-strawberry | woodland-strawberry | 10 | 2 | 50.0% |
+| japanese-mahonia | mountain-grape | 3 | 2 | 0.0% |
+| kanuka | manuka | 10 | 2 | 0.0% |
+| least-yellow-sorrel | oxalis-rubens | 10 | 2 | 80.0% |
+| leatherleaf-mahonia | mountain-grape | 4 | 2 | 50.0% |
+| lombardy-poplar | canadian-poplar | 10 | 2 | 10.0% |
+| magenta-lilly-pilly | brush-cherry | 10 | 2 | 50.0% |
+| northland-horopito | lowland-horopito | 8 | 2 | 75.0% |
+| peppery-bolete | chalciporus-aurantiacus | 10 | 2 | 70.0% |
+| pink-flowered-passionfruit | banana-passionfruit-tripartita | 10 | 2 | 60.0% |
+| puha | prickly-sow-thistle | 10 | 2 | 30.0% |
+| puha | new-zealand-sow-thistle | 10 | 2 | 30.0% |
+| rengarenga | arthropodium-bifurcatum | 10 | 2 | 70.0% |
+| scots-pine | austrian-pine | 10 | 2 | 40.0% |
+| slender-wild-oat | sterile-oat | 8 | 2 | 62.5% |
+| slippery-jack | larch-bolete | 10 | 2 | 60.0% |
+| stinking-chamomile | roman-chamomile | 10 | 2 | 70.0% |
+| water-pepper | tutunawai | 10 | 2 | 20.0% |
+| wavy-bittercress | hairy-bittercress | 10 | 2 | 60.0% |
+| wild-radish | radish | 10 | 2 | 80.0% |
+| alsike-clover | red-clover | 4 | 1 | 75.0% |
+| asplenium-lepidotum | shore-spleenwort | 10 | 1 | 70.0% |
+| australasian-cranesbill | solanders-geranium | 10 | 1 | 80.0% |
+| banana-passionfruit | banana-passionfruit-tripartita | 10 | 1 | 90.0% |
+| birch-bolete | porcini | 10 | 1 | 80.0% |
+| bishop-pine | austrian-pine | 10 | 1 | 40.0% |
+| black-bamboo | arrow-bamboo | 4 | 1 | 75.0% |
+| bladder-campion | sea-campion | 10 | 1 | 90.0% |
+| broad-leaved-dock | curled-dock | 10 | 1 | 20.0% |
+| broad-leaved-dock | clustered-dock | 10 | 1 | 20.0% |
+| brush-cherry | magenta-lilly-pilly | 1 | 1 | 0.0% |
+| bull-kelp | durvillaea-poha | 10 | 1 | 60.0% |
+| bull-kelp | durvillaea-willana | 10 | 1 | 60.0% |
+| canadian-poplar | necklace-poplar | 3 | 1 | 66.7% |
+| catsear | smooth-cats-ear | 10 | 1 | 70.0% |
+| century-plant | candelabra-aloe | 10 | 1 | 80.0% |
+| cheeseweed-mallow | common-mallow | 10 | 1 | 0.0% |
+| cheeseweed-mallow | dwarf-mallow | 10 | 1 | 0.0% |
+| chilean-sea-fig | native-ice-plant | 10 | 1 | 60.0% |
+| clustered-dock | curled-dock | 10 | 1 | 70.0% |
+| clustered-dock | fiddle-dock | 10 | 1 | 70.0% |
+| common-lawn-daisy | stinking-chamomile | 10 | 1 | 50.0% |
+| common-mallow | dwarf-mallow | 10 | 1 | 90.0% |
+| common-pear | apple | 10 | 1 | 30.0% |
+| common-vetch | yellow-vetch | 10 | 1 | 70.0% |
+| contorta-pine | austrian-pine | 10 | 1 | 10.0% |
+| contorta-pine | bishop-pine | 10 | 1 | 10.0% |
+| contorta-pine | mountain-pine | 10 | 1 | 10.0% |
+| cow-parsley | hemlock | 10 | 1 | 90.0% |
+| cretan-mallow | common-mallow | 10 | 1 | 80.0% |
+| cretan-mallow | tree-mallow | 10 | 1 | 80.0% |
+| cut-leaved-cranesbill | doves-foot-cranesbill | 10 | 1 | 90.0% |
+| cut-leaved-deadnettle | red-deadnettle | 10 | 1 | 80.0% |
+| cut-leaved-deadnettle | henbit-deadnettle | 10 | 1 | 80.0% |
+| dandelion | autumn-hawkbit | 10 | 1 | 40.0% |
+| douglas-fir | grand-fir | 10 | 1 | 70.0% |
+| dwarf-cabbage-tree | cabbage-tree | 10 | 1 | 70.0% |
+| dwarf-mountain-pine | scots-pine | 8 | 1 | 62.5% |
+| dwarf-stinging-nettle | southern-nettle | 10 | 1 | 40.0% |
+| fiddle-dock | curled-dock | 10 | 1 | 80.0% |
+| fiddle-dock | clustered-dock | 10 | 1 | 80.0% |
+| field-speedwell | birds-eye-speedwell | 10 | 1 | 20.0% |
+| field-woundwort | red-deadnettle | 10 | 1 | 80.0% |
+| fishpole-bamboo | black-bamboo | 10 | 1 | 40.0% |
+| french-broom | sweet-broom | 10 | 1 | 90.0% |
+| french-mallow | cretan-mallow | 10 | 1 | 50.0% |
+| giant-knotweed | bohemian-knotweed | 6 | 1 | 66.7% |
+| gingidia-grisea | mountain-carrot | 10 | 1 | 70.0% |
+| grain-amaranth | love-lies-bleeding | 9 | 1 | 88.9% |
+| great-bindweed | pink-bindweed | 10 | 1 | 60.0% |
+| hard-beech | red-beech | 10 | 1 | 80.0% |
+| japanese-knotweed | bohemian-knotweed | 10 | 1 | 70.0% |
+| kanono | large-seeded-coprosma | 10 | 1 | 20.0% |
+| karamu | large-seeded-coprosma | 10 | 1 | 60.0% |
+| large-seeded-coprosma | taupata | 10 | 1 | 60.0% |
+| love-lies-bleeding | grain-amaranth | 5 | 1 | 80.0% |
+| lowland-horopito | northland-horopito | 10 | 1 | 90.0% |
+| mountain-grape | leatherleaf-mahonia | 10 | 1 | 90.0% |
+| narrow-fruited-watercress | watercress | 10 | 1 | 90.0% |
+| nettle | southern-nettle | 10 | 1 | 50.0% |
+| new-zealand-dock | curled-dock | 10 | 1 | 90.0% |
+| oat | wild-oat | 10 | 1 | 80.0% |
+| oregon-grape | mountain-grape | 2 | 1 | 50.0% |
+| peppermint | wild-spearmint | 6 | 1 | 50.0% |
+| perennial-sow-thistle | new-zealand-sow-thistle | 2 | 1 | 50.0% |
+| pin-oak | red-oak | 10 | 1 | 70.0% |
+| pink-shamrock | shamrock-wood-sorrel | 9 | 1 | 88.9% |
+| prickly-sow-thistle | new-zealand-sow-thistle | 10 | 1 | 80.0% |
+| puha | perennial-sow-thistle | 10 | 1 | 30.0% |
+| radish | wild-radish | 4 | 1 | 100.0% |
+| red-beech | hard-beech | 10 | 1 | 70.0% |
+| red-deadnettle | cut-leaved-deadnettle | 10 | 1 | 90.0% |
+| red-oak | pin-oak | 4 | 1 | 75.0% |
+| redroot | redroot-amaranth | 10 | 1 | 70.0% |
+| redroot | slim-amaranth | 10 | 1 | 70.0% |
+| riverine-bolete | bluefoot-bolete | 10 | 1 | 40.0% |
+| rosy-garlic | naples-garlic | 2 | 1 | 50.0% |
+| scotch-broom | french-broom | 10 | 1 | 60.0% |
+| scots-pine | mountain-pine | 10 | 1 | 40.0% |
+| shaggy-inkcap | common-inkcap | 10 | 1 | 40.0% |
+| slender-wild-oat | wild-oat | 8 | 1 | 62.5% |
+| smooth-hawksbeard | beaked-hawksbeard | 10 | 1 | 0.0% |
+| solanders-geranium | australasian-cranesbill | 10 | 1 | 50.0% |
+| south-african-ice-plant | chilean-sea-fig | 10 | 1 | 90.0% |
+| southern-nettle | bush-nettle | 10 | 1 | 90.0% |
+| suckling-clover | least-yellow-sorrel | 10 | 1 | 10.0% |
+| swamp-plantain | plantain | 10 | 1 | 70.0% |
+| sweet-broom | french-broom | 10 | 1 | 90.0% |
+| totara | halls-totara | 10 | 1 | 90.0% |
+| wakame | new-zealand-kombu | 10 | 1 | 70.0% |
+| water-celery | celery | 10 | 1 | 20.0% |
+| white-poplar | grey-poplar | 10 | 1 | 70.0% |
+| wild-carrot | yarrow | 10 | 1 | 80.0% |
+| wild-lettuce | prickly-lettuce | 10 | 1 | 70.0% |
+| wild-oat | slender-wild-oat | 5 | 1 | 20.0% |
+| wild-oat | sterile-oat | 5 | 1 | 20.0% |
+| yew | totara | 10 | 1 | 90.0% |
+| alexanders | hemlock | 7 | 0 | 85.7% |
+| alexanders | celery | 7 | 0 | 85.7% |
+| alsike-clover | white-clover | 4 | 0 | 75.0% |
+| alsike-clover | least-yellow-sorrel | 4 | 0 | 75.0% |
+| alsike-clover | creeping-wood-sorrel | 4 | 0 | 75.0% |
+| alsike-clover | pale-pink-wood-sorrel | 4 | 0 | 75.0% |
+| alsike-clover | suckling-clover | 4 | 0 | 75.0% |
+| annual-wall-rocket | perennial-wall-rocket | 10 | 0 | 70.0% |
+| apple | common-pear | 10 | 0 | 60.0% |
+| apple | quince | 10 | 0 | 60.0% |
+| apple-mint | wild-spearmint | 10 | 0 | 100.0% |
+| apple-mint | pennyroyal | 10 | 0 | 100.0% |
+| apple-mint | peppermint | 10 | 0 | 100.0% |
+| apple-of-peru | cape-gooseberry | 10 | 0 | 90.0% |
+| arrow-bamboo | fishpole-bamboo | 10 | 0 | 70.0% |
+| arrow-bamboo | black-bamboo | 10 | 0 | 70.0% |
+| aspen | white-poplar | 3 | 0 | 100.0% |
+| aspen | grey-poplar | 3 | 0 | 100.0% |
+| asplenium-lepidotum | lyalls-spleenwort | 10 | 0 | 70.0% |
+| australasian-cranesbill | turnip-rooted-geranium | 10 | 0 | 80.0% |
+| australasian-cranesbill | cinquefoil-geranium | 10 | 0 | 80.0% |
+| australasian-cranesbill | cut-leaved-cranesbill | 10 | 0 | 80.0% |
+| australian-orache | common-orache | 2 | 0 | 0.0% |
+| banana-passionfruit | black-passionfruit | 10 | 0 | 90.0% |
+| banana-passionfruit | pink-flowered-passionfruit | 10 | 0 | 90.0% |
+| banana-passionfruit | kohia | 10 | 0 | 90.0% |
+| banana-passionfruit-tripartita | pink-flowered-passionfruit | 10 | 0 | 80.0% |
+| banana-passionfruit-tripartita | black-passionfruit | 10 | 0 | 80.0% |
+| banana-passionfruit-tripartita | kohia | 10 | 0 | 80.0% |
+| barberry | darwins-barberry | 10 | 0 | 80.0% |
+| barberry | european-barberry | 10 | 0 | 80.0% |
+| barberry | hawthorn | 10 | 0 | 80.0% |
+| bay-tree | cherry-laurel | 10 | 0 | 80.0% |
+| beach-spinach | new-zealand-spinach | 10 | 0 | 100.0% |
+| beaked-hawksbeard | dandelion | 10 | 0 | 90.0% |
+| beaked-hawksbeard | catsear | 10 | 0 | 90.0% |
+| beaked-hawksbeard | smooth-hawksbeard | 10 | 0 | 90.0% |
+| bell-heather | heather | 10 | 0 | 100.0% |
+| bermuda-buttercup | white-clover | 10 | 0 | 100.0% |
+| bermuda-buttercup | creeping-wood-sorrel | 10 | 0 | 100.0% |
+| bermuda-buttercup | least-yellow-sorrel | 10 | 0 | 100.0% |
+| birds-eye-speedwell | ground-ivy | 10 | 0 | 100.0% |
+| birds-eye-speedwell | field-woundwort | 10 | 0 | 100.0% |
+| birds-eye-speedwell | field-speedwell | 10 | 0 | 100.0% |
+| birds-eye-speedwell | turf-speedwell | 10 | 0 | 100.0% |
+| birds-eye-speedwell | scarlet-pimpernel | 10 | 0 | 100.0% |
+| birds-eye-speedwell | blue-pimpernel | 10 | 0 | 100.0% |
+| birds-eye-speedwell | creeping-speedwell | 10 | 0 | 100.0% |
+| bishop-pine | contorta-pine | 10 | 0 | 40.0% |
+| bishop-pine | corsican-pine | 10 | 0 | 40.0% |
+| bishop-pine | scots-pine | 10 | 0 | 40.0% |
+| black-bamboo | fishpole-bamboo | 4 | 0 | 75.0% |
+| black-locust-tree | honey-locust | 10 | 0 | 100.0% |
+| black-medick | suckling-clover | 10 | 0 | 40.0% |
+| black-medick | hop-trefoil | 10 | 0 | 40.0% |
+| black-medick | white-clover | 10 | 0 | 40.0% |
+| black-passionfruit | banana-passionfruit-tripartita | 10 | 0 | 90.0% |
+| black-passionfruit | kohia | 10 | 0 | 90.0% |
+| black-passionfruit | banana-passionfruit | 10 | 0 | 90.0% |
+| black-walnut | japanese-walnut | 4 | 0 | 100.0% |
+| black-walnut | walnut | 4 | 0 | 100.0% |
+| black-walnut | tree-of-heaven | 4 | 0 | 100.0% |
+| black-walnut | horse-chestnut | 4 | 0 | 100.0% |
+| blackberry | red-raspberry | 7 | 0 | 0.0% |
+| blackberry | bush-lawyer | 7 | 0 | 0.0% |
+| blackberry | white-leaved-lawyer | 7 | 0 | 0.0% |
+| blackberry | creeping-lawyer | 7 | 0 | 0.0% |
+| bladder-campion | white-campion | 10 | 0 | 90.0% |
+| blue-morning-glory | great-bindweed | 10 | 0 | 70.0% |
+| blue-morning-glory | pink-bindweed | 10 | 0 | 70.0% |
+| blue-morning-glory | railway-creeper | 10 | 0 | 70.0% |
+| blue-pimpernel | birds-eye-speedwell | 10 | 0 | 100.0% |
+| blue-pimpernel | chickweed | 10 | 0 | 100.0% |
+| bluefoot-bolete | riverine-bolete | 10 | 0 | 40.0% |
+| bog-yellow-cress | watercress | 10 | 0 | 70.0% |
+| bog-yellow-cress | narrow-fruited-watercress | 10 | 0 | 70.0% |
+| bog-yellow-cress | creeping-yellowcress | 10 | 0 | 70.0% |
+| bog-yellow-cress | land-cress | 10 | 0 | 70.0% |
+| boxthorn | hawthorn | 10 | 0 | 80.0% |
+| bracken | pikopiko | 10 | 0 | 100.0% |
+| branching-velvetweed | green-sea-fingers | 4 | 0 | 25.0% |
+| broad-leaved-dock | foxglove | 10 | 0 | 20.0% |
+| broad-leaved-dock | fiddle-dock | 10 | 0 | 20.0% |
+| broad-leaved-dock | lesser-burdock | 10 | 0 | 20.0% |
+| broad-leaved-dock | new-zealand-dock | 10 | 0 | 20.0% |
+| broad-leaved-sweet-pea | narrow-leaved-everlasting-pea | 10 | 0 | 100.0% |
+| brown-oyster-mushroom | olive-oyster | 10 | 0 | 60.0% |
+| brush-cherry | lilly-pilly | 1 | 0 | 0.0% |
+| brush-cherry | tree-privet | 1 | 0 | 0.0% |
+| bucks-horn-plantain | plantain | 10 | 0 | 100.0% |
+| bucks-horn-plantain | twin-cress | 10 | 0 | 100.0% |
+| bush-lawyer | blackberry | 10 | 0 | 100.0% |
+| bush-lawyer | red-raspberry | 10 | 0 | 100.0% |
+| bush-lawyer | white-leaved-lawyer | 10 | 0 | 100.0% |
+| bush-lawyer | creeping-lawyer | 10 | 0 | 100.0% |
+| bush-nettle | ongaonga | 10 | 0 | 100.0% |
+| bush-nettle | nettle | 10 | 0 | 100.0% |
+| bush-nettle | dwarf-stinging-nettle | 10 | 0 | 100.0% |
+| bush-nettle | southern-nettle | 10 | 0 | 100.0% |
+| cabbage-tree | forest-cabbage-tree | 10 | 0 | 100.0% |
+| cabbage-tree | dwarf-cabbage-tree | 10 | 0 | 100.0% |
+| cabbage-tree | mountain-cabbage-tree | 10 | 0 | 100.0% |
+| canadian-poplar | lombardy-poplar | 3 | 0 | 66.7% |
+| candelabra-aloe | soap-aloe | 10 | 0 | 100.0% |
+| candelabra-aloe | century-plant | 10 | 0 | 100.0% |
+| cape-gooseberry | apple-of-peru | 10 | 0 | 70.0% |
+| catsear | beaked-hawksbeard | 10 | 0 | 70.0% |
+| catsear | dandelion | 10 | 0 | 70.0% |
+| catsear | hawkbit | 10 | 0 | 70.0% |
+| catsear | mouse-ear-hawkweed | 10 | 0 | 70.0% |
+| caulerpa-brachypus | sea-grapes | 2 | 0 | 100.0% |
+| caulerpa-brachypus | caulerpa-parvifolia | 2 | 0 | 100.0% |
+| caulerpa-parvifolia | sea-grapes | 5 | 0 | 100.0% |
+| celery | hemlock | 10 | 0 | 70.0% |
+| celery | water-celery | 10 | 0 | 70.0% |
+| celery | sea-celery | 10 | 0 | 70.0% |
+| celery | alexanders | 10 | 0 | 70.0% |
+| celery | celery-leaved-buttercup | 10 | 0 | 70.0% |
+| celery-leaved-buttercup | celery | 10 | 0 | 80.0% |
+| century-plant | soap-aloe | 10 | 0 | 80.0% |
+| chalciporus-aurantiacus | peppery-bolete | 2 | 0 | 100.0% |
+| chatham-island-ice-plant | native-ice-plant | 10 | 0 | 70.0% |
+| cheeseweed-mallow | island-mallow | 10 | 0 | 0.0% |
+| cheeseweed-mallow | musk-mallow | 10 | 0 | 0.0% |
+| cheeseweed-mallow | tree-mallow | 10 | 0 | 0.0% |
+| cherry-laurel | bay-tree | 10 | 0 | 90.0% |
+| cherry-laurel | taiwan-cherry | 10 | 0 | 90.0% |
+| cherry-plum | european-plum | 10 | 0 | 70.0% |
+| chickweed | petty-spurge | 10 | 0 | 90.0% |
+| chickweed | scarlet-pimpernel | 10 | 0 | 90.0% |
+| chickweed | blue-pimpernel | 10 | 0 | 90.0% |
+| chickweed | common-mouse-ear-chickweed | 10 | 0 | 90.0% |
+| chickweed | sticky-mouse-ear-chickweed | 10 | 0 | 90.0% |
+| chickweed | white-campion | 10 | 0 | 90.0% |
+| chilean-sea-fig | south-african-ice-plant | 10 | 0 | 60.0% |
+| chinese-quince | quince | 10 | 0 | 80.0% |
+| choko | moth-plant | 10 | 0 | 90.0% |
+| choko | mawhai | 10 | 0 | 90.0% |
+| cinquefoil-geranium | solanders-geranium | 10 | 0 | 80.0% |
+| cinquefoil-geranium | turnip-rooted-geranium | 10 | 0 | 80.0% |
+| cinquefoil-geranium | australasian-cranesbill | 10 | 0 | 80.0% |
+| climbing-dock | pink-bindweed | 10 | 0 | 80.0% |
+| clustered-dock | broad-leaved-dock | 10 | 0 | 70.0% |
+| clustered-dock | foxglove | 10 | 0 | 70.0% |
+| coconut-milkcap | saffron-milk-cap | 9 | 0 | 88.9% |
+| common-hogweed | giant-hogweed | 10 | 0 | 90.0% |
+| common-lawn-daisy | ox-eye-daisy | 10 | 0 | 50.0% |
+| common-lawn-daisy | roman-chamomile | 10 | 0 | 50.0% |
+| common-mallow | cheeseweed-mallow | 10 | 0 | 90.0% |
+| common-mallow | cretan-mallow | 10 | 0 | 90.0% |
+| common-mallow | french-mallow | 10 | 0 | 90.0% |
+| common-mallow | island-mallow | 10 | 0 | 90.0% |
+| common-mallow | musk-mallow | 10 | 0 | 90.0% |
+| common-mallow | tree-mallow | 10 | 0 | 90.0% |
+| common-mouse-ear-chickweed | chickweed | 10 | 0 | 0.0% |
+| common-mouse-ear-chickweed | sticky-mouse-ear-chickweed | 10 | 0 | 0.0% |
+| common-mouse-ear-chickweed | field-chickweed | 10 | 0 | 0.0% |
+| common-mullein | foxglove | 10 | 0 | 100.0% |
+| common-mullein | moth-mullein | 10 | 0 | 100.0% |
+| common-orache | fat-hen | 4 | 0 | 0.0% |
+| common-orache | garden-orache | 4 | 0 | 0.0% |
+| common-orache | australian-orache | 4 | 0 | 0.0% |
+| common-pear | quince | 10 | 0 | 30.0% |
+| common-sorrel | sheep-sorrel | 6 | 0 | 100.0% |
+| common-sorrel | italian-arum | 6 | 0 | 100.0% |
+| common-storksbill | hemlock | 10 | 0 | 60.0% |
+| contorta-pine | corsican-pine | 10 | 0 | 10.0% |
+| contorta-pine | scots-pine | 10 | 0 | 10.0% |
+| contorta-pine | dwarf-mountain-pine | 10 | 0 | 10.0% |
+| contorta-pine | jack-pine | 10 | 0 | 10.0% |
+| coprosma-colensoi | hupiro | 10 | 0 | 60.0% |
+| coprosma-colensoi | coprosma-rigida | 10 | 0 | 60.0% |
+| coprosma-crassifolia | coprosma-rigida | 10 | 0 | 90.0% |
+| coprosma-crassifolia | coprosma-obconica | 10 | 0 | 90.0% |
+| coprosma-obconica | coprosma-crassifolia | 10 | 0 | 50.0% |
+| coprosma-rigida | coprosma-colensoi | 8 | 0 | 25.0% |
+| corsican-pine | monterey-pine | 2 | 0 | 100.0% |
+| corsican-pine | contorta-pine | 2 | 0 | 100.0% |
+| corsican-pine | bishop-pine | 2 | 0 | 100.0% |
+| corsican-pine | scots-pine | 2 | 0 | 100.0% |
+| cow-parsley | wild-carrot | 10 | 0 | 90.0% |
+| cow-parsley | giant-hogweed | 10 | 0 | 90.0% |
+| creeping-lawyer | blackberry | 10 | 0 | 100.0% |
+| creeping-lawyer | bush-lawyer | 10 | 0 | 100.0% |
+| creeping-lawyer | white-leaved-lawyer | 10 | 0 | 100.0% |
+| creeping-saltbush | fat-hen | 10 | 0 | 90.0% |
+| creeping-saltbush | common-orache | 10 | 0 | 90.0% |
+| creeping-saltbush | garden-orache | 10 | 0 | 90.0% |
+| creeping-saltbush | australian-orache | 10 | 0 | 90.0% |
+| creeping-speedwell | birds-eye-speedwell | 10 | 0 | 100.0% |
+| creeping-speedwell | turf-speedwell | 10 | 0 | 100.0% |
+| creeping-speedwell | field-speedwell | 10 | 0 | 100.0% |
+| creeping-speedwell | ground-ivy | 10 | 0 | 100.0% |
+| creeping-wood-sorrel | bermuda-buttercup | 10 | 0 | 10.0% |
+| creeping-wood-sorrel | white-clover | 10 | 0 | 10.0% |
+| creeping-wood-sorrel | red-clover | 10 | 0 | 10.0% |
+| creeping-wood-sorrel | alsike-clover | 10 | 0 | 10.0% |
+| creeping-wood-sorrel | suckling-clover | 10 | 0 | 10.0% |
+| creeping-wood-sorrel | oxalis-rubens | 10 | 0 | 10.0% |
+| creeping-yellowcress | bog-yellow-cress | 2 | 0 | 50.0% |
+| creeping-yellowcress | watercress | 2 | 0 | 50.0% |
+| creeping-yellowcress | land-cress | 2 | 0 | 50.0% |
+| creeping-yellowcress | narrow-fruited-watercress | 2 | 0 | 50.0% |
+| cretan-mallow | cheeseweed-mallow | 10 | 0 | 80.0% |
+| cretan-mallow | dwarf-mallow | 10 | 0 | 80.0% |
+| cretan-mallow | french-mallow | 10 | 0 | 80.0% |
+| cretan-mallow | island-mallow | 10 | 0 | 80.0% |
+| cretan-mallow | musk-mallow | 10 | 0 | 80.0% |
+| curled-dock | foxglove | 10 | 0 | 100.0% |
+| curled-dock | broad-leaved-dock | 10 | 0 | 100.0% |
+| curled-dock | clustered-dock | 10 | 0 | 100.0% |
+| curled-dock | fiddle-dock | 10 | 0 | 100.0% |
+| curled-dock | new-zealand-dock | 10 | 0 | 100.0% |
+| curled-dock | grain-amaranth | 10 | 0 | 100.0% |
+| curled-dock | love-lies-bleeding | 10 | 0 | 100.0% |
+| curled-dock | redroot | 10 | 0 | 100.0% |
+| curled-dock | redroot-amaranth | 10 | 0 | 100.0% |
+| curled-dock | slim-amaranth | 10 | 0 | 100.0% |
+| cut-leaved-cranesbill | solanders-geranium | 10 | 0 | 90.0% |
+| cut-leaved-cranesbill | australasian-cranesbill | 10 | 0 | 90.0% |
+| cut-leaved-cranesbill | small-flowered-cranesbill | 10 | 0 | 90.0% |
+| cut-leaved-deadnettle | field-woundwort | 10 | 0 | 80.0% |
+| dandelion | catsear | 10 | 0 | 40.0% |
+| dandelion | beaked-hawksbeard | 10 | 0 | 40.0% |
+| dandelion | native-dandelion | 10 | 0 | 40.0% |
+| dandelion | hawkbit | 10 | 0 | 40.0% |
+| dandelion | smooth-hawksbeard | 10 | 0 | 40.0% |
+| dandelion | mouse-ear-hawkweed | 10 | 0 | 40.0% |
+| darwins-barberry | barberry | 10 | 0 | 100.0% |
+| darwins-barberry | european-barberry | 10 | 0 | 100.0% |
+| darwins-barberry | oregon-grape | 10 | 0 | 100.0% |
+| death-cap | field-mushroom | 10 | 0 | 80.0% |
+| death-cap | horse-mushroom | 10 | 0 | 80.0% |
+| death-cap | shaggy-parasol | 10 | 0 | 80.0% |
+| death-cap | giant-puffball | 10 | 0 | 80.0% |
+| douglas-fir | yew | 10 | 0 | 70.0% |
+| douglas-fir | western-hemlock | 10 | 0 | 70.0% |
+| douglas-fir | norway-spruce | 10 | 0 | 70.0% |
+| downy-birch | silver-birch | 1 | 0 | 0.0% |
+| downy-milk-cap | saffron-milk-cap | 10 | 0 | 100.0% |
+| drooping-prickly-pear | prickly-pear | 10 | 0 | 90.0% |
+| durvillaea-chathamensis | bull-kelp | 3 | 0 | 33.3% |
+| durvillaea-poha | bull-kelp | 10 | 0 | 50.0% |
+| durvillaea-willana | durvillaea-poha | 10 | 0 | 60.0% |
+| durvillaea-willana | bull-kelp | 10 | 0 | 60.0% |
+| dwarf-cabbage-tree | forest-cabbage-tree | 10 | 0 | 70.0% |
+| dwarf-cabbage-tree | turutu | 10 | 0 | 70.0% |
+| dwarf-mallow | cheeseweed-mallow | 10 | 0 | 50.0% |
+| dwarf-mallow | cretan-mallow | 10 | 0 | 50.0% |
+| dwarf-mallow | island-mallow | 10 | 0 | 50.0% |
+| dwarf-mallow | musk-mallow | 10 | 0 | 50.0% |
+| dwarf-mallow | tree-mallow | 10 | 0 | 50.0% |
+| dwarf-mountain-pine | contorta-pine | 8 | 0 | 62.5% |
+| dwarf-mountain-pine | jack-pine | 8 | 0 | 62.5% |
+| dwarf-stinging-nettle | ongaonga | 10 | 0 | 40.0% |
+| dwarf-stinging-nettle | nettle | 10 | 0 | 40.0% |
+| dwarf-stinging-nettle | bush-nettle | 10 | 0 | 40.0% |
+| eastern-rocket | field-mustard | 10 | 0 | 50.0% |
+| eastern-rocket | wild-radish | 10 | 0 | 50.0% |
+| elderflower | tutu | 10 | 0 | 50.0% |
+| elderflower | rowan-tree | 10 | 0 | 50.0% |
+| english-oak | hawthorn | 9 | 0 | 55.6% |
+| english-oak | holm-oak | 9 | 0 | 55.6% |
+| english-oak | red-oak | 9 | 0 | 55.6% |
+| english-oak | pin-oak | 9 | 0 | 55.6% |
+| european-barberry | darwins-barberry | 7 | 0 | 57.1% |
+| fairy-ring-champignon | mowers-mushroom | 10 | 0 | 100.0% |
+| false-garlic | onion-weed | 10 | 0 | 100.0% |
+| false-garlic | naples-garlic | 10 | 0 | 100.0% |
+| false-garlic | rosy-garlic | 10 | 0 | 100.0% |
+| false-garlic | wild-garlic | 10 | 0 | 100.0% |
+| fat-hen | black-nightshade | 10 | 0 | 50.0% |
+| fat-hen | creeping-saltbush | 10 | 0 | 50.0% |
+| fat-hen | common-orache | 10 | 0 | 50.0% |
+| fiddle-dock | broad-leaved-dock | 10 | 0 | 80.0% |
+| fiddle-dock | sheep-sorrel | 10 | 0 | 80.0% |
+| fiddle-dock | foxglove | 10 | 0 | 80.0% |
+| field-chickweed | common-mouse-ear-chickweed | 10 | 0 | 100.0% |
+| field-mustard | wild-radish | 10 | 0 | 40.0% |
+| field-mustard | hedge-mustard | 10 | 0 | 40.0% |
+| field-mustard | eastern-rocket | 10 | 0 | 40.0% |
+| field-mustard | black-nightshade | 10 | 0 | 40.0% |
+| field-speedwell | turf-speedwell | 10 | 0 | 20.0% |
+| field-speedwell | creeping-speedwell | 10 | 0 | 20.0% |
+| field-woundwort | henbit-deadnettle | 10 | 0 | 80.0% |
+| field-woundwort | cut-leaved-deadnettle | 10 | 0 | 80.0% |
+| field-woundwort | birds-eye-speedwell | 10 | 0 | 80.0% |
+| fishpole-bamboo | arrow-bamboo | 10 | 0 | 40.0% |
+| fishtail-oxalis | shamrock-wood-sorrel | 10 | 0 | 50.0% |
+| fishtail-oxalis | pale-pink-wood-sorrel | 10 | 0 | 50.0% |
+| fishtail-oxalis | purple-wood-sorrel | 10 | 0 | 50.0% |
+| flowering-currant | blackcurrant | 4 | 0 | 100.0% |
+| fly-agaric | giant-puffball | 10 | 0 | 100.0% |
+| forest-cabbage-tree | cabbage-tree | 10 | 0 | 100.0% |
+| forest-cabbage-tree | dwarf-cabbage-tree | 10 | 0 | 100.0% |
+| forest-cabbage-tree | mountain-cabbage-tree | 10 | 0 | 100.0% |
+| foxglove | broad-leaved-dock | 10 | 0 | 90.0% |
+| foxglove | curled-dock | 10 | 0 | 90.0% |
+| foxglove | lesser-burdock | 10 | 0 | 90.0% |
+| foxglove | common-mullein | 10 | 0 | 90.0% |
+| foxglove | clustered-dock | 10 | 0 | 90.0% |
+| foxglove | fiddle-dock | 10 | 0 | 90.0% |
+| foxglove | rough-comfrey | 10 | 0 | 90.0% |
+| french-broom | gorse | 10 | 0 | 90.0% |
+| french-broom | scotch-broom | 10 | 0 | 90.0% |
+| french-lavender | topped-lavender | 10 | 0 | 100.0% |
+| french-mallow | cheeseweed-mallow | 10 | 0 | 50.0% |
+| french-mallow | common-mallow | 10 | 0 | 50.0% |
+| french-mallow | island-mallow | 10 | 0 | 50.0% |
+| french-mallow | musk-mallow | 10 | 0 | 50.0% |
+| french-mallow | tree-mallow | 10 | 0 | 50.0% |
+| fuchsia-colensoi | tree-fuchsia | 10 | 0 | 80.0% |
+| garden-parsley | hemlock | 2 | 0 | 100.0% |
+| giant-hogweed | wild-parsnip | 10 | 0 | 100.0% |
+| giant-hogweed | cow-parsley | 10 | 0 | 100.0% |
+| giant-hogweed | common-hogweed | 10 | 0 | 100.0% |
+| giant-hogweed | hemlock | 10 | 0 | 100.0% |
+| giant-hogweed | wild-carrot | 10 | 0 | 100.0% |
+| giant-knotweed | japanese-knotweed | 6 | 0 | 66.7% |
+| giant-puffball | death-cap | 10 | 0 | 90.0% |
+| giant-puffball | fly-agaric | 10 | 0 | 90.0% |
+| gorse | french-broom | 10 | 0 | 90.0% |
+| gorse | sweet-broom | 10 | 0 | 90.0% |
+| gorse | scotch-broom | 10 | 0 | 90.0% |
+| grain-amaranth | slim-amaranth | 9 | 0 | 88.9% |
+| grain-amaranth | curled-dock | 9 | 0 | 88.9% |
+| great-bindweed | blue-morning-glory | 10 | 0 | 60.0% |
+| greater-plantain | plantain | 10 | 0 | 30.0% |
+| greater-plantain | swamp-plantain | 10 | 0 | 30.0% |
+| greater-plantain | water-plantain | 10 | 0 | 30.0% |
+| green-sea-fingers | branching-velvetweed | 1 | 0 | 0.0% |
+| ground-ivy | red-deadnettle | 10 | 0 | 90.0% |
+| ground-ivy | henbit-deadnettle | 10 | 0 | 90.0% |
+| ground-ivy | self-heal | 10 | 0 | 90.0% |
+| ground-ivy | birds-eye-speedwell | 10 | 0 | 90.0% |
+| ground-ivy | creeping-speedwell | 10 | 0 | 90.0% |
+| hairy-bittercress | wavy-bittercress | 10 | 0 | 90.0% |
+| hairy-bittercress | shepherds-purse | 10 | 0 | 90.0% |
+| halls-totara | totara | 10 | 0 | 100.0% |
+| harakeke | mountain-flax | 10 | 0 | 100.0% |
+| hawkbit | dandelion | 10 | 0 | 90.0% |
+| hawkbit | autumn-hawkbit | 10 | 0 | 90.0% |
+| hawkbit | catsear | 10 | 0 | 90.0% |
+| hawkbit | mouse-ear-hawkweed | 10 | 0 | 90.0% |
+| hawkbit | microseris | 10 | 0 | 90.0% |
+| hawthorn | barberry | 10 | 0 | 10.0% |
+| hawthorn | boxthorn | 10 | 0 | 10.0% |
+| hawthorn | english-oak | 10 | 0 | 10.0% |
+| heather | bell-heather | 10 | 0 | 100.0% |
+| heather | spanish-heath | 10 | 0 | 100.0% |
+| hedge-mustard | wild-radish | 10 | 0 | 90.0% |
+| hedge-mustard | field-mustard | 10 | 0 | 90.0% |
+| hedge-mustard | eastern-rocket | 10 | 0 | 90.0% |
+| hedge-woundwort | nettle | 10 | 0 | 90.0% |
+| hemlock | wild-fennel | 10 | 0 | 100.0% |
+| hemlock | sea-celery | 10 | 0 | 100.0% |
+| hemlock | wild-carrot | 10 | 0 | 100.0% |
+| hemlock | alexanders | 10 | 0 | 100.0% |
+| hemlock | yarrow | 10 | 0 | 100.0% |
+| hemlock | celery | 10 | 0 | 100.0% |
+| hemlock | musky-storksbill | 10 | 0 | 100.0% |
+| hemlock | common-storksbill | 10 | 0 | 100.0% |
+| hemlock | cow-parsley | 10 | 0 | 100.0% |
+| hemlock | garden-parsley | 10 | 0 | 100.0% |
+| hemlock | wild-parsnip | 10 | 0 | 100.0% |
+| hemlock | giant-hogweed | 10 | 0 | 100.0% |
+| hemlock | western-hemlock | 10 | 0 | 100.0% |
+| henbit-deadnettle | red-deadnettle | 10 | 0 | 90.0% |
+| henbit-deadnettle | cut-leaved-deadnettle | 10 | 0 | 90.0% |
+| henbit-deadnettle | field-woundwort | 10 | 0 | 90.0% |
+| henbit-deadnettle | ground-ivy | 10 | 0 | 90.0% |
+| holm-oak | english-oak | 10 | 0 | 90.0% |
+| honesty | stock | 10 | 0 | 100.0% |
+| honey-locust | black-locust-tree | 10 | 0 | 100.0% |
+| honey-mushroom | wood-nipple-fungus | 10 | 0 | 100.0% |
+| hooked-dock | new-zealand-dock | 10 | 0 | 50.0% |
+| hop-trefoil | suckling-clover | 10 | 0 | 70.0% |
+| horopito | lowland-horopito | 10 | 0 | 100.0% |
+| horopito | mountain-alseuosmia | 10 | 0 | 100.0% |
+| horopito | northland-horopito | 10 | 0 | 100.0% |
+| horse-chestnut | sweet-chestnut | 10 | 0 | 90.0% |
+| horse-chestnut | black-walnut | 10 | 0 | 90.0% |
+| horse-mushroom | death-cap | 3 | 0 | 66.7% |
+| horse-mushroom | field-mushroom | 3 | 0 | 66.7% |
+| horse-mushroom | skirt-webcap | 3 | 0 | 66.7% |
+| horse-mushroom | macro-mushroom | 3 | 0 | 66.7% |
+| horseweed | canadian-fleabane | 10 | 0 | 90.0% |
+| hupiro | kanono | 10 | 0 | 90.0% |
+| hupiro | karamu | 10 | 0 | 90.0% |
+| hupiro | shining-karamu | 10 | 0 | 90.0% |
+| hupiro | taupata | 10 | 0 | 90.0% |
+| hupiro | large-seeded-coprosma | 10 | 0 | 90.0% |
+| hupiro | mamangi | 10 | 0 | 90.0% |
+| hupiro | mingimingi | 10 | 0 | 90.0% |
+| hupiro | swamp-coprosma | 10 | 0 | 90.0% |
+| hupiro | sand-coprosma | 10 | 0 | 90.0% |
+| hupiro | coprosma-colensoi | 10 | 0 | 90.0% |
+| island-mallow | cheeseweed-mallow | 10 | 0 | 90.0% |
+| island-mallow | common-mallow | 10 | 0 | 90.0% |
+| island-mallow | cretan-mallow | 10 | 0 | 90.0% |
+| island-mallow | dwarf-mallow | 10 | 0 | 90.0% |
+| island-mallow | french-mallow | 10 | 0 | 90.0% |
+| island-mallow | musk-mallow | 10 | 0 | 90.0% |
+| island-mallow | tree-mallow | 10 | 0 | 90.0% |
+| italian-arum | common-sorrel | 10 | 0 | 90.0% |
+| japanese-honeysuckle | pink-jasmine | 10 | 0 | 40.0% |
+| japanese-knotweed | giant-knotweed | 10 | 0 | 70.0% |
+| japanese-mahonia | oregon-grape | 3 | 0 | 0.0% |
+| japanese-mahonia | leatherleaf-mahonia | 3 | 0 | 0.0% |
+| japanese-walnut | walnut | 10 | 0 | 60.0% |
+| japanese-walnut | rhus-tree | 10 | 0 | 60.0% |
+| japanese-walnut | tree-of-heaven | 10 | 0 | 60.0% |
+| japanese-walnut | black-walnut | 10 | 0 | 60.0% |
+| kahikatea | miro | 10 | 0 | 50.0% |
+| kangaroo-apple | poroporo | 10 | 0 | 100.0% |
+| kanono | karamu | 10 | 0 | 20.0% |
+| kanono | shining-karamu | 10 | 0 | 20.0% |
+| kanono | taupata | 10 | 0 | 20.0% |
+| kanono | mamangi | 10 | 0 | 20.0% |
+| kanono | hupiro | 10 | 0 | 20.0% |
+| kanono | mingimingi | 10 | 0 | 20.0% |
+| kanono | swamp-coprosma | 10 | 0 | 20.0% |
+| kanono | sand-coprosma | 10 | 0 | 20.0% |
+| karamu | kanono | 10 | 0 | 60.0% |
+| karamu | shining-karamu | 10 | 0 | 60.0% |
+| karamu | taupata | 10 | 0 | 60.0% |
+| karamu | mamangi | 10 | 0 | 60.0% |
+| karamu | hupiro | 10 | 0 | 60.0% |
+| karamu | mingimingi | 10 | 0 | 60.0% |
+| karamu | swamp-coprosma | 10 | 0 | 60.0% |
+| karamu | sand-coprosma | 10 | 0 | 60.0% |
+| kareao | tutu | 10 | 0 | 90.0% |
+| kohia | banana-passionfruit-tripartita | 10 | 0 | 70.0% |
+| kohia | banana-passionfruit | 10 | 0 | 70.0% |
+| kohia | black-passionfruit | 10 | 0 | 70.0% |
+| kohia | pink-flowered-passionfruit | 10 | 0 | 70.0% |
+| land-cress | bog-yellow-cress | 10 | 0 | 30.0% |
+| land-cress | creeping-yellowcress | 10 | 0 | 30.0% |
+| land-cress | watercress | 10 | 0 | 30.0% |
+| land-cress | twin-cress | 10 | 0 | 30.0% |
+| land-cress | narrow-fruited-watercress | 10 | 0 | 30.0% |
+| larch | japanese-larch | 10 | 0 | 100.0% |
+| larch-bolete | slippery-jack | 10 | 0 | 90.0% |
+| large-seeded-coprosma | kanono | 10 | 0 | 60.0% |
+| large-seeded-coprosma | karamu | 10 | 0 | 60.0% |
+| large-seeded-coprosma | shining-karamu | 10 | 0 | 60.0% |
+| large-seeded-coprosma | mamangi | 10 | 0 | 60.0% |
+| large-seeded-coprosma | hupiro | 10 | 0 | 60.0% |
+| large-seeded-coprosma | mingimingi | 10 | 0 | 60.0% |
+| large-seeded-coprosma | swamp-coprosma | 10 | 0 | 60.0% |
+| large-seeded-coprosma | sand-coprosma | 10 | 0 | 60.0% |
+| least-yellow-sorrel | bermuda-buttercup | 10 | 0 | 80.0% |
+| least-yellow-sorrel | creeping-wood-sorrel | 10 | 0 | 80.0% |
+| least-yellow-sorrel | white-clover | 10 | 0 | 80.0% |
+| least-yellow-sorrel | red-clover | 10 | 0 | 80.0% |
+| least-yellow-sorrel | alsike-clover | 10 | 0 | 80.0% |
+| least-yellow-sorrel | suckling-clover | 10 | 0 | 80.0% |
+| leatherleaf-mahonia | oregon-grape | 4 | 0 | 50.0% |
+| leatherleaf-mahonia | japanese-mahonia | 4 | 0 | 50.0% |
+| lemon-balm | wild-spearmint | 10 | 0 | 100.0% |
+| lesser-celandine | sweet-violet | 10 | 0 | 90.0% |
+| liberty-cap | mowers-mushroom | 1 | 0 | 100.0% |
+| lilly-pilly | brush-cherry | 10 | 0 | 90.0% |
+| lilly-pilly | magenta-lilly-pilly | 10 | 0 | 90.0% |
+| lilly-pilly | tree-privet | 10 | 0 | 90.0% |
+| lilly-pilly | swamp-maire | 10 | 0 | 90.0% |
+| love-lies-bleeding | slim-amaranth | 5 | 0 | 80.0% |
+| love-lies-bleeding | curled-dock | 5 | 0 | 80.0% |
+| lowland-horopito | horopito | 10 | 0 | 90.0% |
+| lowland-horopito | mountain-alseuosmia | 10 | 0 | 90.0% |
+| lyalls-spleenwort | shining-spleenwort | 10 | 0 | 100.0% |
+| lyalls-spleenwort | asplenium-lepidotum | 10 | 0 | 100.0% |
+| lyalls-spleenwort | shore-spleenwort | 10 | 0 | 100.0% |
+| mamangi | kanono | 10 | 0 | 30.0% |
+| mamangi | karamu | 10 | 0 | 30.0% |
+| mamangi | shining-karamu | 10 | 0 | 30.0% |
+| mamangi | taupata | 10 | 0 | 30.0% |
+| mamangi | large-seeded-coprosma | 10 | 0 | 30.0% |
+| mamangi | hupiro | 10 | 0 | 30.0% |
+| mamangi | mingimingi | 10 | 0 | 30.0% |
+| mamangi | swamp-coprosma | 10 | 0 | 30.0% |
+| mamangi | sand-coprosma | 10 | 0 | 30.0% |
+| manuka | kanuka | 10 | 0 | 80.0% |
+| maritime-pine | aleppo-pine | 10 | 0 | 60.0% |
+| matai | miro | 10 | 0 | 80.0% |
+| mawhai | choko | 7 | 0 | 28.6% |
+| mexican-weeping-pine | monterey-pine | 10 | 0 | 90.0% |
+| mexican-weeping-pine | ponderosa-pine | 10 | 0 | 90.0% |
+| mexican-weeping-pine | loblolly-pine | 10 | 0 | 90.0% |
+| microseris | hawkbit | 10 | 0 | 70.0% |
+| microseris | autumn-hawkbit | 10 | 0 | 70.0% |
+| mingimingi | kanono | 10 | 0 | 70.0% |
+| mingimingi | karamu | 10 | 0 | 70.0% |
+| mingimingi | shining-karamu | 10 | 0 | 70.0% |
+| mingimingi | taupata | 10 | 0 | 70.0% |
+| mingimingi | large-seeded-coprosma | 10 | 0 | 70.0% |
+| mingimingi | mamangi | 10 | 0 | 70.0% |
+| mingimingi | hupiro | 10 | 0 | 70.0% |
+| mingimingi | swamp-coprosma | 10 | 0 | 70.0% |
+| mingimingi | sand-coprosma | 10 | 0 | 70.0% |
+| miro | yew | 10 | 0 | 90.0% |
+| miro | kahikatea | 10 | 0 | 90.0% |
+| miro | matai | 10 | 0 | 90.0% |
+| monterey-pine | contorta-pine | 10 | 0 | 80.0% |
+| monterey-pine | corsican-pine | 10 | 0 | 80.0% |
+| monterey-pine | austrian-pine | 10 | 0 | 80.0% |
+| monterey-pine | bishop-pine | 10 | 0 | 80.0% |
+| monterey-pine | scots-pine | 10 | 0 | 80.0% |
+| monterey-pine | ponderosa-pine | 10 | 0 | 80.0% |
+| monterey-pine | loblolly-pine | 10 | 0 | 80.0% |
+| monterey-pine | mexican-weeping-pine | 10 | 0 | 80.0% |
+| moth-mullein | common-mullein | 10 | 0 | 90.0% |
+| moth-plant | choko | 10 | 0 | 90.0% |
+| mountain-alseuosmia | horopito | 10 | 0 | 100.0% |
+| mountain-alseuosmia | lowland-horopito | 10 | 0 | 100.0% |
+| mountain-beech | black-beech | 10 | 0 | 100.0% |
+| mountain-cabbage-tree | cabbage-tree | 10 | 0 | 100.0% |
+| mountain-cabbage-tree | forest-cabbage-tree | 10 | 0 | 100.0% |
+| mountain-carrot | gingidia-grisea | 10 | 0 | 100.0% |
+| mountain-fireweed | nipplewort | 10 | 0 | 70.0% |
+| mountain-fireweed | wall-lettuce | 10 | 0 | 70.0% |
+| mountain-grape | oregon-grape | 10 | 0 | 90.0% |
+| mountain-grape | japanese-mahonia | 10 | 0 | 90.0% |
+| mouse-ear-hawkweed | dandelion | 10 | 0 | 90.0% |
+| mouse-ear-hawkweed | catsear | 10 | 0 | 90.0% |
+| mouse-ear-hawkweed | hawkbit | 10 | 0 | 90.0% |
+| mouse-ear-hawkweed | autumn-hawkbit | 10 | 0 | 90.0% |
+| mowers-mushroom | liberty-cap | 10 | 0 | 100.0% |
+| mowers-mushroom | fairy-ring-champignon | 10 | 0 | 100.0% |
+| musky-storksbill | hemlock | 10 | 0 | 100.0% |
+| musky-storksbill | twin-cress | 10 | 0 | 100.0% |
+| musky-storksbill | common-storksbill | 10 | 0 | 100.0% |
+| naples-garlic | onion-weed | 2 | 0 | 100.0% |
+| naples-garlic | rosy-garlic | 2 | 0 | 100.0% |
+| naples-garlic | wild-garlic | 2 | 0 | 100.0% |
+| naples-garlic | snowflake | 2 | 0 | 100.0% |
+| naples-garlic | false-garlic | 2 | 0 | 100.0% |
+| narrow-fruited-watercress | water-celery | 10 | 0 | 90.0% |
+| narrow-fruited-watercress | bog-yellow-cress | 10 | 0 | 90.0% |
+| narrow-fruited-watercress | creeping-yellowcress | 10 | 0 | 90.0% |
+| narrow-fruited-watercress | land-cress | 10 | 0 | 90.0% |
+| narrow-leaved-everlasting-pea | broad-leaved-sweet-pea | 1 | 0 | 100.0% |
+| native-dandelion | dandelion | 5 | 0 | 100.0% |
+| native-ice-plant | chilean-sea-fig | 10 | 0 | 100.0% |
+| native-ice-plant | jellybean-ice-plant | 10 | 0 | 100.0% |
+| native-ice-plant | chatham-island-ice-plant | 10 | 0 | 100.0% |
+| nettle | ongaonga | 10 | 0 | 50.0% |
+| nettle | dwarf-stinging-nettle | 10 | 0 | 50.0% |
+| nettle | bush-nettle | 10 | 0 | 50.0% |
+| nettle | hedge-woundwort | 10 | 0 | 50.0% |
+| new-zealand-dock | hooked-dock | 10 | 0 | 90.0% |
+| new-zealand-dock | broad-leaved-dock | 10 | 0 | 90.0% |
+| new-zealand-kombu | wakame | 10 | 0 | 90.0% |
+| new-zealand-milkcap | saffron-milk-cap | 4 | 0 | 75.0% |
+| new-zealand-sow-thistle | puha | 10 | 0 | 100.0% |
+| new-zealand-sow-thistle | prickly-sow-thistle | 10 | 0 | 100.0% |
+| new-zealand-sow-thistle | perennial-sow-thistle | 10 | 0 | 100.0% |
+| new-zealand-spinach | beach-spinach | 10 | 0 | 100.0% |
+| nipplewort | wall-lettuce | 10 | 0 | 90.0% |
+| nipplewort | mountain-fireweed | 10 | 0 | 90.0% |
+| northland-horopito | horopito | 8 | 0 | 75.0% |
+| oakbug-milkcap | saffron-milk-cap | 2 | 0 | 100.0% |
+| oakbug-milkcap | rufous-milkcap | 2 | 0 | 100.0% |
+| oat | slender-wild-oat | 10 | 0 | 80.0% |
+| oat | sterile-oat | 10 | 0 | 80.0% |
+| olive-oyster | brown-oyster-mushroom | 10 | 0 | 90.0% |
+| ongaonga | nettle | 10 | 0 | 90.0% |
+| ongaonga | dwarf-stinging-nettle | 10 | 0 | 90.0% |
+| ongaonga | bush-nettle | 10 | 0 | 90.0% |
+| ongaonga | southern-nettle | 10 | 0 | 90.0% |
+| onion-weed | snowflake | 10 | 0 | 100.0% |
+| onion-weed | naples-garlic | 10 | 0 | 100.0% |
+| onion-weed | rosy-garlic | 10 | 0 | 100.0% |
+| onion-weed | wild-garlic | 10 | 0 | 100.0% |
+| onion-weed | false-garlic | 10 | 0 | 100.0% |
+| oregon-grape | darwins-barberry | 2 | 0 | 50.0% |
+| oregon-grape | japanese-mahonia | 2 | 0 | 50.0% |
+| oregon-grape | leatherleaf-mahonia | 2 | 0 | 50.0% |
+| ox-eye-daisy | common-lawn-daisy | 1 | 0 | 100.0% |
+| ox-eye-daisy | stinking-chamomile | 1 | 0 | 100.0% |
+| ox-eye-daisy | roman-chamomile | 1 | 0 | 100.0% |
+| ox-eye-daisy | scentless-chamomile | 1 | 0 | 100.0% |
+| ox-eye-daisy | shasta-daisy | 1 | 0 | 100.0% |
+| oxalis-rubens | creeping-wood-sorrel | 10 | 0 | 100.0% |
+| oxalis-rubens | least-yellow-sorrel | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | white-clover | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | red-clover | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | alsike-clover | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | shamrock-wood-sorrel | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | pink-shamrock | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | fishtail-oxalis | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | suckling-clover | 10 | 0 | 100.0% |
+| pale-pink-wood-sorrel | purple-wood-sorrel | 10 | 0 | 100.0% |
+| pale-willow-weed | willow-weed | 4 | 0 | 50.0% |
+| pennyroyal | self-heal | 10 | 0 | 100.0% |
+| pennyroyal | turf-speedwell | 10 | 0 | 100.0% |
+| pennyroyal | wild-spearmint | 10 | 0 | 100.0% |
+| pennyroyal | apple-mint | 10 | 0 | 100.0% |
+| pennyroyal | peppermint | 10 | 0 | 100.0% |
+| peppermint | apple-mint | 6 | 0 | 50.0% |
+| peppermint | pennyroyal | 6 | 0 | 50.0% |
+| peppermint-scented-geranium | rose-geranium | 10 | 0 | 70.0% |
+| peppermint-scented-geranium | rose-scented-geranium | 10 | 0 | 70.0% |
+| perennial-sow-thistle | puha | 2 | 0 | 50.0% |
+| perennial-sow-thistle | prickly-sow-thistle | 2 | 0 | 50.0% |
+| perennial-wall-rocket | annual-wall-rocket | 3 | 0 | 33.3% |
+| petty-spurge | chickweed | 10 | 0 | 70.0% |
+| pikopiko | bracken | 10 | 0 | 30.0% |
+| pin-oak | english-oak | 10 | 0 | 70.0% |
+| pineappleweed | stinking-chamomile | 10 | 0 | 100.0% |
+| pineappleweed | roman-chamomile | 10 | 0 | 100.0% |
+| pineappleweed | scentless-chamomile | 10 | 0 | 100.0% |
+| pineappleweed | twin-cress | 10 | 0 | 100.0% |
+| pink-bindweed | climbing-dock | 10 | 0 | 30.0% |
+| pink-bindweed | great-bindweed | 10 | 0 | 30.0% |
+| pink-bindweed | blue-morning-glory | 10 | 0 | 30.0% |
+| pink-flowered-passionfruit | kohia | 10 | 0 | 60.0% |
+| pink-flowered-passionfruit | banana-passionfruit | 10 | 0 | 60.0% |
+| pink-jasmine | japanese-honeysuckle | 10 | 0 | 70.0% |
+| pink-shamrock | fishtail-oxalis | 9 | 0 | 88.9% |
+| pink-shamrock | pale-pink-wood-sorrel | 9 | 0 | 88.9% |
+| pink-shamrock | purple-wood-sorrel | 9 | 0 | 88.9% |
+| plantain | bucks-horn-plantain | 10 | 0 | 100.0% |
+| plantain | greater-plantain | 10 | 0 | 100.0% |
+| plantain | swamp-plantain | 10 | 0 | 100.0% |
+| pohutukawa | kermadec-pohutukawa | 10 | 0 | 90.0% |
+| ponderosa-pine | monterey-pine | 2 | 0 | 50.0% |
+| ponderosa-pine | loblolly-pine | 2 | 0 | 50.0% |
+| ponderosa-pine | slash-pine | 2 | 0 | 50.0% |
+| ponderosa-pine | mexican-weeping-pine | 2 | 0 | 50.0% |
+| porcini | birch-bolete | 10 | 0 | 100.0% |
+| poroporo | black-nightshade | 10 | 0 | 100.0% |
+| poroporo | kangaroo-apple | 10 | 0 | 100.0% |
+| prickly-lettuce | wild-lettuce | 10 | 0 | 90.0% |
+| prickly-lettuce | puha | 10 | 0 | 90.0% |
+| prickly-lettuce | prickly-sow-thistle | 10 | 0 | 90.0% |
+| prickly-lettuce | wall-lettuce | 10 | 0 | 90.0% |
+| prickly-pear | drooping-prickly-pear | 4 | 0 | 25.0% |
+| prickly-sow-thistle | puha | 10 | 0 | 80.0% |
+| prickly-sow-thistle | perennial-sow-thistle | 10 | 0 | 80.0% |
+| prickly-sow-thistle | prickly-lettuce | 10 | 0 | 80.0% |
+| prickly-sow-thistle | wild-lettuce | 10 | 0 | 80.0% |
+| prostrate-amaranth | redroot | 10 | 0 | 100.0% |
+| psilocybe-makarorae | wood-nipple-fungus | 4 | 0 | 25.0% |
+| psilocybe-subaeruginosa | wood-nipple-fungus | 10 | 0 | 70.0% |
+| psilocybe-subaeruginosa | wine-cap-stropharia | 10 | 0 | 70.0% |
+| puha | prickly-lettuce | 10 | 0 | 30.0% |
+| puha | wild-lettuce | 10 | 0 | 30.0% |
+| puha | smooth-hawksbeard | 10 | 0 | 30.0% |
+| purple-amaranth | redroot | 10 | 0 | 100.0% |
+| purple-wood-sorrel | red-clover | 10 | 0 | 100.0% |
+| purple-wood-sorrel | pale-pink-wood-sorrel | 10 | 0 | 100.0% |
+| purple-wood-sorrel | shamrock-wood-sorrel | 10 | 0 | 100.0% |
+| purple-wood-sorrel | pink-shamrock | 10 | 0 | 100.0% |
+| purple-wood-sorrel | fishtail-oxalis | 10 | 0 | 100.0% |
+| quince | chinese-quince | 10 | 0 | 70.0% |
+| quince | common-pear | 10 | 0 | 70.0% |
+| quince | apple | 10 | 0 | 70.0% |
+| railway-creeper | blue-morning-glory | 10 | 0 | 90.0% |
+| red-campion | white-campion | 10 | 0 | 90.0% |
+| red-clover | alsike-clover | 10 | 0 | 100.0% |
+| red-clover | white-clover | 10 | 0 | 100.0% |
+| red-clover | least-yellow-sorrel | 10 | 0 | 100.0% |
+| red-clover | creeping-wood-sorrel | 10 | 0 | 100.0% |
+| red-clover | pale-pink-wood-sorrel | 10 | 0 | 100.0% |
+| red-clover | purple-wood-sorrel | 10 | 0 | 100.0% |
+| red-clover | suckling-clover | 10 | 0 | 100.0% |
+| red-deadnettle | henbit-deadnettle | 10 | 0 | 90.0% |
+| red-deadnettle | field-woundwort | 10 | 0 | 90.0% |
+| red-deadnettle | ground-ivy | 10 | 0 | 90.0% |
+| red-oak | english-oak | 4 | 0 | 75.0% |
+| red-raspberry | blackberry | 10 | 0 | 90.0% |
+| red-raspberry | bush-lawyer | 10 | 0 | 90.0% |
+| red-raspberry | white-leaved-lawyer | 10 | 0 | 90.0% |
+| redroot | prostrate-amaranth | 10 | 0 | 70.0% |
+| redroot | purple-amaranth | 10 | 0 | 70.0% |
+| redroot | curled-dock | 10 | 0 | 70.0% |
+| rhus-tree | staghorn-sumac | 9 | 0 | 77.8% |
+| rhus-tree | japanese-walnut | 9 | 0 | 77.8% |
+| roman-chamomile | stinking-chamomile | 6 | 0 | 83.3% |
+| roman-chamomile | pineappleweed | 6 | 0 | 83.3% |
+| roman-chamomile | common-lawn-daisy | 6 | 0 | 83.3% |
+| roman-chamomile | yarrow | 6 | 0 | 83.3% |
+| roman-chamomile | scentless-chamomile | 6 | 0 | 83.3% |
+| roman-chamomile | ox-eye-daisy | 6 | 0 | 83.3% |
+| rose-geranium | peppermint-scented-geranium | 1 | 0 | 0.0% |
+| rose-geranium | rose-scented-geranium | 1 | 0 | 0.0% |
+| rose-scented-geranium | peppermint-scented-geranium | 10 | 0 | 90.0% |
+| rose-scented-geranium | rose-geranium | 10 | 0 | 90.0% |
+| rosy-garlic | onion-weed | 2 | 0 | 50.0% |
+| rosy-garlic | wild-garlic | 2 | 0 | 50.0% |
+| rosy-garlic | false-garlic | 2 | 0 | 50.0% |
+| rowan-tree | elderflower | 10 | 0 | 60.0% |
+| rufous-milkcap | saffron-milk-cap | 10 | 0 | 80.0% |
+| rufous-milkcap | oakbug-milkcap | 10 | 0 | 80.0% |
+| saffron-milk-cap | coconut-milkcap | 1 | 0 | 100.0% |
+| saffron-milk-cap | downy-milk-cap | 1 | 0 | 100.0% |
+| saffron-milk-cap | new-zealand-milkcap | 1 | 0 | 100.0% |
+| saffron-milk-cap | oakbug-milkcap | 1 | 0 | 100.0% |
+| saffron-milk-cap | rufous-milkcap | 1 | 0 | 100.0% |
+| saffron-milk-cap | slimy-milkcap | 1 | 0 | 100.0% |
+| saffron-milk-cap | tawai-milkcap | 1 | 0 | 100.0% |
+| saffron-milk-cap | ugly-milkcap | 1 | 0 | 100.0% |
+| saffron-milk-cap | umere-milkcap | 1 | 0 | 100.0% |
+| sand-coprosma | kanono | 8 | 0 | 87.5% |
+| sand-coprosma | karamu | 8 | 0 | 87.5% |
+| sand-coprosma | shining-karamu | 8 | 0 | 87.5% |
+| sand-coprosma | taupata | 8 | 0 | 87.5% |
+| sand-coprosma | large-seeded-coprosma | 8 | 0 | 87.5% |
+| sand-coprosma | mamangi | 8 | 0 | 87.5% |
+| sand-coprosma | hupiro | 8 | 0 | 87.5% |
+| sand-coprosma | mingimingi | 8 | 0 | 87.5% |
+| sand-coprosma | swamp-coprosma | 8 | 0 | 87.5% |
+| scarlet-pimpernel | chickweed | 10 | 0 | 10.0% |
+| scarlet-pimpernel | birds-eye-speedwell | 10 | 0 | 10.0% |
+| scentless-chamomile | ox-eye-daisy | 10 | 0 | 90.0% |
+| scentless-chamomile | stinking-chamomile | 10 | 0 | 90.0% |
+| scentless-chamomile | roman-chamomile | 10 | 0 | 90.0% |
+| scentless-chamomile | pineappleweed | 10 | 0 | 90.0% |
+| scotch-broom | sweet-broom | 10 | 0 | 60.0% |
+| scotch-broom | gorse | 10 | 0 | 60.0% |
+| scotch-broom | spanish-broom | 10 | 0 | 60.0% |
+| scots-pine | contorta-pine | 10 | 0 | 40.0% |
+| scots-pine | corsican-pine | 10 | 0 | 40.0% |
+| scots-pine | monterey-pine | 10 | 0 | 40.0% |
+| scots-pine | bishop-pine | 10 | 0 | 40.0% |
+| scots-pine | dwarf-mountain-pine | 10 | 0 | 40.0% |
+| scrambling-fuchsia | tree-fuchsia | 10 | 0 | 60.0% |
+| sea-campion | bladder-campion | 10 | 0 | 90.0% |
+| sea-campion | white-campion | 10 | 0 | 90.0% |
+| sea-celery | hemlock | 10 | 0 | 10.0% |
+| sea-celery | water-celery | 10 | 0 | 10.0% |
+| sea-celery | celery | 10 | 0 | 10.0% |
+| sea-grapes | caulerpa-brachypus | 10 | 0 | 40.0% |
+| sea-grapes | caulerpa-parvifolia | 10 | 0 | 40.0% |
+| sea-rocket | american-sea-rocket | 10 | 0 | 100.0% |
+| self-heal | ground-ivy | 10 | 0 | 90.0% |
+| self-heal | pennyroyal | 10 | 0 | 90.0% |
+| shaggy-parasol | death-cap | 1 | 0 | 100.0% |
+| shamrock-wood-sorrel | pale-pink-wood-sorrel | 10 | 0 | 80.0% |
+| shamrock-wood-sorrel | pink-shamrock | 10 | 0 | 80.0% |
+| shamrock-wood-sorrel | fishtail-oxalis | 10 | 0 | 80.0% |
+| shamrock-wood-sorrel | purple-wood-sorrel | 10 | 0 | 80.0% |
+| sheep-sorrel | common-sorrel | 10 | 0 | 90.0% |
+| sheep-sorrel | fiddle-dock | 10 | 0 | 90.0% |
+| shepherds-purse | sweet-alyssum | 10 | 0 | 100.0% |
+| shepherds-purse | hairy-bittercress | 10 | 0 | 100.0% |
+| shepherds-purse | smooth-hawksbeard | 10 | 0 | 100.0% |
+| shepherds-purse | twin-cress | 10 | 0 | 100.0% |
+| shining-gum | tasmanian-blue-gum | 6 | 0 | 0.0% |
+| shining-karamu | karamu | 10 | 0 | 80.0% |
+| shining-karamu | taupata | 10 | 0 | 80.0% |
+| shining-karamu | large-seeded-coprosma | 10 | 0 | 80.0% |
+| shining-karamu | mamangi | 10 | 0 | 80.0% |
+| shining-karamu | hupiro | 10 | 0 | 80.0% |
+| shining-karamu | mingimingi | 10 | 0 | 80.0% |
+| shining-karamu | swamp-coprosma | 10 | 0 | 80.0% |
+| shining-karamu | sand-coprosma | 10 | 0 | 80.0% |
+| shining-spleenwort | asplenium-lepidotum | 10 | 0 | 100.0% |
+| shining-spleenwort | lyalls-spleenwort | 10 | 0 | 100.0% |
+| shining-spleenwort | shore-spleenwort | 10 | 0 | 100.0% |
+| shore-spleenwort | shining-spleenwort | 10 | 0 | 90.0% |
+| shore-spleenwort | asplenium-lepidotum | 10 | 0 | 90.0% |
+| shore-spleenwort | lyalls-spleenwort | 10 | 0 | 90.0% |
+| silver-birch | downy-birch | 10 | 0 | 70.0% |
+| skirt-webcap | horse-mushroom | 10 | 0 | 40.0% |
+| slash-pine | loblolly-pine | 2 | 0 | 100.0% |
+| slash-pine | ponderosa-pine | 2 | 0 | 100.0% |
+| slender-wild-oat | oat | 8 | 0 | 62.5% |
+| slimy-milkcap | saffron-milk-cap | 4 | 0 | 75.0% |
+| small-flowered-cranesbill | doves-foot-cranesbill | 1 | 0 | 100.0% |
+| small-flowered-cranesbill | cut-leaved-cranesbill | 1 | 0 | 100.0% |
+| small-herb-robert | herb-robert | 10 | 0 | 70.0% |
+| smooth-cats-ear | catsear | 10 | 0 | 50.0% |
+| smooth-hawksbeard | dandelion | 10 | 0 | 0.0% |
+| smooth-hawksbeard | shepherds-purse | 10 | 0 | 0.0% |
+| smooth-hawksbeard | puha | 10 | 0 | 0.0% |
+| snow-totara | yew | 10 | 0 | 90.0% |
+| snow-totara | totara | 10 | 0 | 90.0% |
+| snowflake | onion-weed | 10 | 0 | 100.0% |
+| snowflake | naples-garlic | 10 | 0 | 100.0% |
+| soap-aloe | century-plant | 10 | 0 | 100.0% |
+| soap-aloe | candelabra-aloe | 10 | 0 | 100.0% |
+| solanders-geranium | cinquefoil-geranium | 10 | 0 | 50.0% |
+| solanders-geranium | cut-leaved-cranesbill | 10 | 0 | 50.0% |
+| southern-nettle | ongaonga | 10 | 0 | 90.0% |
+| southern-nettle | nettle | 10 | 0 | 90.0% |
+| southern-nettle | dwarf-stinging-nettle | 10 | 0 | 90.0% |
+| spanish-broom | scotch-broom | 10 | 0 | 100.0% |
+| spanish-heath | heather | 10 | 0 | 80.0% |
+| spindle-pouch | weraroa | 10 | 0 | 100.0% |
+| staghorn-sumac | rhus-tree | 10 | 0 | 100.0% |
+| staghorn-sumac | tree-of-heaven | 10 | 0 | 100.0% |
+| sticky-mouse-ear-chickweed | chickweed | 10 | 0 | 80.0% |
+| sticky-mouse-ear-chickweed | common-mouse-ear-chickweed | 10 | 0 | 80.0% |
+| stinking-chamomile | yarrow | 10 | 0 | 70.0% |
+| stinking-chamomile | pineappleweed | 10 | 0 | 70.0% |
+| stinking-chamomile | ox-eye-daisy | 10 | 0 | 70.0% |
+| stinking-chamomile | scentless-chamomile | 10 | 0 | 70.0% |
+| stinking-chamomile | common-lawn-daisy | 10 | 0 | 70.0% |
+| stock | honesty | 10 | 0 | 90.0% |
+| suckling-clover | white-clover | 10 | 0 | 10.0% |
+| suckling-clover | red-clover | 10 | 0 | 10.0% |
+| suckling-clover | alsike-clover | 10 | 0 | 10.0% |
+| suckling-clover | creeping-wood-sorrel | 10 | 0 | 10.0% |
+| suckling-clover | pale-pink-wood-sorrel | 10 | 0 | 10.0% |
+| suckling-clover | black-medick | 10 | 0 | 10.0% |
+| suckling-clover | hop-trefoil | 10 | 0 | 10.0% |
+| swamp-coprosma | kanono | 10 | 0 | 70.0% |
+| swamp-coprosma | karamu | 10 | 0 | 70.0% |
+| swamp-coprosma | shining-karamu | 10 | 0 | 70.0% |
+| swamp-coprosma | taupata | 10 | 0 | 70.0% |
+| swamp-coprosma | large-seeded-coprosma | 10 | 0 | 70.0% |
+| swamp-coprosma | mamangi | 10 | 0 | 70.0% |
+| swamp-coprosma | hupiro | 10 | 0 | 70.0% |
+| swamp-coprosma | mingimingi | 10 | 0 | 70.0% |
+| swamp-coprosma | sand-coprosma | 10 | 0 | 70.0% |
+| swamp-maire | lilly-pilly | 10 | 0 | 70.0% |
+| swamp-plantain | greater-plantain | 10 | 0 | 70.0% |
+| swamp-plantain | water-plantain | 10 | 0 | 70.0% |
+| sweet-alyssum | shepherds-purse | 10 | 0 | 80.0% |
+| sweet-broom | gorse | 10 | 0 | 90.0% |
+| sweet-broom | scotch-broom | 10 | 0 | 90.0% |
+| sweet-chestnut | horse-chestnut | 10 | 0 | 90.0% |
+| sweet-violet | lesser-celandine | 10 | 0 | 80.0% |
+| sydney-golden-wattle | blackwood | 10 | 0 | 100.0% |
+| sydney-golden-wattle | gossamer-wattle | 10 | 0 | 100.0% |
+| taiwan-cherry | japanese-cherry | 10 | 0 | 90.0% |
+| taiwan-cherry | cherry-laurel | 10 | 0 | 90.0% |
+| tasmanian-blue-gum | shining-gum | 10 | 0 | 0.0% |
+| taupata | kanono | 10 | 0 | 90.0% |
+| taupata | karamu | 10 | 0 | 90.0% |
+| taupata | shining-karamu | 10 | 0 | 90.0% |
+| taupata | large-seeded-coprosma | 10 | 0 | 90.0% |
+| taupata | mamangi | 10 | 0 | 90.0% |
+| taupata | hupiro | 10 | 0 | 90.0% |
+| taupata | mingimingi | 10 | 0 | 90.0% |
+| taupata | swamp-coprosma | 10 | 0 | 90.0% |
+| taupata | sand-coprosma | 10 | 0 | 90.0% |
+| tawai-milkcap | saffron-milk-cap | 10 | 0 | 100.0% |
+| topped-lavender | french-lavender | 2 | 0 | 50.0% |
+| totara | yew | 10 | 0 | 90.0% |
+| totara | snow-totara | 10 | 0 | 90.0% |
+| tree-fuchsia | scrambling-fuchsia | 10 | 0 | 100.0% |
+| tree-fuchsia | fuchsia-colensoi | 10 | 0 | 100.0% |
+| tree-mallow | cheeseweed-mallow | 10 | 0 | 100.0% |
+| tree-mallow | common-mallow | 10 | 0 | 100.0% |
+| tree-mallow | cretan-mallow | 10 | 0 | 100.0% |
+| tree-mallow | dwarf-mallow | 10 | 0 | 100.0% |
+| tree-mallow | french-mallow | 10 | 0 | 100.0% |
+| tree-mallow | island-mallow | 10 | 0 | 100.0% |
+| tree-mallow | musk-mallow | 10 | 0 | 100.0% |
+| tree-of-heaven | staghorn-sumac | 10 | 0 | 100.0% |
+| tree-of-heaven | japanese-walnut | 10 | 0 | 100.0% |
+| tree-of-heaven | black-walnut | 10 | 0 | 100.0% |
+| tree-privet | lilly-pilly | 6 | 0 | 100.0% |
+| tree-privet | brush-cherry | 6 | 0 | 100.0% |
+| turf-speedwell | birds-eye-speedwell | 10 | 0 | 100.0% |
+| turf-speedwell | pennyroyal | 10 | 0 | 100.0% |
+| turf-speedwell | field-speedwell | 10 | 0 | 100.0% |
+| turf-speedwell | creeping-speedwell | 10 | 0 | 100.0% |
+| turnip-rooted-geranium | australasian-cranesbill | 10 | 0 | 60.0% |
+| turnip-rooted-geranium | cinquefoil-geranium | 10 | 0 | 60.0% |
+| turutu | dwarf-cabbage-tree | 10 | 0 | 100.0% |
+| tutu | elderflower | 10 | 0 | 100.0% |
+| tutu | kareao | 10 | 0 | 100.0% |
+| tutunawai | water-pepper | 10 | 0 | 100.0% |
+| tutunawai | willow-weed | 10 | 0 | 100.0% |
+| twin-cress | shepherds-purse | 10 | 0 | 100.0% |
+| twin-cress | bucks-horn-plantain | 10 | 0 | 100.0% |
+| twin-cress | pineappleweed | 10 | 0 | 100.0% |
+| twin-cress | yarrow | 10 | 0 | 100.0% |
+| twin-cress | land-cress | 10 | 0 | 100.0% |
+| twin-cress | musky-storksbill | 10 | 0 | 100.0% |
+| ugly-milkcap | saffron-milk-cap | 10 | 0 | 80.0% |
+| umere-milkcap | saffron-milk-cap | 1 | 0 | 100.0% |
+| velvet-shank | wood-nipple-fungus | 10 | 0 | 100.0% |
+| velvety-nightshade | black-nightshade | 10 | 0 | 100.0% |
+| wall-lettuce | prickly-lettuce | 10 | 0 | 100.0% |
+| wall-lettuce | wild-lettuce | 10 | 0 | 100.0% |
+| wall-lettuce | nipplewort | 10 | 0 | 100.0% |
+| wall-lettuce | mountain-fireweed | 10 | 0 | 100.0% |
+| walnut | japanese-walnut | 10 | 0 | 60.0% |
+| walnut | black-walnut | 10 | 0 | 60.0% |
+| water-celery | watercress | 10 | 0 | 20.0% |
+| water-celery | narrow-fruited-watercress | 10 | 0 | 20.0% |
+| water-celery | sea-celery | 10 | 0 | 20.0% |
+| water-pepper | willow-weed | 10 | 0 | 20.0% |
+| water-plantain | greater-plantain | 10 | 0 | 70.0% |
+| water-plantain | swamp-plantain | 10 | 0 | 70.0% |
+| watercress | water-celery | 10 | 0 | 60.0% |
+| watercress | bog-yellow-cress | 10 | 0 | 60.0% |
+| watercress | creeping-yellowcress | 10 | 0 | 60.0% |
+| watercress | land-cress | 10 | 0 | 60.0% |
+| weraroa | spindle-pouch | 10 | 0 | 70.0% |
+| white-campion | bladder-campion | 10 | 0 | 100.0% |
+| white-campion | sea-campion | 10 | 0 | 100.0% |
+| white-campion | chickweed | 10 | 0 | 100.0% |
+| white-campion | red-campion | 10 | 0 | 100.0% |
+| white-clover | alsike-clover | 10 | 0 | 100.0% |
+| white-clover | red-clover | 10 | 0 | 100.0% |
+| white-clover | bermuda-buttercup | 10 | 0 | 100.0% |
+| white-clover | least-yellow-sorrel | 10 | 0 | 100.0% |
+| white-clover | creeping-wood-sorrel | 10 | 0 | 100.0% |
+| white-clover | pale-pink-wood-sorrel | 10 | 0 | 100.0% |
+| white-clover | suckling-clover | 10 | 0 | 100.0% |
+| white-clover | black-medick | 10 | 0 | 100.0% |
+| white-leaved-lawyer | blackberry | 10 | 0 | 90.0% |
+| white-leaved-lawyer | red-raspberry | 10 | 0 | 90.0% |
+| white-leaved-lawyer | bush-lawyer | 10 | 0 | 90.0% |
+| white-leaved-lawyer | creeping-lawyer | 10 | 0 | 90.0% |
+| white-poplar | aspen | 10 | 0 | 70.0% |
+| wild-carrot | hemlock | 10 | 0 | 80.0% |
+| wild-carrot | cow-parsley | 10 | 0 | 80.0% |
+| wild-carrot | giant-hogweed | 10 | 0 | 80.0% |
+| wild-fennel | hemlock | 10 | 0 | 100.0% |
+| wild-garlic | onion-weed | 6 | 0 | 100.0% |
+| wild-garlic | naples-garlic | 6 | 0 | 100.0% |
+| wild-garlic | rosy-garlic | 6 | 0 | 100.0% |
+| wild-garlic | false-garlic | 6 | 0 | 100.0% |
+| wild-lettuce | puha | 10 | 0 | 70.0% |
+| wild-lettuce | prickly-sow-thistle | 10 | 0 | 70.0% |
+| wild-lettuce | wall-lettuce | 10 | 0 | 70.0% |
+| wild-oat | oat | 5 | 0 | 20.0% |
+| wild-parsnip | hemlock | 10 | 0 | 80.0% |
+| wild-parsnip | giant-hogweed | 10 | 0 | 80.0% |
+| wild-radish | field-mustard | 10 | 0 | 80.0% |
+| wild-radish | hedge-mustard | 10 | 0 | 80.0% |
+| wild-radish | eastern-rocket | 10 | 0 | 80.0% |
+| wild-radish | black-nightshade | 10 | 0 | 80.0% |
+| wild-spearmint | apple-mint | 10 | 0 | 80.0% |
+| wild-spearmint | lemon-balm | 10 | 0 | 80.0% |
+| wild-spearmint | pennyroyal | 10 | 0 | 80.0% |
+| wild-spearmint | peppermint | 10 | 0 | 80.0% |
+| willow-weed | water-pepper | 10 | 0 | 20.0% |
+| wine-cap-stropharia | psilocybe-subaeruginosa | 10 | 0 | 90.0% |
+| wine-cap-stropharia | field-mushroom | 10 | 0 | 90.0% |
+| wood-nipple-fungus | psilocybe-subaeruginosa | 10 | 0 | 90.0% |
+| wood-nipple-fungus | psilocybe-makarorae | 10 | 0 | 90.0% |
+| wood-nipple-fungus | honey-mushroom | 10 | 0 | 90.0% |
+| wood-nipple-fungus | velvet-shank | 10 | 0 | 90.0% |
+| woodland-strawberry | indian-strawberry | 10 | 0 | 90.0% |
+| yellow-vetch | common-vetch | 1 | 0 | 100.0% |
+| yew | douglas-fir | 10 | 0 | 90.0% |
+| yew | snow-totara | 10 | 0 | 90.0% |
+| yew | miro | 10 | 0 | 90.0% |
+| yew | grand-fir | 10 | 0 | 90.0% |
+| yew | western-hemlock | 10 | 0 | 90.0% |
+| yew | norway-spruce | 10 | 0 | 90.0% |
+| yew | greek-fir | 10 | 0 | 90.0% |
+
+### Per entry (worst first)
+
+| Entry | Caution | Photos | Top-1 | Top-5 | Most common wrong top-1 |
+|---|---|---|---|---|---|
+| atlas-cedar | doNotEat | 1 | 0.0% | 100.0% | cedrus libani |
+| australian-orache | doNotEat | 2 | 0.0% | 100.0% | atriplex prostrata |
+| blackberry | straightforward | 7 | 0.0% | 57.1% | rubus amplificatus |
+| brush-cherry | careRequired | 1 | 0.0% | 100.0% | syzygium paniculatum |
+| canadian-fleabane | doNotEat | 4 | 0.0% | 75.0% | erigeron sumatrensis |
+| cheeseweed-mallow | careRequired | 10 | 0.0% | 40.0% | malva multiflora |
+| common-mouse-ear-chickweed | careRequired | 10 | 0.0% | 80.0% | cerastium holosteoides |
+| common-orache | careRequired | 4 | 0.0% | 50.0% | atriplex prostrata |
+| downy-birch | straightforward | 1 | 0.0% | 0.0% | hoheria angustifolia |
+| european-plum | straightforward | 10 | 0.0% | 30.0% | prunus cerasifera |
+| gossamer-wattle | doNotEat | 10 | 0.0% | 100.0% | acacia longifolia |
+| green-sea-fingers | careRequired | 1 | 0.0% | 0.0% | cladostephus hirsutus |
+| japanese-mahonia | careRequired | 3 | 0.0% | 100.0% | mahonia oiwakensis |
+| kanuka | careRequired | 10 | 0.0% | 50.0% | kunzea robusta |
+| red-straw-weed | careRequired | 6 | 0.0% | 33.3% | chordaria cladosiphon |
+| rose-geranium | careRequired | 1 | 0.0% | 100.0% | pelargonium graveolens |
+| shining-gum | doNotEat | 6 | 0.0% | 16.7% | eucalyptus cordata |
+| smooth-hawksbeard | careRequired | 10 | 0.0% | 60.0% | scorzoneroides autumnalis |
+| tasmanian-blue-gum | doNotEat | 10 | 0.0% | 30.0% | eucalyptus cordata |
+| wood-blewit | careRequired | 10 | 0.0% | 0.0% | asproinocybe daleyae |
+| contorta-pine | careRequired | 10 | 10.0% | 30.0% | pinus radiata |
+| creeping-wood-sorrel | careRequired | 10 | 10.0% | 80.0% | oxalis chnoodes |
+| hawthorn | careRequired | 10 | 10.0% | 90.0% | crataegus laevigata |
+| lombardy-poplar | doNotEat | 10 | 10.0% | 40.0% | populus canadensis |
+| mountain-flax | careRequired | 10 | 10.0% | 80.0% | phormium tenax |
+| scarlet-pimpernel | doNotEat | 10 | 10.0% | 100.0% | lysimachia loeflingii |
+| sea-celery | careRequired | 10 | 10.0% | 50.0% | anisotome aromatica |
+| suckling-clover | doNotEat | 10 | 10.0% | 60.0% | trifolium micranthum |
+| broad-leaved-dock | careRequired | 10 | 20.0% | 70.0% | ramularia rubella |
+| field-speedwell | doNotEat | 10 | 20.0% | 100.0% | veronica verna |
+| herb-robert | careRequired | 10 | 20.0% | 100.0% | geranium yeoi |
+| kanono | careRequired | 10 | 20.0% | 50.0% | puccinia coprosmae |
+| water-celery | careRequired | 10 | 20.0% | 60.0% | sison amomum |
+| water-pepper | careRequired | 10 | 20.0% | 90.0% | persicaria lapathifolia |
+| wild-oat | careRequired | 5 | 20.0% | 80.0% | avena sterilis |
+| willow-weed | careRequired | 10 | 20.0% | 90.0% | persicaria lapathifolia |
+| branching-velvetweed | careRequired | 4 | 25.0% | 50.0% | pedobesia clavaeformis |
+| coprosma-rigida | doNotEat | 8 | 25.0% | 100.0% | coprosma dumosa |
+| prickly-pear | careRequired | 4 | 25.0% | 25.0% | opuntia streptacantha |
+| psilocybe-makarorae | psychoactive | 4 | 25.0% | 75.0% | psilocybe subaeruginosa |
+| mawhai | doNotEat | 7 | 28.6% | 85.7% | sicyos mawhai |
+| cleavers | straightforward | 10 | 30.0% | 60.0% | galium propinquum |
+| common-pear | careRequired | 10 | 30.0% | 70.0% | pyrus calleryana |
+| greater-plantain | careRequired | 10 | 30.0% | 80.0% | plantago raoulii |
+| land-cress | careRequired | 10 | 30.0% | 90.0% | barbarea intermedia |
+| mamangi | careRequired | 10 | 30.0% | 90.0% | coprosma spathulata |
+| pikopiko | careRequired | 10 | 30.0% | 100.0% | asplenium haurakiense |
+| pink-bindweed | doNotEat | 10 | 30.0% | 80.0% | calystegia tuguriorum |
+| puha | straightforward | 10 | 30.0% | 80.0% | sonchus kirkii |
+| purslane | careRequired | 10 | 30.0% | 100.0% | trianthema portulacastrum |
+| durvillaea-chathamensis | doNotEat | 3 | 33.3% | 100.0% | durvillaea poha |
+| perennial-wall-rocket | careRequired | 3 | 33.3% | 100.0% | eruca vesicaria |
+| arthropodium-bifurcatum | doNotEat | 5 | 40.0% | 100.0% | arthropodium cirratum |
+| bishop-pine | careRequired | 10 | 40.0% | 100.0% | pinus pinaster |
+| black-medick | doNotEat | 10 | 40.0% | 70.0% | medicago polymorpha |
+| blackwood | careRequired | 10 | 40.0% | 90.0% | acacia longifolia |
+| bluefoot-bolete | careRequired | 10 | 40.0% | 90.0% | xerocomellus porosporus |
+| bush-lily | straightforward | 10 | 40.0% | 90.0% | astelia fragrans |
+| dandelion | careRequired | 10 | 40.0% | 90.0% | taraxacum pseudohamatum |
+| dwarf-stinging-nettle | careRequired | 10 | 40.0% | 90.0% | urtica incisa |
+| field-mustard | careRequired | 10 | 40.0% | 70.0% | brassica napobrassica |
+| fishpole-bamboo | careRequired | 10 | 40.0% | 90.0% | bambusa oldhamii |
+| japanese-cherry | careRequired | 10 | 40.0% | 90.0% | prunus campanulata |
+| japanese-honeysuckle | careRequired | 10 | 40.0% | 70.0% | lonicera hildebrandtiana |
+| kermadec-pohutukawa | doNotEat | 5 | 40.0% | 80.0% | metrosideros excelsa |
+| rereti | careRequired | 10 | 40.0% | 100.0% | austroblechnum durum |
+| riverine-bolete | careRequired | 10 | 40.0% | 70.0% | hortiboletus bubalinus |
+| scots-pine | careRequired | 10 | 40.0% | 100.0% | pinus nigra |
+| sea-grapes | careRequired | 10 | 40.0% | 90.0% | caulerpa racemosa |
+| shaggy-inkcap | careRequired | 10 | 40.0% | 90.0% | coprinus sterquilinus |
+| shasta-daisy | doNotEat | 10 | 40.0% | 90.0% | leucanthemum vulgare |
+| skirt-webcap | doNotEat | 10 | 40.0% | 90.0% | hebeloma victoriense |
+| bladder-kelp | careRequired | 7 | 42.9% | 57.1% | marginariella urvilliana |
+| american-sea-rocket | careRequired | 10 | 50.0% | 90.0% | cakile maritima |
+| black-beech | doNotEat | 10 | 50.0% | 100.0% | nothofagus cliffortioides |
+| common-lawn-daisy | careRequired | 10 | 50.0% | 80.0% | ranunculus repens |
+| coprosma-obconica | doNotEat | 10 | 50.0% | 70.0% | coprosma propinqua |
+| creeping-yellowcress | doNotEat | 2 | 50.0% | 100.0% | ruta graveolens |
+| durvillaea-poha | doNotEat | 10 | 50.0% | 100.0% | durvillaea chathamensis |
+| dwarf-mallow | careRequired | 10 | 50.0% | 100.0% | malva nicaeensis |
+| eastern-rocket | careRequired | 10 | 50.0% | 80.0% | sisymbrium officinale |
+| elderflower | careRequired | 10 | 50.0% | 80.0% | smyrnium olusatrum |
+| fat-hen | careRequired | 10 | 50.0% | 70.0% | chenopodium detestans |
+| fishtail-oxalis | careRequired | 10 | 50.0% | 90.0% | oxalis debilis |
+| french-mallow | careRequired | 10 | 50.0% | 90.0% | puccinia malvacearum |
+| hooked-dock | careRequired | 10 | 50.0% | 90.0% | rumex acetosella |
+| indian-strawberry | careRequired | 10 | 50.0% | 100.0% | phragmidium mexicanum |
+| kahikatea | careRequired | 10 | 50.0% | 70.0% | kunzea robusta |
+| karengo | straightforward | 2 | 50.0% | 100.0% | petalonia binghamiae |
+| leatherleaf-mahonia | careRequired | 4 | 50.0% | 100.0% | mahonia oiwakensis |
+| magenta-lilly-pilly | careRequired | 10 | 50.0% | 100.0% | syzygium smithii |
+| nettle | careRequired | 10 | 50.0% | 80.0% | puccinia urticata |
+| oregon-grape | careRequired | 2 | 50.0% | 100.0% | mahonia oiwakensis |
+| pale-willow-weed | careRequired | 4 | 50.0% | 75.0% | phytolacca icosandra |
+| peppermint | careRequired | 6 | 50.0% | 100.0% | mentha aquatica |
+| perennial-sow-thistle | careRequired | 2 | 50.0% | 50.0% | sonchus kirkii |
+| ponderosa-pine | careRequired | 2 | 50.0% | 100.0% | pinus canariensis |
+| rosy-garlic | careRequired | 2 | 50.0% | 100.0% | allium neapolitanum |
+| sea-rimu | careRequired | 10 | 50.0% | 90.0% | caulerpa articulata |
+| smooth-cats-ear | careRequired | 10 | 50.0% | 80.0% | leontodon saxatilis |
+| solanders-geranium | careRequired | 10 | 50.0% | 100.0% | geranium retrorsum |
+| southern-magnolia | careRequired | 10 | 50.0% | 60.0% | magnolia doltsopa |
+| topped-lavender | careRequired | 2 | 50.0% | 100.0% | lavandula pedunculata |
+| english-oak | careRequired | 9 | 55.6% | 77.8% | quercus canariensis |
+| european-barberry | careRequired | 7 | 57.1% | 100.0% | berberis glaucocarpa |
+| apple | straightforward | 10 | 60.0% | 90.0% | venturia inaequalis |
+| brown-oyster-mushroom | careRequired | 10 | 60.0% | 100.0% | pleurotus parsonsiae |
+| bull-kelp | careRequired | 10 | 60.0% | 100.0% | durvillaea chathamensis |
+| chilean-sea-fig | careRequired | 10 | 60.0% | 100.0% | carpobrotus glaucescens |
+| common-storksbill | careRequired | 10 | 60.0% | 100.0% | erodium moschatum |
+| coprosma-colensoi | doNotEat | 10 | 60.0% | 100.0% | coprosma linariifolia |
+| durvillaea-willana | doNotEat | 10 | 60.0% | 90.0% | durvillaea chathamensis |
+| great-bindweed | doNotEat | 10 | 60.0% | 90.0% | calystegia tuguriorum |
+| japanese-walnut | careRequired | 10 | 60.0% | 90.0% | rhus typhina |
+| karamu | careRequired | 10 | 60.0% | 90.0% | geniostoma ligustrifolium |
+| large-seeded-coprosma | careRequired | 10 | 60.0% | 100.0% | puccinia coprosmae |
+| linseed | careRequired | 5 | 60.0% | 100.0% | linum bienne |
+| long-leaved-lacebark | notFood | 10 | 60.0% | 100.0% | hoheria ovata |
+| maritime-pine | careRequired | 10 | 60.0% | 100.0% | pinus radiata |
+| pink-flowered-passionfruit | careRequired | 10 | 60.0% | 100.0% | passiflora tripartita |
+| rowan-tree | careRequired | 10 | 60.0% | 70.0% | haematomma babingtonii |
+| scotch-broom | careRequired | 10 | 60.0% | 70.0% | juncus microcephalus |
+| scrambling-fuchsia | careRequired | 10 | 60.0% | 100.0% | fuchsia colensoi |
+| silver-beech | doNotEat | 10 | 60.0% | 90.0% | nothofagus cunninghamii |
+| slippery-jack | careRequired | 10 | 60.0% | 100.0% | suillus grevillei |
+| turnip-rooted-geranium | doNotEat | 10 | 60.0% | 100.0% | geranium solanderi |
+| walnut | straightforward | 10 | 60.0% | 100.0% | pseudomicrostroma juglandis |
+| watercress | careRequired | 10 | 60.0% | 90.0% | nasturtium microphyllum |
+| wavy-bittercress | careRequired | 10 | 60.0% | 100.0% | cardamine hirsuta |
+| dwarf-mountain-pine | careRequired | 8 | 62.5% | 100.0% | pinus uncinata |
+| slender-wild-oat | careRequired | 8 | 62.5% | 100.0% | avena sterilis |
+| canadian-poplar | doNotEat | 3 | 66.7% | 100.0% | populus deltoides |
+| giant-knotweed | careRequired | 6 | 66.7% | 83.3% | reynoutria bohemica |
+| horse-mushroom | careRequired | 3 | 66.7% | 100.0% | calvatia gigantea |
+| snow-gum | doNotEat | 3 | 66.7% | 100.0% | eucalyptus gunnii |
+| annual-wall-rocket | careRequired | 10 | 70.0% | 80.0% | brassica fruticulosa |
+| arrow-bamboo | careRequired | 10 | 70.0% | 80.0% | digitaria aequiglumis |
+| asplenium-lepidotum | doNotEat | 10 | 70.0% | 100.0% | asplenium oblongifolium |
+| blue-morning-glory | doNotEat | 10 | 70.0% | 100.0% | ipomoea purpurea |
+| bog-yellow-cress | careRequired | 10 | 70.0% | 90.0% | rorippa divaricata |
+| cape-gooseberry | careRequired | 10 | 70.0% | 80.0% | podocarpus totara |
+| catsear | straightforward | 10 | 70.0% | 100.0% | scorzoneroides autumnalis |
+| celery | careRequired | 10 | 70.0% | 100.0% | anisotome lyallii |
+| chatham-island-ice-plant | doNotEat | 10 | 70.0% | 90.0% | colobanthus muscoides |
+| cherry-plum | careRequired | 10 | 70.0% | 90.0% | eugenia uniflora |
+| clustered-dock | careRequired | 10 | 70.0% | 100.0% | rumex pulcher |
+| common-vetch | careRequired | 10 | 70.0% | 100.0% | vicia villosa |
+| douglas-fir | careRequired | 10 | 70.0% | 90.0% | abies grandis |
+| dwarf-cabbage-tree | careRequired | 10 | 70.0% | 100.0% | cordyline australis |
+| gingidia-grisea | doNotEat | 10 | 70.0% | 90.0% | gingidia montana |
+| hop-trefoil | doNotEat | 10 | 70.0% | 90.0% | medicago lupulina |
+| japanese-cedar | doNotEat | 10 | 70.0% | 90.0% | cupressus macrocarpa |
+| japanese-knotweed | careRequired | 10 | 70.0% | 80.0% | reynoutria bohemica |
+| kahakaha | straightforward | 10 | 70.0% | 100.0% | astelia microsperma |
+| kohia | careRequired | 10 | 70.0% | 80.0% | syzygium smithii |
+| landscaping-black-morel | careRequired | 10 | 70.0% | 100.0% | morchella tasmanica |
+| lemonwood | careRequired | 10 | 70.0% | 90.0% | mycosphaerella pittospori |
+| microseris | careRequired | 10 | 70.0% | 80.0% | triglochin striata |
+| mingimingi | careRequired | 10 | 70.0% | 80.0% | pittosporum divaricatum |
+| mountain-fireweed | doNotEat | 10 | 70.0% | 100.0% | youngia japonica |
+| olive | careRequired | 10 | 70.0% | 90.0% | melicytus crassifolius |
+| peppermint-scented-geranium | careRequired | 10 | 70.0% | 100.0% | pelargonium cucullatum |
+| peppery-bolete | careRequired | 10 | 70.0% | 80.0% | chalciporus aurantiacus |
+| petty-spurge | doNotEat | 10 | 70.0% | 80.0% | adiantum raddianum |
+| pin-oak | careRequired | 10 | 70.0% | 100.0% | quercus coccinea |
+| pink-jasmine | careRequired | 10 | 70.0% | 100.0% | chrysojasminum humile |
+| psilocybe-subaeruginosa | psychoactive | 10 | 70.0% | 100.0% | psilocybe allenii |
+| quince | careRequired | 10 | 70.0% | 90.0% | pseudocydonia sinensis |
+| red-beech | doNotEat | 10 | 70.0% | 100.0% | nothofagus antarctica |
+| redroot | careRequired | 10 | 70.0% | 90.0% | amaranthus hybridus |
+| rengarenga | careRequired | 10 | 70.0% | 100.0% | arthropodium bifurcatum |
+| silver-birch | straightforward | 10 | 70.0% | 80.0% | populus canescens |
+| small-herb-robert | doNotEat | 10 | 70.0% | 100.0% | geranium yeoi |
+| stinking-chamomile | doNotEat | 10 | 70.0% | 100.0% | chamaemelum nobile |
+| swamp-coprosma | careRequired | 10 | 70.0% | 100.0% | coprosma spathulata |
+| swamp-maire | careRequired | 10 | 70.0% | 90.0% | crataegus laevigata |
+| swamp-plantain | careRequired | 10 | 70.0% | 90.0% | plantago raoulii |
+| tanekaha | notFood | 10 | 70.0% | 100.0% | phyllocladus toatoa |
+| wakame | careRequired | 10 | 70.0% | 80.0% | pachymenia dichotoma |
+| water-plantain | doNotEat | 10 | 70.0% | 100.0% | sagittaria platyphylla |
+| weraroa | psychoactive | 10 | 70.0% | 100.0% | phallobata alba |
+| western-painted-suillus | careRequired | 10 | 70.0% | 100.0% | psathyrella asperospora |
+| white-poplar | careRequired | 10 | 70.0% | 100.0% | populus canescens |
+| wild-lettuce | doNotEat | 10 | 70.0% | 100.0% | sonchus kirkii |
+| blackcurrant | careRequired | 7 | 71.4% | 100.0% | ribes sanguineum |
+| alsike-clover | careRequired | 4 | 75.0% | 100.0% | trifolium pratense |
+| black-bamboo | careRequired | 4 | 75.0% | 100.0% | pseudosasa japonica |
+| new-zealand-milkcap | careRequired | 4 | 75.0% | 100.0% | lactifluus sepiaceus |
+| northland-horopito | doNotEat | 8 | 75.0% | 87.5% | pseudowintera axillaris |
+| red-oak | careRequired | 4 | 75.0% | 100.0% | quercus palustris |
+| slimy-milkcap | careRequired | 4 | 75.0% | 100.0% | clitopilus pallidogriseus |
+| rhus-tree | doNotEat | 9 | 77.8% | 100.0% | toona sinensis |
+| australasian-cranesbill | careRequired | 10 | 80.0% | 100.0% | geranium solanderi |
+| banana-passionfruit-tripartita | careRequired | 10 | 80.0% | 100.0% | passiflora tarminiana |
+| barberry | careRequired | 10 | 80.0% | 90.0% | cotoneaster glaucophyllus |
+| bay-tree | careRequired | 10 | 80.0% | 80.0% | danhatchia australis |
+| birch-bolete | careRequired | 10 | 80.0% | 90.0% | boletus edulis |
+| black-alder | doNotEat | 10 | 80.0% | 80.0% | morus indica |
+| black-cherry | careRequired | 5 | 80.0% | 100.0% | prunus lusitanica |
+| boxthorn | doNotEat | 10 | 80.0% | 90.0% | cupressus macrocarpa |
+| celery-leaved-buttercup | doNotEat | 10 | 80.0% | 80.0% | clematis cunninghamii |
+| century-plant | careRequired | 10 | 80.0% | 90.0% | aloe arborescens |
+| chinese-quince | careRequired | 10 | 80.0% | 100.0% | freesia laxa |
+| cinquefoil-geranium | careRequired | 10 | 80.0% | 100.0% | arthropodium candidum |
+| climbing-dock | careRequired | 10 | 80.0% | 90.0% | calystegia marginata |
+| coastal-astelia | straightforward | 10 | 80.0% | 100.0% | dianella haematica |
+| cretan-mallow | careRequired | 10 | 80.0% | 100.0% | malva sylvestris |
+| cut-leaved-deadnettle | careRequired | 10 | 80.0% | 100.0% | lamium amplexicaule |
+| death-cap | doNotEat | 10 | 80.0% | 100.0% | amanita gemmata |
+| european-beech | careRequired | 10 | 80.0% | 90.0% | carpinus betulus |
+| fiddle-dock | careRequired | 10 | 80.0% | 100.0% | rumex conglomeratus |
+| field-woundwort | doNotEat | 10 | 80.0% | 80.0% | jovellana sinclairii |
+| fuchsia-colensoi | careRequired | 10 | 80.0% | 100.0% | fuchsia perscandens |
+| grape | straightforward | 10 | 80.0% | 100.0% | erysiphe necator |
+| hard-beech | doNotEat | 10 | 80.0% | 90.0% | hoheria angustifolia |
+| hinau | careRequired | 10 | 80.0% | 100.0% | magnolia grandiflora |
+| hops | careRequired | 10 | 80.0% | 80.0% | filipendula ulmaria |
+| hounds-tongue-fern | careRequired | 10 | 80.0% | 100.0% | lecanopteris novae-zealandiae |
+| least-yellow-sorrel | careRequired | 10 | 80.0% | 100.0% | oxalis rubens |
+| love-lies-bleeding | careRequired | 5 | 80.0% | 100.0% | amaranthus cruentus |
+| manuka | careRequired | 10 | 80.0% | 90.0% | coprosma dumosa |
+| matai | careRequired | 10 | 80.0% | 100.0% | raukaua anomalus |
+| monterey-pine | careRequired | 10 | 80.0% | 100.0% | ficus dammaropsis |
+| oat | careRequired | 10 | 80.0% | 90.0% | avena fatua |
+| patotara | careRequired | 10 | 80.0% | 90.0% | styphelia nana |
+| perching-astelia | straightforward | 10 | 80.0% | 90.0% | astelia hastata |
+| prickly-sow-thistle | straightforward | 10 | 80.0% | 100.0% | sonchus kirkii |
+| rimu | careRequired | 10 | 80.0% | 100.0% | libocedrus bidwillii |
+| rufous-milkcap | doNotEat | 10 | 80.0% | 90.0% | tricholoma elegans |
+| sea-emeralds | careRequired | 10 | 80.0% | 80.0% | jania sphaeroramosa |
+| shamrock-wood-sorrel | careRequired | 10 | 80.0% | 100.0% | oxalis bowiei |
+| shining-karamu | careRequired | 10 | 80.0% | 100.0% | puccinia coprosmae |
+| snowdrop-woodsorrel | careRequired | 10 | 80.0% | 90.0% | coriaria pottsiana |
+| spanish-heath | doNotEat | 10 | 80.0% | 90.0% | halocarpus biformis |
+| st-johns-wort | doNotEat | 10 | 80.0% | 100.0% | hypericum pulchrum |
+| sticky-mouse-ear-chickweed | careRequired | 10 | 80.0% | 90.0% | cerastium holosteoides |
+| sweet-alyssum | careRequired | 10 | 80.0% | 80.0% | centaurea cyanus |
+| sweet-violet | careRequired | 10 | 80.0% | 90.0% | petasites pyrenaicus |
+| taraire | careRequired | 10 | 80.0% | 90.0% | syzygium maire |
+| ugly-milkcap | doNotEat | 10 | 80.0% | 90.0% | lactarius novae-zelandiae |
+| wild-carrot | careRequired | 10 | 80.0% | 90.0% | torilis arvensis |
+| wild-parsnip | careRequired | 10 | 80.0% | 100.0% | daucus decipiens |
+| wild-radish | careRequired | 10 | 80.0% | 100.0% | raphanus sativus |
+| wild-spearmint | careRequired | 10 | 80.0% | 100.0% | puccinia menthae |
+| eastern-white-pine | careRequired | 6 | 83.3% | 83.3% | pinus radiata |
+| roman-chamomile | careRequired | 6 | 83.3% | 100.0% | anthemis cupaniana |
+| alexanders | careRequired | 7 | 85.7% | 85.7% | myosotidium hortensia |
+| broadleaf-sea-lettuce | careRequired | 8 | 87.5% | 100.0% | clymene coleana |
+| psilocybe-aucklandiae | psychoactive | 8 | 87.5% | 100.0% | entoloma perzonatum |
+| sand-coprosma | careRequired | 8 | 87.5% | 87.5% | coprosma intertexta |
+| coconut-milkcap | careRequired | 9 | 88.9% | 100.0% | lactarius quietus |
+| grain-amaranth | careRequired | 9 | 88.9% | 100.0% | amaranthus caudatus |
+| pink-shamrock | careRequired | 9 | 88.9% | 100.0% | oxalis articulata |
+| sweet-william | careRequired | 9 | 88.9% | 100.0% | dianthus plumarius |
+| apple-of-peru | doNotEat | 10 | 90.0% | 100.0% | solanum nitidibaccatum |
+| banana-passionfruit | careRequired | 10 | 90.0% | 100.0% | passiflora tripartita |
+| beaked-hawksbeard | careRequired | 10 | 90.0% | 100.0% | taraxacum pseudohamatum |
+| black-passionfruit | careRequired | 10 | 90.0% | 100.0% | passiflora antioquiensis |
+| black-tree-fern | careRequired | 10 | 90.0% | 90.0% | loxsoma cunninghamii |
+| bladder-campion | careRequired | 10 | 90.0% | 100.0% | silene uniflora |
+| cherry-guava | straightforward | 10 | 90.0% | 90.0% | macadamia integrifolia |
+| cherry-laurel | careRequired | 10 | 90.0% | 100.0% | viburnum odoratissimum |
+| chickweed | careRequired | 10 | 90.0% | 90.0% | lepidium didymum |
+| choko | careRequired | 10 | 90.0% | 100.0% | cyclanthera pedata |
+| common-hogweed | doNotEat | 10 | 90.0% | 100.0% | rubus caesius |
+| common-mallow | careRequired | 10 | 90.0% | 100.0% | malva neglecta |
+| coprosma-crassifolia | doNotEat | 10 | 90.0% | 90.0% | rubus schmidelioides |
+| cow-parsley | careRequired | 10 | 90.0% | 100.0% | conium maculatum |
+| creeping-saltbush | careRequired | 10 | 90.0% | 100.0% | oxybasis ambigua |
+| cut-leaved-cranesbill | careRequired | 10 | 90.0% | 100.0% | geranium molle |
+| deadmans-fingers | doNotEat | 10 | 90.0% | 100.0% | myriogloea intestinalis |
+| drooping-prickly-pear | careRequired | 10 | 90.0% | 90.0% | venturia pyrina |
+| feijoa | straightforward | 10 | 90.0% | 100.0% | eucalyptus crenulata |
+| foxglove | doNotEat | 10 | 90.0% | 90.0% | brachyglottis hectorii |
+| french-broom | doNotEat | 10 | 90.0% | 100.0% | genista stenopetala |
+| giant-puffball | careRequired | 10 | 90.0% | 100.0% | mycenastrum corium |
+| giant-umbrella-sedge | notFood | 10 | 90.0% | 100.0% | carex lessoniana |
+| gorse | careRequired | 10 | 90.0% | 90.0% | olearia solandri |
+| ground-ivy | careRequired | 10 | 90.0% | 90.0% | hydrocotyle leucocephala |
+| hairy-bittercress | careRequired | 10 | 90.0% | 90.0% | draba verna |
+| hangehange | notFood | 10 | 90.0% | 100.0% | pseudowintera colorata |
+| hawkbit | careRequired | 10 | 90.0% | 100.0% | brachyglottis bellidioides |
+| hedge-mustard | careRequired | 10 | 90.0% | 100.0% | heracleum sphondylium |
+| hedge-woundwort | careRequired | 10 | 90.0% | 90.0% | verbena incompta |
+| henbit-deadnettle | careRequired | 10 | 90.0% | 100.0% | neoerysiphe galeopsidis |
+| himalayan-honeysuckle | careRequired | 10 | 90.0% | 100.0% | fuchsia magellanica |
+| holm-oak | careRequired | 10 | 90.0% | 90.0% | macadamia tetraphylla |
+| horse-chestnut | doNotEat | 10 | 90.0% | 90.0% | aleurites moluccanus |
+| horseweed | careRequired | 10 | 90.0% | 90.0% | lepidium draba |
+| hupiro | careRequired | 10 | 90.0% | 100.0% | pittosporum huttonianum |
+| island-mallow | careRequired | 10 | 90.0% | 100.0% | eudianthe coeli-rosa |
+| italian-arum | doNotEat | 10 | 90.0% | 90.0% | amaryllis belladonna |
+| kamahi | notFood | 10 | 90.0% | 100.0% | rubus australis |
+| karaka | doNotEat | 10 | 90.0% | 90.0% | syzygium smithii |
+| kareao | careRequired | 10 | 90.0% | 90.0% | coprosma colensoi |
+| kiokio | careRequired | 10 | 90.0% | 100.0% | parablechnum minus |
+| lacebark | notFood | 10 | 90.0% | 100.0% | rubus cissoides |
+| larch-bolete | careRequired | 10 | 90.0% | 90.0% | suillus quiescens |
+| lesser-celandine | doNotEat | 10 | 90.0% | 90.0% | gunnera prorepens |
+| lilly-pilly | careRequired | 10 | 90.0% | 90.0% | alseuosmia macrophylla |
+| lowland-horopito | careRequired | 10 | 90.0% | 100.0% | pseudowintera insperata |
+| mexican-weeping-pine | careRequired | 10 | 90.0% | 100.0% | pinus elliottii |
+| miro | careRequired | 10 | 90.0% | 100.0% | nothofagus cunninghamii |
+| moth-mullein | doNotEat | 10 | 90.0% | 100.0% | verbascum creticum |
+| moth-plant | doNotEat | 10 | 90.0% | 100.0% | rosa bracteata |
+| mountain-grape | careRequired | 10 | 90.0% | 100.0% | mahonia bealei |
+| mouse-ear-hawkweed | doNotEat | 10 | 90.0% | 90.0% | chiloglottis trapeziformis |
+| narrow-fruited-watercress | careRequired | 10 | 90.0% | 100.0% | nasturtium officinale |
+| neptunes-necklace | careRequired | 10 | 90.0% | 90.0% | hapalospongidion saxigenum |
+| new-zealand-dock | careRequired | 10 | 90.0% | 100.0% | rumex crispus |
+| new-zealand-kombu | careRequired | 10 | 90.0% | 90.0% | carpophyllum flexuosum |
+| nikau | careRequired | 10 | 90.0% | 100.0% | rhopalostylis baueri |
+| nipplewort | careRequired | 10 | 90.0% | 100.0% | senecio rufiglandulosus |
+| olive-oyster | careRequired | 10 | 90.0% | 100.0% | pleurotus parsonsiae |
+| ongaonga | doNotEat | 10 | 90.0% | 90.0% | coprosma rotundifolia |
+| oregano | careRequired | 10 | 90.0% | 100.0% | parietaria judaica |
+| pate | notFood | 10 | 90.0% | 100.0% | magnolia obovata |
+| pohutukawa | careRequired | 10 | 90.0% | 100.0% | vitex lucens |
+| prickly-lettuce | careRequired | 10 | 90.0% | 100.0% | sonchus kirkii |
+| prickly-mingimingi | careRequired | 10 | 90.0% | 100.0% | leucopogon fasciculatus |
+| puriri | notFood | 10 | 90.0% | 90.0% | planchonella costata |
+| railway-creeper | careRequired | 10 | 90.0% | 100.0% | tropaeolum speciosum |
+| red-campion | careRequired | 10 | 90.0% | 100.0% | atocion armeria |
+| red-deadnettle | careRequired | 10 | 90.0% | 100.0% | lamium hybridum |
+| red-raspberry | careRequired | 10 | 90.0% | 90.0% | phragmidium rubi-idaei |
+| reindeer-moss | careRequired | 10 | 90.0% | 100.0% | pulchrocladia retipora |
+| rose-scented-geranium | careRequired | 10 | 90.0% | 100.0% | pelargonium graveolens |
+| scentless-chamomile | doNotEat | 10 | 90.0% | 100.0% | tripleurospermum maritimum |
+| sea-campion | careRequired | 10 | 90.0% | 90.0% | veronica chathamica |
+| self-heal | careRequired | 10 | 90.0% | 100.0% | prunella laciniata |
+| sheep-sorrel | careRequired | 10 | 90.0% | 100.0% | oxybasis ambigua |
+| shore-spleenwort | doNotEat | 10 | 90.0% | 100.0% | asplenium chathamense |
+| snow-totara | careRequired | 10 | 90.0% | 100.0% | olearia nummularifolia |
+| south-african-ice-plant | careRequired | 10 | 90.0% | 100.0% | carpobrotus chilensis |
+| southern-nettle | doNotEat | 10 | 90.0% | 100.0% | urtica sykesii |
+| stock | careRequired | 10 | 90.0% | 100.0% | lepidium oleraceum |
+| sweet-broom | doNotEat | 10 | 90.0% | 100.0% | genista monspessulana |
+| sweet-chestnut | careRequired | 10 | 90.0% | 100.0% | castanea mollissima |
+| taiwan-cherry | careRequired | 10 | 90.0% | 90.0% | fuchsia excorticata |
+| taro | careRequired | 10 | 90.0% | 100.0% | alocasia odora |
+| taupata | careRequired | 10 | 90.0% | 100.0% | macropiper excelsum |
+| tawa | careRequired | 10 | 90.0% | 100.0% | myrsine salicina |
+| titoki | doNotEat | 10 | 90.0% | 90.0% | schinus terebinthifolia |
+| totara | careRequired | 10 | 90.0% | 100.0% | podocarpus laetus |
+| turkey-tail | careRequired | 10 | 90.0% | 100.0% | stereum ostrea |
+| white-leaved-lawyer | careRequired | 10 | 90.0% | 100.0% | muehlenbeckia complexa |
+| wild-thyme | careRequired | 10 | 90.0% | 100.0% | ozothamnus parvifolius |
+| wine-cap-stropharia | careRequired | 10 | 90.0% | 90.0% | gymnopilus junonius |
+| wisteria | careRequired | 10 | 90.0% | 100.0% | wisteria floribunda |
+| wood-nipple-fungus | doNotEat | 10 | 90.0% | 100.0% | collybiopsis subpruinosa |
+| woodland-strawberry | careRequired | 10 | 90.0% | 90.0% | corybas hypogaeus |
+| yew | careRequired | 10 | 90.0% | 100.0% | podocarpus totara |
+| aluminium-plant | careRequired | 1 | 100.0% | 100.0% | – |
+| apple-mint | careRequired | 10 | 100.0% | 100.0% | – |
+| aspen | doNotEat | 3 | 100.0% | 100.0% | – |
+| beach-spinach | careRequired | 10 | 100.0% | 100.0% | – |
+| bell-heather | doNotEat | 10 | 100.0% | 100.0% | – |
+| bermuda-buttercup | careRequired | 10 | 100.0% | 100.0% | – |
+| birds-eye-speedwell | careRequired | 10 | 100.0% | 100.0% | – |
+| black-locust-tree | careRequired | 10 | 100.0% | 100.0% | – |
+| black-walnut | careRequired | 4 | 100.0% | 100.0% | – |
+| blue-pimpernel | doNotEat | 10 | 100.0% | 100.0% | – |
+| bracken | doNotEat | 10 | 100.0% | 100.0% | – |
+| broad-leaved-sweet-pea | doNotEat | 10 | 100.0% | 100.0% | – |
+| bucks-horn-plantain | straightforward | 10 | 100.0% | 100.0% | – |
+| bush-lawyer | careRequired | 10 | 100.0% | 100.0% | – |
+| bush-nettle | careRequired | 10 | 100.0% | 100.0% | – |
+| cabbage-tree | careRequired | 10 | 100.0% | 100.0% | – |
+| calendula | careRequired | 10 | 100.0% | 100.0% | – |
+| california-poppy | careRequired | 10 | 100.0% | 100.0% | – |
+| candelabra-aloe | careRequired | 10 | 100.0% | 100.0% | – |
+| caulerpa-brachypus | doNotEat | 2 | 100.0% | 100.0% | – |
+| caulerpa-parvifolia | doNotEat | 5 | 100.0% | 100.0% | – |
+| chalciporus-aurantiacus | careRequired | 2 | 100.0% | 100.0% | – |
+| common-mullein | careRequired | 10 | 100.0% | 100.0% | – |
+| common-sorrel | careRequired | 6 | 100.0% | 100.0% | – |
+| corsican-pine | careRequired | 2 | 100.0% | 100.0% | – |
+| creeping-lawyer | careRequired | 10 | 100.0% | 100.0% | – |
+| creeping-speedwell | doNotEat | 10 | 100.0% | 100.0% | – |
+| curled-dock | careRequired | 10 | 100.0% | 100.0% | – |
+| darwins-barberry | careRequired | 10 | 100.0% | 100.0% | – |
+| downy-milk-cap | doNotEat | 10 | 100.0% | 100.0% | – |
+| fairy-ring-champignon | careRequired | 10 | 100.0% | 100.0% | – |
+| false-garlic | doNotEat | 10 | 100.0% | 100.0% | – |
+| field-chickweed | doNotEat | 10 | 100.0% | 100.0% | – |
+| flowering-currant | careRequired | 4 | 100.0% | 100.0% | – |
+| fly-agaric | doNotEat | 10 | 100.0% | 100.0% | – |
+| forest-cabbage-tree | careRequired | 10 | 100.0% | 100.0% | – |
+| french-lavender | careRequired | 10 | 100.0% | 100.0% | – |
+| fruit-salad-plant | careRequired | 10 | 100.0% | 100.0% | – |
+| garden-pansy | careRequired | 7 | 100.0% | 100.0% | – |
+| garden-parsley | careRequired | 2 | 100.0% | 100.0% | – |
+| giant-hogweed | doNotEat | 10 | 100.0% | 100.0% | – |
+| gooseberry | straightforward | 10 | 100.0% | 100.0% | – |
+| greater-quaking-grass | doNotEat | 10 | 100.0% | 100.0% | – |
+| halls-totara | careRequired | 10 | 100.0% | 100.0% | – |
+| harakeke | careRequired | 10 | 100.0% | 100.0% | – |
+| heather | careRequired | 10 | 100.0% | 100.0% | – |
+| hemlock | doNotEat | 10 | 100.0% | 100.0% | – |
+| honesty | careRequired | 10 | 100.0% | 100.0% | – |
+| honey-locust | careRequired | 10 | 100.0% | 100.0% | – |
+| honey-mushroom | careRequired | 10 | 100.0% | 100.0% | – |
+| horopito | straightforward | 10 | 100.0% | 100.0% | – |
+| ivy-leaved-toadflax | careRequired | 10 | 100.0% | 100.0% | – |
+| kangaroo-apple | careRequired | 10 | 100.0% | 100.0% | – |
+| kawakawa | careRequired | 10 | 100.0% | 100.0% | – |
+| kiekie | careRequired | 10 | 100.0% | 100.0% | – |
+| king-fern | careRequired | 10 | 100.0% | 100.0% | – |
+| larch | careRequired | 10 | 100.0% | 100.0% | – |
+| lemon-balm | careRequired | 10 | 100.0% | 100.0% | – |
+| liberty-cap | psychoactive | 1 | 100.0% | 100.0% | – |
+| loquat | careRequired | 10 | 100.0% | 100.0% | – |
+| lyalls-spleenwort | doNotEat | 10 | 100.0% | 100.0% | – |
+| makomako | straightforward | 10 | 100.0% | 100.0% | – |
+| medlar | careRequired | 1 | 100.0% | 100.0% | – |
+| miners-lettuce | straightforward | 10 | 100.0% | 100.0% | – |
+| mountain-alseuosmia | doNotEat | 10 | 100.0% | 100.0% | – |
+| mountain-beech | doNotEat | 10 | 100.0% | 100.0% | – |
+| mountain-cabbage-tree | careRequired | 10 | 100.0% | 100.0% | – |
+| mountain-carrot | doNotEat | 10 | 100.0% | 100.0% | – |
+| mowers-mushroom | doNotEat | 10 | 100.0% | 100.0% | – |
+| musky-storksbill | careRequired | 10 | 100.0% | 100.0% | – |
+| naples-garlic | careRequired | 2 | 100.0% | 100.0% | – |
+| narrow-leaved-everlasting-pea | doNotEat | 1 | 100.0% | 100.0% | – |
+| nasturtium | straightforward | 10 | 100.0% | 100.0% | – |
+| native-dandelion | careRequired | 5 | 100.0% | 100.0% | – |
+| native-ice-plant | careRequired | 10 | 100.0% | 100.0% | – |
+| new-zealand-sow-thistle | careRequired | 10 | 100.0% | 100.0% | – |
+| new-zealand-spinach | careRequired | 10 | 100.0% | 100.0% | – |
+| oakbug-milkcap | careRequired | 2 | 100.0% | 100.0% | – |
+| onion-weed | careRequired | 10 | 100.0% | 100.0% | – |
+| ox-eye-daisy | careRequired | 1 | 100.0% | 100.0% | – |
+| oxalis-rubens | doNotEat | 10 | 100.0% | 100.0% | – |
+| pale-pink-wood-sorrel | careRequired | 10 | 100.0% | 100.0% | – |
+| pekepeke-kiore | careRequired | 10 | 100.0% | 100.0% | – |
+| pennyroyal | doNotEat | 10 | 100.0% | 100.0% | – |
+| pineappleweed | careRequired | 10 | 100.0% | 100.0% | – |
+| plantain | straightforward | 10 | 100.0% | 100.0% | – |
+| porcini | careRequired | 10 | 100.0% | 100.0% | – |
+| poroporo | careRequired | 10 | 100.0% | 100.0% | – |
+| portuguese-angelica | doNotEat | 10 | 100.0% | 100.0% | – |
+| prostrate-amaranth | careRequired | 10 | 100.0% | 100.0% | – |
+| purple-amaranth | careRequired | 10 | 100.0% | 100.0% | – |
+| purple-wood-sorrel | doNotEat | 10 | 100.0% | 100.0% | – |
+| radish | careRequired | 4 | 100.0% | 100.0% | – |
+| raupo | careRequired | 10 | 100.0% | 100.0% | – |
+| red-clover | careRequired | 10 | 100.0% | 100.0% | – |
+| rosehip | careRequired | 10 | 100.0% | 100.0% | – |
+| rosy-sandcrocus | careRequired | 10 | 100.0% | 100.0% | – |
+| saffron-milk-cap | careRequired | 1 | 100.0% | 100.0% | – |
+| salad-burnet | careRequired | 6 | 100.0% | 100.0% | – |
+| salsify | careRequired | 10 | 100.0% | 100.0% | – |
+| samphire | straightforward | 10 | 100.0% | 100.0% | – |
+| sea-rocket | careRequired | 10 | 100.0% | 100.0% | – |
+| shaggy-parasol | careRequired | 1 | 100.0% | 100.0% | – |
+| shepherds-purse | careRequired | 10 | 100.0% | 100.0% | – |
+| shield-fern | careRequired | 10 | 100.0% | 100.0% | – |
+| shining-spleenwort | careRequired | 10 | 100.0% | 100.0% | – |
+| slash-pine | careRequired | 2 | 100.0% | 100.0% | – |
+| small-flowered-cranesbill | doNotEat | 1 | 100.0% | 100.0% | – |
+| snowberries | careRequired | 10 | 100.0% | 100.0% | – |
+| snowflake | doNotEat | 10 | 100.0% | 100.0% | – |
+| soap-aloe | doNotEat | 10 | 100.0% | 100.0% | – |
+| soapwort | doNotEat | 6 | 100.0% | 100.0% | – |
+| spanish-broom | doNotEat | 10 | 100.0% | 100.0% | – |
+| spindle-pouch | doNotEat | 10 | 100.0% | 100.0% | – |
+| staghorn-sumac | careRequired | 10 | 100.0% | 100.0% | – |
+| strawberry-tree | careRequired | 10 | 100.0% | 100.0% | – |
+| sydney-golden-wattle | careRequired | 10 | 100.0% | 100.0% | – |
+| tawai-milkcap | careRequired | 10 | 100.0% | 100.0% | – |
+| tawaka | careRequired | 10 | 100.0% | 100.0% | – |
+| tradescantia | doNotEat | 10 | 100.0% | 100.0% | – |
+| tree-fuchsia | careRequired | 10 | 100.0% | 100.0% | – |
+| tree-mallow | careRequired | 10 | 100.0% | 100.0% | – |
+| tree-of-heaven | doNotEat | 10 | 100.0% | 100.0% | – |
+| tree-privet | doNotEat | 6 | 100.0% | 100.0% | – |
+| tulip-tree | straightforward | 10 | 100.0% | 100.0% | – |
+| turf-speedwell | doNotEat | 10 | 100.0% | 100.0% | – |
+| turutu | doNotEat | 10 | 100.0% | 100.0% | – |
+| tutu | doNotEat | 10 | 100.0% | 100.0% | – |
+| tutunawai | doNotEat | 10 | 100.0% | 100.0% | – |
+| twin-cress | careRequired | 10 | 100.0% | 100.0% | – |
+| umere-milkcap | careRequired | 1 | 100.0% | 100.0% | – |
+| variegated-thistle | careRequired | 10 | 100.0% | 100.0% | – |
+| velvet-shank | careRequired | 10 | 100.0% | 100.0% | – |
+| velvety-nightshade | doNotEat | 10 | 100.0% | 100.0% | – |
+| wall-lettuce | careRequired | 10 | 100.0% | 100.0% | – |
+| wall-pennywort | straightforward | 6 | 100.0% | 100.0% | – |
+| white-campion | careRequired | 10 | 100.0% | 100.0% | – |
+| white-clover | careRequired | 10 | 100.0% | 100.0% | – |
+| wild-asparagus | careRequired | 10 | 100.0% | 100.0% | – |
+| wild-fennel | careRequired | 10 | 100.0% | 100.0% | – |
+| wild-garlic | careRequired | 6 | 100.0% | 100.0% | – |
+| wild-pansy | doNotEat | 10 | 100.0% | 100.0% | – |
+| wood-ear | straightforward | 10 | 100.0% | 100.0% | – |
+| yellow-vetch | doNotEat | 1 | 100.0% | 100.0% | – |
 
 ## waikato (all labels)
 

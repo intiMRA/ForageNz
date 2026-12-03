@@ -57,11 +57,41 @@ with the blank ones recomputed, ship as a small file beside it) and hosted as a 
 ForageNZ GitHub, with credits and a checksum the app verifies; the makers' pages stay the source.
 Size to measure after conversion (roughly 160 MB + 300–600 MB before quantising).
 
-**Next steps:** (1) measure 2–3-photo averaging and the chosen thresholds in the bake-off tool;
-(2) convert both models to Core ML and check they give the same answers as on the Mac; (3) build the
-matcher and rules with unit tests on recorded model outputs; (4) screens and copy, owner reviews the
-wording; (5) owner tries it on real plants, including the hemlock / wild carrot / cow parsley,
-tutu / elderflower and foxglove / dock pairs.
+**BioCLIP 2.5 (tested 04/12/2026):** best single model (top-1 76.4%, top-5 93.3%, hemlock 10/10) but
+3.7 GB (ViT-H), overconfident (thresholds would need retuning) and possibly trained on some test
+photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no better than BioCLIP 2
++ Waikato. Not chosen; re-test if a smaller version appears.
+
+**Implementation steps (owner: "implement next" starts step 1; nothing is built yet, 04/12/2026):**
+1. **Core ML conversion, Mac** (`Tools/convert_identifier_models.py`, `.venv-bakeoff`): BioCLIP 2 image
+   encoder (open_clip `hf-hub:imageomics/bioclip-2`, ViT-L/14, 224 px) via coremltools, fp16 then try
+   8-bit; NZ name embeddings (labels.json species with the 344 blank columns recomputed, as in
+   `repair_blank_embeddings`) saved as a float16 matrix + names JSON; Waikato ONNX (release
+   model-small-onnx-fp32-384-v1.0, checksum in model_bakeoff.py) → Core ML, with its 14,991-class
+   metadata reduced to Plantae/Fungi/Chromista and the 1/1.3034 temperature. Gate: re-run 300
+   bake-off photos through the Core ML files on the Mac and match the PyTorch/ONNX top-5 (same top-1
+   on ≥ 99%); record sizes. If either will not convert, stop and tell the owner (design changes).
+2. **Rule engine, app** (pure Swift, unit-tested first): inputs = two ranked score lists per photo,
+   averaged over 1–3 photos; shared top-3 by geometric mean ≥ 0.2; else BioCLIP 2 top-5 if top ≥
+   fungi 0.95 / plants 0.8 / seaweed 0.8 (group from the name metadata); else none; any do-not-eat
+   catalogue species in either top 5 always added with a danger flag; names mapped to catalogue
+   entries by folded scientific name (+ the GBIF synonym table exported by the tool); drafts hidden;
+   In-season ordering (out-of-season after, labelled). Thresholds in one settings type. Tests from
+   recorded model outputs (fixture JSON exported by the bake-off tool, including the hemlock,
+   death cap and downy milk cap cases).
+3. **Model download + inference, app:** optional first-run download from a ForageNZ GitHub release
+   (both Core ML packages + name files), SHA-256 checked, stored in Application Support, excluded
+   from backup; offline afterwards; progress and failure states; Vision/Core ML inference off the
+   main thread; EXIF stripped, nothing leaves the phone.
+4. **Screens:** "Suggest from a photo" on Field guide and In season; full-page warning every time;
+   1–3 photo capture (camera or library); results "Possible matches" with the fixed banner, danger
+   banner, mushroom warning, no percentages, rows opening the species page at its lookalikes; "No
+   confident match" state. Copy pinned by tests; UI test with a stubbed engine. Owner reviews the
+   wording before anything ships.
+5. **About screen credits** (BioCLIP 2 MIT; Aotearoa Species Classifier CC BY-NC 4.0, Univ. of
+   Waikato) and README network/privacy note (one download, then offline).
+6. Owner tries it on real plants and the lookalike pairs; record misses here; tune thresholds.
+Each step goes through the harness build loop and the code-reviewer gate before it is reported done.
 
 ## ⚠️ The rule this has to fit: a photo match is never an identification
 

@@ -429,16 +429,23 @@ def cmd_run_bioclip25(args) -> None:
     else:
         full = TreeOfLifeClassifier(model_str=MODELS["bioclip2"], device="cpu").txt_names
         feats = []
+        # 8 of the 80 OpenAI templates (the first eight that describe a photo): the full set takes about 1¾ hours through ViT-H's text
+        # encoder on an M4 Pro, for a small gain.
+        templates = [tpl for tpl in OPENA_AI_IMAGENET_TEMPLATE if 'photo' in tpl('x')][:8]
+        n_tpl = len(templates)
         with torch.no_grad():
-            for n, i in enumerate(rows, 1):
-                taxa, common = full[i]
-                name = " ".join(x for x in taxa if x) + (f" with common name {common}" if common else "")
-                tok = tokenizer([tpl(name) for tpl in OPENA_AI_IMAGENET_TEMPLATE]).to(device)
-                f = F.normalize(model.encode_text(tok), dim=-1).mean(0)
-                feats.append((f / f.norm()).cpu())
-                if n % 500 == 0:
-                    print(f"  text {n}/{len(rows)}", end="\r")
-        txt = torch.stack(feats, 1)
+            for start in range(0, len(rows), 64):  # 64 names x 8 templates per forward pass
+                chunk = rows[start:start + 64]
+                prompts = []
+                for i in chunk:
+                    taxa, common = full[i]
+                    name = " ".join(x for x in taxa if x) + (f" with common name {common}" if common else "")
+                    prompts += [tpl(name) for tpl in templates]
+                f = F.normalize(model.encode_text(tokenizer(prompts).to(device)), dim=-1)
+                f = f.view(len(chunk), n_tpl, -1).mean(1)
+                feats.append((f / f.norm(dim=-1, keepdim=True)).cpu())
+                print(f"  text {start + len(chunk)}/{len(rows)}", flush=True)
+        txt = torch.cat(feats, 0).T
         torch.save(txt, emb_file)
     txt = txt.to(device)
     print(f"bioclip25/{args.labels}: {len(rows)} names")
