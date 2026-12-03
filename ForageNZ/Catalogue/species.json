@@ -1227,7 +1227,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -1249,7 +1249,9 @@
       "Summary, identification and habitat 24/11/2026: Flora of New Zealand Online factsheet 'Nothofagus antarctica' (https://www.nzflora.info/factsheet/Taxon/Nothofagus-antarctica.html; based on Ford, K.A., Heenan, P.B. & Smissen, R.D. 2016; Manaaki Whenua – Landcare Research, CC BY 3.0 NZ), retrieved 24/11/2026 — restated — full description (deciduous shrub to medium-sized tree 3–20 m, young twigs with white hairs, leaf 6–30 × 6–20 mm with undulate to lobed, irregularly double-toothed margin and no domatia, bark with white lenticels, cupule with four valves, nut 3.5–4.5 mm), 'Recognition' ('Distinguished from all New Zealand beech species in being deciduous and having plicate leaf vernation, not found in any species of New Zealand beech. Also by its smooth purple-grey bark with distinctive white lenticels on young trunks and stems'), distribution, habitat, first record, phenology, vernaculars 'Antarctic beech; ñire; ñirre', lectotype from Terra del Fuego; NZ Plant Conservation Network, 'Nothofagus antarctica' (https://www.nzpcn.org.nz/flora/species/nothofagus-antarctica/, all rights reserved, restated), retrieved 24/11/2026 — biostatus Exotic, conservation status not applicable; no description; Biota of New Zealand, 'Nothofagus antarctica (G.Forst.) Oerst.' (https://biotanz.landcareresearch.co.nz/scientific-names/a1908a94-8edd-4b3f-a3a5-4425296fe3e6, and its /associations page), retrieved 24/11/2026; Department of Conservation, Weeds database 'Nothofagus antarctica' (https://weeds.doc.govt.nz/species/nothofagus-antarctica, restated), retrieved 24/11/2026; GBIF, New Zealand herbarium sheets of Nothofagus antarctica (https://api.gbif.org/v1/occurrence/search?country=NZ&scientificName=Nothofagus%20antarctica&basisOfRecord=PRESERVED_SPECIMEN&limit=100; 22 sheets), retrieved 24/11/2026; iNaturalist NZ, Nothofagus antarctica (taxon 407502, place 6803; API, retrieved 24/11/2026): 1 not-captive (research grade) and 7 captive observations. Habitat tags shrubland (open, dry ground with indigenous shrubland) and grassland (CHR 432884 'Grassland/moss field').",
       "Cards 24/11/2026: none made. The Flora's Recognition note separates Antarctic beech from every NZ beech (red, hard, silver, black and mountain beech all have entries) by its deciduous habit, plicate vernation and white-lenticelled bark, but no NZ source names a confusion between them, so the distinguishing characters are in identification only and the lead was told in build-notes-broadleaf.md.",
       "Associations round 24/11/2026: Western painted suillus (Suillus lakei) ↔ Antarctic beech (Nothofagus antarctica), mycorrhizalPartner — GloBI 'hasEctomycorrhizalHost' record with no study or place given (https://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=Suillus+lakei&targetTaxon=Nothofagus+antarctica, API checked 24/11/2026); no Biota of New Zealand record names Nothofagus antarctica for this fungus (Biota associations searched 24/11/2026), so both notes say 'overseas'. GloBI is the owner's source of truth for leads (23/11/2026); the host was added on the owner's 24/11/2026 word.",
-      "Photos 24/11/2026: iNaturalist research-grade observations of Nothofagus antarctica (staged by Tools/fetch_catalogue_photos.py), viewed by eye on a contact sheet and kept by hand: antarctic-beech-1 ← manifest2646 staged 2 (https://www.inaturalist.org/observations/193090022, (c) María Regina Silva, some rights reserved (CC BY), Ushuaia, Tierra del Fuego, Argentina); antarctic-beech-2 ← manifest2646 staged 5 (https://www.inaturalist.org/observations/62515826, (c) aacocucci, some rights reserved (CC BY), Minas, Neuquén, Argentina); antarctic-beech-3 ← manifest2646 staged 3 (https://www.inaturalist.org/observations/254672301, (c) Cesar Ormazabal, some rights reserved (CC BY), Capitán Prat, Aysén, Chile); antarctic-beech-4 ← manifest2646 staged 1 (https://www.inaturalist.org/observations/24121998, (c) María Regina Silva, some rights reserved (CC BY), Ushuaia, Tierra del Fuego, Argentina); antarctic-beech-5 ← manifest2646 staged 6 (https://www.inaturalist.org/observations/114032294, (c) María Regina Silva, some rights reserved (CC BY), Ushuaia, Tierra del Fuego, Argentina). New Zealand has too few research-grade photographs under an accepted licence, so overseas photographs fill the set (staged with --worldwide); the tree looks the same wherever it grows, and these are the catalogue's non-NZ photographs for this entry, each caption naming its country. Other staged frames not kept (repeats, a fence or hand filling the frame, or unclear)."
+      "Photos 24/11/2026: iNaturalist research-grade observations of Nothofagus antarctica (staged by Tools/fetch_catalogue_photos.py), viewed by eye on a contact sheet and kept by hand: antarctic-beech-1 ← manifest2646 staged 2 (https://www.inaturalist.org/observations/193090022, (c) María Regina Silva, some rights reserved (CC BY), Ushuaia, Tierra del Fuego, Argentina); antarctic-beech-2 ← manifest2646 staged 5 (https://www.inaturalist.org/observations/62515826, (c) aacocucci, some rights reserved (CC BY), Minas, Neuquén, Argentina); antarctic-beech-3 ← manifest2646 staged 3 (https://www.inaturalist.org/observations/254672301, (c) Cesar Ormazabal, some rights reserved (CC BY), Capitán Prat, Aysén, Chile); antarctic-beech-4 ← manifest2646 staged 1 (https://www.inaturalist.org/observations/24121998, (c) María Regina Silva, some rights reserved (CC BY), Ushuaia, Tierra del Fuego, Argentina); antarctic-beech-5 ← manifest2646 staged 6 (https://www.inaturalist.org/observations/114032294, (c) María Regina Silva, some rights reserved (CC BY), Ushuaia, Tierra del Fuego, Argentina). New Zealand has too few research-grade photographs under an accepted licence, so overseas photographs fill the set (staged with --worldwide); the tree looks the same wherever it grows, and these are the catalogue's non-NZ photographs for this entry, each caption naming its country. Other staged frames not kept (repeats, a fence or hand filling the frame, or unclear).",
+      "Uses sweep, hint-lead deep pass 03/12/2026 (owner 03/12/2026: 'next', after 'add all you can'): dye written from one page, Melina Pariente's Diario Andino article on Patagonian dye plants ('Corteza de Ñire': beiges after macerating the bark a week; stronger with bicarbonate of soda). The article's general recipe for all its plants (300 g per 5 litres per 100 g wool, 80–100 °C an hour, salt as a fixative) is paired and disclosed in the text, as the page gives it. Antarctic beech is introduced in New Zealand, so bark harvest is fine (owner 03/12/2026 weed rule).",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can' / 'next'). Written use: dye (Melina Pariente, Diario Andino)."
     ],
     "summary" : {
       "sources" : [
@@ -1263,7 +1265,30 @@
       "text" : "Antarctic beech (Nothofagus antarctica), known as ñire in its native Chile and Argentina, is a deciduous beech of the southern beech family (Nothofagaceae) from southern South America (the Flora's type specimen is from Tierra del Fuego).\nIn New Zealand: It is planted in arboreta, and Biota of New Zealand lists it as casual. The Flora records seedlings and saplings establishing from cultivated plantings at two inland montane sites in Canterbury, on a river terrace in the Havelock River and in a hill planting of exotic trees in the Broken River catchment of the Craigieburn Range; its first record is a Canterbury herbarium sheet from May 1998. DOC records it on its Weeds database but does not class it as a weed."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Melina Pariente, Diario Andino (Bariloche), 'El color está cerca: las mejores plantas nativas para teñir lanas y telas' (07/04/2016; 'Corteza de Ñire'), https://www.diarioandino.com.ar/noticias/2016/04/07/196040-el-color-esta-cerca-las-mejores-plantas-nativas-para-tenir-lanas-y-telas, retrieved 03/12/2026 — restated; translated from Spanish"
+          ],
+          "text" : "Steeping the bark for a week gives beiges; adding baking soda gives a stronger colour. No ñire-specific amounts are recorded, so use a general plant-dye bath: about 300 g of plant to 5 litres of water for 100 g of wool, heated at 80–100 °C for an hour, cooled and strained; then simmer the wetted wool in the bath for an hour, adding a tablespoon of coarse salt per 100 g of wool after the first 30 minutes, and rinse until the water runs clear. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Melina Pariente, Diario Andino (Bariloche), 'El color está cerca: las mejores plantas nativas para teñir lanas y telas' (07/04/2016; 'Corteza de Ñire'), https://www.diarioandino.com.ar/noticias/2016/04/07/196040-el-color-esta-cerca-las-mejores-plantas-nativas-para-tenir-lanas-y-telas, retrieved 03/12/2026 — restated; translated from Spanish"
+          ],
+          "text" : "Bark; taking bark need not kill the tree."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "No record of Antarctic beech as food was found, so it is not given as food here."
@@ -41904,7 +41929,7 @@
       }
     ],
     "plannedUses" : [
-
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -41935,7 +41960,9 @@
       "Other uses, owner's scope answers 27/11/2026: recipe required (owner: 'I'll find a recipe for it'; listed under Recipe required in docs/plans/useful-plants.md): insect repellent and room scent: Aroma-Zone 'Japanese cedarwood essential oil', essential oil steam-distilled from the wood, repellent and diffused; page not re-read today, so source, part and method unconfirmed",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): craft: lead kept — incense from the needles: the methods found are workshop-scale with no quantities or binder, and one page says only 'cedar', so it stays a lead (read: Ken Fern (PFAF), 'Plants For A Future, Cryptomeria japonica (Other Uses)', https://pfaf.org/user/Plant.aspx?LatinName=Cryptomeria+japonica; Sustainable Japan, The Japan Times, 'Crafting incense from discarded cedar needles', https://sustainable.japantimes.com/magazine/vol10/10-03; Vicki L. Beyer, Jigsaw Japan, 'Senko Incense Produced Sustainably', https://jigsaw-japan.com/2022/01/23/senko-incense-produced-sustainably/; nikkobase, 'Sugi-senko (Japanese cedar incense sticks)', https://naoc-jp.com/nikkobase_2020/2019/06/24/sugi-senko-japanese-cedar-incense-sticks/)",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): craft — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Uses sweep, hint-lead deep pass 03/12/2026 (owner 03/12/2026: 'next', after 'add all you can'): dye written from two Japanese pages — irokuma kids 'Dyeing' (sugi leaves and twigs simmered about 40 minutes with baking soda; wool and cotton 40 minutes in the bath, 10 minutes in hot alum, repeated; lemon yellow) and Matsumoto Tsugiyo, Kyoto Nonohana Kusakizome Academy (sugi simmered over an hour, a little alkali and aeration for reddish tones, alum then iron mordant). The colours differ, so both are written as what they gave. No amounts on either page. Iron with Botanical Colors' handling note. No sachet or room-scent recipe naming sugi was found.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can' / 'next'). Written use: dye (irokuma kids; Matsumoto Tsugiyo; Botanical Colors)."
     ],
     "summary" : {
       "sources" : [
@@ -41949,7 +41976,34 @@
       "text" : "Japanese cedar is the only species of Cryptomeria, a genus in the cypress family (Cupressaceae); the name comes from the Greek kryptos, 'hidden', and meros, 'a part'. It is native to Japan.\nIn New Zealand it was first recorded wild in 1957, in the North Island in North Auckland (Omahuta, Trounson Park) and the Wairarapa (Kiriwhakapapa), and in the South Island in Marlborough (near Kahutara River) and Westland (Mahinapua). Japanese cedar is abundant in cultivation throughout New Zealand, especially in gardens, parks and domains, but also sometimes as a plantation tree. Herbarium specimens collected since record it wild in the Taumatatotara Range near Waitomo (1989), in Lismore Forest near Whanganui (1994) and at Masons Bay on Stewart Island (2009). In New Zealand it is mostly grown for shelter, and farm foresters have planted many small blocks for its timber."
     },
     "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "irokuma kids, 'Dyeing' (28/05/2021; スギ, sugi leaves and twigs), https://irokumakids.com/dyeing/, retrieved 03/12/2026 — restated; translated from Japanese",
+            "Matsumoto Tsugiyo (松本つぎ代), Kyoto Nonohana Kusakizome Academy, '杉で染める～インストラクター養成講座' (Dyeing with sugi, 14/06/2018), https://kyoto-nonohana.jp/school/%E6%9D%89%E3%81%A7%E6%9F%93%E3%82%81%E3%82%8B%EF%BD%9E%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E9%A4%8A%E6%88%90%E8%AC%9B%E5%BA%A7/, retrieved 03/12/2026 — restated; translated from Japanese",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no sugi — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Japanese cedar (sugi) gives yellows to reddish tones. Chop the leaves and twigs small and simmer them in water: one method adds baking soda and simmers about 40 minutes; another simmers them for over an hour, then adds a little alkali and stirs air into the bath to bring out reddish tones. Soak washed wool or cotton in the bath for about 40 minutes, move it into alum dissolved in hot water for 10 minutes, and repeat both steps once: this has given a lemon yellow. A dip in iron (ferrous sulphate) afterwards darkens the colour. No amounts are recorded. Keep the pots for dyeing only."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "irokuma kids, 'Dyeing' (28/05/2021; スギ, sugi leaves and twigs), https://irokumakids.com/dyeing/, retrieved 03/12/2026 — restated; translated from Japanese",
+            "Matsumoto Tsugiyo (松本つぎ代), Kyoto Nonohana Kusakizome Academy, '杉で染める～インストラクター養成講座' (Dyeing with sugi, 14/06/2018), https://kyoto-nonohana.jp/school/%E6%9D%89%E3%81%A7%E6%9F%93%E3%82%81%E3%82%8B%EF%BD%9E%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E9%A4%8A%E6%88%90%E8%AC%9B%E5%BA%A7/, retrieved 03/12/2026 — restated; translated from Japanese",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no sugi — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Leaves and twigs, chopped small."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      }
     ],
     "warnings" : [
       "Its pollen is a major cause of hay fever: around 30% of people in Japan are allergic to it."
@@ -88494,7 +88548,8 @@
       "Other uses, leads re-read 27/11/2026 from Ngā Rauropi Whakaoranga 'Coriaria arborea': blue-black, black and khaki dyes from the bark and wood, tannin, and fruit juice as a dye or tattoo pigment all name a part but give no method, so none is written; flutes and trumpets from hollowed stems are instrument making, not a kind in scope. Plant is lethally toxic. PFAF page empty (no data). Months n/a.",
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): dye: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Ngā Rauropi Whakaoranga (Landcare Research), citing Colenso 1881b, Shortland 1851, NZ Journal 1846, Reed and Brett 1874, Wall and Cranwell 1943, 'Coriaria arborea. C. sarmentosa. Tutu.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7a36838b-f469-409a-881d-8f0eb53a4668; Ruru Artisans, 'Tae ki te toi: Colour in pre-European Maori art', https://ruruartisans.co.nz/tae-ki-te-toi-colour-in-pre-european-maori-art/ | craft: lead kept, not enough to write (a source names the use but there is no second part-and-method source). Read: Ngā Rauropi Whakaoranga, citing Colenso 1868a/1868b/1880, Best 1925, 'Coriaria arborea. C. sarmentosa. Tutu.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7a36838b-f469-409a-881d-8f0eb53a4668",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye, craft — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
-      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written')."
+      "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
+      "Uses sweep, hint-lead deep pass 03/12/2026 (owner 03/12/2026: 'next'): not written, held for the owner — Te Rangi Hīroa (P. H. Buck), 'Maori Plaited Basketry and Plaitwork: I, Mats, Baskets, and Burden-carriers', Trans. RSNZ vol. 54 (1923), https://paperspast.natlib.govt.nz/periodicals/TPRSNZ1923-54.2.10.1.45/1, records Colenso's blue-black from tutu bark for little baskets and tutu leaves as an alternative to hīnau bark for the mordant infusion (about twelve hours) before black swamp mud (eight to ten hours). The entry's harvest line says 'Do not harvest' because the plant is lethally toxic, so a use would contradict it."
     ],
     "sourcingNote" : "Owed a correction, not a book: the honey warning gives the risk window as December to April, and New Zealand Food Safety puts it January to April — 31 December is the end of the safe harvest window, not the start of the risky one. Evidence is in this entry's sources; the sentence is a person's to write.",
     "summary" : {
