@@ -55,14 +55,14 @@ and volva on the page." Nothing is saved to Finds or the map (owner: not needed)
 then fully offline. Both models are converted to Core ML on the Mac (BioCLIP 2's NZ name embeddings,
 with the blank ones recomputed, ship as a small file beside it) and hosted as a release on the
 ForageNZ GitHub, with credits and a checksum the app verifies; the makers' pages stay the source.
-Size to measure after conversion (roughly 160 MB + 300–600 MB before quantising).
+Size after conversion: about 478 MB (step 1).
 
 **BioCLIP 2.5 (tested 04/12/2026):** best single model (top-1 76.4%, top-5 93.3%, hemlock 10/10) but
 3.7 GB (ViT-H), overconfident (thresholds would need retuning) and possibly trained on some test
 photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no better than BioCLIP 2
 + Waikato. Not chosen; re-test if a smaller version appears.
 
-**Implementation steps (owner: "implement next" starts step 1; nothing is built yet, 04/12/2026):**
+**Implementation steps (owner: "implement next" starts step 1; step 1 done 04/12/2026, nothing in the app yet):**
 1. **Core ML conversion, Mac** (`Tools/convert_identifier_models.py`, `.venv-bakeoff`): BioCLIP 2 image
    encoder (open_clip `hf-hub:imageomics/bioclip-2`, ViT-L/14, 224 px) via coremltools, fp16 then try
    8-bit; NZ name embeddings (labels.json species with the 344 blank columns recomputed, as in
@@ -71,6 +71,17 @@ photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no
    metadata reduced to Plantae/Fungi/Chromista and the 1/1.3034 temperature. Gate: re-run 300
    bake-off photos through the Core ML files on the Mac and match the PyTorch/ONNX top-5 (same top-1
    on ≥ 99%); record sizes. If either will not convert, stop and tell the owner (design changes).
+   **Done 04/12/2026** (`Tools/convert_identifier_models.py convert` then `check`; output in the
+   gitignored `.identifier-build/`). Both converted (coremltools 9.0; Waikato via onnx2torch, since
+   coremltools no longer reads ONNX). Gate on 300 photos against a fresh fp32 CPU run of the originals
+   (the cached bake-off results ran on MPS and ONNX Runtime's Core ML provider, so they already differ
+   from fp32 on a few photos): BioCLIP 2 same top-1 298/300 (99.3%), top-5 overlap 4.90 of 5; Waikato
+   300/300, 5.00 of 5. What it took: BioCLIP 2 outputs the image embedding and the 8,386 NZ name rows
+   ship as a 12.9 MB float16 file, scored in Float32 on the phone — with the names baked into an fp16
+   model, close names collapsed and only 82% kept the same top-1; scored outside, 8-bit weights lose
+   nothing measurable (305 MB). Waikato's 14,991-way last layer drifts in fp16 and 8-bit (6 of 60 top-1
+   changed), so it ships fp32 (157.5 MB) with the plant/fungus/chromist classes (8,705) and the
+   temperature built in. Download about 478 MB in all (305 + 13 + 158 + 2 MB of class lists).
 2. **Rule engine, app** (pure Swift, unit-tested first): inputs = two ranked score lists per photo,
    averaged over 1–3 photos; shared top-3 by geometric mean ≥ 0.2; else BioCLIP 2 top-5 if top ≥
    fungi 0.95 / plants 0.8 / seaweed 0.8 (group from the name metadata); else none; any do-not-eat
