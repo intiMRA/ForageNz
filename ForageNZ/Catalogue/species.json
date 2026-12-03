@@ -80640,7 +80640,8 @@
       "PFAF check 27/11/2026: Plants For A Future, 'Saponaria officinalis' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Saponaria+officinalis — Edible uses 'None known'; Other uses: soap from boiling the whole plant, especially the root; a gentle cleaner for delicate fabrics, used on the Bayeux Tapestry; sometimes recommended as a hair shampoo though it can irritate the eyes; ground cover (gardening, not used). Medicinal uses not used. Root harvested in spring (written for the northern hemisphere, under medicinal uses; not used for months).",
       "Other uses, owner link round 27/11/2026 (Silene and soapwort): craft from Plants For A Future (soap for delicate fabrics) with the fish warning from its Known Hazards ('Saponins are much more toxic to some creatures, such as fish'); cosmetics from Minimalist Beauty (dried root steeped overnight in boiling distilled water as a skin, hair and make-up cleanser; rhassoul clay face wash; patch test) and Plants For A Future (hair shampoo, eye irritation). The recipe restates Minimalist Beauty's quantities in metric (1 tablespoon = 15 ml, 1 US cup = about 237 ml). Minimalist Beauty's advice to check herbs against pregnancy or medical conditions is not used (medical). Months left empty for every use: no New Zealand source gives a time for digging the roots. Entry months left empty: nothing on it is eaten. No lookalike cards: no source names a plant mistaken for soapwort. Stays a draft until the owner's use review.",
       "Photos 27/11/2026: four iNaturalist NZ photos staged with Tools/fetch_catalogue_photos.py (manifest2668.json, 8 staged, each with 2 agreeing identifications) and picked by eye against the Flora description: Southshore, Burwood and Christchurch (CC BY, CC0, CC BY-NC) and Sydenham (CC BY); the frames from Woodbury, Helensville, Bexley and a garden bed beside dusty miller not used.",
-      "Other uses reviewed 27/11/2026: the owner approved the craft and cosmetics uses ('ship them and commit n push') and the entry ships."
+      "Other uses reviewed 27/11/2026: the owner approved the craft and cosmetics uses ('ship them and commit n push') and the entry ships.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): craft gains Magdalena Marsden's soapwort liquid soap (Practical Frugality: 1 cup packed fresh or 1/3 cup dried to 500 ml water, boiled 15–20 minutes, for lace, old fabric and hands) and cosmetics Amber Shehan's soapwort shampoo (The Herbal Academy: 3 tbsp fresh or 1 tbsp dried to 1 cup water, 15 minutes covered), as recipe cards. Left out: the essential oils, and the acne and psoriasis lines."
     ],
     "summary" : {
       "sources" : [
@@ -80654,7 +80655,8 @@
         "kind" : "craft",
         "method" : {
           "sources" : [
-            "Plants For A Future, 'Saponaria officinalis' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Saponaria+officinalis"
+            "Plants For A Future, 'Saponaria officinalis' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Saponaria+officinalis",
+            "Magdalena Marsden, Practical Frugality, 'DIY soapwort shampoo & soap recipe (Tried & Tested)' (15/11/2025), https://www.practicalfrugality.com/soapwort-shampoo-and-soap/, retrieved 03/12/2026 — restated; cups as NZ 250 ml"
           ],
           "text" : "Boiling the whole plant, especially the roots, in water gives a soap. It is a gentle cleaner, used especially on delicate fabrics that modern synthetic soaps can harm; it has been used to clean the Bayeux Tapestry."
         },
@@ -80668,7 +80670,11 @@
           "text" : "Whole plant, especially the roots."
         },
         "recipes" : [
-
+          {
+            "method" : "250 ml of fresh soapwort leaves and stems, packed tightly (or about 80 ml dried); 500 ml of water. Boil the water in a medium saucepan, add the soapwort and boil it for 15 to 20 minutes (about 15 for fresh), then strain through a fine sieve or cheesecloth and pour it into a dispenser. It is milder than lye soap, so it suits washing lace, old fabric and linen, and hands. It has no preservative, so make it fresh.",
+            "sourceURL" : "https://www.practicalfrugality.com/soapwort-shampoo-and-soap/",
+            "title" : "Soapwort liquid soap"
+          }
         ],
         "warnings" : [
           "Saponins are much more toxic to fish than to people, so keep the wash water out of streams, ponds and lakes."
@@ -80679,7 +80685,8 @@
         "method" : {
           "sources" : [
             "Dawn Michelle, 'Soapwort Root - A Natural Cleanser', Minimalist Beauty (5 December, year not shown; all rights reserved, facts restated), retrieved 27/11/2026, https://www.minimalistbeauty.com/blog/soapwort-root-a-natural-cleanser",
-            "Plants For A Future, 'Saponaria officinalis' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Saponaria+officinalis"
+            "Plants For A Future, 'Saponaria officinalis' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 27/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Saponaria+officinalis",
+            "Amber Shehan, The Herbal Academy, 'Natural Soapwort Shampoo and Body Wash', https://theherbalacademy.com/blog/natural-soapwort-shampoo-and-body-wash/, retrieved 03/12/2026 — restated; cup as NZ 250 ml"
           ],
           "text" : "Dried root steeped overnight in boiling water, cooled and strained, makes a cleanser for skin and hair that also takes off light make-up; mixed with rhassoul clay it makes an exfoliating face wash. The plant is also suggested as a hair shampoo."
         },
@@ -80698,6 +80705,11 @@
             "method" : "60–90 ml (4–6 tablespoons) of dried soapwort root; about 475 ml (2 cups) of distilled water. Bring the water to the boil, pour it over the root and leave it to steep overnight. Let it cool completely, strain it into a clean container (one with a pump is handy) and use it to wash skin and hair.",
             "sourceURL" : "https://www.minimalistbeauty.com/blog/soapwort-root-a-natural-cleanser",
             "title" : "Soapwort root cleanser"
+          },
+          {
+            "method" : "3 tablespoons of fresh soapwort leaves, or 1 tablespoon dried; 250 ml of water. Boil the water and add the leaves, cover the pan and turn it down to simmer for 15 minutes. Let it cool, then strain it through a clean tea towel or cheesecloth into a jar or bottle. Shake it to raise the bubbles and pour it onto wet hair in the shower, or use it as a body wash.",
+            "sourceURL" : "https://theherbalacademy.com/blog/natural-soapwort-shampoo-and-body-wash/",
+            "title" : "Soapwort shampoo and body wash"
           }
         ],
         "warnings" : [
@@ -81128,7 +81140,8 @@
       }
     ],
     "plannedUses" : [
-      "dye"
+      "dye",
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -81188,7 +81201,9 @@
       "Other uses, sourced leads 27/11/2026: dye (leaves boiled) from the Botanical Dermatology Database 'Magnoliaceae', re-read 27/11/2026; the leaf contact-dermatitis warning is from the same page. Plants For A Future 'Magnolia grandiflora' (Other Uses) re-read 27/11/2026. Not used: essential oil from the flowers for perfumery (PFAF and BoDD name the part but give no method), wood for fuel, baskets, crates, woodenware and furniture (timber and woodwork, out of scope), shelterbelt planting (out of scope), medicinal bark (out of scope); the planned fibre and craft kinds have no source with a part and method. Months left empty because the leaves are evergreen and the entry's leaf months are year-round.",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): fibre, craft — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
       "Owner link round 02/12/2026 (owner pasted 13 links, all retrieved 02/12/2026; the owner also asked whether the balm recipe could go on almost any flower — answered in the round report, nothing written here): Robin Harford, Eatweeds, 'Magnolia syrup recipe' (04/04/2016, https://www.eatweeds.co.uk/magnolia-syrup-recipe) — names no species but links its list of edible magnolias, which includes M. grandiflora; added as the recipe 'Cold-steeped magnolia syrup', restated (a steeped syrup, not a near-duplicate of Rural Sprout's simmered one). Recipes now 6 of 10. Not used: Pretty Petunias, 'How To Make Magnolia Syrup From Magnolia Flowers' (08/05/2023) — no species named; a simmered syrup that only adds canning, a near-duplicate of the Rural Sprout syrup. Sacred Elements, 'Magnolia: 3 ways to enjoy the petals' (no named author) — its edible-magnolia list includes M. grandiflora, but the pickle duplicates two already here, and the pesto-stuffed whole flowers and petals-in-honey 'flowers and all' are eaten whole, against Eat The Weeds' advice for this species (petals too strong to eat raw except diced sparingly); its skin, sinus and calming claims and 'infuse the dried petals into oil' (no amounts) not used. THREADBORNE (Wendy Feldberg), tag 'dyeing with magnolia' — the post 'Eco printing the chuppah 2' (03/03/2012) shows Southern Magnolia leaves eco-printed on silk dupioni, but this post and the series' first post give no method; recorded as a dye lead in the plan, nothing written. Her 'Eco prints on paper' (14/11/2011) names only 'Magnolia', no species. Shamanic Nights (Amelia Hoskins), 'Magnolia Dyed Silk' (26/04/2024) — petals 'white with purple centres', so another magnolia (this species' flowers are creamy white); not used. Pennington, 'How to Make Natural Plant Dyes From Your Garden' — a general flower-petal dye page that names no magnolia; not used. Plant Therapy 'Magnolia flower essential oil' (Michelia alba, a bought oil), Juventude Skincare and Biosoma (Magnolia officinalis bark extract, bought cosmetic ingredients) — other species and commercial ingredient pages with healing claims; not used. The Magnolia Company, '6 stunning summer DIYs with magnolia blooms' — behind a bot check, could not be read, nothing taken. Lovely Greens 'Infused oil for skin, salves and soap' and Homestead and Chill 'How to make salve or balms 101' — general methods naming no magnolia; Lovely Greens says not all plants suit infused oils, and this species' damaged leaves release a skin allergen (Botanical Dermatology Database), so no balm here.",
-      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — dye (The leaves are boiled to make a dye). The entry was shipped before the uses feature, so it ships again."
+      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — dye (The leaves are boiled to make a dye). The entry was shipped before the uses feature, so it ships again.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): new craft use, a magnolia wreath, from Mississippi State University Extension Publication 3553 (stems about 14 in, about 3 lb per wreath on a 14 in frame, 24 in finished; stems keep in water up to 6 weeks) and Stephanie Rose, Garden Therapy (bundles wired on overlapping, paddle wire, tighten as they dry, copper colour with age).",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next'). Written uses: dye (existing); craft (Mississippi State University Extension; Stephanie Rose, Garden Therapy)."
     ],
     "summary" : {
       "sources" : [
@@ -81228,6 +81243,32 @@
         ],
         "warnings" : [
           "Damaged leaves release an allergen (parthenolide); boiling the leaves for dye has caused contact dermatitis of the hands and then the face, possibly from the vapour."
+        ]
+      },
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "James DelPrince, Ben Posadas, Patricia Knight and others, 'Magnolia Wreath (Magnolia grandiflora) for the Farmer Florist', Mississippi State University Extension Publication 3553, https://extension.msstate.edu/publications/magnolia-wreath-magnolia-grandiflora-for-the-farmer-florist, retrieved 03/12/2026 — restated; inches and pounds converted",
+            "Stephanie Rose, Garden Therapy, 'How to Make a Fresh Magnolia Wreath' (19/10/2022; Magnolia grandiflora), https://gardentherapy.ca/magnolia-wreath/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The glossy leaves with their rusty-brown undersides make a long-lasting wreath. Prune the stems to about 35 cm; about 1.4 kg of stems makes a wreath on a 35 cm frame, about 60 cm across when finished. Cut stems keep in water in the fridge for up to six weeks. Gather the clippings into small bundles and wire each bundle onto a wire wreath form, overlapping them so the leaves of each bundle cover the stems of the last. Paddle wire makes a wreath that lasts months or years; as the branches dry and shrink, turn the wreath over and twist the wire tighter with pliers. The leaves dry and burnish to a coppery colour as it ages."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "James DelPrince, Ben Posadas, Patricia Knight and others, 'Magnolia Wreath (Magnolia grandiflora) for the Farmer Florist', Mississippi State University Extension Publication 3553, https://extension.msstate.edu/publications/magnolia-wreath-magnolia-grandiflora-for-the-farmer-florist, retrieved 03/12/2026 — restated; inches and pounds converted",
+            "Stephanie Rose, Garden Therapy, 'How to Make a Fresh Magnolia Wreath' (19/10/2022; Magnolia grandiflora), https://gardentherapy.ca/magnolia-wreath/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Leafy stems, pruned to about 35 cm."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
         ]
       }
     ],
@@ -82383,7 +82424,8 @@
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): craft — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
       "Recipe 02/12/2026: Hilda, Along the Grapevine, 'Sumac Recipes' (Ontario, Canada, 22/10/2013; staghorn sumac; all rights reserved), https://alongthegrapevine.wordpress.com/2013/10/22/sumac-recipes/, retrieved 02/12/2026 — sumac molasses and fesenjun, restated, metric (250 ml cup; 325 °F as 160 °C); 8 of 10 recipes.",
       "Owner link round 02/12/2026 (7 links). Dye: Barb, Made by Barb, 'Easy Eco Printing with Sumac' (Canada, 02/07/2022; staghorn sumac; all rights reserved), https://www.madebybarb.com/2022/07/02/easy-eco-printing-with-sumac/, retrieved 02/12/2026 — restated — dried leaves steeped 20 minutes or more in boiling water as a tannin bath, iron water (1 tsp ferrous sulphate to 5 L), double-layer bundle, microwave processing; written into the dye use with a recipe card; her purplish-grey leaf prints hedged as 'can print'. Iron warning: Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no sumac — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated (the black alder and dandelion wording). Utensil warning: Shepherd Textiles, 'Dyeing With Sumac Extract' (a bought Chinese sumac, Rhus chinensis, gall extract — used only for its dye-utensil note), https://shepherdtextiles.com/sumacextract, retrieved 02/12/2026 — restated. Food: Along the Grapevine molasses and fesenjun added as a recipe card (line above); its oven-dried sumac powder repeats the drying already in the recipes, and its 'try a little at first' allergy note is one page, so not written. Not used: Botanical Colors 'Mordant Monday: Spotlight on Sumac' (28/04/2024) — a bought ground bark of tanner's sumac, Rhus coriaria; it only says staghorn sumac's bark, branches, leaves and roots contain tannin, with no method; Shepherd Textiles beyond its utensil note (Rhus chinensis gall extract); Healthline 'Poison Sumac' (Toxicodendron vernix, not in New Zealand; first-aid and treatment text is medical; its staghorn-versus-poison-sumac tests add nothing to the rhus tree card); Regent Park Naturals 'Sumac Soap vs. Traditional Soaps' (28/02/2023) — a soap shop page with skin-healing claims and no amounts; Berry Lake Fiber Arts 'Natural dyeing with sumac' — behind a CAPTCHA live and on the Wayback Machine, seen only through a page summary (berries simmered about 2 hours, alum with cream of tartar, gold-brown on wool, species not named), so nothing taken. Editing the existing dye use; the entry stays a draft for the use review.",
-      "Other uses reviewed 02/12/2026: dye — black ink from boiled leaves and fruit (Plants For A Future) and the eco-print on cotton from dried-leaf tannin with iron (Made by Barb, recipe card). Shipped (owner 02/12/2026: 'do it', answering 'shippable?')."
+      "Other uses reviewed 02/12/2026: dye — black ink from boiled leaves and fruit (Plants For A Future) and the eco-print on cotton from dried-leaf tannin with iron (Made by Barb, recipe card). Shipped (owner 02/12/2026: 'do it', answering 'shippable?').",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): dye gains Dilan Doty's staghorn sumac berry ink (Leaves of Canada) as a recipe card. Left out: the wintergreen oil. Not used: Berkley Sierra's leaf-and-iron ink ('sumac', genus only)."
     ],
     "summary" : {
       "sources" : [
@@ -82400,9 +82442,10 @@
         "method" : {
           "sources" : [
             "Plants For A Future, 'Rhus typhina' (Other Uses: 'A black ink can be made by boiling the leaves and the fruit'), https://pfaf.org/user/Plant.aspx?LatinName=Rhus+typhina, retrieved 27/11/2026 — restated",
-            "Barb, Made by Barb, 'Easy Eco Printing with Sumac' (Canada, 02/07/2022; staghorn sumac; all rights reserved), https://www.madebybarb.com/2022/07/02/easy-eco-printing-with-sumac/, retrieved 02/12/2026 — restated"
+            "Barb, Made by Barb, 'Easy Eco Printing with Sumac' (Canada, 02/07/2022; staghorn sumac; all rights reserved), https://www.madebybarb.com/2022/07/02/easy-eco-printing-with-sumac/, retrieved 02/12/2026 — restated",
+            "Dilan Doty, Leaves of Canada, 'How to Make Natural Sumac Ink: A Simple DIY Ink Recipe from Foraged Sumac Berries' (10/02/2022; staghorn sumac), https://www.leavesof.ca/blog/natural-ink-making-process-sumac-ink, retrieved 03/12/2026 — restated; cups as NZ 250 ml"
           ],
-          "text" : "The leaves and the fruit are boiled together to make a black ink. Dried leaves steeped in boiling water make a golden reddish tannin bath: cotton soaked in it and rolled up with iron-dipped cotton prints in purplish greys, and the leaves themselves can print purplish grey from their undersides. The recipe below gives the amounts."
+          "text" : "The leaves and the fruit are boiled together to make a black ink. Dried leaves steeped in boiling water make a golden reddish tannin bath: cotton soaked in it and rolled up with iron-dipped cotton prints in purplish greys, and the leaves themselves can print purplish grey from their undersides. The recipe below gives the amounts. The berries also make a pink drawing ink (see the recipe)."
         },
         "months" : [
 
@@ -82419,6 +82462,11 @@
             "method" : "Steep 500 ml (2 cups) of dried staghorn sumac leaves in 2.5 L of boiling water for 20 minutes or longer, for a golden reddish tannin tea. In a separate bucket, stir 5 ml (1 teaspoon) of iron sulphate (ferrous sulphate) into 5 L of water, and keep the sumac tea out of it. Use well-scoured cotton; older cotton can take prints better than new. Dip one piece in the iron water and wring it out. Soak a second piece in the sumac tea for 20 minutes, squeezing and working it, then wring it out well. Lay the iron-dipped piece flat and arrange leaves on it (ferns, which hold little tannin, print as clear silhouettes), lay the tannin piece over them, and put a barrier of plastic or paper on top so the prints don't bleed through when rolled. Roll the layers as tightly as you can around a dowel, pulling out any wrinkles, tie the roll firmly with string and close it in a plastic bag. Heat the bundle in a microwave in 1–2 minute bursts until it is almost too hot to handle, wrap it in thick towels or blankets to hold the heat, give it another short burst later, and leave it wrapped overnight. Unroll it: the two pieces carry mirror-image prints in purplish greys, which look darker wet than dry. Wash by hand with a pH-neutral soap, rinse well and line dry.",
             "sourceURL" : "https://www.madebybarb.com/2022/07/02/easy-eco-printing-with-sumac/",
             "title" : "Sumac leaf eco print on cotton"
+          },
+          {
+            "method" : "750 ml of fresh staghorn sumac berries, pulled off the stems by hand; white vinegar to cover; 2 teaspoons of alum (optional); 1 teaspoon of gum arabic. Put the berries in a non-reactive pot, cover them with vinegar, add the alum and leave them overnight. Bring to a gentle simmer, uncovered, stirring now and then and dipping a test strip of paper to watch the colour; work somewhere well ventilated. Turn off the heat and leave it overnight for a richer colour if you like. Wearing gloves, squeeze the liquid out of the berries (a potato masher or muslin helps), strain it through a fine sieve and then through a coffee filter in a funnel, repeating if needed. Whisk in the gum arabic until it dissolves and pour the ink into a clean glass jar with a tight lid. Store it cool and dark, label it, and shake it before use. It gives brown-pinks to soft peachy pinks depending on the paper.",
+            "sourceURL" : "https://www.leavesof.ca/blog/natural-ink-making-process-sumac-ink",
+            "title" : "Staghorn sumac berry ink"
           }
         ],
         "warnings" : [
@@ -86052,7 +86100,8 @@
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q28 craft from Plants For A Future, 'Eucalyptus globulus' (Read PFAF. Perfumery, medicine, dye and spot-remover lines not used. Owner may still decline for oil toxicity.)",
       "Clue round 01/12/2026 (owner 01/12/2026: 'follow the clues on websited that we already used for uses and fill what you can for the species missing. stick to our rules' — sites already cited for uses, searched by sitemap and site search for the entries with planned uses still unwritten): dye written from Ara the Altar (pruned eucalyptus leaves torn, boiled then simmered, strained, fabric in until the colour suits or overnight, pH-neutral wash, dried out of the sun; sand to terracotta on soy-treated hemp), Kathryn Davey ('Natural Dyeing with Eucalyptus': 'you can dye with all species of eucalyptus'; leaves, bark, seeds and twigs; tannin; mordant what will be washed; colours vary with species, place and season; 'available year-round') and Sandra Rude (eucalyptus leaves simmered then soaked several days, pale gold). None names Eucalyptus globulus; the genus claim holds for every species (Kathryn Davey), so it applies here. Not used: the soy-milk pre-treatment details (on a further linked page), Kathryn Davey's modifiers, and Jenny Dean's Eucalyptus gunnii posts (another species). Obovate 'homage to a wee little seed cap' names E. globulus but is a gum-nut decoration, not a dye, and its contact prints give no method. Months [] — the leaves are available year-round (Kathryn Davey).",
       "Owner link round 02/12/2026 (seven links, all read 02/12/2026; Elbe Textiles through r.jina.ai's copy, the live page answering 403). Dye rebuilt as a general overview with three recipe cards: Sally Blake's 'Eucalyptus Dye Database' recipe (100 g leaves stripped from stalks and buds in 3 litres, 50-minute simmer, fabric 50 minutes; bark soaked overnight in hot water; alum 15% and iron 2% pre-mordants; soy milk 1:2 for linen; general safety: separate pots, simmer outdoors for the headache-giving fumes, gloves, mask for dry mordants) — her database lists only E. globulus subsp. bicostata, another subspecies, so it stands here on Kathryn Davey's all-species claim as before; Naturally dyeing's 'e u c a l y p t u s * g l o b u l u s' (16/03/2010, names E. globulus): leaves at least the fabric weight, 45-minute gentle simmer, silk 45 minutes unmoving then overnight, light cream-yellow, vinegar for hard water, soy-milk cotton and linen brownish grey after a night in an old metal bucket; Elbe Textiles (species not named): pot half full of leaves, at least 1.5 hours, gold, half a teaspoon of iron sulphate for grey, soy milk 1:4. Iron written with Botanical Colors' handling note (black alder and dandelion pattern). Kathryn Davey re-read: already a dye source, no change. Naturally dyeing's India Flint attribution and the Wikipedia passage it quotes not used. Not used: Global Healing, 'Eucalyptus Oil: Top Benefits & Uses With DIY Recipes' (https://globalhealing.com/blogs/education/eucalyptus-oil-benefits-and-uses) — a supplement seller's page of health claims whose recipes all use bought essential oils, no home part or method; We Are Explorers, 'Natural ways to keep clean in the bush' (https://weareexplorers.co/natural-ways-keep-clean-bush/) — a sponsored deodorant post whose home-made leaf oil (about 700 g torn fresh leaves just covered with olive oil in a crock pot 6–8 hours, strained) is offered as a disinfectant and repellent, one page and a medical framing, kept as a lead in docs/plans/useful-plants.md; NZ Farm Forestry, 'Eucalyptus blue-gum psyllid' (Forest and Timber Insects in New Zealand No. 53, Zondag 1982; https://www.nzffa.org.nz/farm-forestry-model/the-essentials/forest-health-pests-and-diseases/Pests/Ctenarytaina-eucalypti/Eucalyptus-blue-gum-psyllid/) — a sap-sucking insect of the blue-gum group (E. globulus, E. nitens) that the catalogue has no entry for, nothing on food, uses or identification of the trees, no change. Copper mordant (Sally Blake) left out for want of a handling warning; her rusty nails and billy as iron left out (iron sulphate written instead, with its handling note). Kathryn Davey's modifiers still not used. Months [] — the leaves are available year-round (Kathryn Davey).",
-      "Other uses reviewed 02/12/2026, shipped (owner 02/12/2026: 'ship', after the eucalyptus link round). Shipped before the uses feature, so it ships again; written uses: craft (leaves, their oil, a leaf decoction and powdered bark as insect repellents, Plants For A Future) and dye (leaves, bark, gum nuts and twigs; general overview from Sally Blake, Kathryn Davey, Ara the Altar and Sandra Rude, with Sally Blake's 100 g to 3 litres card, Naturally dyeing's cream-yellow silk card and Elbe Textiles' gold-or-grey iron sulphate card)."
+      "Other uses reviewed 02/12/2026, shipped (owner 02/12/2026: 'ship', after the eucalyptus link round). Shipped before the uses feature, so it ships again; written uses: craft (leaves, their oil, a leaf decoction and powdered bark as insect repellents, Plants For A Future) and dye (leaves, bark, gum nuts and twigs; general overview from Sally Blake, Kathryn Davey, Ara the Altar and Sandra Rude, with Sally Blake's 100 g to 3 litres card, Naturally dyeing's cream-yellow silk card and Elbe Textiles' gold-or-grey iron sulphate card).",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): dye gains Catharine Ellis's Eucalyptus globulus test ('Eucalyptus – What's in the dye?': dried leaves at 100% of the fibre, low simmer about 190 °F; unmordanted wool deep brown after about 2 hours; alum wool brilliant yellow within 30 minutes, dulling as tannins take up) as a recipe card."
     ],
     "summary" : {
       "sources" : [
@@ -86102,7 +86151,8 @@
             "Ara the Altar (UK), 'Behind the altar, Vol. 3: Natural dyeing with eucalyptus' (pruned UK-grown eucalyptus, species not named), https://www.arathealtar.com/letters-of-ara/behind-the-altar-vol-3-natural-dyeing-with-eucalyptus-leaves, retrieved 01/12/2026 — restated",
             "Sandra Rude, 'The Latest Wood Dyes' (12/2007) and 'Wood Dye' (03/2011; eucalyptus leaves, pale gold), https://sandrarude.blogspot.com/2007/12/latest-wood-dyes.html and https://sandrarude.blogspot.com/2011/03/wood-dye.html, retrieved 01/12/2026 — restated; species not named",
             "Elbe Textiles (Australia), 'Dyeing with Eucalyptus and Iron Sulphate' (eucalyptus leaves, species not named), https://elbetextiles.com.au/blogs/news/dyeing-with-eucalyptus-and-iron-sulphate, read through r.jina.ai's copy, the live page answering 403, retrieved 02/12/2026 — restated",
-            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no eucalyptus — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no eucalyptus — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated",
+            "Catharine Ellis, Natural Dye: Experiments and Results, 'Eucalyptus – What's in the dye?' (22/09/2016; names Eucalyptus globulus), https://blog.ellistextiles.com/2016/09/22/eucalyptus-whats-in-the-dye/, retrieved 03/12/2026 — restated; °F converted"
           ],
           "text" : "Strip the leaves from their stalks and flower buds and tear them up. Cover them with water in a stainless steel pot, bring it to the boil, then turn it down and simmer gently for about 50 minutes, or until the colour is strong, and strain. Soak bark in hot water at least overnight first, then treat it the same way. Add wetted fabric a piece at a time, stirring often so the dye does not sit in the creases, and simmer it gently in the bath or leave it in until you like the colour, or overnight for a deeper one. Wool and silk take eucalyptus dye well; cotton and linen take it poorly unless they are first soaked in soy milk mixed with two to four times as much water and hung up to dry without rinsing. Wash the dyed fabric in a pH-neutral washing powder and dry it out of the sun, which fades it. Eucalyptus is high in tannin, so fibre dyes without a mordant, but mordant anything that will be worn or washed often: alum at 15% of the fabric's dry weight, simmered with it for an hour, cooled and hung up without rinsing, brightens the colours, and iron sulphate greys them. Results vary: one leaf bath has given soft sand to earthy terracotta on hemp first treated with soy milk, and leaves simmered and then left to soak in a covered pot for several days a pale gold on silk. The colours change with the species, the place, the time of year, recent rain and the water you use, and a paler colour than expected needs more leaves."
         },
@@ -86132,6 +86182,11 @@
             "method" : "Fill a stainless steel pot halfway with leaves (two-thirds if you leave them on the branches), giving any insects in them the chance to escape, and add water to cover. Heat for at least an hour and a half: the longer, the stronger the colour. Take out the leaves and pour the bath through a strainer twice. The plain bath has given gold. For grey, stir about half a teaspoon of iron sulphate into a pot half to two-thirds full; the bath turns black straight away. Wet the fabric all over, lower it in evenly with gloves and tongs, and keep moving it round so it colours evenly, for at least an hour, or two for a deeper colour. It dries much lighter. Rinse until the water runs clear and hang it up to dry. Cotton, linen and rayon soaked for an hour in one part soy milk to four parts water and hung up to dry without rinsing take the colour better.",
             "sourceURL" : "https://elbetextiles.com.au/blogs/news/dyeing-with-eucalyptus-and-iron-sulphate",
             "title" : "Gold, or grey with a pinch of iron sulphate"
+          },
+          {
+            "method" : "Dried Tasmanian blue gum leaves at the same weight as the wool. Put unmordanted wool in a bath with the leaves and bring it to a low simmer, about 88 °C: the colour comes slowly, and after about 2 hours it is a deep brown. In a separate bath, alum-mordanted wool turns a brilliant yellow within about 30 minutes; take it out then if you want it bright, as left longer the tannins dull and darken it.",
+            "sourceURL" : "https://blog.ellistextiles.com/2016/09/22/eucalyptus-whats-in-the-dye/",
+            "title" : "Brown or bright yellow from dried leaves"
           }
         ],
         "warnings" : [
@@ -95214,7 +95269,8 @@
       }
     ],
     "plannedUses" : [
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -95314,7 +95370,9 @@
       "Other uses, leads re-read 27/11/2026: Plants For A Future 'Mentha spicata' (Other Uses: oil 'used commercially as a food flavouring and oral hygiene preparation', 'repels insects', formerly a strewing herb), Wikipedia 'Spearmint' (oil added to shampoos and soaps; oil as a mosquito larvicide and a fumigant against moths) and Alembics 'Spearmint' (oil used in perfumery) name uses but give no part-and-method, so none is written. Insect, moth and rodent uses and the strewing herb are raised as scope questions. Months not applicable.",
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q49 craft from Plants For A Future, 'Mentha spicata'; Wikipedia (PFAF and Wikipedia read. No method for the oil beyond larvicide/fumigant. Strewing herb left out on review (owner answered no to q50).)",
       "Other uses, owner's scope answers 27/11/2026: not used (owner chose 'Leave out'): strewing herb and rodent deterrent: PFAF 'Mentha spicata', formerly a strewing herb, spread in granaries to keep rodents off grain; Kahikatea Farm's rodent-deterrent smell (already noted)",
-      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (craft)."
+      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (craft).",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): new cosmetics use from Jan Berry, The Nerdy Farm Wife 'Using Fresh Mint to Make Lip Balms & Salve (3 Recipes)' (dried leaves, about 1:2 leaves to light oil, 3–4 weeks or a few hours in a water bath; spearmint lip balm of 2½ tbsp infused oil, ½ tbsp castor oil, 1 tbsp butter, 1 tbsp beeswax). The Nerdy Farm Wife text restated as closely as the format allows. Left out: the optional essential oil and the massage-oil health line. Dried leaves, so no fresh-oil note is needed.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next'). Written uses: craft (existing); cosmetics (Jan Berry, The Nerdy Farm Wife; card: Spearmint lip balm)."
     ],
     "summary" : {
       "sources" : [
@@ -95350,6 +95408,34 @@
         ],
         "warnings" : [
           "Large quantities of some mints, especially the extracted essential oil, can cause miscarriage, so some caution is advised."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Jan Berry, The Nerdy Farm Wife, 'Using Fresh Mint to Make Lip Balms & Salve (3 Recipes)' (21/08/2013; 'Spearmint Lip Balm', any mint), https://thenerdyfarmwife.com/using-fresh-mint-to-make-lip-balms-salve/, retrieved 03/12/2026 — restated; tablespoons as 15 ml, oz converted"
+          ],
+          "text" : "Infused oil: spread the leaves in a single layer on a paper towel and let them air-dry for a few days until fairly crisp, still smelling strongly of mint when crumbled. Pour a few centimetres of a light oil (sunflower, sweet almond, jojoba, apricot kernel or light olive) into a large jar, crumble in some leaves and stir so they are covered, and keep layering oil and leaves, roughly one third leaves to two thirds oil. Cap it tightly and leave it for 3 to 4 weeks, shaking now and then, then strain out the leaves. To hurry it, stand the open jar, with a lid resting lightly on top, in a pan with a few centimetres of water over a medium-low heat for a few hours, watching the water level. The oil smells only lightly of mint. It goes into a lip balm (see the recipe)."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Jan Berry, The Nerdy Farm Wife, 'Using Fresh Mint to Make Lip Balms & Salve (3 Recipes)' (21/08/2013; 'Spearmint Lip Balm', any mint), https://thenerdyfarmwife.com/using-fresh-mint-to-make-lip-balms-salve/, retrieved 03/12/2026 — restated; tablespoons as 15 ml, oz converted"
+          ],
+          "text" : "Leaves, air-dried until fairly crisp."
+        },
+        "recipes" : [
+          {
+            "method" : "37 ml (2½ tablespoons, about 28 g) of mint-infused oil; 7 ml (½ tablespoon) of castor oil (or more infused oil instead); 15 ml (1 tablespoon, about 14 g) of mango, shea or cocoa butter; 15 ml (1 tablespoon, about 11 g) of beeswax. Put the oils, wax and butter in a heatproof jar or jug, stand it in a pan with a few centimetres of water and bring the water to just under a simmer over a medium-low heat. When the wax and butter have melted, take it off the heat and pour it carefully into containers while hot. Fills about 8 or 9 lip balm tubes or 3 or 4 small tins.",
+            "sourceURL" : "https://thenerdyfarmwife.com/using-fresh-mint-to-make-lip-balms-salve/",
+            "title" : "Spearmint lip balm"
+          }
+        ],
+        "warnings" : [
+
         ]
       }
     ],
