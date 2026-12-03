@@ -1126,7 +1126,7 @@ Owner 03/12/2026: 'get everything that was previousely shipped ready to ship and
 | Self-heal | Dye: about 113 g flowers and stems per 450 g alum wool or silk, an hour's simmer, 8 hours' steep, 'a shade of green' | [Herbal Roots Zine](https://herbalrootszine.com/what-heals-all-and-makes-a-great-dye-too/) (Kristine Brown, 27/08/2012) | One method page; Plants For A Future gives part and olive green only |
 | Sweet chestnut | Fibre: inner-bark 2-ply cordage | [Jack Raven Bushcraft](https://www.jackravenbushcraft.co.uk/sweet-chestnut-bark-cordage/) (04/05/2016, + retting post 02/07/2024) | One author; Jon's Bushcraft lists the material without a method |
 | Cherry laurel | Dye: leaves green on alum wool; berries weaker | Eberhard Prinz; Yarn in my Pocket | Written 03/12/2026: Prinz gives the leaf method (400 g per 100 g wool) |
-| Celery | Children's celery-stalk stamp prints | [Donna Erickson, The Signal](https://signalscv.com/2020/04/donnas-day-print-roses-in-bloom-with-celery-stalk-stamp/) (18/04/2020); [Design in Play](https://designinplay.com/2016/02/01/celery-print-flowers/) | A new craft item (owner approves items); needs a cultivated celery base |
+| Celery | Children's celery-stalk stamp prints | [Donna Erickson, The Signal](https://signalscv.com/2020/04/donnas-day-print-roses-in-bloom-with-celery-stalk-stamp/) (18/04/2020); [Design in Play](https://designinplay.com/2016/02/01/celery-print-flowers/) | Done 03/12/2026 (owner 'yes'): written into celery's craft use with a 'Celery rose stamp' card; entry stays shipped |
 | Walnut | Hull ink | Julien Guinet; Julia Bausenhardt; Rose Davies | Written 03/12/2026 (owner '2 no other sources anywhere?'): two more pages naming Juglans regia |
 | Tree of heaven | Bark and leaf paper | Applied Sciences 2023, 13(16), 9185; PFAF | No home method |
 
@@ -1164,3 +1164,7 @@ Owner 03/12/2026: 'do another sweep and see if you can find any interesting/usef
 | Shining karamū, karamū | Yellow from bark or wood, no mordant | NRW (Hamilton 1899); Herb Federation | No method |
 | Tūtū | Blue-black bark and wood dye | NRW | No method; toxic |
 | Antarctic beech | Leaves, flowers, bark used as dyes in Patagonia | Tandfonline 2023 (Salinas & Uribe 2021) | Not read; no method |
+
+## Owner answers (03/12/2026)
+
+Celery stamp approved and written (above). Stinging nettle: cosmetics (new kind) written — a cooled strong leaf infusion as a final hair rinse (Rebecca Desnos's herbalist interview; PFAF hair wash), the 'strengthening', 'tonic' and 'antidandruff' claims left out; the entry is a draft for the use review. Sweet violet: 'Violet syrup' card swapped to Lavender and Lovage's (owner 'sure'), so the 29/11 'near-duplicate' note above no longer applies.
