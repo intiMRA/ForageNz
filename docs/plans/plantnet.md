@@ -11,10 +11,10 @@ one is approved).
 
 ## Chosen design (owner, 04/12/2026)
 
-**Status:** design settled after the bake-off (`docs/model-bakeoff.md`); not built. This replaces the
+**Status:** design settled after the bake-off (`docs/model-bakeoff.md`); steps 1–3 built 04/12/2026, no screens yet. This replaces the
 Pl@ntNet-API design further down, which is kept for the record: the identifier now runs two local
 models on the phone, needs no API key and works offline once downloaded. The safety rules in the
-next section still apply in full.
+next section (rewritten 04/12/2026 for the two local models) apply in full.
 
 **Models.** BioCLIP 2 (MIT; open-set, chooses among the NZ wild species list) and the University of
 Waikato's Aotearoa Species Classifier, the small model of release `model-small-onnx-fp32-384-v1.0`
@@ -137,59 +137,67 @@ Each step goes through the harness build loop and the code-reviewer gate before 
 
 ## ⚠️ The rule this has to fit: a photo match is never an identification
 
-**Pl@ntNet is a guess from a picture. It is wrong often enough to kill someone who eats on it.**
-Every screen this plan adds must say so, in words a tired person on a hillside cannot miss, and
+**The photo identifier is a guess from a picture. It is wrong often enough to kill someone who eats
+on it.** Every screen it adds must say so, in words a tired person on a hillside cannot miss, and
 nothing it adds may make eating easier to decide:
 
-- **Do not eat anything you are not 100% sure of.** A Pl@ntNet match is a starting point for
-  checking the page, never the check itself. If any doubt is left after working through the
-  page's identification text and every lookalike card, do not eat it.
+- **Do not eat anything you are not 100% sure of.** A suggestion is a starting point for checking
+  the page, never the check itself. If any doubt is left after working through the page's
+  identification text and every lookalike card, do not eat it.
 - **Deadly plants look like food in photos.** Hemlock, tutu, foxglove, ongaonga and
   celery-leaved buttercup are in the catalogue as "Do not eat", each with lookalike cards to
   edibles (wild carrot, cow parsley, elderflower, docks, nettle, celery). A photo can miss the
-  very feature those cards tell you to check, and a high score does not change that.
-- **Pl@ntNet says so itself:** its terms give results "without any warranty whatsoever" and take
-  no responsibility for "the accuracy of the results obtained". The app inherits that, not the
-  other way round.
+  very feature those cards tell you to check, and two models agreeing does not change that.
+- **The models were wrong on real photos.** In the bake-off (`docs/model-bakeoff.md`) BioCLIP 2
+  named hemlock as celery and as wild fennel, karaka as lilly pilly and skirt webcap as tawaka;
+  the Waikato model alone named a death cap as porcini. Even with both models agreeing, about 1
+  list in 20 did not hold the right species. Neither model's licence or release promises accuracy,
+  and the app makes no promise either.
+- **Mushrooms cannot be identified from a photo.** Many deadly species look like edible ones; the
+  features that tell them apart (spore print, gills, ring, volva) are on the page, not in the photo.
 
 How that is enforced in the design, not just in prose:
 
 1. **Warning before the camera, every time.** The first screen is a full-page warning (above)
    with a button that reads "I understand — this is not an identification". No "don't show
-   again". It is shown on every session that opens the identifier.
-2. **Results never say "this is".** Rows read "Pl@ntNet suggests" with the score as a plain
-   percentage and a fixed banner on the results list: "Suggestions only — not an ID. Check the
-   page and every lookalike before you eat anything. If in doubt, leave it." The banner cannot be
-   dismissed or scrolled away.
+   again". It is shown every time the identifier opens.
+2. **Results never say "this is".** The list is headed "Possible matches" with a fixed banner:
+   "Not an identification. Check the page and every lookalike. Do not eat anything you are not
+   100% sure of." The banner cannot be dismissed or scrolled away. No scores or percentages are
+   shown.
 3. **No edibility on the results screen.** No "edible" badge, no edible parts, no recipes. The
    only caution shown is the catalogue's own *danger* badges ("Do not eat", "Psychoactive"),
    so a match never hides a warning.
 4. **Lookalikes come first.** Opening a suggested entry from the identifier lands on its page
    with the lookalike cards expanded above edible parts, and a banner "You got here from a photo
-   guess. Rule out every lookalike below." If any of the top results is a catalogue lookalike of
-   another top result, the results screen says so in red: "Pl@ntNet can't tell these apart."
-5. **Danger always wins.** If any result above a low floor (say 5%) is a "Do not eat" entry, a
-   red banner leads the list: "One possible match is poisonous. Do not eat this plant on a
-   photo match." This fires even when the top result is a safe edible.
+   guess. Rule out every lookalike below." If any of the listed species is a catalogue lookalike
+   of another listed species, the results screen says so in red: "A photo can't tell these apart."
+5. **Danger always wins.** Any "Do not eat" species in either model's top 5 is listed with the
+   red warning, whatever its score, and a red banner leads the list: "One possible match is
+   poisonous. Do not eat this plant on a photo match." This fires even when the top match is a
+   safe edible.
 6. **No confidence theatre.** No green ticks, no "high confidence" labels, no single "best match"
-   hero card. Scores are shown as Pl@ntNet gives them, with "a score is not a probability that it
-   is safe to eat" under them.
-7. **Fungi are refused, not guessed.** Pl@ntNet identifies plants; it is not a mushroom
-   identifier. The identifier says so before the camera, and if a result maps to a fungus entry
-   (it should not) it is dropped. Seaweed is also refused until the owner decides otherwise.
-8. **Nothing written by a model reaches a page** (README "Playbook"). Pl@ntNet's output is used
-   only as a scientific name to look up a catalogue entry. Its common names, images and text are
-   not shown, except the scientific name of a result with no catalogue entry, labelled "Not in
-   this guide — do not eat it on Pl@ntNet's word."
+   hero card, no scores. When the models do not agree well enough the answer is "No confident
+   match", never a weak guess.
+7. **Mushrooms are held to the highest bar and always warned.** BioCLIP 2 alone answers for a
+   mushroom only above 0.95, and any mushroom in the results adds the mushroom warning:
+   "Mushrooms cannot be identified from a photo. Many deadly species look like edible ones —
+   check spore print, gills, ring and volva on the page." Seaweed is held to 0.8, as plants.
+8. **Nothing written by a model reaches a page** (README "Playbook"). The models' output is used
+   only as a scientific name to look up a catalogue entry. Species the guide does not have are
+   not shown at all: if the models agree only on plants the guide lacks, the answer is "No
+   confident match". Draft entries are never suggested.
+9. **Nothing leaves the phone.** Both models run on the phone after one download; photos are
+   only read for their pixels and are not saved, sent or added to Finds or the map.
 
 Tests fail the build if any of the warning strings above go missing from the identifier screens,
 the same way the safety copy is pinned elsewhere.
 
 ## Goal
 
-Point the camera at a plant you have found and get up to five catalogue entries to check against,
-each opening the page a person wrote. The guide stays the authority; Pl@ntNet only narrows where
-to look.
+Point the camera at a plant you have found and get a short list of catalogue entries to check
+against, each opening the page a person wrote. The guide stays the authority; the models only
+narrow where to look.
 
 ## What Pl@ntNet offers (checked 26/11/2026)
 
