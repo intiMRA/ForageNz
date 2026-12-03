@@ -98120,7 +98120,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Nīkau",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated",
@@ -98198,7 +98198,7 @@
     ],
     "scientificName" : "Rhopalostylis sapida",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
       "NZ presence and origin 03/12/2026: endemic and common — Flora of New Zealand Online biostatus 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 6,174 wild research-grade observations (api.inaturalist.org, 03/12/2026). Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, as listed in the Flora bibliography; NZTCS database id 907). No regional at-risk listing on NZPCN. Name 'Rhopalostylis sapida' as iNaturalist (taxon 85274) writes it.",
       "Summary, habitat, identification 03/12/2026: Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated ('New Zealand's only native palm species'); Flora of New Zealand Online, 'Rhopalostylis sapida' (from Moore & Edgar 1970, Flora of New Zealand vol. II; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Rhopalostylis-sapida.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description; 'Flowering: Nov.–Apr.; Fruiting: Feb.–Nov.'); New Zealand Plant Conservation Network, 'Rhopalostylis sapida' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/, retrieved 03/12/2026 (distribution and habitat).",
       "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated ('Young shoots a favourite food, cooked or raw (Taylor 1847; Kirk, in Taylor 1870; Colenso 1868a, 1868b; Best 1907, 1942). Excellent eating -juicy, succulent, nutty. As obtaining the heart meant killing the plant, not commonly used (Colenso 1880).' 'Rito sometimes pickled in vinegar by early settlers (Best 1942). Koata eaten, circular butts of leaves being stripped off until the soft, white, edible inner part is reached (Best 1902).'); Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated ('The hard berries were made into necklaces or eaten when green. The immature flower is edible and can be cooked and eaten like cauliflower. The heart of the developing leaves (called rito) can also be eaten raw, but taking the shoots kills the whole tree.'). Not used: DOC's 'The growing spikes can be taken from the tree about every eight months without killing it', which contradicts the sentence before it on the same page; Crowe's ripe-fruit 'bird shot' remark, known only from a search summary.",
@@ -98208,6 +98208,7 @@
       "Lookalikes 03/12/2026: no named foraging confusion found (fruits_A research round); no card. Non-food uses (fronds for thatch, mats and baskets; NRW, DOC) noted in docs/plans/useful-plants.md.",
       "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated",
@@ -98232,7 +98233,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Taraire",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tarairi. Taraire.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/e124995b-bb40-445c-87c7-b62bfaca80ed, retrieved 03/12/2026 — restated",
@@ -98317,7 +98318,7 @@
     ],
     "scientificName" : "Beilschmiedia tarairi",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
       "NZ presence and origin 03/12/2026: endemic — Flora of New Zealand Online 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 1,147 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, in the Flora bibliography; NZTCS id 825). No regional at-risk listing on NZPCN. Name as iNaturalist (taxon 399962) writes it.",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Beilschmiedia tarairi' (reproduced from Wright 1984, New Zealand Journal of Botany 22; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Beilschmiedia-tarairi.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description; units converted to cm); New Zealand Plant Conservation Network, 'Beilschmiedia tarairi' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tarairi/, retrieved 03/12/2026 (distribution and habitat).",
       "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tarairi. Taraire.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/e124995b-bb40-445c-87c7-b62bfaca80ed, retrieved 03/12/2026 — restated (''.. the pulp is sweet, but has too strong a taste of turpentine to be agreeable' (Taylor 1847)'; 'Large berries eaten when boiled (Kirk, in Taylor 1855). Large, plum-like fruit, fine-looking but not very gustable. Eaten especially by children (Colenso 1868a).'); Tāne's Tree Trust, 'Taraire' species profile (no author or date on the page), https://www.tanestrees.org.nz/species-profiles/taraire/, retrieved 03/12/2026 — restated ('the berries were eaten; the kernel after roasting or boiling'). The sources agree the fruit was eaten but give little detail; the evidence is thinner than for tawa. Not used: Meaning of Trees ('Early sources claimed taraire seeds were poisonous'), a blog that cites no source for the claim; Pest Free Kaipātiki 'Native plant of the month', no named author. King, Lake & Kerr 2013 (Manaaki Whenua) also list taraire among trees whose berries can be gathered.",
@@ -98327,6 +98328,7 @@
       "Lookalikes 03/12/2026: no named foraging confusion found; tawa (the other Beilschmiedia) is also eaten, and no source pairs either with karaka. No card.",
       "Photos 03/12/2026: 4 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tarairi. Taraire.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/e124995b-bb40-445c-87c7-b62bfaca80ed, retrieved 03/12/2026 — restated",
@@ -98349,7 +98351,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Tawa",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tawa. Tawa.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/9bfff316-6aa5-4f25-ad3e-f9300362fbbf, retrieved 03/12/2026 — restated",
@@ -98429,7 +98431,7 @@
     ],
     "scientificName" : "Beilschmiedia tawa",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
       "NZ presence and origin 03/12/2026: endemic — Flora of New Zealand Online 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 3,210 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, in the Flora bibliography; NZTCS id 6009). No regional at-risk listing on NZPCN. Name as iNaturalist (taxon 366613) writes it.",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Beilschmiedia tawa' (reproduced from Wright 1984, New Zealand Journal of Botany 22; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Beilschmiedia-tawa.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description; units converted to cm); New Zealand Plant Conservation Network, 'Beilschmiedia tawa' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tawa/, retrieved 03/12/2026 (distribution and habitat).",
       "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tawa. Tawa.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/9bfff316-6aa5-4f25-ad3e-f9300362fbbf, retrieved 03/12/2026 — restated ('Seeds collected, steamed for food. Dried, the kernels kept a long time (Colenso 1868b, 1880).'; Taylor 1847 'very sweet, with a slight flavour of turpentine; the kernel, when cooked, is also eaten'; 'Pleasant tasting fruit (Servant 1973)'; Best 1908, 1942, 1903: 'Pulp not so pleasant. Turpentine flavour. Berries put in water, trampled, kernels steamed for more than 12 hours, dried. Steamed again when wanted, to soften, sometimes crushed. Berries could also be gathered and steamed in a hangi for 2 days or more … When required for food the dried kernels were stoneboiled and pounded. The kernels were sometimes roasted before a fire, and, when heated, explded with a popping sound.'; Makereti 1938 on eating freshly cooked berries straight away and soaking stored ones); Plants For A Future, 'Beilschmiedia tawa' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Beilschmiedia+tawa, retrieved 03/12/2026 ('Fruit - raw or cooked … A sweet taste when it is fully ripe. Seed - cooked … usually steamed and then dried, when it will store in good condition for several years'; Known Hazards 'None known'; Edibility Rating 2 of 5).",
@@ -98438,6 +98440,7 @@
       "Lookalikes 03/12/2026: no named foraging confusion found. NRW's 'cooked in a hangi in the same way as karaka' compares methods, not plants; no card. Non-food uses (bird spears, paddles; bark infusion as a drink) noted in the plan only.",
       "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tawa. Tawa.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/9bfff316-6aa5-4f25-ad3e-f9300362fbbf, retrieved 03/12/2026 — restated",
@@ -98460,7 +98463,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Common shield fern",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Polystichum richardii. Pikopiko. Shield fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/aad615c1-7f15-4410-83e8-37d166fffeff, retrieved 03/12/2026 — restated",
@@ -98541,7 +98544,7 @@
     ],
     "scientificName" : "Polystichum neozelandicum",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
       "NZ presence and origin 03/12/2026: endemic and common — Flora of New Zealand Online 'Indigenous (Endemic)'; iNaturalist NZ 1,519 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, '[Not threatened; Taxonomically indistinct]', in the Flora bibliography). NZPCN has no page under this name, so no regional listing was checked. Name 'Polystichum neozelandicum' as iNaturalist (taxon 405159) writes it; NRW and the University of Auckland use the old name P. richardii. Common name 'common shield fern' from Knox and the Flora's vernacular list (iNaturalist uses 'black shield fern').",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Polystichum neozelandicum' (Brownsey & Perrie 2021, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Polystichum-neozelandicum.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description, recognition, habitat, distribution); Te Māra Reo, 'Mauku' (no author or date on the page), https://www.temarareo.org/PPN-Mahuku.html, retrieved 03/12/2026 — restated ('The Polystichum variety of pikopiko is a rather prickly fern in mature form, although the newly emerging fronds are tender'; pikopiko 'is the main name for the fern Polystichum neozelandicum … and also applied to the edible young fronds of' piupiu, kiokio, paretao and rereti).",
       "Edible parts 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Polystichum richardii. Pikopiko. Shield fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/aad615c1-7f15-4410-83e8-37d166fffeff, retrieved 03/12/2026 — restated ('Young shoots (called pikipiko) eaten (e.g. referred to in Te Rangi Hiroa 1949). Young curved shoots of fern (Williams 1971). Refers commonly to Polystichum richardii but also used in a generic sense for young shoots of fern used for food.'); University of Auckland, School of Biological Sciences, 'Maori uses: Food plants, Ferns' table (Wayback Machine copy of 08/02/2013), https://web.archive.org/web/20130208154918/http://web.auckland.ac.nz/uoa/science/about/departments/sbs/newzealandplants/maoriuses/food/ferns/table-ferns.cfm, retrieved 03/12/2026 — 'Polystichum richardii … common shield fern … pikopiko, pipiko, tutoke … young curled fronds'; Knox, Johanna. A Forager's Treasury (Allen & Unwin, 2013), p. 48 (owner's PDF, searched with the PDF tool 03/12/2026): 'Māori culinary traditions include several that are safe, including mouku (hen and chickens fern) and pikopiko (comon shield fern). 'Pikopiko' is also sometimes used as a generic term for any fern with edible fiddleheads.'.",
@@ -98552,6 +98555,7 @@
       "Lookalikes 03/12/2026: the Flora's confusion ('likely to be confused only with P. oculatum', told by scale width and spore size) is botanical, not a foraging one; no source names a dangerous fern confused with it. Hen and chicken fern shares the name pikopiko and is also eaten. No card.",
       "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Polystichum richardii. Pikopiko. Shield fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/aad615c1-7f15-4410-83e8-37d166fffeff, retrieved 03/12/2026 — restated",
@@ -98575,7 +98579,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "King fern",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Marattia salicina. Para. King fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/f8bce0a5-aa4f-4b99-b139-6b5bd249699f, retrieved 03/12/2026 — restated",
@@ -98655,7 +98659,7 @@
     ],
     "scientificName" : "Ptisana salicina",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship). At Risk nationally, so no recipes (owner rule).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts'). At Risk nationally, so no recipes (owner rule).",
       "NZ presence and origin 03/12/2026: native, not endemic — Flora of New Zealand Online 'Indigenous (Non-endemic)' (also Norfolk Island, New Caledonia, the Cook Islands, Austral and Society Islands); iNaturalist NZ 621 wild research-grade observations. Status: At Risk – Declining (de Lange et al. 2024, NZTCS No. 43, '[Declining]' in the Flora bibliography; NZPCN; NZTCS assessment id 11487). Regional (NZPCN): Northland 2026 Regionally Threatened – Regionally Vulnerable (Ford et al. 2026); Auckland 2025 Regionally At Risk – Regionally Declining (not repeated, as the national status already gives the At Risk wording). Name 'Ptisana salicina' as iNaturalist (taxon 410562) writes it; NRW uses Marattia salicina. Origin 'native'.",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Ptisana salicina' (Brownsey & Perrie 2014, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Ptisana-salicina.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description, recognition, habitat, distribution; 'It was once common in northern New Zealand, but is palatable to stock and has been decimated by pigs'; 'Ptisana salicina, or para, was cultivated by Māori, and the large stipules on the rhizome were considered a delicacy (Crowe 1981)'); New Zealand Plant Conservation Network, 'Ptisana salicina' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/ptisana-salicina/, retrieved 03/12/2026 ('a stout, starchy base that was a traditional food for the Māori'; karst habitat; threats from stock, pigs and goats; Waikato 'probably its stronghold'). Frond length: the Flora's 2–2.8 m wild figure (NZPCN's 'up to 4 m' counts garden plants).",
       "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Marattia salicina. Para. King fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/f8bce0a5-aa4f-4b99-b139-6b5bd249699f, retrieved 03/12/2026 — restated (''... the root is roasted and is considered a great delicacy' (Taylor 1847) Large swellings at base of stem eaten by Māori (Kirk, in Taylor 1870; Colenso 1868a, 1880; Taylor 1855)'; Best: 'cooked for a long time in a steam-oven'; 'Rhizome furnished a small amount of food. Varying comments on its palatability (Taylor 1870, Best 1942)'; Potts 1879 'pinkish or pale purple when cut, solid, tough, almost tasteless, with a slightly bitter flavour'); University of Auckland, School of Biological Sciences, 'Para, Marattia' (Wayback Machine copy of 08/02/2013), https://web.archive.org/web/20130208154918/http://web.auckland.ac.nz/uoa/science/about/departments/sbs/newzealandplants/maoriuses/food/ferns/para-marattia.cfm, retrieved 03/12/2026 — restated ('The edible part comprises the underground stems (rhizomes) and the large pinkish scales that cover them'; 'The scales are usually eaten roasted and considered a great delicacy. The roots require long cooking to be made palatable and are said to resemble a mild-flavoured potato.'; 'The rhizomes are extremely slow growing (approximately 2.5 cms in diameter per year)'). Medicinal use (diarrhoea; NRW, O'Carroll 1884) out of scope.",
@@ -98665,6 +98669,7 @@
       "Lookalikes 03/12/2026: the Flora's only confusion is with P. oreades, which is endemic to Queensland. No card.",
       "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Marattia salicina. Para. King fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/f8bce0a5-aa4f-4b99-b139-6b5bd249699f, retrieved 03/12/2026 — restated",
@@ -98688,7 +98693,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Taro",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "New Zealand Plant Conservation Network, 'Colocasia esculenta' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/colocasia-esculenta/, retrieved 03/12/2026",
@@ -98762,7 +98767,7 @@
     ],
     "scientificName" : "Colocasia esculenta",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
       "NZ presence and origin 03/12/2026: naturalised — NZPCN biostatus 'Exotic', 'Year naturalised 1867'; Flora of New Zealand Online 'Exotic'; iNaturalist NZ 87 wild research-grade observations, mostly Northland, Auckland and the Bay of Plenty. Introduced by Māori as a crop (NRW: 'This plant was introduced by the natives when they first came; it is cultivated as an article of food (Taylor 1855)'). Origin 'introduced'. Not on the DOC 2024 environmental weed list (NZPCN). Waikato's pest plan reportedly lists black taro as advisory only (search summary; plan not readable) — not written. Name as iNaturalist (taxon 122835) writes it.",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Colocasia esculenta' (from Healy & Edgar 1980, Flora of New Zealand vol. III; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Colocasia-esculenta.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description; 'Flowering: Feb.–Apr.'); New Zealand Plant Conservation Network, 'Colocasia esculenta' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/colocasia-esculenta/, retrieved 03/12/2026 (description, 'Very variable, leaves and stalks can be white mottled, green, reddish or purple tinged to almost black'; peltate leaves; wetland rating 'FACW: Facultative Wetland: Usually is a hydrophyte'; 'Widely cultivated in many different forms'; 'Plants rarely fruit, most reproduction is vegetative from fragments').",
       "Edible parts and preparation 03/12/2026: New Zealand Plant Conservation Network, 'Colocasia esculenta' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/colocasia-esculenta/, retrieved 03/12/2026 ('Poisonous plant. All parts of the plant are poisonous. The roots and leaves may be eaten after cooking.'); Auckland Botanic Gardens, 'Colocasia esculenta' (no author or date on the page), https://aucklandbotanicgardens.co.nz/plants-for-auckland/plants/colocasia-esculenta/, retrieved 03/12/2026 — restated (the same); Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Colocasia esculenta. Taro.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7d239043-6e6b-4481-828c-4a8eb63ba569, retrieved 03/12/2026 — restated ('Important food crop.' 'Ate root, thick stems and leaves (Colenso 1868a, 1868b)'; Makereti 1938 'Very good to eat, being floury and mealy'; Best 1922 the leaf stalks eaten); Plants For A Future, 'Colocasia esculenta' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Colocasia+esculenta, retrieved 03/12/2026 ('Edible corms - cooked … boiled, baked, fried etc in much the same way as potatoes'; 'Young leaves - cooked … used to wrap other food that is baked, or are used as spinach. The leaves must be cooked before eating in order to destroy the calcium oxalate crystals'; 'Stems - cooked. Peeled, cut into pieces and boiled in stews'; Edibility Rating 4 of 5).",
@@ -98771,6 +98776,7 @@
       "Lookalikes 03/12/2026: no NZ source names a foraging confusion. A Lucid weeds key notes purple-stalked taro can be confused with blue taro (Xanthosoma violaceum), which was not found wild in New Zealand. No card.",
       "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Colocasia esculenta. Taro.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7d239043-6e6b-4481-828c-4a8eb63ba569, retrieved 03/12/2026 — restated",
@@ -98793,7 +98799,7 @@
     ],
     "caution" : "straightforward",
     "commonName" : "Gooseberry",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Ribes uva-crispa' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Ribes+uva-crispa, retrieved 03/12/2026",
@@ -98876,7 +98882,7 @@
     ],
     "scientificName" : "Ribes uva-crispa",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
       "NZ presence and origin 03/12/2026: naturalised — NZPCN biostatus 'Exotic', 'Year naturalised 1872', 'Origin Europe, N.Africa', 'Spreads by seed (several seeds in each fruit), dispersed by birds', and 'Environmental Weed (2024): This plant is named in a list of 386 environmental weeds in New Zealand 2024 prepared by DOC'; Flora of New Zealand vol. IV distribution; iNaturalist NZ 261 wild research-grade observations, mostly Canterbury and Otago. Not an Unwanted Organism (not on the National Pest Plant Accord lists seen). Name as iNaturalist (taxon 54429) writes it; the guide uses the Flora's common name 'Gooseberry' (iNaturalist 'European gooseberry').",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Ribes uva-crispa L.' (https://floraseries.landcareresearch.co.nz/taxa/6f46c121-35b4-4daf-8728-9ae219a518bf), retrieved 03/12/2026 — abbreviations spelled out, restated (description, distribution, habitat, 'FL Aug-Nov FT Nov-Feb', 'In some populations there is a wide range of fr. form'); New Zealand Plant Conservation Network, 'Ribes uva-crispa' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/ribes-uva-crispa/, retrieved 03/12/2026 (similar taxa, tolerances, weed status).",
       "Edible parts and preparation 03/12/2026: Plants For A Future, 'Ribes uva-crispa' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Ribes+uva-crispa, retrieved 03/12/2026 ('Fruit - raw or cooked. The fruit is often picked when under-ripe and very firm, it has a very tart flavour at this time and is mainly used in making pies, jams etc. However, if the fruit is allowed to remain on the plant until it is fully ripe and soft it becomes quite sweet and is delicious for eating out of hand'; Edibility Rating 5 of 5); Royal Horticultural Society, 'How to grow gooseberries' (no author shown), https://www.rhs.org.uk/fruit/gooseberries, retrieved 03/12/2026 — restated ('Dessert varieties produce deliciously sweet tangy berries, while culinary varieties are great for making into pies, fools, jams and sauces'; 'Pick fully ripened gooseberries carefully as they're soft and burst easily'). No NZ source on eating it was found; both edibility sources are overseas, and the Flora's 'flesh becoming sweet' agrees. Leaves left out: PFAF lists young leaves raw in salads but its Known Hazards say 'The fresh leaves contain the toxin hydrogen cyanide, though details of quantities are not given'.",
@@ -98885,6 +98891,7 @@
       "Lookalikes 03/12/2026: no named foraging confusion found; Cape gooseberry (a different plant with the same common name) is told apart by its papery husk, but no source names them as a foraging confusion. No card.",
       "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Ribes uva-crispa L.' (https://floraseries.landcareresearch.co.nz/taxa/6f46c121-35b4-4daf-8728-9ae219a518bf), retrieved 03/12/2026 — abbreviations spelled out, restated",
@@ -98906,7 +98913,7 @@
     ],
     "caution" : "straightforward",
     "commonName" : "Grape",
-    "draft" : false,
+    "draft" : true,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Vitis vinifera' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Vitis+vinifera, retrieved 03/12/2026",
@@ -98994,7 +99001,7 @@
     ],
     "scientificName" : "Vitis vinifera",
     "sources" : [
-      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Shipped in the round: food only, no non-food use written, 0 blocking issues (the catalogue tests require a finished food-only entry to ship).",
+      "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
       "NZ presence and origin 03/12/2026: naturalised — NZPCN biostatus 'Exotic', 'Year naturalised 1870', 'Origin Mediterranean', and 'Environmental Weed (2024): This plant is named in a list of 386 environmental weeds in New Zealand 2024 prepared by DOC'; Biota of New Zealand 'Exotic / Wild / New Zealand'; Flora of New Zealand vol. IV distribution; iNaturalist NZ 181 wild research-grade observations. Not an Unwanted Organism (not on the National Pest Plant Accord lists seen). Name as iNaturalist (taxon 79519) writes it; common name 'Grape' from the Flora.",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Vitis vinifera L.' (https://floraseries.landcareresearch.co.nz/taxa/614df876-dab8-4ae1-82c5-03e4097649ac), retrieved 03/12/2026 — abbreviations spelled out, restated (description, distribution, habitat, 'FL Oct-Dec', 'Wild grapes form dense tangled thickets and climb to c. 15 m high on trees; they mainly or solely spread by copious stem layers', 'Probably all or most wild grapes have rather small black frs'); New Zealand Plant Conservation Network, 'Vitis vinifera' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/vitis-vinifera/, retrieved 03/12/2026 ('Only 1 species is recognised as naturalised in New Zealand, but many plants may not be V. vinifera. True V. vinifera has tendrils in every 3rd leaf. V. labrusca has tendrils in every node'; 'Many of the cultivated grapes are actually hybrids').",
       "Edible parts and preparation 03/12/2026: Plants For A Future, 'Vitis vinifera' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Vitis+vinifera, retrieved 03/12/2026 ('Fruit - raw or dried for winter use … A fully ripened fresh fruit is sweet, juicy and delicious'; 'Leaves - cooked. Young leaves are wrapped around other foods and then baked, they impart a pleasant flavour'; 'Young tendrils - raw or cooked'; 'The flower clusters are used as a vegetable'; Known Hazards 'None known'; Edibility Rating 5 of 5); Hank Shaw, 'Greek Dolmades, Stuffed Grape Leaves', Hunter Angler Gardener Cook (08/07/2019), https://honest-food.net/stuffed-grape-leaves-dolmades-recipe/, retrieved 03/12/2026 — restated ('Wild grape leaves are perfectly good to use'; 'If you are using fresh grape leaves, boil them first for about 2 minutes, so they turn army green and soften'). Not used: PFAF's sap (tapping weakens the vine) and seed oil (needs refining). The guide's 'flower clusters, cooked' restates PFAF's 'used as a vegetable'.",
@@ -99003,6 +99010,7 @@
       "Lookalikes 03/12/2026: overseas foraging pages name moonseed and poison ivy, neither of which grows wild in New Zealand; no NZ confusion found. No card. RNZ 'Where the wild grapes grow' (Marlborough wild vines) read but not used: weed-control news, no foraging content.",
       "Photos 03/12/2026: 4 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
     ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Vitis vinifera L.' (https://floraseries.landcareresearch.co.nz/taxa/614df876-dab8-4ae1-82c5-03e4097649ac), retrieved 03/12/2026 — abbreviations spelled out, restated",
