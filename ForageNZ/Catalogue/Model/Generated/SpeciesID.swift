@@ -365,7 +365,6 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case purpleAmaranth = "purple-amaranth"
     case purpleWoodSorrel = "purple-wood-sorrel"
     case purslane = "purslane"
-    case putawa = "putawa"
     case quince = "quince"
     case radish = "radish"
     case railwayCreeper = "railway-creeper"

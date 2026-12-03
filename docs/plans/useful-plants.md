@@ -415,7 +415,7 @@ entry where it is also eaten) and needs the full standards, an NZTCS status chec
 at-risk species) and the owner's say before it is started.
 
 **Added 27/11/2026** (owner: "all of the ones that make sense") as drafts for the use review:
-lacebark, long-leaved lacebark, kāmahi, tānekaha, pūriri, hangehange, patē, pūtawa and giant
+lacebark, long-leaved lacebark, kāmahi, tānekaha, pūriri, hangehange, patē, pūtawa (deleted 03/12/2026, owner) and giant
 umbrella sedge (Useful plants, the first `notFood` entries; tītoki `doNotEat` for its poisonous
 seeds), and hīnau, makomako, perching astelia, coastal astelia, bush lily and kahakaha (Fruit,
 with their uses). **Not added:** narrow-leaved lacebark, lowland ribbonwood, mountain toatoa,
@@ -463,7 +463,7 @@ genera (no part and method, a catch-all record, or both).
 | Clematis (*C. forsteri*, *C. paniculata*), climbing club moss (*Lycopodium volubile*) | Head-dresses, wreaths and garlands (craft) | …/9703d4f1-8261-4d0f-96c2-962c7c588740, …/2b97e94f-17ff-49cf-9c75-7f8e06966163, …/5c3306e3-ac3f-470a-90bb-0b02c764135a |
 | Swamp moss (*Lembophyllum divulsum*), mosses (rimurimu) | Soft moss as baby wrappings and nappies (craft) | …/93331f91-5442-4a5a-8c3d-f0c2c6aa08e4, …/b9d48502-beb1-4ac2-995a-b53fb539cd34 |
 | Eel grass (*Zostera* spp.) | Mattress stuffing (fibre). At Risk — check | https://rauropiwhakaoranga.landcareresearch.co.nz/names/5d3c18b5-f6ef-4666-96b3-0ba148564328 |
-| Bracket fungus on beech (the "Boletus" record), pūtawa (*Laetiporus portentosus*) | Tinder, punk and fire-carrier (craft) | …/b7bb50ba-6dd7-4be0-957c-26ede8f28b28, …/6c71eae0-4e70-4a24-9af0-ccb0e5d04236 |
+| Bracket fungus on beech (the "Boletus" record), pūtawa (*Laetiporus portentosus*) | Tinder, punk and fire-carrier (craft). **Closed 03/12/2026:** the pūtawa entry was deleted (owner 'delete pūtawa', after being asked whether its only use, fire-making, stays; fire-making is out of scope) | …/b7bb50ba-6dd7-4be0-957c-26ede8f28b28, …/6c71eae0-4e70-4a24-9af0-ccb0e5d04236 |
 | Lichens: black crottle (*Parmelia saxatilis*), stone crottle (*Pseudoparmelia pseudosorediosa*), *Usnea*, *Ramalina* | Brown dyes (Harris tweed, per Aston 1918b); "useful as dye" (Colenso 1868a) — no NZ method (dye) | …/97c60f2e-6e5e-41cb-9312-2161e0dc0772, …/b699ec63-d7c3-4e72-96ec-9c1f8e40fdce, …/940f220b-0269-449c-9174-2593ddbb4272, …/190db134-e16b-48ee-ab74-a0df48668bd5 |
 
 ## Jenny Dean's Wild Colour cross-reference (13/11/2026)
