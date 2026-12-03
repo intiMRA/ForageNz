@@ -67115,7 +67115,8 @@
     ],
     "plannedUses" : [
       "craft",
-      "cosmetics"
+      "cosmetics",
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -67215,7 +67216,9 @@
       "Card 29/11/2026: quince ↔ apple (new entry), each test from the Flora of New Zealand vol. IV descriptions of both species; full citations on the apple entry's cards line.",
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (craft).",
       "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review.",
-      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — craft (The aromatic fruit can be added to pot-pourri); cosmetics (Hair setting lotion (bandoline): boil about 4 g (1 drachm) quince seeds in about 280 ml (½ pint) water for about 10 minutes, until the liqui…). The entry was shipped before the uses feature, so it ships again."
+      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — craft (The aromatic fruit can be added to pot-pourri); cosmetics (Hair setting lotion (bandoline): boil about 4 g (1 drachm) quince seeds in about 280 ml (½ pint) water for about 10 minutes, until the liqui…). The entry was shipped before the uses feature, so it ships again.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): new dye use from Tess Young 'Natural Dyeing Experiments: Quince leaves' (pruned base shoots; 100 g leaves in 2.5 litres boiling water, about three weeks; 20 g alum wool, 30 minutes, overnight; pale yellow-amber, then warm orange after a second extract). One page, on the owner's word; Cerempei et al. 2016 (Industrial Crops and Products 94:216–225, autumn leaves, light beige to reddish brown with zinc and silver salts) seen only as an abstract and not used.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next'). Written uses: craft, cosmetics (existing); dye (Tess Young)."
     ],
     "summary" : {
       "sources" : [
@@ -67276,6 +67279,30 @@
         ],
         "warnings" : [
           "The seeds are poisonous: use the mucilage on the hair only, never swallow it, and keep it and the seeds away from children."
+        ]
+      },
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Tess Young, 'Natural Dyeing Experiments: Quince leaves' (04/11/2020; quince, Cydonia), https://tessyoungdesigns.com/2020/11/04/natural-dyeing-experiments-quince-leaves/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Quince leaves give pale yellow-amber to a warm orange on alum-mordanted wool. In one test 100 g of roughly chopped leaves were covered with 2.5 litres of boiling water in a jar and left (in the sun) for almost three weeks; the liquid was poured off and 20 g of alum-mordanted wool brought to a low simmer in it for about 30 minutes and left to cool overnight, giving a pale yellow-light amber. The leaves were covered again with boiling water, that second extract was added, and the wool reheated and cooled overnight again: it deepened to a warm orange. Keep the pots for dyeing only."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Tess Young, 'Natural Dyeing Experiments: Quince leaves' (04/11/2020; quince, Cydonia), https://tessyoungdesigns.com/2020/11/04/natural-dyeing-experiments-quince-leaves/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Leaves stripped from the shoots pruned from around the base of the tree."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
         ]
       }
     ],
@@ -68870,7 +68897,8 @@
       "Photos 24/11/2026: New Zealand research-grade, not-captive iNaturalist observations of Quercus rubra (staged by Tools/fetch_catalogue_photos.py, manifest2644), viewed by eye and kept by hand: red-oak-1 ← staged 7 (https://www.inaturalist.org/observations/252359233, (c) B. Jankuloski, some rights reserved (CC BY-NC)); red-oak-2 ← staged 2 (https://www.inaturalist.org/observations/346909280, (c) Colin Meurk, some rights reserved (CC BY)); red-oak-3 ← staged 1 (https://www.inaturalist.org/observations/69873318, no rights reserved); red-oak-4 ← staged 3 (https://www.inaturalist.org/observations/40167391, (c) Chris Ecroyd, some rights reserved (CC BY)); red-oak-5 ← staged 8 (https://www.inaturalist.org/observations/64953609, (c) Dave Holland, some rights reserved (CC BY-NC)). Not kept: staged 4 and 5 (seedlings repeating kept frames) and 6 (too dark). No staged frame shows acorns.",
       "Cards 24/11/2026: pin oak ↔ red oak — named confusion: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Quercus rubra' account, its note on pin oak (https://floraseries.landcareresearch.co.nz/taxa/b66924f3-ef16-4528-ab20-5c512b787ecf), retrieved 24/11/2026 — abbreviations spelled out, restated; the Flora has no account of pin oak itself ('It is often confused with 2 other American oaks of subgen. Erythrobalanus'; pin oak 'generally has smaller lvs than the other 2 spp., the lf lobes extend > 3/4 of the distance to the midrib on reproductive shoots, the axillary hair tufts are more conspicuous and the cup is smaller and even shallower than in Q. rubra'). Red oak's tests are from the same Flora account (lamina 11–20 cm, 3–5 pairs of lobes cut a third to two-thirds of the way, a few brownish hairs in the vein angles, cup 1.5–2 cm, acorn 2–2.5 cm ovoid, about 1/4 enclosed); pin oak's leaf length, five or seven lobes, deep U-shaped sinuses and acorn size and cup are from the overseas descriptions (NC State; Wikipedia citing the Flora of North America) because the NZ Flora gives only the comparisons. Both are NZ plants (red oak naturalised 1988; pin oak casual). Risk 'edible' both ways (both careRequired acorn entries).",
       "Other uses, owner link round 27/11/2026 (Quercus): the owner pasted eleven pages on oak dyes, galls and uses (two messages). Kaliko and Kathryn Davey write for 'oak' without a species, so under the genus rule their leaf, bark, twig and acorn dye goes on every oak entry; checked for a species-level block: Plants For A Future's Known Hazards (English oak: digestive complaints when eaten; the others 'None known') hold nothing against handling the plant for dye, and the oaks are introduced (no threat status). Fibre (owner's twelfth page, 27/11/2026): the International Oak Society and the Antiquity abstract it links name only 'oak' bast, so the spinning method goes on every oak; no source gives a way to free the bast from the bark, so none is written. Craft (owner's 13th and 14th pages, 27/11/2026): Advanced Survival Training writes for oak in general, so the rotted inner-bark tinder goes on every oak; its tannic-acid soaks, compresses and leaf paste are medical and its green-oak bow-drill handhold block is woodworking, so they are not used. The warnings restate Kaliko's dedicated pots and gloves and Shepherd Textiles' safety precautions. Plants For A Future's reddish-brown bark dye is written for red oak and stays on it. Galls not used on any oak: every gall page needs an oak gall wasp, and none is known in New Zealand — Buffington, M.L., Forshage, M. et al. 2014, 'Overview and key to the New Zealand Cynipoidea (Hymenoptera)', Zootaxa 3878(6): 577–581 (https://www.biotaxa.org/Zootaxa/article/view/zootaxa.3878.6.4, retrieved 27/11/2026): 'There are no native species of gall forming wasps (Cynipidae) in New Zealand', and the two introduced ones gall catsear and mouse-ear hawkweed; iNaturalist NZ (27/11/2026) has one Cynipidae record (Lincoln, 2018, needs ID, an identifier noting it matches neither known NZ species) and no oak gall wasp; 'oak gall' searches return only crown gall (Agrobacterium) and a leaf miner. So Botanical Colors, 'Oak Gall Instructions' (gall dye, 10–50% of fibre weight), Botanical Blueprint, 'Oak Galls Explained' (05/06/2025; iron gall ink recipe, gall dye and mordant), Shepherd Textiles' gall extract recipes (an Indian extract of Aleppo oak, Quercus infectoria, galls) and Plants For A Future's gall dye and ink lines (including a tin mordant) are left out; Shepherd's general safety precautions are used for the warnings. Also not used: Hermetica, 'Oak Galls' (medical; Q. infectoria); Eat Weeds, 'The traditional and modern uses of oak' (bowls, pails, handles and other wooden items are timber; 'baskets' names no part or method; leaf wine and medicine); W.L. West & Sons, 'Top 10 Uses for Oak' (timber and wood for smoking food); Sciencing, 'What Are Oak Trees Used for?' (timber; bark for tanning leather, with no method; medicine); Specialty Produce, 'Oak Bark' (bark tea is food with a medicinal purpose, wood smoking is timber); Herbal Reality's medicinal uses and its oak leaf wine (alcohol). Ink from leaves or bark with iron (Kathryn Davey) has no method, so no craft use. Months left empty: leaves, twigs, bark and acorns are taken at different times, and only Kaliko dates its leaves (fallen, autumn). No recipe: neither leaf-dye page weighs its leaves or iron.",
-      "Other uses reviewed 27/11/2026: the owner approved the oak fibre, dye and craft uses ('ship them commit and push') and the entry ships again."
+      "Other uses reviewed 27/11/2026: the owner approved the oak fibre, dye and craft uses ('ship them commit and push') and the entry ships again.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): dye gains two recipe cards from Geraldine's Suntrap newsletter 'Quercus Corner: Oak Dye (Leaf & Bark)' (Quercus rubra: 249 g leaves, 45 minutes below a simmer, overnight, optional teaspoon of soda ash, fabric 45 minutes; 208 g inner bark of a cut sapling soaked days to weeks, one to two hours, fabric an hour, overnight), with the soda-ash warning. The page gives no colour beyond 'warm oaky hues'."
     ],
     "summary" : {
       "sources" : [
@@ -68916,7 +68944,8 @@
           "sources" : [
             "Kaliko, 'Oak Leaves Dyeing Tutorial', https://kaliko.co/blog/oak-leaves-dyeing-tutorial.html, retrieved 27/11/2026 — restated",
             "Kathryn Davey, 'Natural Dyeing with Oak Leaves' (14/03/2023), https://kathryndavey.com/natural-dyeing-with-oak-leaves/, retrieved 27/11/2026 — restated",
-            "Plants For A Future, 'Quercus rubra' (Other Uses: 'A reddish-brown dye can be obtained from the bark'), https://pfaf.org/user/Plant.aspx?LatinName=Quercus+rubra, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Quercus rubra' (Other Uses: 'A reddish-brown dye can be obtained from the bark'), https://pfaf.org/user/Plant.aspx?LatinName=Quercus+rubra, retrieved 27/11/2026 — restated",
+            "Geraldine, Suntrap newsletter (Substack), 'Quercus Corner: Oak Dye (Leaf & Bark)' (04/08/2026; names Quercus rubra), https://suntrapper.substack.com/p/quercus-corner-oak-dye-leaf-and-bark, retrieved 03/12/2026 — restated; °F converted"
           ],
           "text" : "Leaves, bark, twigs, branches and acorns all give colour. They are rich in tannin, which acts as a natural mordant, so plant fibres such as cotton, linen and hemp take a lasting colour with no other mordant; wool and silk dye too, while blends with some synthetic fibre come out paler. On its own the dye gives beige; with iron it turns warm to dark grey. Leaves: dry fallen leaves are strong, so a few handfuls are enough for a pair of linen trousers. Simmer them in about 5 litres of water, just below boiling, for a little over an hour, then strain through a sieve lined with cloth. Meanwhile clean (scour) the cloth (second-hand linen may need boiling in water with a little washing soda to lift hidden oil) and soak it in warm water so it dyes evenly. Leave it in the hot dye for an hour, stirring a lot at first and moving it regularly after the first 15 minutes; a cold dye works too if the cloth soaks in it for a few days. Squeeze it out and, without rinsing, put it in hot water with a pinch of iron (ferrous sulfate) crystals for 10–15 minutes, until it turns greyish. Iron water can be made instead from rusty nails covered in white vinegar and topped up with water, left at least two weeks; it is gentler on the fibre but keeps less well. For a darker grey, steam the cloth in a covered sieve over boiling water, then rinse and repeat the dye and iron baths. The colour is lightfast and washfast: wash by hand with a mild soap, and soak any acidic spill such as lemon juice in plain water at once, as acid can lift the colour. Any part, slower: soak 2–4 handfuls of leaves, twigs, bark or acorns in hot water for 2–4 days, simmer gently for 3–4 hours until the water is strongly coloured, let it cool and strain, then add the fibre and heat again until it reaches the shade wanted; try small swatches first. Red oak bark is described as giving a reddish-brown dye."
         },
@@ -68932,12 +68961,22 @@
           "text" : "Leaves, bark, twigs, branches and acorns."
         },
         "recipes" : [
-
+          {
+            "method" : "About 250 g of red oak leaves; cotton or linen, soaked the night before. Chop the leaves, cover them with water and bring to just below a simmer (about 82–93 °C); hold it there for 45 minutes, turn off the heat and leave it to steep overnight. Next day strain out the leaves and return the liquid to the pot. If you like, stir in a teaspoon of soda ash (sodium carbonate) to bring the acidic bath to about neutral. Put in the wet fabric, bring it to just under a simmer and keep it there for 45 minutes, stirring now and then so it dyes evenly and stays under the surface. Turn off the heat and leave it to cool in the pot overnight, then rinse and hang to dry. It gives warm oaky tones.",
+            "sourceURL" : "https://suntrapper.substack.com/p/quercus-corner-oak-dye-leaf-and-bark",
+            "title" : "Red oak leaf dye on cotton and linen"
+          },
+          {
+            "method" : "About 200 g of inner bark from a cut-down sapling or pruned branch (not the thick outer bark, which changes the tone), stripped with a sharp knife, cutting away from you. Cover the bark with water and soak it, lidded and dated, for at least a few days and ideally a few weeks. Bring it slowly to just under a simmer and hold it there for one to two hours, then let it cool completely and strain. If you like, bring the acidic bath to about neutral with a little soda ash (sodium carbonate). Add fabric that has soaked for at least two hours, bring it to just under a simmer (lower for wool or silk) and hold it for an hour, stirring often. Leave it to cool in the pot, ideally overnight or for 24 hours, keeping it under the surface, then rinse and dry.",
+            "sourceURL" : "https://suntrapper.substack.com/p/quercus-corner-oak-dye-leaf-and-bark",
+            "title" : "Red oak bark dye"
+          }
         ],
         "warnings" : [
           "Use a pot, spoon and bucket kept only for dyeing, never for food.",
           "Wear rubber gloves when handling iron (ferrous sulfate) and wet dyed cloth before it is rinsed.",
-          "Keep the iron and the dye baths out of reach of children and pets."
+          "Keep the iron and the dye baths out of reach of children and pets.",
+          "Soda ash (washing soda, sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes."
         ]
       },
       {
@@ -69062,7 +69101,8 @@
     ],
     "plannedUses" : [
       "craft",
-      "cosmetics"
+      "cosmetics",
+      "dye"
     ],
     "preparation" : {
       "sources" : [
@@ -69127,7 +69167,9 @@
       "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766).",
       "Other uses reviewed 02/12/2026: craft use (play dough) (1 recipe card) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature).",
       "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. The entry was shipped; adding the use re-drafts it for the owner's use review.",
-      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — craft (Raspberries colour home-made play dough a bright pink; cards 'Bright pink raspberry play dough'); cosmetics (Leaf toner: leaves steeped in boiling water or in cider vinegar, strained and kept in a bottle, then wiped over the face with a cotton pad a…; cards 'Raspberry leaf toner', 'Raspberry leaf astringent'). The entry was shipped before the uses feature, so it ships again."
+      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — craft (Raspberries colour home-made play dough a bright pink; cards 'Bright pink raspberry play dough'); cosmetics (Leaf toner: leaves steeped in boiling water or in cider vinegar, strained and kept in a bottle, then wiped over the face with a cotton pad a…; cards 'Raspberry leaf toner', 'Raspberry leaf astringent'). The entry was shipped before the uses feature, so it ships again.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): new dye use from Leena, Riihivilla 'Experimenting for sources of tannins' (wild raspberry leaves and shoot tops, 200 g per 100 g yarn, boiled an hour, cooled overnight; iron soak dark grey on unmordanted yarn, grey-green on alum). One page, on the owner's word; iron with Botanical Colors' handling note.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next'). Written uses: craft, cosmetics (existing); dye (Leena, Riihivilla)."
     ],
     "summary" : {
       "sources" : [
@@ -69198,6 +69240,31 @@
         ],
         "warnings" : [
 
+        ]
+      },
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Leena, Riihivilla, 'Experimenting for sources of tannins' (08/2020; names Rubus idaeus, in Finnish and English), https://riihivilla.blogspot.com/2020/08/experimenting-for-sources-of-tannins.html, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no raspberry — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
+          ],
+          "text" : "Raspberry leaves are a source of tannin and give greys with iron. Use about 200 g of leaves and shoot tips for 100 g of yarn: boil them for an hour and let the bath cool overnight, then dye the yarn in it. Afterwards, a soak in a weak iron (ferrous sulphate) solution turned unmordanted yarn a fairly dark grey and alum-mordanted yarn a grey-green. Keep a separate pot for iron."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Leena, Riihivilla, 'Experimenting for sources of tannins' (08/2020; names Rubus idaeus, in Finnish and English), https://riihivilla.blogspot.com/2020/08/experimenting-for-sources-of-tannins.html, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Leaves and shoot tips from the current year's growth."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
         ]
       }
     ],
@@ -75678,7 +75745,8 @@
       "Agaricales NZ-source check 23/11/2026 (owner /goal 'check Gilled mushrooms (Agaricales) Fungi is up to standards'; 21/11 rule: replace Wikipedia text where an NZ source covers it): summary first sentence rewritten from Biota of New Zealand https://biotanz.landcareresearch.co.nz/scientific-names/1cb184b7-36b9-11d5-9548-00d0592d548c (vernacular 'Lawyer's Wig') and The Hidden Forest https://www.hiddenforest.co.nz/fungi/family/coprinaceae/copri01.htm ('a large, distinctive inky cap'; habitat 'Lawns, roadsides, parks, gardens, and disturbed soil'), retrieved 23/11/2026. Cut: the North American name 'shaggy mane' from the opening. The identification's black spore print and white, thin flesh are on The Hidden Forest page the field already cites; 'taste mild' stays on Wikipedia.",
       "Other uses, sourced leads 27/11/2026: dye (ink: the black liquid the mature caps melt into, mixed with gum arabic) from gone71 'Shaggy manes (Coprinus comatus) – recipe', re-read 27/11/2026; the page gives no amounts. The Sophisticated Caveman 'Shaggy Mane Mushroom Soup' (09/11/2022) says the ink was used for art and writing, commonly in the 18th century, with no method, so it only agrees. MykoWeb 'Shaggy Mane Mushroom' (https://www.mykoweb.com/CAF/species/Coprinus_comatus.html) mentions no ink use. Not used: fibre dye (Wikipedia 'Coprinus comatus' only lists the 'Fungi used for fiber dyes' category, no dye, colour or method, re-read 27/11/2026); polysaccharide extract studies (medicinal, out of scope; Nowakowski et al. 2020 not re-read). Months left empty because the entry's months date the young edible caps, not the melted ink.",
       "Planned uses corrected 28/11/2026 (owner: 'I think the Fibre in the resources ... double check'): 'fibre' was planned by Tools/use_leads.py matching a word in a plan lead that is not a fibre use (a textile or paper named as what a dye was used on, clothes or clothing, a stringed instrument, papers to read, or fronds lining a cooking basket); no lead for this entry gives a fibre use, so fibre is no longer planned. Planned uses now: dye.",
-      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (dye)."
+      "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (dye).",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): ink gains Wild Food UK's step (mix with a little water and cloves and heat, to fix it). Not used: Peak magazine 'Shaggy Ink Caps' (James Sofokleous, 19/03/2024; its ink steps did not come through in the text read)."
     ],
     "summary" : {
       "sources" : [
@@ -75699,9 +75767,10 @@
         "kind" : "dye",
         "method" : {
           "sources" : [
-            "gone71, 'Shaggy manes (Coprinus comatus) – recipe' (08/10/2020), https://www.gone71.com/shaggy-manes-coprinus-comatus-recipe/, retrieved 27/11/2026 — restated"
+            "gone71, 'Shaggy manes (Coprinus comatus) – recipe' (08/10/2020), https://www.gone71.com/shaggy-manes-coprinus-comatus-recipe/, retrieved 27/11/2026 — restated",
+            "Wild Food UK, 'Shaggy Inkcap' (mushroom guide), https://www.wildfooduk.com/mushroom-guide/shaggy-inkcap/, retrieved 03/12/2026 — restated"
           ],
-          "text" : "The black liquid the cap melts into is mixed with gum arabic and used as ink."
+          "text" : "The black liquid the cap melts into is mixed with gum arabic and used as ink. To make it keep, mix the black liquid with a little water and some cloves and heat it; this helps fix the ink so it does not fade or run."
         },
         "months" : [
 
@@ -77649,7 +77718,8 @@
       "Owner link round 30/11/2026 (eleven links, no instruction): dye written — bark (Natural Dye Store bark method; Youblob, unsigned CC0 page, its alum colours agree with Natural Dye Store's birch samples) and leaves (Wool Tribulations, The Easy Blues); silver birch is named on Wool Tribulations and on the Natural Dye Store bark chips, so their colours stay on silver birch. Left out: soda ash, iron, copper and cream of tartar (no handling warning on the pages), Youblob's 200% bark and history claims. Fibre gains bark-strip basket weaving (Jon's Bushcraft method; The Wicker Woman, harvest from felled trees and firewood; species not named on either, UK and Minnesota birches, genus rule). Craft gains the dry-distillation method for the tar-oil and the tar glue made by rendering it further (Woodland Ways, UK birch; Wilderstead), with Woodland Ways' fire and fume handling as a warning. Not used: Woodspirit Handcraft (Vladimir Yarish class, photos, no method); birchessentialoil.com solid perfume (a retailer's bought sweet-birch oil, methyl salicylate, B. lenta, not in NZ; no home method from our trees); Bon Parfumeur (perfumery overview, commercial birch tar oil, no method). Cosmetics still planned and unwritten, so it stays a draft.",
       "Months [] on dye 30/11/2026: the bark comes from fallen or felled wood at any time; leaves are picked while the tree is in leaf, and the pages say the earliest summer leaves give the brightest green (no New Zealand month is stated).",
       "Cosmetics researched 30/11/2026 (owner: 'research', after the birch link round left cosmetics planned): hair rinse written from Naturbunden (cold soak) and Green Goddess (hot water overnight); silver birch is named as the commonest birch on Naturbunden. Left out: dandruff, sebum and hair-loss claims; a darkening of blond hair seen in a search summary, which no page read here states. Not used, every one sold only as a remedy with no cosmetic use stated: birch leaf infused oil — Homespun Seasonal Living 'Make Birch Leaf Oil for Sore Muscles' (https://homespunseasonalliving.com/make-birch-leaf-oil-for-sore-muscles/) and Eldrum 'Birch Infused Oil and Salve' (https://eldrum.co.uk/2021/05/11/birch-infused-oil-and-salve-excerpt-from-wild-medicine-spring/); birch bark oil and salve — Grow Forage Cook Ferment 'Foraging and Using Birch' (https://www.growforagecookferment.com/foraging-birch/) and Société Apothecary 'Birch Bark Benefits & Traditional Uses' (https://societeapothecary.com/blog/birch-bark-benefits-traditional-uses). The Lost Herbs winter skin salve (https://thelostherbs.com/beat-dry-winter-skin-with-this-homemade-salve/) has birch bark as a minor ingredient among calendula and soy, peeled from living green branches: not used. PFAF's 'Russian Leather' perfume oil still has no method. Months [] because the leaves are dried for year-round use; no New Zealand source dates leaf-out (midsummer here is 21 December).",
-      "Other uses reviewed 30/11/2026: fibre (inner-bark oiled-paper substitute, PFAF; bark-strip baskets, Jon's Bushcraft and The Wicker Woman), dye (bark and leaves; Natural Dye Store, Youblob, Wool Tribulations, The Easy Blues), craft (cordage preservative and tar-oil, PFAF; dry distillation and tar glue, Woodland Ways and Wilderstead) and cosmetics (leaf hair rinse; Naturbunden, Green Goddess) written; shipped again under the owner's 29/11/2026 rule (shipped before, every planned use written; owner 30/11/2026: 'ship and commit push')."
+      "Other uses reviewed 30/11/2026: fibre (inner-bark oiled-paper substitute, PFAF; bark-strip baskets, Jon's Bushcraft and The Wicker Woman), dye (bark and leaves; Natural Dye Store, Youblob, Wool Tribulations, The Easy Blues), craft (cordage preservative and tar-oil, PFAF; dry distillation and tar glue, Woodland Ways and Wilderstead) and cosmetics (leaf hair rinse; Naturbunden, Green Goddess) written; shipped again under the owner's 29/11/2026 rule (shipped before, every planned use written; owner 30/11/2026: 'ship and commit push').",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): dye gains the leaves from Wool – Tribulations 'A Trial of Birch Leaf Dye' (silver birch: 100 g fresh leaves, an hour's simmer, 100 g wool, overnight; drab on 10% alum, stronger on more alum, brighter with soda ash). Left out: the iron and copper mordants and modifiers. Not used: Jon's Bushcraft basket steps (shown only in photos) and Naturbunden's rinse (already written)."
     ],
     "summary" : {
       "sources" : [
@@ -77694,9 +77764,10 @@
             "Natural Dye Store blog, 'Dyeing with bark dyes' (birch bark sold as Betula pendula; generic bark method), https://naturaldyestore.com/blogs/blog/dyeing-with-bark-dyes, retrieved 30/11/2026 — restated",
             "Youblob, 'Dyeing with Birch Bark — Salmon-Pink and Cinnamon from the Northern Forest' (unsigned CC0 blueprint, 'Betula species'), https://youblob.com/us/blueprints/01vt46pk, retrieved 30/11/2026 — restated",
             "Wool Tribulations, 'A Trial of Birch Leaf Dye' (May 2018, silver birch), https://wooltribulations.blogspot.com/2018/05/a-trial-of-birch-leaf-dye.html, retrieved 30/11/2026 — restated",
-            "The Easy Blues, 'Birch leaves' (birch, species not named), https://theeasyblues.wordpress.com/category/natural-dyeing-2/birch-leaves/, retrieved 30/11/2026 — restated"
+            "The Easy Blues, 'Birch leaves' (birch, species not named), https://theeasyblues.wordpress.com/category/natural-dyeing-2/birch-leaves/, retrieved 30/11/2026 — restated",
+            "Fran, Wool – Tribulations of Hand Spinning and Herbal Dyeing, 'A Trial of Birch Leaf Dye' (05/2018; silver birch), https://wooltribulations.blogspot.com/2018/05/a-trial-of-birch-leaf-dye.html, retrieved 03/12/2026 — restated"
           ],
-          "text" : "Bark: use bark from fallen branches, felled trees or bark the tree is shedding, never stripped from a living trunk. Soak the bark pieces in tepid water for at least 12 hours, or up to three days, then heat and strain off the dye. Use at least half the fibre's weight in bark, up to an equal weight. For wool, hold the bath at about 60 °C for an hour and a half and leave the wool to cool in it overnight; for cotton or linen, keep it at a low simmer for at least an hour, then let it cool. Bark is rich in tannin and dyes without a mordant. On alum-mordanted wool it gives soft salmon or antique pinks to cinnamon and beige. Leaves: fresh leaves, from about the weight of the fibre up to four times it, are simmered in water for one to two hours. Alum-mordanted wool is simmered in the bath, with the leaves left in or strained out, for about an hour and left to soak overnight. The leaves dye yellow-green to bright green; early leaves at the start of summer give the brightest green."
+          "text" : "Bark: use bark from fallen branches, felled trees or bark the tree is shedding, never stripped from a living trunk. Soak the bark pieces in tepid water for at least 12 hours, or up to three days, then heat and strain off the dye. Use at least half the fibre's weight in bark, up to an equal weight. For wool, hold the bath at about 60 °C for an hour and a half and leave the wool to cool in it overnight; for cotton or linen, keep it at a low simmer for at least an hour, then let it cool. Bark is rich in tannin and dyes without a mordant. On alum-mordanted wool it gives soft salmon or antique pinks to cinnamon and beige. Leaves: fresh leaves, from about the weight of the fibre up to four times it, are simmered in water for one to two hours. Alum-mordanted wool is simmered in the bath, with the leaves left in or strained out, for about an hour and left to soak overnight. The leaves dye yellow-green to bright green; early leaves at the start of summer give the brightest green. Leaves: about 100 g of fresh leaves, a twig's worth from each of several trees, simmered for an hour and cooled, dyed 100 g of wool in about an hour's simmer and an overnight soak; the pale yellow bath gave a fairly drab colour on wool with 10% alum and a stronger yellow on wool with more alum, and a little soda ash (sodium carbonate) brightened it."
         },
         "months" : [
 
@@ -77714,7 +77785,7 @@
 
         ],
         "warnings" : [
-
+          "Soda ash (washing soda, sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes."
         ]
       },
       {
