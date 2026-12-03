@@ -4265,7 +4265,8 @@
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q38 craft from Plants For A Future, 'Laurus nobilis' (PFAF read. Both written. The 'antiseptic' wording in the strewing sentence left out (medical word). No hazards listed.)",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): dye, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
       "Cosmetics round 02/12/2026 (owner 02/12/2026: 'source species that might be good for essential or scented oils as well. and have a look for skin care uses'): cosmetics use written from pages naming this plant, each re-read 02/12/2026 (citations in the use's sources). Healing and medical claims on those pages left out. Balm card from Deanna Talerico, Homestead and Chill, 'How to Make Salve or Balms 101: Simple Flexible Recipe' (22/02/2023, https://homesteadandchill.com/make-salve-or-balms-recipe-101/) — balm card, a general method naming no plant (owner 02/12/2026: 'add the balm from now on every time we have an oil recipe'); bought essential oils, vitamin E and healing wording left out, retrieved 02/12/2026.",
-      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — craft (The dried leaves are kept with stored grain, beans and the like to protect them from weevils); cosmetics (Infused oil: pound or chop about 30 ml (2 heaped tablespoons) fresh bay leaves, put them in a clean, dry jar and cover with 250 ml (1 cup) e…; cards 'Bay leaf balm'). The entry was shipped before the uses feature, so it ships again."
+      "Other uses reviewed 02/12/2026 (owner 02/12/2026: 'ship', answering 'anything shippable?'): written uses — craft (The dried leaves are kept with stored grain, beans and the like to protect them from weevils); cosmetics (Infused oil: pound or chop about 30 ml (2 heaped tablespoons) fresh bay leaves, put them in a clean, dry jar and cover with 250 ml (1 cup) e…; cards 'Bay leaf balm'). The entry was shipped before the uses feature, so it ships again.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): craft gains Tammy Huynh's bay leaf wreath (Gardening Australia, 28/06/2024, Laurus nobilis) as a recipe card. Editing an existing use, so the entry stays shipped."
     ],
     "summary" : {
       "sources" : [
@@ -4280,9 +4281,10 @@
         "method" : {
           "sources" : [
             "Plants For A Future, 'Laurus nobilis' (Other Uses: 'the dried leaves protect stored grain, beans etc from weevils'), https://pfaf.org/user/Plant.aspx?LatinName=Laurus+nobilis, retrieved 27/11/2026 — restated",
-            "Plants For A Future, 'Laurus nobilis' (Other Uses: 'It is also a strewing herb because of its aromatic smell'), https://pfaf.org/user/Plant.aspx?LatinName=Laurus+nobilis, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Laurus nobilis' (Other Uses: 'It is also a strewing herb because of its aromatic smell'), https://pfaf.org/user/Plant.aspx?LatinName=Laurus+nobilis, retrieved 27/11/2026 — restated",
+            "Tammy Huynh, Gardening Australia (ABC), 'Leaf Wreath' (28/06/2024; names Laurus nobilis), https://www.abc.net.au/gardening/how-to/leaf-wreath/104034952, retrieved 03/12/2026 — restated"
           ],
-          "text" : "The dried leaves are kept with stored grain, beans and the like to protect them from weevils. The aromatic leaves were also used as a strewing herb."
+          "text" : "The dried leaves are kept with stored grain, beans and the like to protect them from weevils. The aromatic leaves were also used as a strewing herb. Fresh leaves threaded on a wire ring make a small kitchen wreath that dries as it hangs (see the recipe)."
         },
         "months" : [
 
@@ -4295,7 +4297,11 @@
           "text" : "Dried leaves."
         },
         "recipes" : [
-
+          {
+            "method" : "Craft wire; needle-nosed pliers; fresh bay leaves; jute string; a round jar. Wrap the wire round the jar and cut enough for a full circle plus about 5 cm of overlap. Bend one end back about 1 cm so the leaves can't slip off, then thread bay leaves onto the other end, several at a time, bunched tightly. When the circle is full, push the open end through the loop and bend it back to close the ring. Tie on a length of jute string and hang the wreath somewhere warm and dry: the leaves dry within a week. Pull off a leaf whenever you need one for cooking.",
+            "sourceURL" : "https://www.abc.net.au/gardening/how-to/leaf-wreath/104034952",
+            "title" : "Bay leaf wreath"
+          }
         ],
         "warnings" : [
 
@@ -7681,7 +7687,9 @@
       "Unripe fruit 21/11/2026 (owner, 21/11/2026: '1 yes', to 'add unripe green fruit, pickled, as an edible part?'): two records — PFAF 'Unripe fruits are pickled' and Ellen Zachos, Backyard Forager (as in edible parts), who ate it pickled several times; her verdict on the texture is carried in preparation. No recipe: her page gives none and advises against the pickle. Months +12: Zachos picks them 'mid-late June' (zone 6a, Pennsylvania), read with the same six-month shift as the ripe nuts (October → April) as December; the NZ Walnut Industry Group 'Other walnut recipes' page says for common walnut in NZ 'after the new year walnuts will be too well developed' for green-walnut recipes, which agrees for the genus. Not padded: the stage is short, and the skewer test in preparation decides.",
       "Other uses, sourced leads 27/11/2026: dye (hulls and leaves) from Jenny Dean, Wild Colour, 'One-year natural dyeing course at Ditchling Museum: 2nd session' (27/05/2018), 'Some Useful Garden Trees' (01/06/2010) and 'Results from walnut hulls' (31/01/2020), all written for Juglans spp. and so applying to every walnut in the catalogue (the same text on all three), re-read 27/11/2026; 'Colours of the Romans' (23/02/2015) re-read: only Pliny's brown hull dye for wool and hair, nothing beyond. The copper modifier in the courses is left out (no handling advice is given for it); the other Jenny Dean pages in the lead's '+27 more' were not given as URLs and were not read. Months left empty: Jenny Dean's harvest times are Northern Hemisphere and no New Zealand source dates a hull or leaf harvest for dyeing. Plants For A Future 'Juglans nigra' (Other Uses) re-read: brown dye from the leaves and stems that turns black in an iron pot, and green husks boiled for a yellow dye, added to this species only. Not used: brown dye from the nuts and bark (no method); husks made into charcoal as a filter, nut shells for jewellery (no method); tannin, timber and the herbicidal, insecticidal and compost uses (out of scope). Insect repellent leaves are asked, not written.",
       "Other uses reviewed 27/11/2026: shipped on the owner's rule of 27/11/2026 ('do they have solid evidence for uses? compare to the evidence in pinus genus if they have evidence ship if not keep draft'). Every use on this entry rests on at least two independent sources that give the part and the method, or on a Ngā Rauropi Whakaoranga record that cites at least two original accounts; uses resting on one source keep an entry a draft.",
-      "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q33 craft from Plants For A Future, 'Juglans nigra' (PFAF read. No quantities or steps given; none added.)"
+      "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q33 craft from Plants For A Future, 'Juglans nigra' (PFAF read. No quantities or steps given; none added.)",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): dye gains Catharine Ellis's 'Black Walnut Season' (Juglans nigra: one fresh nut, about 90 g, per 20 g fibre, at least double for dried nuts of about 30 g; mesh bag, simmer until the skin splits, slow heat, overnight; no mordant on protein fibre; ferrous afterbath; gather green) as a recipe card and harvest note. Not used: Long Ridge Natural Dyes (no author or date).",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): craft gains a hull ink from Alan Li 'How To Make Black Walnut Ink' (a dozen walnuts, hulls simmered about 3 hours just covered, strained through coffee filters, fridge) and Elaine Luther 'Making Walnut Ink from Black Walnut Hulls' (after Nick Neddo: simmered 2–3 hours, coffee filter, whole cloves, iron water 1 tablespoon per cup), as a recipe card. Left out: Luther's gelatin binder and Li's clove oil."
     ],
     "sourcingNote" : "",
     "summary" : {
@@ -7709,9 +7717,11 @@
             "Jenny Dean, Wild Colour, 'Some Useful Garden Trees' (01/06/2010), https://www.jennydean.co.uk/some-useful-garden-trees/, retrieved 27/11/2026 — restated (Juglans spp., hulls soaked for weeks then simmered, fibres simmered, cooled and repeated, fresh early-summer leaves can give deep browns)",
             "Jenny Dean, Wild Colour, 'Results from walnut hulls' (31/01/2020), https://www.jennydean.co.uk/results-from-walnut-hulls/, retrieved 27/11/2026 — restated (Juglans hulls fresh, dried and frozen, whole green walnuts, no mordant, vinegar to pH 4.5)",
             "Plants For A Future, 'Juglans nigra' (Other Uses: 'The green fruit husks can be boiled to provide a yellow dye'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
-            "Plants For A Future, 'Juglans nigra' (Other Uses: 'The dye turns black if it is prepared in an iron pot'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Juglans nigra' (Other Uses: 'The dye turns black if it is prepared in an iron pot'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
+            "Catharine Ellis, Natural Dye: Experiments and Results, 'Black Walnut Season' (11/09/2016; names Juglans nigra), https://blog.ellistextiles.com/2016/09/11/black-walnut-season/, retrieved 03/12/2026 — restated",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no walnut — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
           ],
-          "text" : "The hulls or leaves go into a dye bath with the wool, silk, cotton or linen; no mordant is needed. Green hulls used before they turn brown give rich deep browns, and dried hulls usually give paler browns. For the most colour the hulls are soaked in water for at least several weeks, then simmered to make the dye bath; whole green walnuts can also be left in hot water in a lidded container for about 4 weeks. Adding clear vinegar to the dye bath to about pH 4 to 4.5 deepens the browns on wool and silk. The fibres are simmered in the dye bath, left to cool and the process repeated several times for a deeper brown. Dried leaves tend to give yellow to tan, fresh leaves picked in early summer can give deep browns, and an alum-mordanted wool skein in the leaf bath gave a rich yellow. After dyeing, soaking in vinegar (acid), soda ash (alkali) or an iron modifier shifts the shade. The dye suits animal fibres best. Black walnut dye from the leaves and stems is brown and turns black if prepared in an iron pot, and the green fruit husks can be boiled to give a yellow dye."
+          "text" : "The hulls or leaves go into a dye bath with the wool, silk, cotton or linen; no mordant is needed. Green hulls used before they turn brown give rich deep browns, and dried hulls usually give paler browns. For the most colour the hulls are soaked in water for at least several weeks, then simmered to make the dye bath; whole green walnuts can also be left in hot water in a lidded container for about 4 weeks. Adding clear vinegar to the dye bath to about pH 4 to 4.5 deepens the browns on wool and silk. The fibres are simmered in the dye bath, left to cool and the process repeated several times for a deeper brown. Dried leaves tend to give yellow to tan, fresh leaves picked in early summer can give deep browns, and an alum-mordanted wool skein in the leaf bath gave a rich yellow. After dyeing, soaking in vinegar (acid), soda ash (alkali) or an iron modifier shifts the shade. The dye suits animal fibres best. Black walnut dye from the leaves and stems is brown and turns black if prepared in an iron pot, and the green fruit husks can be boiled to give a yellow dye. Gather the nuts green, newly fallen or about to fall: nuts that rot black on the ground give a damaged dye. Fresh nuts can be frozen for later."
         },
         "months" : [
 
@@ -7727,10 +7737,14 @@
           "text" : "Hulls (the outer green cases of the nuts) and leaves. The leaves and stems are also used."
         },
         "recipes" : [
-
+          {
+            "method" : "One fresh or frozen black walnut (about 90 g, still in its green husk) for every 20 g of wool or silk; at least twice as many if the nuts are dried (about 30 g each), which hold far less dye. No mordant is needed on wool or silk. Put the whole nuts in a mesh bag, cover with water and simmer until the outer skin splits and releases the soft husk. Let the bath cool a little, add the wetted fibre, leaving the bag of nuts in, and heat it slowly; keep it hot for several hours, then turn off the heat and leave the fibre in overnight. The longer it stays, the deeper the brown. An afterbath of iron (ferrous sulphate) dulls and deepens it.",
+            "sourceURL" : "https://blog.ellistextiles.com/2016/09/11/black-walnut-season/",
+            "title" : "Slow brown with whole nuts"
+          }
         ],
         "warnings" : [
-
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
         ]
       },
       {
@@ -7739,9 +7753,11 @@
           "sources" : [
             "Plants For A Future, 'Juglans nigra' (Other Uses: 'The leaves repel fleas and have been used as a strewing herb'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
             "Plants For A Future, 'Juglans nigra' (Other Uses: 'When rubbed on faces, walnut leaves are said to repel flies'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
-            "Plants For A Future, 'Juglans nigra' (Other Uses: 'They are also used as an insecticide against bed bugs; The ground up husks are also insecticidal'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Juglans nigra' (Other Uses: 'They are also used as an insecticide against bed bugs; The ground up husks are also insecticidal'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
+            "Alan Li, 'How To Make Black Walnut Ink' (02/10/2017), https://www.alanlidrawings.com/blog/2017/10/2/how-to-make-black-walnut-ink, retrieved 03/12/2026 — restated",
+            "Elaine Luther, 'Making Walnut Ink from Black Walnut Hulls' (26/10/2023; following Nick Neddo, The Organic Artist), https://www.elainelutherart.com/making-walnut-ink-from-black-walnut-hulls/, retrieved 03/12/2026 — restated; cup as NZ 250 ml"
           ],
-          "text" : "Insects are said to avoid the walnut tree. The leaves are rubbed on the face, said to repel flies. The leaves repel fleas and have been used as a strewing herb. The leaves are also used as an insecticide against bed bugs, and the ground husks are insecticidal."
+          "text" : "Insects are said to avoid the walnut tree. The leaves are rubbed on the face, said to repel flies. The leaves repel fleas and have been used as a strewing herb. The leaves are also used as an insecticide against bed bugs, and the ground husks are insecticidal. The green hulls also make a brown drawing ink (see the recipe)."
         },
         "months" : [
 
@@ -7750,12 +7766,18 @@
           "sources" : [
             "Plants For A Future, 'Juglans nigra' (Other Uses: 'The leaves repel fleas and have been used as a strewing herb'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
             "Plants For A Future, 'Juglans nigra' (Other Uses: 'When rubbed on faces, walnut leaves are said to repel flies'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
-            "Plants For A Future, 'Juglans nigra' (Other Uses: 'They are also used as an insecticide against bed bugs; The ground up husks are also insecticidal'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated"
+            "Plants For A Future, 'Juglans nigra' (Other Uses: 'They are also used as an insecticide against bed bugs; The ground up husks are also insecticidal'), https://pfaf.org/user/Plant.aspx?LatinName=Juglans+nigra, retrieved 27/11/2026 — restated",
+            "Alan Li, 'How To Make Black Walnut Ink' (02/10/2017), https://www.alanlidrawings.com/blog/2017/10/2/how-to-make-black-walnut-ink, retrieved 03/12/2026 — restated",
+            "Elaine Luther, 'Making Walnut Ink from Black Walnut Hulls' (26/10/2023; following Nick Neddo, The Organic Artist), https://www.elainelutherart.com/making-walnut-ink-from-black-walnut-hulls/, retrieved 03/12/2026 — restated; cup as NZ 250 ml"
           ],
-          "text" : "Leaves; the ground husks."
+          "text" : "Leaves; the ground husks. Green hulls, for ink."
         },
         "recipes" : [
-
+          {
+            "method" : "About a dozen black walnuts, gathered once the green hulls start to blacken. Wearing gloves, as the juice stains, slice through the hulls and take out the nuts (they are not used). Put the hulls in an old pot kept for this, just cover them with water, bring to a gentle boil and simmer on low for 2 to 3 hours, stirring now and then; longer gives a darker ink. Lift out the large pieces, strain the liquid through a fine sieve and then coffee filters, and bottle it in a clean, dark glass jar with a few whole cloves against mould; keep it in the fridge. It works with a dip pen or a cotton bud. For a darker ink, stir in a tablespoon of 'iron water' (rusty metal soaked in vinegar for a few days) per 250 ml.",
+            "sourceURL" : "https://www.alanlidrawings.com/blog/2017/10/2/how-to-make-black-walnut-ink",
+            "title" : "Black walnut hull ink"
+          }
         ],
         "warnings" : [
           "The plant has occasionally been known to cause skin irritation on contact."
@@ -7881,7 +7903,8 @@
     ],
     "plannedUses" : [
       "dye",
-      "craft"
+      "craft",
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -7966,7 +7989,10 @@
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): fibre, craft, cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
       "Play dough 02/12/2026 (owner 02/12/2026: play dough 'can go in each plant that has a fun colour for playdough and is edible', then '1 yes' to a round searching for play-dough pages that name each plant): craft use with three recipe cards — Ruth Grimes, Playdough Activities (UK), 'Blackberry playdough recipe - making natural dyes from plants' (19/08/2017; 'blackberries', species not named) (burgundy pink, blended raw berries, cooked dough); Anna Ranson, The Imagination Tree (UK), 'Blackberry Play Dough Recipe' (14/08/2024; 'fresh blackberries', species not named) (deep pinky purple, crushed berries in a no-cook dough, 'lasts for months'); LittleLife (UK), 'Little Explorers: Foraging for Blackberry Playdough' (15/09/2016; 'blackberries', species not named) (vibrant purple from squeezed juice). US cups converted (1 cup ≈ 240 ml). Not used: LittleLife's hair-dye and folklore lines (a cure claim), Learning4Kids' version (bought jam), and pages giving only a colour line (Penny Pinchin' Mom, Sun Hats & Wellie Boots). Blackberry pages name no species; the entry is the aggregate. Months [] (no NZ source dates the fruit for this use). Draft (written use awaits the use review).",
       "Play-dough warning 02/12/2026 (owner 02/12/2026: 'sure', asked whether to add a salt warning): National Poisons Centre (NZ), 'Poisoning Issues in Child Care Facilities' — Playdough, https://poisons.co.nz/articles-and-info/poisoning-issues-specific-to-young-children/view/poisoning-issues-in-child-care-facilities/, retrieved 02/12/2026 — restated ('As little as 10 g of home made playdough (50% salt) would require medical assessment'; lower-salt advice); Pet First Aid & Training (petfat.co.nz), 'Poisons - Food Items' handout, as hosted by Titahi Bay Canine Obedience, https://www.tbcoc.org.nz/wp-content/uploads/2025/07/Pet-Poisons_compressed.pdf, retrieved 02/12/2026 — restated ('Play Dough – homemade | Salt | Kidney damage, seizures, coma, death'; vet and National Poison Centre 0800 764 766).",
-      "Other uses reviewed 02/12/2026: dye use and craft use (play dough) (3 recipe cards) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature)."
+      "Other uses reviewed 02/12/2026: dye use and craft use (play dough) (3 recipe cards) reviewed and shipped (owner 02/12/2026: 'ship', answering 'any shippable?' with this entry among the five listed; it was shipped before the uses feature).",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): dye gains two Fibershed recipe cards (Edible East Bay, 09/08/2014, names Rubus fruticosus; no individual author, added on the owner's 'add all you can'): berries 113 g to 113 g alum fabric, 82 °C, pinks to blue-grey, iron to darken; leaves and stems steeped overnight, 82 °C, alum yellow, iron grey-green. Left out: the cream of tartar in the premordant. Sewing Café Lancaster (no author) calls the berry colour fugitive — written as 'said to fade'.",
+      "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): new fibre use from Gary, Jack Raven Bushcraft 'Bramble Cordage' (young green five-sided stems peeled into five fibres, thorns rubbed off, 2-ply cord; late spring to early summer only). The page says 'brambles' (in Britain, the blackberry). One page, on the owner's word; blackberry is a pest, so cutting canes is fine.",
+      "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next batch'). New written use: fibre (Jack Raven Bushcraft)."
     ],
     "sourcingNote" : "Owed the sting in the spray warning: the spray window is summer to autumn, which is picking season. Evidence is in this entry's sources; the sentence is a person's to write.",
     "summary" : {
@@ -7981,9 +8007,11 @@
         "kind" : "dye",
         "method" : {
           "sources" : [
-            "Jenny Dean, 'Anglo-Saxon mordants' (12/07/2011), https://www.jennydean.co.uk/anglo-saxon-mordants/, retrieved 27/11/2026 — restated"
+            "Jenny Dean, 'Anglo-Saxon mordants' (12/07/2011), https://www.jennydean.co.uk/anglo-saxon-mordants/, retrieved 27/11/2026 — restated",
+            "Fibershed, 'Fibershed Recipes', Edible East Bay (09/08/2014; names Rubus fruticosus; no individual author), https://edibleeastbay.com/2014/08/09/fibershed-recipes/, retrieved 03/12/2026 — restated; ounces converted",
+            "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no blackberry — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated"
           ],
-          "text" : "Used as a tannin mordant before dyeing. Simmer leaves and twigs, in a weight equal to the dry fibre, in water for about an hour to extract the tannin and strain off the liquid. Add the fibre, simmer for about 45 minutes and leave it to cool overnight in the liquid."
+          "text" : "Used as a tannin mordant before dyeing. Simmer leaves and twigs, in a weight equal to the dry fibre, in water for about an hour to extract the tannin and strain off the liquid. Add the fibre, simmer for about 45 minutes and leave it to cool overnight in the liquid. The berries and the leaves and stems are also dyes in their own right (see the recipes); the berry colour is said to fade."
         },
         "months" : [
 
@@ -7996,10 +8024,19 @@
           "text" : "Leaves and twigs (shoots)."
         },
         "recipes" : [
-
+          {
+            "method" : "113 g of fabric mordanted with alum; 113 g of blackberries. Soak the fabric in water for at least an hour. Crush the berries and put them in a dye pot with enough water to cover the fabric; bring to a simmer, about 82 °C, and simmer 20 to 30 minutes until the water is a dark purple-blue, then strain. Add the fabric, bring back to a simmer for 20 to 30 minutes and take it out (leave cotton, linen or hemp in overnight or for a day or two). The berries give pinks, lavenders and dark blue-greys depending on the mordant; for a darker shade, stir a little iron into the bath and steep the fabric 15 minutes to overnight. Wash with a pH-neutral soap, rinse and dry.",
+            "sourceURL" : "https://edibleeastbay.com/2014/08/09/fibershed-recipes/",
+            "title" : "Berry pinks to blue-grey"
+          },
+          {
+            "method" : "113 g of fibre mordanted with alum; 113 g of blackberry leaves and stems, chopped. Soak the fibre for at least an hour. Cover the leaves and stems with water, leave them to steep overnight, then simmer at about 82 °C for 30 minutes until the water is yellow-green (steep overnight again for darker colours) and strain. Add the wet fibre, simmer 15 to 20 minutes until light green, or steep overnight for darker. Alum gives a vibrant yellow; iron, as a mordant or afterbath, a steely grey-green. Wash with a pH-neutral soap, rinse and dry.",
+            "sourceURL" : "https://edibleeastbay.com/2014/08/09/fibershed-recipes/",
+            "title" : "Leaf and stem yellow"
+          }
         ],
         "warnings" : [
-
+          "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
         ]
       },
       {
@@ -8042,6 +8079,30 @@
         ],
         "warnings" : [
           "Home-made play dough is very salty, far saltier than most bought play dough: as little as 10 g of a dough that is half salt needs a doctor's check if swallowed, so watch small children with it and use a lower-salt recipe where you can. It is poisonous to pets too, as the salt can cause kidney damage, seizures, coma and death: keep it, and anything made from it, away from dogs. If someone swallows some, call the National Poisons Centre on 0800 764 766; take an animal that has eaten it to the nearest vet."
+        ]
+      },
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Gary, Jack Raven Bushcraft, 'Bramble Cordage' (05/06/2018; 'brambles'), https://www.jackravenbushcraft.co.uk/bramble-cordage/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "The five-sided young canes each give up to five strips of fibre. Holding the top of a cane, start a cut on one side at the bottom with a knife, then peel the strip up the length of the cane by hand, taking care at side shoots. Rub off the thorns. Use the strip as it is, or twist it into a two-ply cord."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Gary, Jack Raven Bushcraft, 'Bramble Cordage' (05/06/2018; 'brambles'), https://www.jackravenbushcraft.co.uk/bramble-cordage/, retrieved 03/12/2026 — restated"
+          ],
+          "text" : "Young, bright green canes, in late spring and early summer; later the outer skin is too hard to peel."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Wear gloves: the canes are thorny."
         ]
       }
     ],
