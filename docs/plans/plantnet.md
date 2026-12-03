@@ -1,13 +1,67 @@
-# Plan: suggest a plant from a photo with Pl@ntNet
+# Plan: suggest a plant from a photo (two on-device models)
 
-**Status:** draft, 26/11/2026. Nothing built. Waiting on the owner's answers to the open
-questions at the end.
+**Status:** superseded 04/12/2026 by *Chosen design* below (two local models, no Pl@ntNet API).
+Written 26/11/2026.
 
 **History.** `docs/plans/ai-search.md` records "No photo identification" (owner, 16/10). The owner
 asked for this plan on 26/11/2026, which reverses that call for plants only, on the condition that
 the app warns hard that a photo match is not a trusted ID. Owner, 26/11: if this plan goes ahead,
 the "no photo identification" constraint in `ai-search.md` is dropped (edit that plan when this
 one is approved).
+
+## Chosen design (owner, 04/12/2026)
+
+**Status:** design settled after the bake-off (`docs/model-bakeoff.md`); not built. This replaces the
+Pl@ntNet-API design further down, which is kept for the record: the identifier now runs two local
+models on the phone, needs no API key and works offline once downloaded. The safety rules in the
+next section still apply in full.
+
+**Models.** BioCLIP 2 (MIT; open-set, chooses among the NZ wild species list) and the University of
+Waikato's Aotearoa Species Classifier, the small model of release `model-small-onnx-fp32-384-v1.0`
+(14,991 NZ species, CC BY-NC 4.0, trained on data downloaded 30/08/2023). The Nov 2026 Waikato model is
+not used until it is tested on photos it was not trained on. CC BY-NC means the app must stay free (no
+ads, purchases or paid tier); credit both on the About screen.
+
+**Rule** (all photos in one request are scored together, scores averaged over 1–3 photos):
+1. **Shared list:** species in both models' top 3, ranked by the geometric mean of their two scores;
+   drop any scoring under 0.2.
+2. **Fallback, only when the shared list is empty:** BioCLIP 2's top 5, if its top score clears the
+   threshold for what that top guess is — mushrooms 0.95, plants 0.8, seaweed 0.8. Waikato never
+   answers alone (alone it was wrong 1 time in 3 and named a death cap as porcini).
+3. **Otherwise:** "No confident match. Work through the identification text and lookalikes in the
+   guide", with buttons to search and browse. No weak guesses.
+4. **Danger always shows:** any "Do not eat" species either model has in its top 5 is listed with
+   the red warning, whatever its score, and every listed species that has a poisonous lookalike card
+   opens at its lookalike cards.
+
+Bake-off numbers for rules 1–3 (4,437 photos, one photo each): a list for about 83% of photos, the
+right species on it about 93% of the time, 22 of 500 non-guide plants given a guide entry, and two
+do-not-eat plants with toxic seeds (blue morning glory, broad-leaved sweet pea) listed only as
+edibles, both caught by rule 4. Thresholds are settings, tuned after the owner tries it on real
+plants. Multi-photo averaging is not yet measured.
+
+**Where it opens:** a "Suggest from a photo" button on the **Field guide** tab and on the **In season**
+tab. From In season, out-of-season matches move below the in-season ones with an "Out of season"
+label (a plant can be found outside its harvest window, so they are never hidden).
+
+**Screens:** full-page warning every time the identifier opens ("I understand — this is not an
+identification"; no "don't show again"); capture of 1–3 photos; results headed "Possible matches",
+no percentages, the fixed banner "Not an identification. Check the page and every lookalike. Do not
+eat anything you are not 100% sure of."; any mushroom in the results adds "Mushrooms cannot be
+identified from a photo. Many deadly species look like edible ones — check spore print, gills, ring
+and volva on the page." Nothing is saved to Finds or the map (owner: not needed).
+
+**Getting the models:** an optional download the first time the identifier opens (Wi-Fi suggested),
+then fully offline. Both models are converted to Core ML on the Mac (BioCLIP 2's NZ name embeddings,
+with the blank ones recomputed, ship as a small file beside it) and hosted as a release on the
+ForageNZ GitHub, with credits and a checksum the app verifies; the makers' pages stay the source.
+Size to measure after conversion (roughly 160 MB + 300–600 MB before quantising).
+
+**Next steps:** (1) measure 2–3-photo averaging and the chosen thresholds in the bake-off tool;
+(2) convert both models to Core ML and check they give the same answers as on the Mac; (3) build the
+matcher and rules with unit tests on recorded model outputs; (4) screens and copy, owner reviews the
+wording; (5) owner tries it on real plants, including the hemlock / wild carrot / cow parsley,
+tutu / elderflower and foxglove / dock pairs.
 
 ## ⚠️ The rule this has to fit: a photo match is never an identification
 

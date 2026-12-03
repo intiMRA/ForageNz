@@ -58,10 +58,27 @@ USER_AGENT = "ForageNZ-bakeoff/1.0 (offline field-guide research script)"
 MUSHROOM_CLASSES = {50814, 152032}
 LABEL_SETS = ("all", "field")
 
+# BioCLIP 2.5 Huge (MIT, ViT-H/14, 2026) ships no species embeddings yet, so they are built here
+# from BioCLIP 2's TreeOfLife-200M names for the same NZ species. Its training set is TreeOfLife-200M
+# plus 19M images of unstated date, so some test photos may be in its training data: treat its
+# numbers as an upper bound.
+BIOCLIP25 = "hf-hub:imageomics/bioclip-2.5-vith14"
 MODELS = {
     "bioclip2": "hf-hub:imageomics/bioclip-2",
     "bioclip1": "hf-hub:imageomics/bioclip",
+    # University of Waikato's Aotearoa Species Classifier, the small model the mobile apps use
+    # (release model-small-onnx-fp32-384-v1.0, 14,991 NZ species, CC BY-NC 4.0). Trained on GBIF
+    # research-grade NZ data downloaded 30/08/2023 (Frank et al., PMC12315217), so the test photos
+    # (after CREATED_AFTER) are not in its training data. The Nov 2026 model is not used: it was
+    # trained on the same iNaturalist photos this test uses.
+    "bioclip25": BIOCLIP25,
+    "waikato": "https://github.com/Waikato/aotearoa-species-classifier/releases/download/"
+               "model-small-onnx-fp32-384-v1.0/species_classifier_fp32_384_384.onnx",
 }
+WAIKATO_LABELS = ("https://raw.githubusercontent.com/Waikato/aotearoa-species-classifier/main/"
+                  "wit-app/assets/labels/species_14991_metadata.json")
+WAIKATO_SHA256 = "1905b995f53f58cfab8c611c388ff670bab2dcb5019e8cceec0937e9f0291e68"
+WAIKATO_TEMPERATURE = 1.3034  # wit-app/lib/globals.dart, per the release notes
 EDIBLE = {"straightforward", "careRequired"}
 DANGER = {"doNotEat"}
 
@@ -253,8 +270,15 @@ def cmd_fetch(_args) -> None:
 
 def gbif_accepted(name: str) -> str | None:
     """GBIF backbone accepted species name for a name the model's label list lacks."""
-    r = session.get("https://api.gbif.org/v1/species/match", params={"name": name, "rank": "SPECIES"},
-                    timeout=60)
+    for attempt in range(3):
+        try:
+            r = session.get("https://api.gbif.org/v1/species/match",
+                            params={"name": name, "rank": "SPECIES"}, timeout=60)
+            break
+        except requests.RequestException:
+            time.sleep(5 * (attempt + 1))
+    else:
+        raise RuntimeError(f"GBIF unreachable for {name}; re-run to continue (lookups so far are cached)")
     if r.status_code != 200:
         return None
     m = r.json()
@@ -272,7 +296,11 @@ def build_label_map(model_names: set[str], labels: list[dict]) -> dict[str, list
         key = fold(t["name"])
         if key not in model_names:
             if key not in synonyms:
-                accepted = gbif_accepted(t["name"])
+                try:
+                    accepted = gbif_accepted(t["name"])
+                except RuntimeError:
+                    cache_file.write_text(json.dumps(synonyms, indent=1))
+                    raise
                 synonyms[key] = fold(accepted) if accepted else None
                 time.sleep(0.2)
             key = synonyms[key]
@@ -310,7 +338,137 @@ def repair_blank_embeddings(clf, keep: list[bool]) -> int:
     return len(todo)
 
 
+def waikato_preprocess(path: Path):
+    """The mobile apps' preprocessing (release notes): EXIF orientation, shorter edge to 416 px
+    (antialiased bilinear), centre 384 x 384 crop, (x / 255 - 0.5) / 0.5, NCHW RGB float32."""
+    import numpy as np
+    from PIL import Image, ImageOps
+    img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+    w, h = img.size
+    scale = 416 / min(w, h)
+    img = img.resize((round(w * scale), round(h * scale)), Image.BILINEAR, reducing_gap=None)
+    w, h = img.size
+    left, top = (w - 384) // 2, (h - 384) // 2
+    img = img.crop((left, top, left + 384, top + 384))
+    arr = (np.asarray(img, dtype=np.float32) / 255.0 - 0.5) / 0.5
+    return arr.transpose(2, 0, 1)
+
+
+def cmd_run_waikato(args) -> None:
+    """Closed-set run: animal classes are masked, since the identifier would never offer them."""
+    import hashlib
+    import numpy as np
+    import onnxruntime as ort
+
+    folder = CACHE / "waikato"
+    folder.mkdir(exist_ok=True)
+    model_path, labels_path = folder / "model14991.onnx", folder / "meta14991.json"
+    for url, path in ((MODELS["waikato"], model_path), (WAIKATO_LABELS, labels_path)):
+        if not path.exists():
+            path.write_bytes(session.get(url, timeout=600).content)
+    assert hashlib.sha256(model_path.read_bytes()).hexdigest() == WAIKATO_SHA256, "model file changed"
+
+    meta = json.loads(labels_path.read_text())
+    classes = [meta[str(i)] for i in range(len(meta))]
+    names = [fold(c["scientific_name"]) for c in classes]
+    allowed_kingdoms = {"Plantae", "Fungi", "Chromista"}
+    if args.labels == "field":
+        print("  note: the Waikato label metadata has no class rank, so 'field' equals 'all' here")
+    mask = np.array([c["kingdom"] in allowed_kingdoms for c in classes])
+    labels = load_json("labels.json")
+    mapping = build_label_map(set(n for n, m in zip(names, mask) if m), labels)
+
+    sess = ort.InferenceSession(str(model_path), providers=["CoreMLExecutionProvider", "CPUExecutionProvider"])
+    inp = sess.get_inputs()[0].name
+    photos = [p for p in load_json("photos.json") if (PHOTOS / f"{p['obs']}.jpg").exists()]
+    results = []
+    for n, p in enumerate(photos, 1):
+        logits = sess.run(None, {inp: waikato_preprocess(PHOTOS / f"{p['obs']}.jpg")[None]})[0][0]
+        z = np.where(mask, logits / WAIKATO_TEMPERATURE, -np.inf)
+        probs = np.exp(z - z.max())
+        probs /= probs.sum()
+        merged = collections.defaultdict(float)
+        for i in np.argsort(-probs)[:25]:
+            merged[names[i]] += float(probs[i])
+        top = sorted(merged.items(), key=lambda x: -x[1])[:5]
+        results.append({"obs": p["obs"], "top": [{"name": k, "score": s, "taxa": mapping.get(k, [])} for k, s in top]})
+        if n % 200 == 0:
+            print(f"  {n}/{len(photos)}", end="\r")
+    print()
+    print(f"waikato: {int(mask.sum())} plant, fungus and chromist classes of {len(classes)}; "
+          f"{sum(len(v) for v in mapping.values())} NZ species choosable")
+    save_json(f"results-waikato-{args.labels}.json", {"model": f"waikato ({args.labels} labels)",
+                                                       "repaired": 0, "mapping": dict(mapping), "results": results})
+
+
+def cmd_run_bioclip25(args) -> None:
+    import open_clip
+    import torch
+    import torch.nn.functional as F
+    from PIL import Image
+    from bioclip import TreeOfLifeClassifier
+    from bioclip.predict import OPENA_AI_IMAGENET_TEMPLATE
+
+    device = "mps" if torch.backends.mps.is_available() else "cpu"
+    tol = TreeOfLifeClassifier(model_str=MODELS["bioclip2"], device="cpu")  # for its names only
+    data = tol.get_label_data()
+    model_species = data["species"].fillna("").map(fold)
+    labels = label_subset(load_json("labels.json"), args.labels)
+    mapping = build_label_map(set(model_species), labels)
+    keep = (model_species.isin(set(mapping)) & ~data["kingdom"].isin(["Animalia", "Metazoa"])).tolist()
+    rows = [i for i, k in enumerate(keep) if k]
+    del tol
+
+    model, _, preprocess = open_clip.create_model_and_transforms(BIOCLIP25)
+    tokenizer = open_clip.get_tokenizer(BIOCLIP25)
+    model = model.to(device).eval()
+    emb_file = CACHE / f"bioclip25-text-{args.labels}.pt"
+    names = [fold(data["species"][i]) for i in rows]
+    if emb_file.exists():
+        txt = torch.load(emb_file)
+    else:
+        full = TreeOfLifeClassifier(model_str=MODELS["bioclip2"], device="cpu").txt_names
+        feats = []
+        with torch.no_grad():
+            for n, i in enumerate(rows, 1):
+                taxa, common = full[i]
+                name = " ".join(x for x in taxa if x) + (f" with common name {common}" if common else "")
+                tok = tokenizer([tpl(name) for tpl in OPENA_AI_IMAGENET_TEMPLATE]).to(device)
+                f = F.normalize(model.encode_text(tok), dim=-1).mean(0)
+                feats.append((f / f.norm()).cpu())
+                if n % 500 == 0:
+                    print(f"  text {n}/{len(rows)}", end="\r")
+        txt = torch.stack(feats, 1)
+        torch.save(txt, emb_file)
+    txt = txt.to(device)
+    print(f"bioclip25/{args.labels}: {len(rows)} names")
+
+    photos = [p for p in load_json("photos.json") if (PHOTOS / f"{p['obs']}.jpg").exists()]
+    results = []
+    with torch.no_grad():
+        for i in range(0, len(photos), 16):
+            batch = photos[i:i + 16]
+            x = torch.stack([preprocess(Image.open(PHOTOS / f"{p['obs']}.jpg").convert("RGB")) for p in batch]).to(device)
+            img = F.normalize(model.encode_image(x), dim=-1)
+            probs = (model.logit_scale.exp() * img @ txt).softmax(dim=-1).cpu()
+            for j, p in enumerate(batch):
+                merged = collections.defaultdict(float)
+                vals, idx = probs[j].topk(25)
+                for v, k in zip(vals.tolist(), idx.tolist()):
+                    merged[names[k]] += v
+                top = sorted(merged.items(), key=lambda x: -x[1])[:5]
+                results.append({"obs": p["obs"], "top": [{"name": k, "score": s, "taxa": mapping.get(k, [])} for k, s in top]})
+            print(f"  {min(i + 16, len(photos))}/{len(photos)}", end="\r")
+    print()
+    save_json(f"results-bioclip25-{args.labels}.json", {"model": f"bioclip25 ({args.labels} labels)", "repaired": 0,
+                                                         "mapping": dict(mapping), "results": results})
+
+
 def cmd_run(args) -> None:
+    if args.model == "waikato":
+        return cmd_run_waikato(args)
+    if args.model == "bioclip25":
+        return cmd_run_bioclip25(args)
     import torch
     from PIL import Image
     from bioclip import Rank, TreeOfLifeClassifier
