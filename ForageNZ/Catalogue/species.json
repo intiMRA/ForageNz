@@ -27190,6 +27190,134 @@
   },
   {
     "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "commonName" : "Elephant's ear",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Alocasia brisbanensis' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/alocasia-brisbanensis/, retrieved 04/12/2026",
+        "Bay of Plenty Regional Council, 'Elephant's ear' (no author or date on the page), https://www.boprc.govt.nz/environment/pests/pest-plants/clump-forming/elephant-s-ear/, retrieved 04/12/2026 — restated",
+        "iNaturalist NZ research-grade wild observations of Alocasia brisbanensis (taxon 126965) by region, https://api.inaturalist.org/v1/observations?taxon_id=126965&place_id=6803&captive=false&quality_grade=research, retrieved 04/12/2026",
+        "Flora of New Zealand Online, weed profile 'Alocasia brisbanensis', https://nzflora.info/factsheet/Weed/Alocasia-brisbanensis.html, retrieved 04/12/2026 — restated"
+      ],
+      "text" : "Wetlands, streamsides and river systems, damp or wet waste ground, heavily disturbed shrubland and forest, damp open areas, regenerating old pasture, pine plantations, banks and roadsides, in frost-free places. Wild mainly in the North Island — most records from Auckland, Taranaki, the Wellington region, Waikato, the Bay of Plenty and Northland — with a few on the East Cape (Hicks Bay) and around Nelson."
+    },
+    "habitats" : [
+      "wetland",
+      "forest",
+      "shrubland",
+      "disturbed"
+    ],
+    "id" : "elephants-ear",
+    "identification" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Alocasia brisbanensis' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/alocasia-brisbanensis/, retrieved 04/12/2026",
+        "Bay of Plenty Regional Council, 'Elephant's ear' (no author or date on the page), https://www.boprc.govt.nz/environment/pests/pest-plants/clump-forming/elephant-s-ear/, retrieved 04/12/2026 — restated",
+        "Queensland Health Poisons Information Centre, 'Cunjevoi (Alocasia brisbanensis, Alocasia macrorrhizos)' (published 24/07/2023, last updated November 2024), https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/cunjevoi-alocasia-brisbanensis-alocasia-macrorrhizos, retrieved 04/12/2026 via r.jina.ai — restated",
+        "CSIRO, Australian Tropical Rainforest Plants, 'Alocasia brisbanensis' (© CSIRO 2020), https://apps.lucidcentral.org/rainforest/text/entities/alocasia_brisbanensis.htm, retrieved 04/12/2026 — restated",
+        "Weedbusters, 'Elephant ear', https://www.weedbusters.org.nz/all-about-weeds/weed-list/elephant-ear/, retrieved 04/12/2026 — restated"
+      ],
+      "text" : "A large, long-lived perennial forming dense stands 1–2 m tall, sometimes to 3 m, from a thick, fleshy rhizome; mature plants grow trunk-like stems with leaf scars, the lower part often lying along the ground for over 50 cm. Mature plants carry 4–5 large, shiny, leathery, dark green leaves, arrow-shaped and heart-shaped at the base, up to about 80 × 50 cm, with prominent veins, occasionally with white patches; the leaf stalk, longer than the blade, joins the leaf at its base. Seedlings' first leaves are shield-like, with the stalk joined inside the blade. Flowers small, creamy and fragrant, crowded on a spike up to 6 cm long inside a pale green, boat-shaped sheath up to 15 cm long, from January to April; fruit clustered red to orange berries about 1 cm across, each with 1–4 seeds."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "taro",
+        "howToTell" : "Elephant's ear is poisonous, raw or cooked: do not eat it. On a mature taro plant the leaf stalk joins the underside of the blade, well inside its edge, so the leaf looks like a shield; on a mature elephant's ear the stalk joins at the base of the leaf, where its two lobes meet. Elephant's ear seedlings also have shield-like first leaves, so judge only mature plants. Elephant's ear has a thick, trunk-like stem with leaf scars, often lying along the ground, shiny, leathery, arrow-shaped leaves up to about 80 × 50 cm, and clusters of scarlet to orange berries; taro is stemless, grows from an underground corm, and seldom flowers or fruits.",
+        "name" : "Taro",
+        "risk" : "edible",
+        "scientificName" : "Colocasia esculenta"
+      }
+    ],
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/126965",
+    "needsBookSource" : false,
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Dense stand of arrow-shaped leaves",
+        "credit" : "no rights reserved",
+        "fileName" : "elephants-ear-3.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/6031500"
+      },
+      {
+        "caption" : "Young plant with arrow-shaped leaves",
+        "credit" : "(c) Andy McKay, some rights reserved (CC BY)",
+        "fileName" : "elephants-ear-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/209384146"
+      },
+      {
+        "caption" : "Trunk-like stems with leaf scars on the ground",
+        "credit" : "no rights reserved",
+        "fileName" : "elephants-ear-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/29500002"
+      },
+      {
+        "caption" : "Red berries in the opened sheath",
+        "credit" : "(c) garywwilson, some rights reserved (CC BY)",
+        "fileName" : "elephants-ear-6.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/219676912"
+      }
+    ],
+    "plannedUses" : [
+
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Alocasia brisbanensis",
+    "sources" : [
+      "New entry 04/12/2026 (owner 04/12/2026: '1 yes' to building it as a draft): a poisonous, named lookalike of taro found in the taro owner link round, so it gets its own entry and cards both ways (lookalike rule). Draft for the owner's review.",
+      "NZ presence and origin 04/12/2026: naturalised — NZPCN biostatus 'Exotic', 'Year naturalised 1867', origin 'Celon? or Tahiti? Native in E. Australia, Tropical Asia', introduced as an ornamental; Flora of New Zealand Online 'Exotic' (classification only, no description; https://www.nzflora.info/factsheet/Taxon/Alocasia-brisbanensis.html, retrieved 04/12/2026); iNaturalist NZ 347 wild research-grade observations (by region: Auckland 100, Taranaki 69, Wellington 38, Waikato 36, Bay of Plenty 36, Northland 31, Manawatū–Whanganui 18; a few at Gisborne and Nelson by place name). On DOC's 2024 list of environmental weeds (NZPCN); Auckland and Northland RPMP sustained control (DOC Weeds); Bay of Plenty advisory pest (BOPRC). Name and iNaturalist common name 'Cunjevoi' as iNaturalist (taxon 126965) writes them; common name 'Elephant's ear' from BOPRC and NZPCN ('elephant's ears, aroid lily'). No NZTCS assessment (exotic).",
+      "Summary, habitat, identification 04/12/2026: New Zealand Plant Conservation Network, 'Alocasia brisbanensis' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/alocasia-brisbanensis/, retrieved 04/12/2026 (description 'stems growing along the soil surface over 50cm long; dense stands 1-2m tall … 4-5 arrow-shaped leaves 75x50 cm … creamy, fragrant, flowers … pale green sheath; fruit (1cm diameter) are red and fleshy'; habitat 'Wetlands, streamsides, river systems, heavily disturbed shrubland and forest, damp frost-free open areas, regenerating ex-pasture'; flowering January–April); Bay of Plenty Regional Council, 'Elephant's ear' (no author or date on the page), https://www.boprc.govt.nz/environment/pests/pest-plants/clump-forming/elephant-s-ear/, retrieved 04/12/2026 — restated ('up to 3m tall with a thick, fleshy rhizome'; 'Large, shiny, green, leathery, arrow-shaped leaves (80 x 50cm) with prominent veins'; spike 'up to 6cm long', bract 'up to 15cm long'; 'Scarlet to orange berries (10mm in diameter) contain 1–4 seeds'; 'Stems are trunk-like on mature plants, with leaf scars'; 'usually found in damp or wet waste areas, generally in frost free habitats'); Queensland Health Poisons Information Centre, 'Cunjevoi (Alocasia brisbanensis, Alocasia macrorrhizos)' (published 24/07/2023, last updated November 2024), https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/cunjevoi-alocasia-brisbanensis-alocasia-macrorrhizos, retrieved 04/12/2026 via r.jina.ai — restated ('shiny, dark green and fleshy … heart-shaped at the base'); CSIRO, Australian Tropical Rainforest Plants, 'Alocasia brisbanensis' (© CSIRO 2020), https://apps.lucidcentral.org/rainforest/text/entities/alocasia_brisbanensis.htm, retrieved 04/12/2026 — restated ('Petiole longer than the leaf blade'; 'First pair of leaves peltate'). Not used: DOC Weeds' 'flowers from November to February' (its description is automatically generated and disagrees with NZPCN and BOPRC).",
+      "Edible parts and preparation 04/12/2026: none. No trusted source records it eaten. Not used: NZPCN's 'Toxins in the tubers and rhizomes but can be removed through cooking' — one line with no source, contradicted by Queensland Health ('If any part of the plant is eaten or chewed, it can cause immediate pain') and CSIRO ('Fatal cases of poisoning have been reported in children'); records of Aboriginal processing of cunjevoi in Australia were found only on unsourced pages. PFAF check 04/12/2026: Plants For A Future, 'Alocasia brisbanensis', https://pfaf.org/user/Plant.aspx?LatinName=Alocasia+brisbanensis, retrieved 04/12/2026 — an empty page with no edible, hazard or other-use text.",
+      "Warnings 04/12/2026: Queensland Health Poisons Information Centre, 'Cunjevoi (Alocasia brisbanensis, Alocasia macrorrhizos)' (published 24/07/2023, last updated November 2024), https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/cunjevoi-alocasia-brisbanensis-alocasia-macrorrhizos, retrieved 04/12/2026 via r.jina.ai — restated ('If any part of the plant is eaten or chewed, it can cause immediate pain, burning sensation and swelling of the lips, tongue and mouth. A feeling of local numbness may follow. A few deaths have been reported in children who have eaten leaves or roots. The sap can be extremely irritating to the eyes.'; 'Seek urgent medical attention if lips or tongue become swollen or if there is difficulty breathing or swallowing.'); CSIRO, Australian Tropical Rainforest Plants, 'Alocasia brisbanensis' (© CSIRO 2020), https://apps.lucidcentral.org/rainforest/text/entities/alocasia_brisbanensis.htm, retrieved 04/12/2026 — restated ('This species is dangerous, the tissues contain sharp needles of oxalate and if chewed cause painful irritation, burning and swelling of the lips and tongue. Fatal cases of poisoning have been reported in children. Everist (1974).'); Bay of Plenty Regional Council, 'Elephant's ear' (no author or date on the page), https://www.boprc.govt.nz/environment/pests/pest-plants/clump-forming/elephant-s-ear/, retrieved 04/12/2026 — restated ('It is poisonous and avoided by stock'); Department of Conservation, DOC Weeds, 'Alocasia brisbanensis' (automatically generated description), https://weeds.doc.govt.nz/species/alocasia-brisbanensis, retrieved 04/12/2026 ('All parts of the plant contain calcium oxalate crystals and can cause irritation if eaten or handled').",
+      "Lookalikes 04/12/2026: taro — NZPCN 'Often confused with taro, Colocasia esculenta. Alocasia is easily separated as the petiole attaches to the base of the leaf, the petiole attaches to the under surface of the leaf in Colocasia esculenta.'; BOPRC 'Can be mistaken for Taro (Colocasia esculenta)'. Taro's side from New Zealand Plant Conservation Network, 'Colocasia esculenta' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/colocasia-esculenta/, retrieved 03/12/2026 (shield-like leaves, stalk 'attached well inside the leaf margin (peltate)'; 'Very variable, leaves and stalks can be white mottled, green, reddish or purple tinged to almost black') and Flora of New Zealand Online 'Colocasia esculenta' (stemless, from a tuber; seldom flowers) and Auckland Botanic Gardens 'Colocasia esculenta' ('seldom flowers and fruits even more rarely'). CSIRO's 'First pair of leaves peltate' is why the card says to judge mature plants only. BOPRC's 'smaller leaves on stalks with a reddish-purple tinge' for taro is not used as a test: NZPCN says taro's stalks may be green. No other named foraging confusion found.",
+      "Months [] 04/12/2026: not a food plant.",
+      "Non-food uses 04/12/2026: none recorded for NZ; the Australian medicinal uses are out of scope.",
+      "Photos 04/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2745) and picked by eye against the identification text (none of the 8 staged frames shows the trunk-like stem or the berries); credits and observation links on each photo.",
+      "Owner link round 04/12/2026: NZPCN 'Alocasia brisbanensis' (https://www.nzpcn.org.nz/flora/species/alocasia-brisbanensis/) — already the main source; no change. DOC Weeds 'Alocasia brisbanensis' (https://weeds.doc.govt.nz/species/alocasia-brisbanensis) — already a source; no change. Flora of New Zealand Online weed profile 'Alocasia brisbanensis' (https://nzflora.info/factsheet/Weed/Alocasia-brisbanensis.html) — its habitat list ('bank, dry, hill, lowland, margin, moist, open, pasture, riparian, roadside, sand, shrubland, slope…') adds banks and roadsides to the habitat; its description ('up to 3 m tall', leaves 'up to 75 cm long and 50 cm wide', 'scarlet berries about 1 cm across') agrees; its 'milky sap' (also BOPRC, Weedbusters) is not used against Queensland Health's 'The sap is clear', so sap colour is left out. Northland Regional Council 'Elephant's ear' (https://www.nrc.govt.nz/environment/weed-and-pest-control/pest-control-hub/plant/elephants-ear/) — Northland sustained control pest, 'avoided by stock as it is poisonous'; used for the summary. Biota of NZ 'Alocasia brisbanensis (F.M.Bailey) Domin' (https://biotanz.landcareresearch.co.nz/scientific-names/7314E60D-C6EB-4A10-9D76-ED17AD7706A5) — collections by land district; sheets checked on SCD: Gisborne CHR 649065 (Hicks Bay, Marae Road, 'Roadside', Field) adds the East Cape to the range and CHR 367416 (Snells Road, Ōpōtiki, 'Sandhill roadside') is inside the Bay of Plenty; Nelson CHR 646102 ('Growing in pine plantation') and CHR 118219 ('in grass along river banks') confirm Nelson; Canterbury CHR 535310 and CHR 517993 (Diamond Harbour) are 'Cultivated' and not used. Weedbusters 'Elephant ear' (https://www.weedbusters.org.nz/all-about-weeds/weed-list/elephant-ear/) — leaves 'occasionally have white patches', added to the identification and the taro card (leaf colour doesn't separate them); its 'Taro … has smaller leaves on long stalks with a reddish-purplish tinge' is not used as a test (taro's stalks may be green, NZPCN); its bract and spike sizes, which reverse BOPRC's, not used. Te Papa Collections Online 'Alocasia brisbanensis Domin' (https://collections.tepapa.govt.nz/object/2471534) — one specimen from Ashhurst, Manawatū–Whanganui, inside the range; no change. Auckland Council, Tiaki Tāmaki Makaurau 'Elephant's ear' (https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/alomac/) — 'Whole region — Sustained control'; 'You must not breed, distribute, release or sell elephant's ear within the Auckland region' (from 1 September 2022), used in the summary; 'Contact with the plant can cause skin and eye irritation' — an NZ source for the existing skin and eye warning; its similar species (arum lily, Italian arum, giant arrowhead) are not foraging confusions with a food plant here, so no cards.",
+      "Photo captions 04/12/2026: the owner's photos 5, 1 and 6 (added in the editor) captioned (owner 04/12/2026: 'ok'); the earlier note that no staged frame showed the stem or berries no longer holds."
+    ],
+    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 04/12/2026: '1 yes').",
+    "summary" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Alocasia brisbanensis' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/alocasia-brisbanensis/, retrieved 04/12/2026",
+        "Bay of Plenty Regional Council, 'Elephant's ear' (no author or date on the page), https://www.boprc.govt.nz/environment/pests/pest-plants/clump-forming/elephant-s-ear/, retrieved 04/12/2026 — restated",
+        "Department of Conservation, DOC Weeds, 'Alocasia brisbanensis' (automatically generated description), https://weeds.doc.govt.nz/species/alocasia-brisbanensis, retrieved 04/12/2026",
+        "Queensland Health Poisons Information Centre, 'Cunjevoi (Alocasia brisbanensis, Alocasia macrorrhizos)' (published 24/07/2023, last updated November 2024), https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/cunjevoi-alocasia-brisbanensis-alocasia-macrorrhizos, retrieved 04/12/2026 via r.jina.ai — restated",
+        "Auckland Council, Tiaki Tāmaki Makaurau, 'Elephant's ear' (pest search), https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/alomac/, retrieved 04/12/2026 — restated",
+        "Northland Regional Council, 'Elephant's ear', https://www.nrc.govt.nz/environment/weed-and-pest-control/pest-control-hub/plant/elephants-ear/, retrieved 04/12/2026 — restated"
+      ],
+      "text" : "A large, glossy-leaved plant from eastern Australia, grown as an ornamental and now a weed of damp, frost-free ground in the north, where it smothers native seedlings. Every part is poisonous, and it is often mistaken for taro. Elephant's ear is not native; it was recorded wild by 1867 and is on DOC's list of environmental weeds. Auckland and Northland control it as a pest, and in Auckland it may not be sold, bred or spread."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "Poisonous in every part. Chewing any of it causes immediate pain, burning and swelling of the lips, tongue and mouth; children have died after eating the leaves or roots. Get urgent medical help if the lips or tongue swell or there is difficulty breathing or swallowing.",
+      "The sap can badly irritate the eyes, and handling the plant can irritate the skin.",
+      "Often mistaken for taro. Check where the leaf stalk joins the leaf before picking any taro-like plant."
+    ]
+  },
+  {
+    "associations" : [
       {
         "entry" : "bluefoot-bolete",
         "kind" : "mycorrhizalPartner",
@@ -98120,13 +98248,15 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Nīkau",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated",
-        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated"
+        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated",
+        "Tipa, Rob. 'He Aitaka A Tāne – Nīkau a taste of the tropics', Te Karaka (Te Rūnanga o Ngāi Tahu), 17/07/2014, https://ngaitahu.iwi.nz/opportunities-and-resources/publications/te-karaka/aitaka-tane-plantsnikaua-taste-tropics/, retrieved 04/12/2026 — restated",
+        "Trees That Count, 'Nīkau palm' (no author or date on the page), https://treesthatcount.co.nz/native-trees/n%C4%ABkau-palm, retrieved 04/12/2026 — restated"
       ],
-      "text" : "The heart of the developing leaves (rito), raw or cooked; the young flower head, cooked; and the berries while still green."
+      "text" : "The heart of the developing leaves (rito), raw or cooked; the young flower head, cooked; and the berries while still green (not the ripe red ones, which are extremely hard)."
     },
     "group" : "greens",
     "habitat" : {
@@ -98142,9 +98272,11 @@
     "harvestEthics" : {
       "sources" : [
         "New Zealand Plant Conservation Network, 'Rhopalostylis sapida' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/, retrieved 03/12/2026",
-        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated"
+        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated",
+        "Tipa, Rob. 'He Aitaka A Tāne – Nīkau a taste of the tropics', Te Karaka (Te Rūnanga o Ngāi Tahu), 17/07/2014, https://ngaitahu.iwi.nz/opportunities-and-resources/publications/te-karaka/aitaka-tane-plantsnikaua-taste-tropics/, retrieved 04/12/2026 — restated",
+        "Motutapu Restoration Trust, 'Nīkau - Rhopalostylis sapida' (no author or date on the page), https://www.motutapu.org.nz/news/nikau---rhopalostylis-sapida, retrieved 04/12/2026 — restated"
       ],
-      "text" : "Be mindful when foraging. Take only what you need. Taking the heart kills the palm, which is why Māori did not commonly eat it."
+      "text" : "Be mindful when foraging. Take only what you need. Taking the heart kills the palm, which is why Māori did not commonly eat it. Nīkau grows very slowly: it takes 40–50 years to form a trunk and about 200 years to reach 10 m."
     },
     "id" : "nikau",
     "identification" : {
@@ -98171,16 +98303,22 @@
         "sourceURL" : "https://www.inaturalist.org/observations/335137528"
       },
       {
-        "caption" : "Ringed green trunk under the fronds",
-        "credit" : "(c) Michael Berardozzi, some rights reserved (CC BY)",
-        "fileName" : "nikau-2.heic",
-        "sourceURL" : "https://www.inaturalist.org/observations/183601528"
-      },
-      {
         "caption" : "Leaflets closely set along the frond",
         "credit" : "(c) Archie, some rights reserved (CC BY)",
         "fileName" : "nikau-3.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/329264998"
+      },
+      {
+        "caption" : "Young plant with leaflets pointing steeply upwards",
+        "credit" : "(c) zemlya, some rights reserved (CC BY)",
+        "fileName" : "nikau-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/373161724"
+      },
+      {
+        "caption" : "Young plant with long reddish leaf stalks from the base",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "nikau-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/193361949"
       }
     ],
     "plannedUses" : [
@@ -98189,26 +98327,34 @@
     "preparation" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated",
-        "Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated"
+        "Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated",
+        "Tipa, Rob. 'He Aitaka A Tāne – Nīkau a taste of the tropics', Te Karaka (Te Rūnanga o Ngāi Tahu), 17/07/2014, https://ngaitahu.iwi.nz/opportunities-and-resources/publications/te-karaka/aitaka-tane-plantsnikaua-taste-tropics/, retrieved 04/12/2026 — restated",
+        "Trees That Count, 'Nīkau palm' (no author or date on the page), https://treesthatcount.co.nz/native-trees/n%C4%ABkau-palm, retrieved 04/12/2026 — restated"
       ],
-      "text" : "Strip off the circular leaf bases until the soft, white inner heart is reached. Eat it raw or cooked; it is juicy, succulent and nutty. Early settlers sometimes pickled it in vinegar. Cook the immature flower head and eat it like cauliflower."
+      "text" : "Strip off the circular leaf bases until the soft, white inner heart is reached. Eat it raw or cooked; it is juicy, succulent and nutty. Early settlers sometimes pickled it in vinegar. Cook the immature flower head and eat it like cauliflower. The green berries have a slightly nutty flavour. The leaves were also used to wrap food for cooking."
     },
     "recipes" : [
-
+      {
+        "method" : "Written for canned or jarred hearts of palm (from palms such as coconut and peach palm); nīkau heart (rito), which is eaten raw, can take their place. Serves 2–4. 1 small shallot, sliced into thin rings; 30 ml (2 tablespoons) fresh lemon juice; 125 ml (½ cup) extra-virgin olive oil; 60 ml (¼ cup) chopped fresh herbs such as oregano, rosemary, sweet marjoram, thyme or tarragon; 5 ml (1 teaspoon) white wine vinegar; salt and freshly ground black pepper; 2 cans or jars of whole hearts of palm, drained, or the same amount of nīkau heart, cut on the diagonal into 5 cm pieces. Mix the shallot and lemon juice in a large bowl, season with salt and pepper and leave for 5 minutes. Stir in the oil, herbs and vinegar, add the hearts of palm and toss gently until coated. Season to taste and leave at room temperature for 10 minutes before serving.",
+        "sourceURL" : "https://www.masterclass.com/articles/hearts-of-palm-recipe",
+        "title" : "Marinated hearts of palm"
+      }
     ],
     "scientificName" : "Rhopalostylis sapida",
     "sources" : [
       "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
-      "NZ presence and origin 03/12/2026: endemic and common — Flora of New Zealand Online biostatus 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 6,174 wild research-grade observations (api.inaturalist.org, 03/12/2026). Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, as listed in the Flora bibliography; NZTCS database id 907). No regional at-risk listing on NZPCN. Name 'Rhopalostylis sapida' as iNaturalist (taxon 85274) writes it.",
+      "NZ presence and origin 03/12/2026: endemic and common — Flora of New Zealand Online biostatus 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 6,174 wild research-grade observations (api.inaturalist.org, 03/12/2026). Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, as listed in the Flora bibliography; NZTCS database id 907). NZPCN regional listings: Northland 2026 and Auckland 2025 Regionally Not Threatened (owner link round 04/12/2026). Name 'Rhopalostylis sapida' as iNaturalist (taxon 85274) writes it.",
       "Summary, habitat, identification 03/12/2026: Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated ('New Zealand's only native palm species'); Flora of New Zealand Online, 'Rhopalostylis sapida' (from Moore & Edgar 1970, Flora of New Zealand vol. II; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Rhopalostylis-sapida.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description; 'Flowering: Nov.–Apr.; Fruiting: Feb.–Nov.'); New Zealand Plant Conservation Network, 'Rhopalostylis sapida' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/, retrieved 03/12/2026 (distribution and habitat).",
-      "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated ('Young shoots a favourite food, cooked or raw (Taylor 1847; Kirk, in Taylor 1870; Colenso 1868a, 1868b; Best 1907, 1942). Excellent eating -juicy, succulent, nutty. As obtaining the heart meant killing the plant, not commonly used (Colenso 1880).' 'Rito sometimes pickled in vinegar by early settlers (Best 1942). Koata eaten, circular butts of leaves being stripped off until the soft, white, edible inner part is reached (Best 1902).'); Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated ('The hard berries were made into necklaces or eaten when green. The immature flower is edible and can be cooked and eaten like cauliflower. The heart of the developing leaves (called rito) can also be eaten raw, but taking the shoots kills the whole tree.'). Not used: DOC's 'The growing spikes can be taken from the tree about every eight months without killing it', which contradicts the sentence before it on the same page; Crowe's ripe-fruit 'bird shot' remark, known only from a search summary.",
+      "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Rhopalostylis sapida. Nīkau.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d, retrieved 03/12/2026 — restated ('Young shoots a favourite food, cooked or raw (Taylor 1847; Kirk, in Taylor 1870; Colenso 1868a, 1868b; Best 1907, 1942). Excellent eating -juicy, succulent, nutty. As obtaining the heart meant killing the plant, not commonly used (Colenso 1880).' 'Rito sometimes pickled in vinegar by early settlers (Best 1942). Koata eaten, circular butts of leaves being stripped off until the soft, white, edible inner part is reached (Best 1902).'); Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated ('The hard berries were made into necklaces or eaten when green. The immature flower is edible and can be cooked and eaten like cauliflower. The heart of the developing leaves (called rito) can also be eaten raw, but taking the shoots kills the whole tree.'). Not used: DOC's 'The growing spikes can be taken from the tree about every eight months without killing it', which contradicts the sentence before it on the same page; Crowe's ripe-fruit 'bird shot' remark, known only from a search summary (now reported in Te Karaka, owner link round 04/12/2026, and used there for the hard ripe berries).",
       "Warnings 03/12/2026: heart kills the palm (DOC; NRW Colenso 1880). Bowels: Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated ('betel nut, the seeds of which are used as a laxative. The centre shoots of nīkau can be used in the same way'); NRW also records the cooked pith 'slightly relaxing the bowels' (Brett's Guide 1883; Goldie 1904; Bell 1890). Written as a caution only; the medicinal use is out of scope. No toxicity claim found. Warning on DOC permission 03/12/2026: the wording already used on pikopiko, from Department of Conservation, 'Research and collection: Apply for permits', https://www.doc.govt.nz/get-involved/apply-for-permits/research-and-collection/ ('You must have permission from DOC if you want to collect samples or undertake research on public conservation land on any of the following:' … 'plants'), and Department of Conservation, 'The value of public conservation land: an ecosystem services assessment', p. 21 ('75 percent of total indigenous forestry'), both retrieved 15/11/2026.",
       "Months [] 03/12/2026: the heart can be taken at any time of year (no source dates it); the Flora gives flowering Nov–Apr and fruiting Feb–Nov, so between them the edible parts cover the whole year.",
       "PFAF check 03/12/2026: Plants For A Future, 'Rhopalostylis sapida' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Rhopalostylis+sapida, retrieved 03/12/2026 — the page has no edible, hazard or other-use text for this species.",
       "Lookalikes 03/12/2026: no named foraging confusion found (fruits_A research round); no card. Non-food uses (fronds for thatch, mats and baskets; NRW, DOC) noted in docs/plans/useful-plants.md.",
-      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
+      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo.",
+      "Owner link round 04/12/2026: NZPCN 'Rhopalostylis sapida' (https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/) — already a source; used now for the Northland and Auckland regional statuses (both Regionally Not Threatened) and the garden sentence in the summary ('Easy from seed', 'An excellent pot plant'); its note that the Chatham Islands palm 'is probably distinct … but further research is required' is not a described taxon, so the entry still covers it. Tipa, Rob, Te Karaka 'He Aitaka A Tāne – Nīkau a taste of the tropics' (https://ngaitahu.iwi.nz/opportunities-and-resources/publications/te-karaka/aitaka-tane-plantsnikaua-taste-tropics/) — used: the ripe red berries are 'extremely hard' (Crowe) for edible parts; green berries 'edible when they are young and green, with a slight nutty flavour' (Crowe) and 'Nīkau leaves were sometimes used to wrap food before it was cooked' for preparation; '40 to 50 years just to get off the ground before its trunk begins to form, and 200 years to reach 10 metres' for harvest ethics. Not used: the rito tasting of celery and coconut ('Some sources say'), and the medicinal pith (no medical claims). Trees That Count 'Nīkau palm' (https://treesthatcount.co.nz/native-trees/n%C4%ABkau-palm) — second record for the edible flower and green berries, the dense ripe berries and leaves for 'wrapping food'; its medicinal lines not used. Motutapu Restoration Trust 'Nīkau - Rhopalostylis sapida' (https://www.motutapu.org.nz/news/nikau---rhopalostylis-sapida) — 'lives to well over 200 years' backs the slow-growth line; 'edible green berries' and fronds for 'food preparation' agree with the above. Flora of New Zealand Online 'Rhopalostylis sapida' (https://www.nzflora.info/factsheet/taxon/Rhopalostylis-sapida.html) and Flora of New Zealand Series 'Rhopalostylis sapida H.Wendl. & Drude' (https://floraseries.landcareresearch.co.nz/taxa/9d8e5040-9e69-46b3-8fda-60f89534d9ff) — the same Moore & Edgar 1970 text, already used; its southern limit 'about Grey-mouth' on the west is older than NZPCN's Ōkārito, which stays; no change. Ngā Rauropi Whakaoranga 'Rhopalostylis sapida. Nīkau.' (https://rauropiwhakaoranga.landcareresearch.co.nz/names/6974d1a0-f44a-4a9c-a6d8-096e584be28d) — already a source; no change. Wikipedia 'Rhopalostylis sapida' (https://en.wikipedia.org/wiki/Rhopalostylis_sapida) — its points ('ripe berries are inedible', food wrapped in the leaves) are covered by the NZ pages above, which are used instead; not used. Auckland Botanic Gardens 'Rhopalostylis sapida 'Chatham Island'' (https://www.aucklandbotanicgardens.co.nz/plants-for-auckland/plants/rhopalostylis-sapida-chatham-island/) and Native coastal garden 'Rhopalostylis sapida' (https://nativecoastalgarden.co.nz/plant-finder/rhopalostylis-sapida/) — garden pages; growing advice only, covered by NZPCN; not used. Google search results page for 'Rhopalostylis sapida nz' — a search page, not a source; not used.",
+      "Recipe 04/12/2026 (owner 04/12/2026: '1 use'): MasterClass, 'Hearts of Palm Recipe: 5 Ways to Enjoy Hearts of Palm' (written by MasterClass, last updated 15/08/2022), https://www.masterclass.com/articles/hearts-of-palm-recipe, read via the Wayback Machine copy of 28/09/2022 (https://web.archive.org/web/20220928093039/https://www.masterclass.com/articles/hearts-of-palm-recipe) as the live page blocks this machine, retrieved 04/12/2026 — 'Marinated Hearts of Palm Recipe', restated, quantities converted to metric ('2-inch pieces' → 5 cm), 'Kosher salt' → salt. The page writes it for canned or jarred hearts of palm from 'coconut palm, juçara palm, açai palm, palmetto, and peach palm'; using nīkau heart is the owner's call, stated on the card, and rests on the NZ records of the rito eaten raw (NRW, DOC).",
+      "Shipped 04/12/2026 (owner 04/12/2026: '2 yes' to captioning the owner's photos 4 and 5, then 'then ship')."
     ],
-    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Department of Conservation, 'Nīkau palm: Native plants' (no author or date on the page), https://www.doc.govt.nz/nature/native-plants/nikau-palm/, retrieved 03/12/2026 — restated",
@@ -98216,7 +98362,7 @@
         "New Zealand Plant Conservation Network, 'Rhopalostylis sapida' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/, retrieved 03/12/2026",
         "Flora of New Zealand Online, 'Rhopalostylis sapida' (from Moore & Edgar 1970, Flora of New Zealand vol. II; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Rhopalostylis-sapida.html, retrieved 03/12/2026 — abbreviations spelled out, restated"
       ],
-      "text" : "New Zealand's only native palm. The heart of its developing leaves (rito) was a favoured Māori food, eaten raw or cooked, but because taking it kills the palm it was not commonly eaten. Nīkau is endemic, growing through the North Island, in the South Island south to Ōkārito in the west and Banks Peninsula in the east, and on the Chatham and Pitt Islands, and is Not Threatened (2023)."
+      "text" : "New Zealand's only native palm. The heart of its developing leaves (rito) was a favoured Māori food, eaten raw or cooked, but because taking it kills the palm it was not commonly eaten. Nīkau is endemic, growing through the North Island, in the South Island south to Ōkārito in the west and Banks Peninsula in the east, and on the Chatham and Pitt Islands, and is Not Threatened (2023). It is easy to grow from seed and makes an excellent pot plant."
     },
     "uses" : [
 
@@ -98233,7 +98379,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Taraire",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tarairi. Taraire.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/e124995b-bb40-445c-87c7-b62bfaca80ed, retrieved 03/12/2026 — restated",
@@ -98253,9 +98399,10 @@
     ],
     "harvestEthics" : {
       "sources" : [
-        "New Zealand Plant Conservation Network, 'Beilschmiedia tarairi' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tarairi/, retrieved 03/12/2026"
+        "New Zealand Plant Conservation Network, 'Beilschmiedia tarairi' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tarairi/, retrieved 03/12/2026",
+        "Tāne's Tree Trust, 'Taraire' species profile (no author or date on the page), https://www.tanestrees.org.nz/species-profiles/taraire/, retrieved 03/12/2026 — restated"
       ],
-      "text" : "Be mindful when foraging. Take only what you need."
+      "text" : "Be mindful when foraging. Take only what you need. The ripe fruit is an important food for kererū, which spread its seed through the forest."
     },
     "id" : "taraire",
     "identification" : {
@@ -98291,16 +98438,16 @@
         "sourceURL" : "https://www.inaturalist.org/observations/141669712"
       },
       {
-        "caption" : "Pale, bluish-white leaf underside",
-        "credit" : "(c) nick_goldwater, some rights reserved (CC BY)",
-        "fileName" : "taraire-3.heic",
-        "sourceURL" : "https://www.inaturalist.org/observations/198271157"
-      },
-      {
         "caption" : "Broad-crowned tree",
         "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
         "fileName" : "taraire-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/198855952"
+      },
+      {
+        "caption" : "Leaf underside with hairy midrib",
+        "credit" : "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+        "fileName" : "taraire-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/300372465"
       }
     ],
     "plannedUses" : [
@@ -98314,21 +98461,27 @@
       "text" : "Boil the berries. Roast or boil the kernels before eating them. The flesh is sweet but tastes strongly of turpentine."
     },
     "recipes" : [
-
+      {
+        "method" : "Written for tawa and taraire berries. Soak the berries in a bucket of water until the flesh washes off easily, about 2 weeks, then hose them clean and boil for 30 minutes. Dry them in the sun until they are as hard as gravel and store them in an airtight container; dried properly, they keep for many years. To eat, boil them again for 10–15 minutes; they will be a little slimy.",
+        "sourceURL" : "https://rongoanz.blogtown.co.nz/2009/11/20/perserving-tawa-taraire-berries/",
+        "title" : "Dried taraire berries for storing"
+      }
     ],
     "scientificName" : "Beilschmiedia tarairi",
     "sources" : [
       "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
-      "NZ presence and origin 03/12/2026: endemic — Flora of New Zealand Online 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 1,147 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, in the Flora bibliography; NZTCS id 825). No regional at-risk listing on NZPCN. Name as iNaturalist (taxon 399962) writes it.",
+      "NZ presence and origin 03/12/2026: endemic — Flora of New Zealand Online 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 1,147 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, in the Flora bibliography; NZTCS id 825). NZPCN regional listings: Northland 2026 and Auckland 2025 Regionally Not Threatened (owner link round 04/12/2026). Name as iNaturalist (taxon 399962) writes it.",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Beilschmiedia tarairi' (reproduced from Wright 1984, New Zealand Journal of Botany 22; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Beilschmiedia-tarairi.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description; units converted to cm); New Zealand Plant Conservation Network, 'Beilschmiedia tarairi' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tarairi/, retrieved 03/12/2026 (distribution and habitat).",
       "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tarairi. Taraire.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/e124995b-bb40-445c-87c7-b62bfaca80ed, retrieved 03/12/2026 — restated (''.. the pulp is sweet, but has too strong a taste of turpentine to be agreeable' (Taylor 1847)'; 'Large berries eaten when boiled (Kirk, in Taylor 1855). Large, plum-like fruit, fine-looking but not very gustable. Eaten especially by children (Colenso 1868a).'); Tāne's Tree Trust, 'Taraire' species profile (no author or date on the page), https://www.tanestrees.org.nz/species-profiles/taraire/, retrieved 03/12/2026 — restated ('the berries were eaten; the kernel after roasting or boiling'). The sources agree the fruit was eaten but give little detail; the evidence is thinner than for tawa. Not used: Meaning of Trees ('Early sources claimed taraire seeds were poisonous'), a blog that cites no source for the claim; Pest Free Kaipātiki 'Native plant of the month', no named author. King, Lake & Kerr 2013 (Manaaki Whenua) also list taraire among trees whose berries can be gathered.",
       "Warnings 03/12/2026: every source that mentions the kernel gives it roasted, boiled or steamed; none records it raw, so the warning says so. No toxicity statement found for taraire. Warning on DOC permission 03/12/2026: the wording already used on pikopiko, from Department of Conservation, 'Research and collection: Apply for permits', https://www.doc.govt.nz/get-involved/apply-for-permits/research-and-collection/ ('You must have permission from DOC if you want to collect samples or undertake research on public conservation land on any of the following:' … 'plants'), and Department of Conservation, 'The value of public conservation land: an ecosystem services assessment', p. 21 ('75 percent of total indigenous forestry'), both retrieved 15/11/2026.",
       "Months [11, 12, 1, 2] 03/12/2026: the Flora's fruiting months ('Fruiting: Nov.–Feb.'), which agree with Tāne's Tree Trust ('ripe in late spring to early summer'). NZPCN gives 'Fruiting March - November', probably counting unripe fruit; not used.",
       "PFAF check 03/12/2026: Plants For A Future, 'Beilschmiedia tarairi' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Beilschmiedia+tarairi, retrieved 03/12/2026 — the page has no edible, hazard or other-use text for this species.",
       "Lookalikes 03/12/2026: no named foraging confusion found; tawa (the other Beilschmiedia) is also eaten, and no source pairs either with karaka. No card.",
-      "Photos 03/12/2026: 4 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
+      "Photos 03/12/2026: 4 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo.",
+      "Recipe 04/12/2026: Rongoa New Zealand (rongoanz), 'Perserving Tawa & Taraire Berries' (Recipes – Kai, 20/11/2009), https://rongoanz.blogtown.co.nz/2009/11/20/perserving-tawa-taraire-berries/, retrieved 04/12/2026 — restated; the post gives no quantities. The comments under it are about tawa only and are not used here.",
+      "Owner link round 04/12/2026: NZPCN 'Beilschmiedia tarairi' (https://www.nzpcn.org.nz/flora/species/beilschmiedia-tarairi/) — already a source; used now for the Northland and Auckland regional statuses (both Regionally Not Threatened); its 'Fruiting March - November' is still not used (the Flora's Nov–Feb ripe window stays). Flora of New Zealand Online 'Beilschmiedia tarairi' (https://www.nzflora.info/factsheet/taxon/Beilschmiedia-tarairi.html) — already the main source; no change. Flora of New Zealand Series 'Beilschmiedia tarairi (A.Cunn.) Benth. & Hook.f. ex Kirk' (https://floraseries.landcareresearch.co.nz/taxa/94b28ac3-9157-4d3e-ae1a-6a9a32fdc742) — Allan 1961; its 'FT. 11-2' agrees with the months; no change. NZTCS 'Beilschmiedia tarairi' (https://nztcs.org.nz/nztcs-species/825) — Not Threatened, as already given; no change. Tāne's Tree Trust 'Taraire' (https://www.tanestrees.org.nz/species-profiles/taraire/) — already a source; used now for 'an important food for kereru which also spread the seed' in harvest ethics. Rongoa New Zealand 'Perserving Tawa & Taraire Berries' (https://rongoanz.blogtown.co.nz/2009/11/20/perserving-tawa-taraire-berries/) — used for the recipe card (line above). Meaning of Trees 'Taraire – Beilschmiedia tarairi' (https://meaningoftrees.com/2019/01/27/taraire-beilschmiedia-taraire/) — still not used: 'Early sources claimed taraire seeds were poisonous' names no source; the existing warning (kernel only roasted or boiled) already covers its point that they 'can be eaten safely after a period of roasting or boiling'. Wikipedia 'Beilschmiedia tarairi' (https://en.wikipedia.org/wiki/Beilschmiedia_tarairi) — its kererū and propagation points are covered by NZ pages; its 'Fruit ripen between March and November' follows NZPCN; not used. Leafland 'Buy Beilschmiedia tarairi (Taraire) Online NZ' (https://leafland.co.nz/plants/beilschmiedia-tarairi/) and Black Bridge Nurseries 'Beilschmiedia tarairi - Tarairi' (https://www.blackbridgenurseries.co.nz/product/beilschmedia-taraire/) — nursery pages; Leafland's berries that 'ripen in autumn' and its 'olive-green' leaves are not used against the Flora; nothing else new.",
+      "Shipped 04/12/2026 (owner 04/12/2026: '1 add' to 'caption it and ship?' for the owner's photo 5)."
     ],
-    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tarairi. Taraire.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/e124995b-bb40-445c-87c7-b62bfaca80ed, retrieved 03/12/2026 — restated",
@@ -98371,9 +98524,10 @@
     ],
     "harvestEthics" : {
       "sources" : [
-        "New Zealand Plant Conservation Network, 'Beilschmiedia tawa' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tawa/, retrieved 03/12/2026"
+        "New Zealand Plant Conservation Network, 'Beilschmiedia tawa' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tawa/, retrieved 03/12/2026",
+        "Tararua Tramping Club, 'In The Hills 2019-06' (no author on the page), https://ttc.org.nz/InTheHills/InTheHills2019-06, retrieved 04/12/2026 — restated"
       ],
-      "text" : "Be mindful when foraging. Take only what you need."
+      "text" : "Be mindful when foraging. Take only what you need. Tawa's fruit feeds kererū, which spread its seed through the forest."
     },
     "id" : "tawa",
     "identification" : {
@@ -98414,6 +98568,12 @@
         "credit" : "(c) Andy McKay, some rights reserved (CC BY)",
         "fileName" : "tawa-3.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/105879783"
+      },
+      {
+        "caption" : "Young tree with long, narrow, drooping leaves",
+        "credit" : "(c) Tom Beard, some rights reserved (CC BY)",
+        "fileName" : "tawa-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/261411675"
       }
     ],
     "plannedUses" : [
@@ -98427,18 +98587,30 @@
       "text" : "The ripe fruit is sweet with a slight turpentine flavour. For the kernels, put the berries in water and tread them to free the kernels, then steam the kernels for more than 12 hours (or for two days or more in a hāngī) and dry them; dried, they keep for a long time. To eat them, steam them again to soften them, or stone-boil and pound them. Kernels can also be roasted before a fire, when they pop. Kernels eaten soon after the first cooking need no more preparation."
     },
     "recipes" : [
-
+      {
+        "method" : "Written for tawa and taraire berries. Soak the berries in a bucket of water until the flesh washes off easily, about 2 weeks, then hose them clean and boil for 30 minutes. Dry them in the sun until they are as hard as gravel and store them in an airtight container; dried properly, they keep for many years. To eat, boil them again for 10–15 minutes; they will be a little slimy.",
+        "sourceURL" : "https://rongoanz.blogtown.co.nz/2009/11/20/perserving-tawa-taraire-berries/",
+        "title" : "Dried tawa berries for storing"
+      },
+      {
+        "method" : "From a tawa gatherer's comment under the Rongoa NZ post. Lay a sheet, frost cloth or newspaper under fruiting trees and collect the fallen berries daily over 2–4 weeks (peg the cloth down with wire if it is windy). Wash the berries and peel the flesh off the kernel. Eat the flesh fresh, or sun-dry it or bake it very slowly on very low heat, cool it and store it in brown paper bags or airtight containers; the dried flesh can flavour or sweeten teas. Soak the peeled kernels in water for 4–8 days, or just scrub them clean, then slow-roast them before eating. Soaked or roasted, they keep for some time.",
+        "sourceURL" : "https://rongoanz.blogtown.co.nz/2009/11/20/perserving-tawa-taraire-berries/",
+        "title" : "Dried tawa flesh and slow-roasted kernels"
+      }
     ],
     "scientificName" : "Beilschmiedia tawa",
     "sources" : [
       "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
-      "NZ presence and origin 03/12/2026: endemic — Flora of New Zealand Online 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 3,210 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, in the Flora bibliography; NZTCS id 6009). No regional at-risk listing on NZPCN. Name as iNaturalist (taxon 366613) writes it.",
+      "NZ presence and origin 03/12/2026: endemic — Flora of New Zealand Online 'Indigenous (Endemic)'; NZPCN 'Endemic'; iNaturalist NZ 3,210 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, in the Flora bibliography; NZTCS id 6009). NZPCN regional listings: Northland 2026, Auckland 2025 and Wellington 2025 Regionally Not Threatened (owner link round 04/12/2026). Name as iNaturalist (taxon 366613) writes it.",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Beilschmiedia tawa' (reproduced from Wright 1984, New Zealand Journal of Botany 22; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Beilschmiedia-tawa.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description; units converted to cm); New Zealand Plant Conservation Network, 'Beilschmiedia tawa' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/beilschmiedia-tawa/, retrieved 03/12/2026 (distribution and habitat).",
       "Edible parts and preparation 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Beilschmiedia tawa. Tawa.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/9bfff316-6aa5-4f25-ad3e-f9300362fbbf, retrieved 03/12/2026 — restated ('Seeds collected, steamed for food. Dried, the kernels kept a long time (Colenso 1868b, 1880).'; Taylor 1847 'very sweet, with a slight flavour of turpentine; the kernel, when cooked, is also eaten'; 'Pleasant tasting fruit (Servant 1973)'; Best 1908, 1942, 1903: 'Pulp not so pleasant. Turpentine flavour. Berries put in water, trampled, kernels steamed for more than 12 hours, dried. Steamed again when wanted, to soften, sometimes crushed. Berries could also be gathered and steamed in a hangi for 2 days or more … When required for food the dried kernels were stoneboiled and pounded. The kernels were sometimes roasted before a fire, and, when heated, explded with a popping sound.'; Makereti 1938 on eating freshly cooked berries straight away and soaking stored ones); Plants For A Future, 'Beilschmiedia tawa' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Beilschmiedia+tawa, retrieved 03/12/2026 ('Fruit - raw or cooked … A sweet taste when it is fully ripe. Seed - cooked … usually steamed and then dried, when it will store in good condition for several years'; Known Hazards 'None known'; Edibility Rating 2 of 5).",
       "Warnings 03/12/2026: the kernel is recorded only cooked, and Makereti 1938 (NRW) calls it 'very hard'. Alkaloids: NRW 'Isoboldine and other alkaloids isolated from the berries (Russell and Frazer 1969)', with no toxicity statement; the paper was not read, so the warning states the finding and no more. Warning on DOC permission 03/12/2026: the wording already used on pikopiko, from Department of Conservation, 'Research and collection: Apply for permits', https://www.doc.govt.nz/get-involved/apply-for-permits/research-and-collection/ ('You must have permission from DOC if you want to collect samples or undertake research on public conservation land on any of the following:' … 'plants'), and Department of Conservation, 'The value of public conservation land: an ecosystem services assessment', p. 21 ('75 percent of total indigenous forestry'), both retrieved 15/11/2026.",
       "Months [10, 11, 12, 1, 2] 03/12/2026: the Flora's fruiting months ('Fruiting: Oct.–Feb.'). NZPCN gives '(December-) January (-March)'.",
       "Lookalikes 03/12/2026: no named foraging confusion found. NRW's 'cooked in a hangi in the same way as karaka' compares methods, not plants; no card. Non-food uses (bird spears, paddles; bark infusion as a drink) noted in the plan only.",
-      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
+      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo.",
+      "Recipes 04/12/2026 (owner 04/12/2026: '2 sure', in the taraire round, to adding this post's tawa method here): Rongoa New Zealand (rongoanz), 'Perserving Tawa & Taraire Berries' (Recipes – Kai, 20/11/2009), https://rongoanz.blogtown.co.nz/2009/11/20/perserving-tawa-taraire-berries/, retrieved 04/12/2026 — the post's method, restated; and the comment by Tui Parker (23/11/2009) on the same page, restated ('peel the fruit/flesh off the berry … eat the flesh straight off the fruit … or … sun dry or slow slow bake the flesh on very low heat'; 'soak the peeled nuts in water for approximately 4-8days … or/ just scrub them clean … slow roast the nuts for eating'). Neither gives quantities. The kernel is still never eaten raw: both methods cook it (boiled, or slow-roasted, as NRW records roasting before a fire).",
+      "Owner link round 04/12/2026: NZPCN 'Beilschmiedia tawa' (https://www.nzpcn.org.nz/flora/species/beilschmiedia-tawa/) — already a source; used now for the regional statuses (Northland, Auckland, Wellington: Regionally Not Threatened); fruiting '(December-) January (-March)' still not used over the Flora. Flora of New Zealand Online 'Beilschmiedia tawa' (https://www.nzflora.info/factsheet/taxon/Beilschmiedia-tawa.html) and Flora of New Zealand Series 'Beilschmiedia tawa (A.Cunn.) Benth. & Hook.f. ex Kirk' (https://floraseries.landcareresearch.co.nz/taxa/0d1c8024-2226-4e17-b2b5-9c1b61a51033; Allan 1961 'FT. 10-2', agreeing with the months) — no change. Ngā Rauropi Whakaoranga 'Beilschmiedia tawa. Tawa.' (https://rauropiwhakaoranga.landcareresearch.co.nz/names/9bfff316-6aa5-4f25-ad3e-f9300362fbbf) — already the main food source; no change. Tararua Tramping Club 'In The Hills 2019-06' (https://ttc.org.nz/InTheHills/InTheHills2019-06) — 'distributed by large birds such as kererū', used in harvest ethics; its kernel processing ('extensive steaming, soaking, storing and more steaming then pounding') agrees with NRW; bark decoctions are medicinal, not used. Biota of NZ 'Beilschmiedia tawa (A.Cunn.) Benth. & Hook.f. ex Kirk' (https://biotanz.landcareresearch.co.nz/scientific-names/e8cd2202-3b4d-4b8d-a881-2ae10996183a) — collections by land district; the two Canterbury sheets (CHR 688816, CHR 616303) are from gardens, so the range is unchanged. Te Papa Collections Online 'tawa, Beilschmiedia tawa (A.Cunn.) Kirk' (https://collections.tepapa.govt.nz/taxon/10615) — taxon page listing specimens; no change. Wikipedia 'Beilschmiedia tawa' (https://en.wikipedia.org/wiki/Beilschmiedia_tawa) — its food account follows NRW, which is used instead; its kernels 'mixed with honey and mashed to form cakes' after European contact is not in an NZ source read here; not used. Canopy (Department of Conservation) 'Tawa' native seed catalogue (https://www.canopy.govt.nz/plant-and-grow/native-seed-catalogue/tawa) — seed germination and storage for growing; nothing for food; not used. Leafland 'Beilschmiedia tawa' (https://leafland.co.nz/plants/beilschmiedia-tawa/) — could not be read (bot check); nursery page; not used. Yates 'Taro Leaves' (https://www.yates.co.nz/spring-vegie-growing-challenge/this-year/2021/taro-leaves/) — about taro, not tawa; used on the taro entry.",
+      "Photo caption 04/12/2026: the owner's photo 4 captioned (owner 04/12/2026: '1 add caption')."
     ],
     "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
@@ -98463,7 +98635,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Common shield fern",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Polystichum richardii. Pikopiko. Shield fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/aad615c1-7f15-4410-83e8-37d166fffeff, retrieved 03/12/2026 — restated",
@@ -98487,7 +98659,8 @@
     ],
     "harvestEthics" : {
       "sources" : [
-        "Flora of New Zealand Online, 'Polystichum neozelandicum' (Brownsey & Perrie 2021, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Polystichum-neozelandicum.html, retrieved 03/12/2026 — abbreviations spelled out, restated"
+        "Flora of New Zealand Online, 'Polystichum neozelandicum' (Brownsey & Perrie 2021, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Polystichum-neozelandicum.html, retrieved 03/12/2026 — abbreviations spelled out, restated",
+        "New Zealand Plant Conservation Network, 'Polystichum neozelandicum subsp. neozelandicum' (de Lange, P.J., fact sheet, content continuously updated), https://www.nzpcn.org.nz/flora/species/polystichum-neozelandicum-subsp-neozelandicum/, retrieved 04/12/2026 — restated"
       ],
       "text" : "Be mindful when foraging. Take only what you need."
     },
@@ -98527,6 +98700,12 @@
         "credit" : "(c) Possums' End, some rights reserved (CC BY)",
         "fileName" : "shield-fern-3.heic",
         "sourceURL" : "http://naturewatch.org.nz/observations/6377258"
+      },
+      {
+        "caption" : "Fronds from above, with dark midribs",
+        "credit" : "(c) Ian Armitage, some rights reserved (CC BY)",
+        "fileName" : "shield-fern-4.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/2970817"
       }
     ],
     "plannedUses" : [
@@ -98545,7 +98724,7 @@
     "scientificName" : "Polystichum neozelandicum",
     "sources" : [
       "New entry 03/12/2026 (owner 03/12/2026: 'go in' to checking the missed wild fruits asked about 29/11/2026, then '1 yes' to building the eight that passed). Draft for the owner's review (owner 03/12/2026: 'all other new ones drafts').",
-      "NZ presence and origin 03/12/2026: endemic and common — Flora of New Zealand Online 'Indigenous (Endemic)'; iNaturalist NZ 1,519 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, '[Not threatened; Taxonomically indistinct]', in the Flora bibliography). NZPCN has no page under this name, so no regional listing was checked. Name 'Polystichum neozelandicum' as iNaturalist (taxon 405159) writes it; NRW and the University of Auckland use the old name P. richardii. Common name 'common shield fern' from Knox and the Flora's vernacular list (iNaturalist uses 'black shield fern').",
+      "NZ presence and origin 03/12/2026: endemic and common — Flora of New Zealand Online 'Indigenous (Endemic)'; iNaturalist NZ 1,519 wild research-grade observations. Status: Not Threatened (de Lange et al. 2024, NZTCS No. 43, '[Not threatened; Taxonomically indistinct]', in the Flora bibliography). NZPCN (pages for the two former subspecies, which the Flora no longer recognises) gives Regionally Not Threatened in Auckland (2025), Wellington (2025) and Otago (2025; 2024 on the subsp. zerophyllum page) — owner link round 04/12/2026. Name 'Polystichum neozelandicum' as iNaturalist (taxon 405159) writes it; NRW and the University of Auckland use the old name P. richardii. Common name 'common shield fern' from Knox and the Flora's vernacular list (iNaturalist uses 'black shield fern').",
       "Summary, habitat, identification 03/12/2026: Flora of New Zealand Online, 'Polystichum neozelandicum' (Brownsey & Perrie 2021, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Polystichum-neozelandicum.html, retrieved 03/12/2026 — abbreviations spelled out, restated (description, recognition, habitat, distribution); Te Māra Reo, 'Mauku' (no author or date on the page), https://www.temarareo.org/PPN-Mahuku.html, retrieved 03/12/2026 — restated ('The Polystichum variety of pikopiko is a rather prickly fern in mature form, although the newly emerging fronds are tender'; pikopiko 'is the main name for the fern Polystichum neozelandicum … and also applied to the edible young fronds of' piupiu, kiokio, paretao and rereti).",
       "Edible parts 03/12/2026: Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Polystichum richardii. Pikopiko. Shield fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/aad615c1-7f15-4410-83e8-37d166fffeff, retrieved 03/12/2026 — restated ('Young shoots (called pikipiko) eaten (e.g. referred to in Te Rangi Hiroa 1949). Young curved shoots of fern (Williams 1971). Refers commonly to Polystichum richardii but also used in a generic sense for young shoots of fern used for food.'); University of Auckland, School of Biological Sciences, 'Maori uses: Food plants, Ferns' table (Wayback Machine copy of 08/02/2013), https://web.archive.org/web/20130208154918/http://web.auckland.ac.nz/uoa/science/about/departments/sbs/newzealandplants/maoriuses/food/ferns/table-ferns.cfm, retrieved 03/12/2026 — 'Polystichum richardii … common shield fern … pikopiko, pipiko, tutoke … young curled fronds'; Knox, Johanna. A Forager's Treasury (Allen & Unwin, 2013), p. 48 (owner's PDF, searched with the PDF tool 03/12/2026): 'Māori culinary traditions include several that are safe, including mouku (hen and chickens fern) and pikopiko (comon shield fern). 'Pikopiko' is also sometimes used as a generic term for any fern with edible fiddleheads.'.",
       "Preparation 03/12/2026: no source gives a preparation, raw or cooked, for this fern. Knox's raw-or-cooked text is written for mouku (hen and chicken fern) and her later 'pikopiko' uses don't say which fern, so they are not carried here. Not used: a garden site's 'cooked like asparagus' with an unverified Colenso quote.",
@@ -98553,17 +98732,19 @@
       "Months [] 03/12/2026: no source dates when the young fronds come up for this fern.",
       "PFAF check 03/12/2026: Plants For A Future, 'Polystichum neozelandicum' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Polystichum+neozelandicum, retrieved 03/12/2026 (also checked under Polystichum richardii) — no edible, hazard or other-use text.",
       "Lookalikes 03/12/2026: the Flora's confusion ('likely to be confused only with P. oculatum', told by scale width and spore size) is botanical, not a foraging one; no source names a dangerous fern confused with it. Hen and chicken fern shares the name pikopiko and is also eaten. No card.",
-      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
+      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo.",
+      "Owner link round 04/12/2026: NZPCN 'Polystichum neozelandicum subsp. neozelandicum' (https://www.nzpcn.org.nz/flora/species/polystichum-neozelandicum-subsp-neozelandicum/) — used: regional statuses and the garden sentence in the summary (sold as P. richardii, grown from spores or transplants, slow to establish, good pot plant); its narrower range and 'coastal to lowland' habitat are for the northern subspecies only, so the Flora's whole-species range and habitat stay. Flora of New Zealand Online 'Polystichum neozelandicum' (https://www.nzflora.info/factsheet/taxon/Polystichum-neozelandicum.html) — already the main source; it does not recognise the two subspecies (Perrie et al. 2003 found only slight morphological differences), so one species-level entry is right; no change. Biota of NZ 'Polystichum neozelandicum Fée 1858' (https://biotanz.landcareresearch.co.nz/scientific-names/77872b55-61d4-4e19-a62f-df3a4b5caec1) — name, synonym P. richardii, a fungal-host record (Phlebia) and 2 Northland collections; inside the range, no change. Biota of NZ 'Polystichum neozelandicum subsp. zerophyllum (Colenso) Perrie' (https://biotanz.landcareresearch.co.nz/scientific-names/d150705b-81ba-4f9f-af4a-097f79e922ef) — preferred name P. neozelandicum per Brownsey & Perrie 2021; collections in Canterbury, Hawke's Bay and Marlborough land districts, inside the range; no change. Te Papa Collections Online 'Black shield fern, Polystichum neozelandicum Fée' (https://collections.tepapa.govt.nz/object/711594) — one herbarium specimen, 'about 20km north of Invercargill'; inside the range, no change. NZ Native Plants 'Black Shield Fern (Polystichum richardii)' (https://www.nativeplants.nz/polystichum-richardii.html) — restates the Flora and NZPCN; not used (its spring-crozier calendar is unsourced, so months stay []). Nelson Natives 'Polystichum neozealandicum – (Polystichum richardii) shield fern, pikopiko' (https://www.nelsonnatives.co.nz/polystichum-neozealandicum-polystichum-richardii) — nursery page; its growing text repeats NZPCN, already used; its range and height not used.",
+      "Shipped 04/12/2026 (owner 04/12/2026: 'add caption then ship'); caption on the owner's photo 4 approved the same day."
     ],
-    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Polystichum richardii. Pikopiko. Shield fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/aad615c1-7f15-4410-83e8-37d166fffeff, retrieved 03/12/2026 — restated",
         "Knox, Johanna. A Forager's Treasury (Allen & Unwin, 2013), p. 48 (owner's PDF, searched with the PDF tool 03/12/2026): 'Māori culinary traditions include several that are safe, including mouku (hen and chickens fern) and pikopiko (comon shield fern). 'Pikopiko' is also sometimes used as a generic term for any fern with edible fiddleheads.'",
         "Te Māra Reo, 'Mauku' (no author or date on the page), https://www.temarareo.org/PPN-Mahuku.html, retrieved 03/12/2026 — restated",
-        "Flora of New Zealand Online, 'Polystichum neozelandicum' (Brownsey & Perrie 2021, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Polystichum-neozelandicum.html, retrieved 03/12/2026 — abbreviations spelled out, restated"
+        "Flora of New Zealand Online, 'Polystichum neozelandicum' (Brownsey & Perrie 2021, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Polystichum-neozelandicum.html, retrieved 03/12/2026 — abbreviations spelled out, restated",
+        "New Zealand Plant Conservation Network, 'Polystichum neozelandicum subsp. neozelandicum' (de Lange, P.J., fact sheet, content continuously updated), https://www.nzpcn.org.nz/flora/species/polystichum-neozelandicum-subsp-neozelandicum/, retrieved 04/12/2026 — restated"
       ],
-      "text" : "A dark, leathery, rather prickly fern whose young curled fronds are the pikopiko of Māori tradition, one of the few New Zealand ferns safe to eat. Pikopiko is also used for the edible young fronds of several other ferns. Common shield fern is endemic, found throughout the North Island and the South Island (mainly east of the main divide), on Stewart Island and the Chatham Islands, and is Not Threatened (2023)."
+      "text" : "A dark, leathery, rather prickly fern whose young curled fronds are the pikopiko of Māori tradition, one of the few New Zealand ferns safe to eat. Pikopiko is also used for the edible young fronds of several other ferns. Common shield fern is endemic, found throughout the North Island and the South Island (mainly east of the main divide), on Stewart Island and the Chatham Islands, and is Not Threatened (2023). Nurseries sometimes sell it under the old name Polystichum richardii; it grows from fresh spores or transplants but is often slow to establish, and makes a good pot plant."
     },
     "uses" : [
 
@@ -98579,7 +98760,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "King fern",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Marattia salicina. Para. King fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/f8bce0a5-aa4f-4b99-b139-6b5bd249699f, retrieved 03/12/2026 — restated",
@@ -98667,16 +98848,17 @@
       "Months [] 03/12/2026: the rhizome is not seasonal and no source dates a harvest.",
       "PFAF check 03/12/2026: Plants For A Future, 'Ptisana salicina' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Ptisana+salicina, retrieved 03/12/2026 (also checked under Marattia salicina) — no edible, hazard or other-use text.",
       "Lookalikes 03/12/2026: the Flora's only confusion is with P. oreades, which is endemic to Queensland. No card.",
-      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
+      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo.",
+      "Owner link round 04/12/2026: NZPCN 'Ptisana salicina' (https://www.nzpcn.org.nz/flora/species/ptisana-salicina/) — already a source; used now for the plant-collector threat near Kāwhia and the garden sentence (offered by garden centres and specialist native nurseries; difficult, very slow from spores) in the summary; national and regional statuses unchanged (At Risk – Declining 2023; Northland Regionally Vulnerable 2026; Auckland Regionally Declining 2025). Flora of New Zealand Online 'Ptisana salicina' (https://www.nzflora.info/factsheet/Taxon/Ptisana-salicina.html) — already the main source; no change. Biota of NZ 'Ptisana salicina (Sm.) Murdock' (https://biotanz.landcareresearch.co.nz/scientific-names/4f5ee829-bc5d-4c67-9bbc-440448127157) — collections in Gisborne, Wellington, Canterbury and Westland land districts: the two Gisborne sheets checked on SCD (CHR 370787, CHR 640390) are Field collections from Waioeka Gorge, Ōpōtiki District, inside the Bay of Plenty range already given; the Flora says collections from south of Taranaki 'are likely to have been from cultivated plants', so the Wellington, Canterbury and Westland records are not used and the range is unchanged; its association record (host of Astilbe rivularis) is not a food record. Te Papa Collections Online 'King fern, Ptisana salicina (Sm.) Murdock' (https://collections.tepapa.govt.nz/object/270799) — one specimen from Pokeno Hill, inside the range; no change. Wikipedia 'Ptisana salicina' (https://en.wikipedia.org/wiki/Ptisana_salicina) — its NZ text matches NZPCN, which is used instead; not used. Useful Tropical Plants (Ken Fern) 'Ptisana salicina' (https://tropical.theferns.info/viewtropical.php?id=Ptisana+salicina) — starch from the pith and 'boiled, baked or roasted' rhizome cited to Uphof and the RHS Dictionary of Gardening; the NZ records already cover the edible parts and preparation, so not used; its general fern carcinogen and thiaminase note is not about this species and is not used (as on mamaku and mouku). Tawapou Coastal Natives 'Ptisana salicina' (https://www.tawapou.co.nz/plant-catalogue-1/ptisana-salicina), O2 Landscapes 'Ptisana (syn. Marattia)' (https://www.o2landscapes.com/plants/ptisana-syn-marattia/) and aboutferns.org 'Ptisana salicina var. salicina (King Fern, Para, Horseshoe Fern, Potato Fern)' (https://www.aboutferns.org/Default.aspx?pid=5251) — nursery and garden pages; growing text agrees with NZPCN, already used; their frond sizes, range and O2's 'light green hue' (the Flora says dark glossy green) not used; O2's note that harvest was restricted by tapu cites Riley 1994, a book not checked, so not used. PlantsMap 'Ptisana salicina' (https://plantsmap.org/plants/ptisana-salicina) — Wikipedia summary and observation counts; not used. PictureThis 'Exploring the Remarkable Benefits of the King fern Plant for Your Health and Wellbeing' (https://www.picturethisai.com/benefits/Ptisana_salicina.html) — plant-ID app page; never a food record; not used.",
+      "Shipped 04/12/2026 (owner 04/12/2026: 'ship', after the link round)."
     ],
-    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Marattia salicina. Para. King fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/f8bce0a5-aa4f-4b99-b139-6b5bd249699f, retrieved 03/12/2026 — restated",
         "New Zealand Plant Conservation Network, 'Ptisana salicina' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/ptisana-salicina/, retrieved 03/12/2026",
         "Flora of New Zealand Online, 'Ptisana salicina' (Brownsey & Perrie 2014, eFlora ferns; Manaaki Whenua – Landcare Research), https://www.nzflora.info/factsheet/Taxon/Ptisana-salicina.html, retrieved 03/12/2026 — abbreviations spelled out, restated"
       ],
-      "text" : "A huge fern, with fronds up to about 3 m long, growing from a hard, starchy base that was a traditional Māori food: the base and the large scale-like stipules on it were cooked for a long time. Once common in the north, it has been decimated by pigs and browsing stock. King fern is native to the northern half of the North Island (also on Pacific islands) and is At Risk – Declining (2023)."
+      "text" : "A huge fern, with fronds up to about 3 m long, growing from a hard, starchy base that was a traditional Māori food: the base and the large scale-like stipules on it were cooked for a long time. Once common in the north, it has been decimated by pigs and browsing stock, and plant collectors have recently removed several large, accessible populations near Kāwhia. King fern is native to the northern half of the North Island (also on Pacific islands) and is At Risk – Declining (2023). Garden centres and native plant nurseries sometimes sell it; it is very slow to raise from spores."
     },
     "uses" : [
 
@@ -98693,7 +98875,7 @@
     ],
     "caution" : "careRequired",
     "commonName" : "Taro",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "New Zealand Plant Conservation Network, 'Colocasia esculenta' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/colocasia-esculenta/, retrieved 03/12/2026",
@@ -98723,7 +98905,13 @@
       "text" : "A robust, stemless perennial 1–2 m high with a cluster of long-stalked leaves rising from a tuber (corm). The leaves are large, 20–50 cm long, heart-shaped to ovate with a pointed tip, and shield-like: the stalk joins the blade well inside its edge, not at the margin. Leaves and stalks vary from green to white-mottled, reddish or purple-tinged to almost black. It seldom flowers; the flower is a pale yellowish sheath about 20 cm long, on a stalk shorter than the leaf stalks."
     },
     "lookalikes" : [
-
+      {
+        "entry" : "elephants-ear",
+        "howToTell" : "Taro's leaf stalk joins the underside of the blade, well inside its edge, so the leaf looks like a shield; on a mature elephant's ear the stalk joins at the base of the leaf, where its two lobes meet. Don't rely on seedlings: elephant's ear's first leaves are shield-like too. Elephant's ear also grows a thick, trunk-like stem with leaf scars, often lying along the ground, which taro, a stemless plant growing from an underground corm, does not; its leaves are large, shiny, leathery and arrow-shaped, and it fruits freely, with clusters of scarlet to orange berries about 1 cm across, while taro seldom flowers and fruits even more rarely. Leaf colour doesn't separate them: taro's leaves and stalks vary from green to reddish, purple-tinged or white-mottled, and elephant's ear's leaves occasionally have white patches. Elephant's ear is poisonous in every part: chewing any of it burns and swells the lips, tongue and mouth, and children have died after eating it.",
+        "name" : "Elephant's ear",
+        "risk" : "deadly",
+        "scientificName" : "Alocasia brisbanensis"
+      }
     ],
     "maoriName" : "Taro",
     "months" : [
@@ -98734,22 +98922,28 @@
     "origin" : "introduced",
     "photos" : [
       {
-        "caption" : "Shield-like leaves, the stalk joined inside the blade",
-        "credit" : "(c) naturewatchwidow, some rights reserved (CC BY)",
-        "fileName" : "taro-1.heic",
-        "sourceURL" : "https://www.inaturalist.org/observations/11358617"
-      },
-      {
-        "caption" : "Dark purple-tinged leaf",
-        "credit" : "(c) Jacqui Geux, some rights reserved (CC BY)",
-        "fileName" : "taro-2.heic",
-        "sourceURL" : "https://www.inaturalist.org/observations/7549234"
-      },
-      {
         "caption" : "Stand in wet ground",
         "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
         "fileName" : "taro-3.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/37834006"
+      },
+      {
+        "caption" : "Clump of large heart-shaped leaves",
+        "credit" : "(c) eklemp, some rights reserved (CC BY)",
+        "fileName" : "taro-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/412333831"
+      },
+      {
+        "caption" : "Leaves with the stalk joined inside the blade",
+        "credit" : "(c) mckaydee, some rights reserved (CC BY-NC)",
+        "fileName" : "taro-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/323365505"
+      },
+      {
+        "caption" : "Dug-up corms with roots",
+        "credit" : "(c) isaaclover, some rights reserved (CC BY-NC)",
+        "fileName" : "taro-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/349185609"
       }
     ],
     "plannedUses" : [
@@ -98758,12 +98952,37 @@
     "preparation" : {
       "sources" : [
         "Plants For A Future, 'Colocasia esculenta' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Colocasia+esculenta, retrieved 03/12/2026",
-        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Colocasia esculenta. Taro.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7d239043-6e6b-4481-828c-4a8eb63ba569, retrieved 03/12/2026 — restated"
+        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Colocasia esculenta. Taro.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7d239043-6e6b-4481-828c-4a8eb63ba569, retrieved 03/12/2026 — restated",
+        "Hansby, William. 'Taro expert explains what the food meant to early Māori', Stuff, 11/10/2023, https://www.stuff.co.nz/life-style/homed/garden/133098120/taro-expert-explains-what-the-food-meant-to-early-mori, retrieved 04/12/2026 — restated (Dr Nick Roskruge, Massey University)"
       ],
-      "text" : "Always cook it thoroughly. Boil, bake or fry the corm like potato; when well cooked it is floury and mealy. Peel the leaf stalks, cut them up and boil them in stews. Cook the young leaves as a spinach, or wrap them round other food to bake."
+      "text" : "Always cook it thoroughly. Peel the corm completely before cooking, or it leaves an unpleasant taste and a tingling in the mouth. Boil, bake or fry the corm like potato; when well cooked it is floury and mealy. Peel the leaf stalks, cut them up and boil them in stews. Cook the young leaves as a spinach, or wrap them round other food to bake."
     },
     "recipes" : [
-
+      {
+        "method" : "4 medium taro, peeled and diced; 30 ml (2 tablespoons) tamari or soy sauce; 15 ml (1 tablespoon) mirin, or 5 ml (1 teaspoon) of any other sweetener; salt; pepper; a few tablespoons of cornflour; 30 ml (2 tablespoons) oil. Boil or steam the taro for 10–15 minutes, until a fork goes in easily. Drain, add the soy sauce, mirin, salt and pepper and mash with a fork until smooth. Spread the cornflour on a plate, shape the mash into small patties and coat each one evenly. Heat the oil in a frying pan and fry the patties over medium heat for about 10 minutes, turning them halfway, until both sides are crisp and golden brown.",
+        "sourceURL" : "https://www.nscf.org.au/taro-recipes/",
+        "title" : "Crispy taro fritters"
+      },
+      {
+        "method" : "Written for any mix of root vegetables in season, taro among them. 2 kg root vegetables (taro, potato, sweet potato, cassava, Queensland arrowroot, turnip, parsnip, yacon); 500 g green vegetables (Chinese cabbage, ibeka, kangkong, amaranth, mustard greens, spinach, cabbage, warrigal greens); 2 onions; 2 garlic cloves; 3 fresh chillies; 10 ml (2 teaspoons) fish sauce or oyster sauce; 2.5 ml (½ teaspoon) ground turmeric; 500 ml (2 cups) coconut milk; salt and pepper; juice of 1 lime. Peel the root vegetables and cut them into 2 cm cubes. Finely slice the onions and garlic, seed and finely chop the chillies, and coarsely chop the greens. Bring 2 litres of water to the boil in a large pan. Boil the arrowroot for 5 minutes, add the potato and taro and bring back to the boil; after another 10 minutes add the sweet potato and cassava and boil 5 minutes more. Drain. Add the onion, garlic, chillies, fish sauce, turmeric and coconut milk and simmer for 5 minutes, stirring often; add salt. Add the greens and cook 3 minutes more. Take off the heat, add the lime juice and serve with rice.",
+        "sourceURL" : "https://www.nscf.org.au/taro-recipes/",
+        "title" : "Root vegetable curry"
+      },
+      {
+        "method" : "400 g chicken or beef in small cubes; 1 kg taro; 2 onions, finely chopped; 75 ml (5 tablespoons) olive oil; 15 ml (1 tablespoon) tomato paste; 4 glasses of water; salt; black pepper; lemon. Peel the taro and wipe it clean with a cloth, as you would a peeled potato; don't wash it, as what comes off in the water spoils the cooking. Cut it into small pieces. Brown the meat in the oil in a pot, stir in the tomato paste, then add the water. When the meat is partly cooked, add the taro, lemon juice, pepper and salt and cook over low heat until the taro is fully cooked. Serve hot.",
+        "sourceURL" : "https://www.b4fn.org/resources/recipes/recipes/taro-stew/",
+        "title" : "Taro stew"
+      },
+      {
+        "method" : "About 600 g (1⅓ lb) white taro, coarsely shredded; 115 g (¼ lb) flour; 115 g (¼ lb) coarse salt mixed with 60 ml (4 tablespoons) boiling water; 500 ml soy sauce; 2.5 ml (½ teaspoon) red food colouring, powder preferred; 5 ml (1 teaspoon) five-spice powder; 30 ml (2 tablespoons) rose wine. Rinse the shredded taro, steam it until thoroughly cooked, drain well, mash and set aside. Mix the flour with a few tablespoons of water into a batter, steam it in a heatproof bowl for 15 minutes over rapidly boiling water and let it cool. In another bowl mix the batter with the cooled salt water and the cooled mashed taro, knead for 5 minutes, put it into a clean bowl and leave it to ferment uncovered at room temperature for half a day or overnight. Then for two weeks set the bowl in a sunny spot every day, stirring it with chopsticks every 2 hours from morning to night, until the mixture dries out. Press it firmly into a square tray such as an ice-cube tray and leave overnight. Rub a flat ceramic dish, bowl or crock with the rose wine and lay the cut squares in it in one close layer. Mix the soy sauce, colouring and five-spice powder and pour it over. Cover with cheesecloth that does not touch the taro and leave for one month before using.",
+        "sourceURL" : "https://www.flavorandfortune.com/ffdataaccess/recipe.php?ID=1211",
+        "title" : "Fermented red taro curd"
+      },
+      {
+        "method" : "A Samoan dish; any meat can replace the corned beef. 10 taro leaves; 1 can corned beef (or other meat); 1 can coconut cream; 1 onion; butter; salt to taste. Melt butter in a pan over low heat and cook the onion until tender. Add the corned beef and coconut cream and cook for 5 minutes. Lay some of the taro leaves flat, put the cooked meat on top and wrap it in the remaining leaves. Wrap the parcel tightly in aluminium foil and bake in an oven preheated to 180 °C for 45 minutes, then serve.",
+        "sourceURL" : "https://www.yates.co.nz/spring-vegie-growing-challenge/this-year/2021/taro-leaves/",
+        "title" : "Palusami (taro leaves with corned beef and coconut cream)"
+      }
     ],
     "scientificName" : "Colocasia esculenta",
     "sources" : [
@@ -98773,10 +98992,18 @@
       "Edible parts and preparation 03/12/2026: New Zealand Plant Conservation Network, 'Colocasia esculenta' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/colocasia-esculenta/, retrieved 03/12/2026 ('Poisonous plant. All parts of the plant are poisonous. The roots and leaves may be eaten after cooking.'); Auckland Botanic Gardens, 'Colocasia esculenta' (no author or date on the page), https://aucklandbotanicgardens.co.nz/plants-for-auckland/plants/colocasia-esculenta/, retrieved 03/12/2026 — restated (the same); Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Colocasia esculenta. Taro.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7d239043-6e6b-4481-828c-4a8eb63ba569, retrieved 03/12/2026 — restated ('Important food crop.' 'Ate root, thick stems and leaves (Colenso 1868a, 1868b)'; Makereti 1938 'Very good to eat, being floury and mealy'; Best 1922 the leaf stalks eaten); Plants For A Future, 'Colocasia esculenta' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Colocasia+esculenta, retrieved 03/12/2026 ('Edible corms - cooked … boiled, baked, fried etc in much the same way as potatoes'; 'Young leaves - cooked … used to wrap other food that is baked, or are used as spinach. The leaves must be cooked before eating in order to destroy the calcium oxalate crystals'; 'Stems - cooked. Peeled, cut into pieces and boiled in stews'; Edibility Rating 4 of 5).",
       "Warnings 03/12/2026: NZPCN and Auckland Botanic Gardens (all parts poisonous; eaten after cooking); PFAF Known Hazards ('calcium oxalate crystals. These cause an extremely unpleasant sensation similar to needles being stuck into the mouth and tongue if they are eaten, but they are easily neutralized by thoroughly drying or cooking the plant or by steeping it in water'). Steeping alone is left out: the NZ sources say cooking.",
       "Months [] 03/12/2026: no source dates the harvest; NRW records that the corm was left in the ground until it was needed.",
-      "Lookalikes 03/12/2026: no NZ source names a foraging confusion. A Lucid weeds key notes purple-stalked taro can be confused with blue taro (Xanthosoma violaceum), which was not found wild in New Zealand. No card.",
-      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
+      "Lookalikes 03/12/2026: no NZ source names a foraging confusion (superseded 04/12/2026, below). A Lucid weeds key notes purple-stalked taro can be confused with blue taro (Xanthosoma violaceum), which was not found wild in New Zealand. No card.",
+      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo.",
+      "Recipes 04/12/2026 (owner link round): Northey Street City Farm, 'Taro Recipes' (Martin, Ronni, 05/11/2020), https://www.nscf.org.au/taro-recipes/, retrieved 04/12/2026 — 'Crispy Taro Fritters' and 'Root Vegetable Curry' (credited there to NSCF's Share Cookbook p. 25), restated; cornstarch → cornflour; cups as 250 ml. Biodiversity for Food and Nutrition, 'Taro Stew' (Tuğrul Ay, Saadet, BFN Turkey), https://www.b4fn.org/resources/recipes/recipes/taro-stew/, retrieved 04/12/2026 — restated; 'cook on a low heat' given an end point ('until the taro is fully cooked') from this entry's own warning that taro is eaten only after thorough cooking; the source lists the onions but its method does not say when to add them, left as written. Flavor and Fortune, 'Homemade Fermented Red Taro Curd' (a magazine of ISACC, as the page gives it), https://www.flavorandfortune.com/ffdataaccess/recipe.php?ID=1211, retrieved 04/12/2026 — restated, pounds converted to grams.",
+      "Preparation 04/12/2026: peeling the corm completely — Hansby, William, Stuff, 'Taro expert explains what the food meant to early Māori' (11/10/2023), quoting Dr Nick Roskruge: 'make sure you peel the root properly before eating, or you'll get an unpleasant taste and tingling sensation in the mouth'.",
+      "Warnings 04/12/2026: skin — Yates New Zealand, 'How to grow Taro', https://www.yates.co.nz/plants/vegetable/taro/how-to-grow-taro/, retrieved 04/12/2026: 'Handle taro with kitchen gloves as the sap can irritate skin.'",
+      "Owner link round 04/12/2026: NZPCN 'Colocasia esculenta' (https://www.nzpcn.org.nz/flora/species/colocasia-esculenta/) — already a source; its 'Similar taxa' (shield-like leaves, stalk attached well inside the margin) is already in the identification; no change. Flora of New Zealand Online 'Colocasia esculenta' (https://www.nzflora.info/factsheet/Taxon/Colocasia-esculenta.html) — already a source; no change. Bay of Plenty Regional Council 'Elephant's ear' (https://www.boprc.govt.nz/environment/pests/pest-plants/clump-forming/elephant-s-ear/) — about Alocasia brisbanensis, an advisory pest that 'is poisonous' and 'Can be mistaken for Taro (Colocasia esculenta)'; with NZPCN 'Alocasia brisbanensis' ('Often confused with taro … the petiole attaches to the base of the leaf, the petiole attaches to the under surface of the leaf in Colocasia esculenta') this is a substantiated NZ lookalike, so it gets its own entry and cards both ways (lookalike rule). Biota of NZ 'Colocasia esculenta (L.) Schott' (https://biotanz.landcareresearch.co.nz/scientific-names/37451298-dd12-4ea9-82dd-56981f4de86d) — name record; nothing new. Auckland Botanic Gardens 'Colocasia esculenta' (https://aucklandbotanicgardens.co.nz/plants-for-auckland/plants/colocasia-esculenta/) — already a source; no change. Stuff, Hansby 2023 (https://www.stuff.co.nz/life-style/homed/garden/133098120/taro-expert-explains-what-the-food-meant-to-early-mori) — used for peeling (above); its growing advice not used. Stuff, Fransham, 'Taro: how to plant and eat safely' (29/06/2017, https://www.stuff.co.nz/life-style/homed/garden/94217271/taro-how-to-plant-and-eat-safely) — the article body could not be read (live page and Wayback copy hold only the page shell); not used. Yates New Zealand 'How to grow Taro' (https://www.yates.co.nz/plants/vegetable/taro/how-to-grow-taro/) — used for the skin warning; its 'toxic levels of calcium oxalate when raw' agrees with the existing warnings. PubMed 8652344, Gubag, Omoloso & Owens 1996, 'Sapal: a traditional fermented taro [Colocasia esculenta (L.) Schott] corm and coconut cream mixture from Papua New Guinea', Int J Food Microbiol 28(3): 361–7 (https://pubmed.ncbi.nlm.nih.gov/8652344/) — a microbiology study of cooked grated taro fermented with coconut cream; no amounts or method for home use, so no recipe card. Cook Like Asian '6 Easy and Tasty Asian Taro Recipes To Cook At Home' (https://cooklikeasian.com/taro-recipes/) — a list of links to other sites' recipes, with no recipe on the page; not used. Kings Plant Barn 'Colocasia' growing guide (https://www.kings.co.nz/growing-guides/colocasia) and Plant House 'Colocasia esculenta Pharaoh's Mask' (https://planthouse.co.nz/products/colocasia-esculenta-pharaohs-mask-17cm-2-5l-medium) — could not be read (empty page / bot check); garden pages; not used. Northey Street City Farm, Biodiversity for Food and Nutrition and Flavor and Fortune — recipe cards (line above).",
+      "Photo captions 04/12/2026: the owner's photos 2, 4 and 5 captioned (owner 04/12/2026: '2 ok').",
+      "Lookalikes 04/12/2026: elephant's ear (Alocasia brisbanensis) card — NZPCN 'Alocasia brisbanensis' ('Often confused with taro … the petiole attaches to the base of the leaf, the petiole attaches to the under surface of the leaf in Colocasia esculenta'), Bay of Plenty Regional Council 'Elephant's ear' ('Can be mistaken for Taro'), with the trusted descriptions of both species and the toxicity quotes on the elephant's ear entry (Queensland Health Poisons Information Centre; CSIRO). Risk 'deadly': both sources report deaths in children.",
+      "Lookalikes 04/12/2026 (owner link round on elephant's ear): card text adds that leaf colour doesn't separate the two (Weedbusters: elephant's ear leaves 'occasionally have white patches').",
+      "Recipe 04/12/2026 (owner link round on tawa): Yates, 'Taro Leaves' (gardener 'Tannz', 25/11/2021, Spring Vegie Growing Challenge mini challenge – vegetable recipes), https://www.yates.co.nz/spring-vegie-growing-challenge/this-year/2021/taro-leaves/, retrieved 04/12/2026 — palusami, restated; the method uses butter, which the ingredient list leaves out, so butter is listed with no amount; the leaves are baked 45 minutes, in line with this entry's cook-only warning.",
+      "Shipped 04/12/2026 (owner 04/12/2026: '2 ship'), with the elephant's ear card in place."
     ],
-    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Colocasia esculenta. Taro.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/7d239043-6e6b-4481-828c-4a8eb63ba569, retrieved 03/12/2026 — restated",
@@ -98790,7 +99017,8 @@
     ],
     "warnings" : [
       "All parts of the plant are poisonous raw. Eat the corm, leaf stalks and leaves only after thorough cooking.",
-      "The plant contains calcium oxalate crystals, which feel like needles in the mouth and tongue if eaten raw. Thorough cooking or drying destroys them."
+      "The plant contains calcium oxalate crystals, which feel like needles in the mouth and tongue if eaten raw. Thorough cooking or drying destroys them.",
+      "The sap can irritate the skin; wear gloves when handling it."
     ]
   },
   {

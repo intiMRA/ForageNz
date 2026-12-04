@@ -147,6 +147,7 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case easternRocket = "eastern-rocket"
     case easternWhitePine = "eastern-white-pine"
     case elderflower = "elderflower"
+    case elephantsEar = "elephants-ear"
     case englishOak = "english-oak"
     case europeanBarberry = "european-barberry"
     case europeanBeech = "european-beech"
