@@ -99027,7 +99027,7 @@
     ],
     "caution" : "straightforward",
     "commonName" : "Gooseberry",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "Plants For A Future, 'Ribes uva-crispa' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Ribes+uva-crispa, retrieved 03/12/2026",
@@ -99039,9 +99039,10 @@
     "habitat" : {
       "sources" : [
         "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Ribes uva-crispa L.' (https://floraseries.landcareresearch.co.nz/taxa/6f46c121-35b4-4daf-8728-9ae219a518bf), retrieved 03/12/2026 — abbreviations spelled out, restated",
-        "New Zealand Plant Conservation Network, 'Ribes uva-crispa' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/ribes-uva-crispa/, retrieved 03/12/2026"
+        "New Zealand Plant Conservation Network, 'Ribes uva-crispa' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/ribes-uva-crispa/, retrieved 03/12/2026",
+        "Museum of New Zealand Te Papa Tongarewa, herbarium specimen SP097547, Ribes uva-crispa ('Rangiwahia, near cemetery, Kaikawaka Scenic Reserve', 'Under Dacrycarpus dacrydioides forest'), via GBIF (https://api.gbif.org/v1/occurrence/search?country=NZ&scientificName=Ribes%20uva-crispa&basisOfRecord=PRESERVED_SPECIMEN), retrieved 04/12/2026"
       ],
-      "text" : "Roadsides, hillsides and grass- and scrub-covered country, often in gullies and on rocky outcrops and forest margins; also a scattered garden weed. Wild in the Wairarapa and Wellington areas, and in the South Island in Marlborough (Molesworth), Canterbury and Otago (coastal and inland, abundant in some higher inland places) and Southland. It tolerates cold, dry conditions very well."
+      "text" : "Roadsides, hillsides and grass- and scrub-covered country, often in gullies and on rocky outcrops and forest margins; also a scattered garden weed. Wild in the Wairarapa and Wellington areas and at Rangiwahia in the Manawatū, and in the South Island in Marlborough (Molesworth), Canterbury and Otago (coastal and inland, abundant in some higher inland places) and Southland. It tolerates cold, dry conditions very well."
     },
     "habitats" : [
       "grassland",
@@ -99092,6 +99093,12 @@
         "credit" : "(c) naturewatchwidow, some rights reserved (CC BY)",
         "fileName" : "gooseberry-3.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/195646741"
+      },
+      {
+        "caption" : "Bristly green fruit",
+        "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
+        "fileName" : "gooseberry-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/195900130"
       }
     ],
     "plannedUses" : [
@@ -99106,7 +99113,56 @@
       "text" : "Fully ripe, soft fruit is sweet and can be eaten fresh. Firm, under-ripe fruit is very tart and best cooked in pies, fools, jams and sauces. Wild plants vary a lot in fruit colour, size and taste. Ripe fruit is soft and bursts easily, so pick it carefully."
     },
     "recipes" : [
-
+      {
+        "method" : "Makes about three 240 ml jars. 720 ml (3 cups) gooseberries, stems removed, rinsed and drained; about 60 ml (¼ cup) water or red currant juice; 480 ml (2 cups) sugar; a pinch of salt. No pectin is needed: gooseberries are full of it, and fruit at any stage of ripeness sets. In a large stainless steel pot (about 7.5 litres) mix the fruit, water and salt, cover and heat gently until the berries begin to cook. Stir in the sugar, bring to a hard boil covered, then uncover and cook, stirring, until the jam just begins to cling to the bottom of the pot; a small knob of butter stops it boiling over. Tilt the pot to check for the jam stage, then take it off the heat. Let it settle, pour into sterilised jars leaving 6 mm headspace, wipe the rims and seal at once with sterilised lids and rings. Process in a boiling-water bath or steam canner for 10 minutes and wait 5 minutes before lifting the lid. As the jars cool the lids should snap down; keep any that don't seal in the fridge, and store sealed jars somewhere cool, dry and dark.",
+        "sourceURL" : "https://www.motherearthnews.com/real-food/unusual-fruits-gooseberries-zbcz1507/",
+        "title" : "Never-fail gooseberry jam"
+      },
+      {
+        "method" : "From The Saturday Evening Post, 30 May 1868. The eggs in this fool are not cooked. About 950 ml (1 quart) full-sized green gooseberries; soft brown sugar to taste; a little nutmeg; 475 ml (1 pint) milk; 2 eggs, very well beaten. Wash the gooseberries, put them in a saucepan with a tight lid and set it over very gentle heat, shaking the pan often so they don't burn. When they are perfectly tender, rub them through a coarse sieve and add sugar to taste and a little nutmeg. When quite cold, mix in the milk and the beaten eggs very thoroughly; they take the place of cream. Serve in a glass dish or custard cups.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Gooseberry fool"
+      },
+      {
+        "method" : "From The Saturday Evening Post, 2 June 1866. 2.7 kg (6 lb) green gooseberries picked before they begin to ripen; 2 kg (4½ lb) finely powdered sugar. Top and tail the berries cleanly and soak them in cold water for 2 hours. Drain, bruise them in a wooden bowl, then stir them in a preserving pan over a clear heat until quite tender. When they have cooked down to a pulp, add the sugar and boil, stirring often, until the mixture is very thick and a good green colour. Pour into moulds.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Green gooseberry cheese"
+      },
+      {
+        "method" : "From The Saturday Evening Post, 21 May 1870. Puff pastry to line a tart dish; about 950 ml (1 quart) gooseberries; 225 g (8 oz) sugar; a teacupful of water; 85 g (3 oz) butter; 3 egg yolks, well beaten; the grated crumb of a stale bread roll. Line the dish with the pastry. Boil the gooseberries with the sugar and water for 15 minutes and let them cool, then beat in the butter, yolks and breadcrumbs. Pour into the dish and bake for 30–45 minutes.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Green gooseberry pudding"
+      },
+      {
+        "method" : "From The Country Gentleman, 27 June 1914, as reprinted by The Saturday Evening Post. 360 ml (1½ cups) flour; 5 ml (1 teaspoon) baking powder; 2.5 ml (½ teaspoon) salt; 30 ml (2 tablespoons) butter, or half butter and half lard; milk to mix; plenty of sweetened gooseberry pulp (gooseberries boiled until the skins crack, then rubbed through a sieve). Sift the flour, baking powder and salt, rub in the fat and mix with milk to a soft dough, handling it lightly. Roll it out on a floured board about 1 cm thick, spread thickly with the pulp and roll up like a Swiss roll, pinching the ends shut. Tie a thin layer of cheesecloth round it to hold its shape and steam for an hour. Unwrap it, put it on a buttered plate and brown it for a few minutes in a hot oven. Serve hot in thick slices with whipped cream or a pudding sauce.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Gooseberry roly-poly"
+      },
+      {
+        "method" : "From The Country Gentleman, 27 June 1914, as reprinted by The Saturday Evening Post. 240 ml (1 cup) stewed gooseberry pulp, rubbed through a sieve while hot; 120 ml (½ cup) sugar; 15 ml (1 tablespoon) gelatine; 240 ml (1 cup) boiling water; 240 ml (1 cup) rich milk; whipped cream to serve. Sweeten the pulp with the sugar. Soak the gelatine in a little water until dissolved, stir it into the boiling water, then add the pulp. As it begins to cool, beat it briskly until it thickens, add the milk and beat again until thick. Turn into a mould and serve cold with whipped cream.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Gooseberry Bavarian cream"
+      },
+      {
+        "method" : "From The Country Gentleman, 27 June 1914, as reprinted by The Saturday Evening Post. About 950 ml (1 quart) ripe gooseberries; a heaped 240 ml (1 cup) sugar; 5 ml (1 teaspoon) very finely minced fresh ginger, or 115 g (¼ lb) candied ginger cut in long thin strips. Bring the berries, sugar and ginger gently to the boil and simmer until tender. Lift the berries and ginger into a serving dish, keeping the berries as whole as possible. Boil the juice a few minutes more until well reduced, pour it over the berries and serve cold.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Gooseberry and ginger compote"
+      },
+      {
+        "method" : "From The Country Gentleman, 27 June 1914, as reprinted by The Saturday Evening Post. 480 ml (2 cups) gooseberries, hulled; 240 ml (1 cup) water; 240 ml (1 cup) sugar, plus another 240 ml (1 cup) to finish; 120 ml (½ cup) vinegar; 5 ml (1 teaspoon) each ground cinnamon and mace; 2.5 ml (½ teaspoon) ground cloves, if liked. Bring the water, sugar and vinegar to the boil, stir in the spices, add the gooseberries and boil until they are done and the syrup begins to thicken. Press through a sieve to remove only the coarsest skins, keeping as much pulp as possible. Return to the heat for a few minutes and beat in the extra sugar while hot to a thick butter. The vinegar and spice keep it from souring, so it can be made in quantity.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Spiced gooseberry butter"
+      },
+      {
+        "method" : "From The Country Gentleman, 27 June 1914, as reprinted by The Saturday Evening Post. 240 ml (1 cup) rice; 475 ml (1 pint) gooseberries; a little sugar; 90 ml (6 tablespoons) olive oil; 45 ml (3 tablespoons) lemon juice; 15 ml (1 tablespoon) soy sauce; lettuce leaves. Wash and boil the rice until done, rinse it with cold water and drain. Chop the gooseberries coarsely and sprinkle on just enough sugar to soften their sharpness without making them sweet. Beat the oil and lemon juice until thick, add the soy sauce and beat again. To serve, put the rice on lettuce leaves, scatter the gooseberries over and pour on the dressing.",
+        "sourceURL" : "https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/",
+        "title" : "Gooseberry and rice salad with soy dressing"
+      },
+      {
+        "method" : "Makes about 3.8 litres (1 US gallon). 1.1 kg (2½ lb) firm, ripe gooseberries; 3.3 litres (7 US pints) water; 1 kg (2¼ lb) sugar; 2.5 ml (½ teaspoon) pectic enzyme; 5 ml (1 teaspoon) yeast nutrient; 1 Campden tablet, crushed; 1 packet wine yeast. Starting specific gravity 1.080–1.085. Wash the berries, discard any blemished or mouldy ones and drain. Mash them in a nylon straining bag and strain the juice into the primary fermenter; tie the bag with all the pulp in it and put it in too. Stir in everything except the yeast and cover. After 24 hours add the yeast and cover again. Stir daily, check the gravity and squeeze the bag lightly to help release the juice. At about 1.030 (around 5 days) strain the juice lightly from the bag, siphon the wine off its sediment into a glass secondary and fit an airlock. When fermentation is complete (gravity down to 1.000, about 3 weeks), siphon it off the sediment into a clean secondary and refit the lock. Siphon again after 2 months, and again if needed, until clear, then bottle.",
+        "sourceURL" : "https://truro.wine/blogs/recipes/042-gooseberry",
+        "title" : "Gooseberry wine"
+      }
     ],
     "scientificName" : "Ribes uva-crispa",
     "sources" : [
@@ -99117,9 +99173,14 @@
       "Harvest ethics 03/12/2026: weeds — harvest encouraged (owner rule 03/12/2026), worded as on blackberry.",
       "Months [11, 12, 1, 2] 03/12/2026: the Flora's fruiting months ('FT Nov-Feb'); NZPCN agrees ('Fruiting November, December, January, February').",
       "Lookalikes 03/12/2026: no named foraging confusion found; Cape gooseberry (a different plant with the same common name) is told apart by its papery husk, but no source names them as a foraging confusion. No card.",
-      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo."
+      "Photos 03/12/2026: 3 iNaturalist New Zealand research-grade photos (CC0 or CC BY), staged with Tools/fetch_catalogue_photos.py (manifest2711) and picked by eye against the identification text; credits and observation links on each photo.",
+      "Recipes 04/12/2026 (owner link round; cap of 10): Gardner, Jo Ann, 'Unusual Fruits, Part 1: What to Do with Gooseberries (with Jam Recipe)', Mother Earth News, https://www.motherearthnews.com/real-food/unusual-fruits-gooseberries-zbcz1507/, retrieved 04/12/2026 — 'Never-Fail Gooseberry Jam Recipe', restated, US cups as 240 ml. Post Editors, 'Try These 150-Year-Old Gooseberry Recipes', The Saturday Evening Post, 30/03/2018, https://www.saturdayeveningpost.com/2018/03/try-150-old-gooseberry-recipes/, retrieved 04/12/2026 — 'Green Gooseberry Cheese' (2 June 1866), 'Green Gooseberry Pudding' (21 May 1870) and, from 'Some Gooseberry Goodies' (The Country Gentleman, 27 June 1914), the roly-poly, Bavarian cream, gooseberry and ginger compote, gooseberry butter and 'Chinese salad' (retitled 'Gooseberry and rice salad with soy dressing'), restated, pounds, ounces, quarts, pints and cups converted (US measures). Water'n'Wine, Truro NS, 'Gooseberry wine — recipe no. 42' (adapted from Massaccesi, Winemaker's Recipe Handbook, 1976), https://truro.wine/blogs/recipes/042-gooseberry, retrieved 04/12/2026 via r.jina.ai — restated, US measures converted. GastroFun, 'Fermented gooseberries are the next big thing – here's how to make this flavor-packed garnish at home', https://gastrofun.net/article/fermented-gooseberries-are-the-next-big-thing-heres-how-to-make-this-flavor-packed-garnish-at-home/, retrieved 04/12/2026 — restated; no amounts on the page.",
+      "Recipes not used 04/12/2026: the Saturday Evening Post gooseberry float and gooseberry sponge (1914) — they set uncooked egg whites into the dish (the fool was later added at the owner's word, below); its 1856 jam (near-duplicate of the Mother Earth News jam); its gooseberry champagne (1866) and wine (1867) and MakeWineLab 'Gooseberry Wine Recipe: How to Make It at Home' (https://makewinelab.com/gooseberry-wine/) — near-duplicates of the Truro wine, and MakeWineLab gives the same 13 lb fruit and 11 lb sugar for both a 1-gallon and a 5-gallon batch; the two-crust and one-crust pies, steamed puddings and sauce, with no amounts (cap of 10). BBC Good Food 'Gooseberry Recipes' (https://www.bbcgoodfood.com/recipes/collection/gooseberry-recipes), Great British Chefs 'Gooseberry Recipes' (https://www.greatbritishchefs.com/collections/gooseberry-recipes), Great British Chefs '5 Spectacular Gooseberry Recipes for Summer' (https://www.greatbritishchefs.com/features/spectacular-gooseberry-recipes-for-summer) and BBC Food 'Gooseberry recipes' (https://www.bbc.co.uk/food/gooseberry) — collection pages that link to recipes on other pages; no recipe on the page itself, so not used.",
+      "Owner link round 04/12/2026: NZPCN 'Ribes uva-crispa' (https://www.nzpcn.org.nz/flora/species/ribes-uva-crispa/), Flora of New Zealand Online 'Ribes uva-crispa' (https://www.nzflora.info/factsheet/taxon/Ribes-uva-crispa.html) and Flora of New Zealand Series 'Ribes uva-crispa L.' (https://floraseries.landcareresearch.co.nz/taxa/6f46c121-35b4-4daf-8728-9ae219a518bf) — already sources; no change. Flora of New Zealand Online weed profile 'Ribes uva-crispa' (https://www.nzflora.info/factsheet/Weed/Ribes-uva-crispa.html) — its description (up to 2.5 m, leaves up to 11 cm with 3–5 lobes, fruit 1.0–2.5 cm, green, yellow or sometimes dark red) agrees; its 'without scented leaves' and habitat list add nothing a forager needs; no change. DOC Weeds 'Ribes uva-crispa' (https://weeds.doc.govt.nz/species/ribes-uva-crispa) and 'Ribes uva-crispa var. sativum' (https://weeds.doc.govt.nz/species/ribes-uva-crispa-var-sativum) — environmental weed listing only, already in the summary; the variety page is the same plant (iNaturalist and the Flora treat it at species level), so no split. Biota of NZ 'Ribes uva-crispa L.' (https://biotanz.landcareresearch.co.nz/scientific-names/4f54fdd9-8d1c-4dd7-8076-4cdec9f73499) and Te Papa Collections Online 'gooseberry, Ribes uva-crispa L.' (https://collections.tepapa.govt.nz/taxon/36653) — herbarium sheets via GBIF: SP097547 (Rangiwahia, under kahikatea forest) adds the Manawatū to the habitat; SP108997/SP108998 (Karori, 'Natd') are inside the Wellington range; NZFRI 27844 (Waimangu) has no habitat or wild note, so not used. foodforest.org.nz 'Gooseberry' (https://foodforest.org.nz/plants/gooseberry) — generic planting text with no named author or source ('Varies by species'); not used.",
+      "Recipe change 04/12/2026 (owner 04/12/2026: '2 sure' to keeping the gooseberry fool despite its uncooked eggs): the Saturday Evening Post 'Gooseberry Fool' (30 May 1868) added, restated, with the uncooked eggs stated on the card; to stay at 10 cards, the GastroFun lacto-fermented gooseberries card (no amounts) was cut first, by the cap order.",
+      "Photo caption 04/12/2026: the owner's photo 5 captioned (owner 04/12/2026: '1 add').",
+      "Shipped 04/12/2026 (owner 04/12/2026: '3 ship')."
     ],
-    "sourcingNote" : "Held as a draft for the owner's review of the new entry (owner 03/12/2026: 'all other new ones drafts'). Complete; waits on a person, not on data.",
     "summary" : {
       "sources" : [
         "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Ribes uva-crispa L.' (https://floraseries.landcareresearch.co.nz/taxa/6f46c121-35b4-4daf-8728-9ae219a518bf), retrieved 03/12/2026 — abbreviations spelled out, restated",
