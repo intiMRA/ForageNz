@@ -62,7 +62,7 @@ Size after conversion: about 478 MB (step 1).
 photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no better than BioCLIP 2
 + Waikato. Not chosen; re-test if a smaller version appears.
 
-**Implementation steps (owner: "implement next" starts step 1; steps 1–2 done 04/12/2026, nothing on screen yet):**
+**Implementation steps (owner: "implement next" starts step 1; steps 1–4 done 04/12/2026):**
 1. **Core ML conversion, Mac** (`Tools/convert_identifier_models.py`, `.venv-bakeoff`): BioCLIP 2 image
    encoder (open_clip `hf-hub:imageomics/bioclip-2`, ViT-L/14, 224 px) via coremltools, fp16 then try
    8-bit; NZ name embeddings (labels.json species with the 344 blank columns recomputed, as in
@@ -130,6 +130,14 @@ photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no
    banner, mushroom warning, no percentages, rows opening the species page at its lookalikes; "No
    confident match" state. Copy pinned by tests; UI test with a stubbed engine. Owner reviews the
    wording before anything ships.
+   **Done 04/12/2026, owner accepted the wording as drafted for now** (`ForageNZ/Identifier/PhotoSuggestion*.swift`,
+   `CameraCapture.swift`; copy in `PhotoSuggestionCopy`, pinned by `PhotoSuggestionCopyTests`; UI test
+   `PhotoSuggestionUITests` with a DEBUG-only stub engine). Rows show no edibility, only a Do not
+   eat/Psychoactive badge; danger rows show even under "No confident match"; a species page opened from
+   a suggestion shows the photo-guess banner and its lookalikes first, or "Check everything on this page
+   before you trust it" when it has none. Deviation: the no-match screen offers "Back to the guide" and
+   "Try other photos" instead of separate search/browse buttons (jumping to Field guide search from In
+   season needs tab-selection state the app does not have).
 5. **About screen credits** (BioCLIP 2 MIT; Aotearoa Species Classifier CC BY-NC 4.0, Univ. of
    Waikato) and README network/privacy note (one download, then offline).
 6. Owner tries it on real plants and the lookalike pairs; record misses here; tune thresholds.

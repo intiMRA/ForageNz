@@ -15,18 +15,25 @@ private struct SpeciesDestination: ViewModifier {
         content.navigationDestination(for: Destination.self) { destination in
             switch destination {
             case .species(let id):
-                if let model = factory.createInfoPageModel(id: id) {
-                    SpeciesDetailView(model: model)
-                } else {
-                    ContentUnavailableView(
-                        "Entry missing",
-                        systemImage: "questionmark.folder",
-                        description: Text("The guide has no page for “\(id.rawValue)” in this build.")
-                    )
-                }
+                speciesPage(id, arrivedFromPhoto: false)
+            case .speciesFromPhoto(let id):
+                speciesPage(id, arrivedFromPhoto: true)
             case .list(let id):
                 ListDetailView(listID: id)
             }
+        }
+    }
+
+    @ViewBuilder
+    private func speciesPage(_ id: SpeciesID, arrivedFromPhoto: Bool) -> some View {
+        if let model = factory.createInfoPageModel(id: id) {
+            SpeciesDetailView(model: model, arrivedFromPhoto: arrivedFromPhoto)
+        } else {
+            ContentUnavailableView(
+                "Entry missing",
+                systemImage: "questionmark.folder",
+                description: Text("The guide has no page for “\(id.rawValue)” in this build.")
+            )
         }
     }
 }

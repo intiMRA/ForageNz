@@ -9,5 +9,7 @@ import SwiftUINavigation
 @CasePathable
 enum Destination: Hashable {
     case species(SpeciesID)
+    /// A species page opened from a photo suggestion: lookalikes first, under a warning.
+    case speciesFromPhoto(SpeciesID)
     case list(SpeciesListSnapshot.ID)
 }

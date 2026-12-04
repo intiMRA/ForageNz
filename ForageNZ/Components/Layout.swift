@@ -73,4 +73,10 @@ enum Layout {
     /// One icon in the list-icon picker: the minimum tap target, so the grid stays tappable
     /// with thousands of icons packed into it.
     static let listSymbolCellSize: CGFloat = 44
+
+    /// A photo chosen for the photo suggestions: three fit across the narrowest phone.
+    static let chosenPhotoSize: CGFloat = 80
+
+    /// The same at 3×, so the thumbnail decodes sharp without decoding the camera's full frame.
+    static let chosenPhotoDecodeSize: CGFloat = 240
 }

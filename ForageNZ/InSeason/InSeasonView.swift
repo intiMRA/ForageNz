@@ -34,6 +34,9 @@ struct InSeasonView: View {
         }
         .navigationTitle("In season")
         .toolbar {
+            ToolbarItem(placement: .topBarLeading) {
+                PhotoSuggestionButton(ordering: .inSeasonFirst(store.currentMonth))
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 SpeciesFilterMenu(filter: $filter)
             }

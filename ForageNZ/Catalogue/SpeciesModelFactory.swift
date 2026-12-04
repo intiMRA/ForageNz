@@ -130,6 +130,7 @@ protocol SpeciesModelFactory {
     /// when the partner has no page in the app — a draft — since the card would open nothing.
     func createAssociationCardModel(_ association: Association) -> AssociationCardModel?
     func createFindPinModel(_ find: FindSnapshot) -> FindPinModel
+    func createPhotoSuggestionsModel(_ suggestions: PhotoSuggestions) -> PhotoSuggestionsModel
 }
 
 struct CatalogueSpeciesModelFactory: SpeciesModelFactory {
@@ -193,6 +194,10 @@ struct CatalogueSpeciesModelFactory: SpeciesModelFactory {
             caution: species?.caution
         )
     }
+
+    func createPhotoSuggestionsModel(_ suggestions: PhotoSuggestions) -> PhotoSuggestionsModel {
+        PhotoSuggestionsModel(suggestions, species: store.species(for:))
+    }
 }
 
 /// What a view gets if nothing injected a factory: nothing, loudly. A default that quietly
@@ -207,6 +212,7 @@ struct UnconfiguredSpeciesModelFactory: SpeciesModelFactory {
     func createFindPinModel(_ find: FindSnapshot) -> FindPinModel {
         FindPinModel(id: find.id, coordinate: find.coordinate, foundAt: find.foundAt, speciesID: nil, commonName: nil, group: nil, caution: nil)
     }
+    func createPhotoSuggestionsModel(_ suggestions: PhotoSuggestions) -> PhotoSuggestionsModel { .empty }
 }
 
 extension EnvironmentValues {

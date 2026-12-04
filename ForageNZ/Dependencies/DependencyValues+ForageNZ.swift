@@ -80,9 +80,19 @@ private enum ListSymbolRepositoryKey: DependencyKey {
 }
 
 private enum IdentifierModelStoreKey: DependencyKey {
-    static let liveValue: any IdentifierModelStore = LiveIdentifierModelStore()
+    static let liveValue: any IdentifierModelStore = {
+        #if DEBUG
+        if IdentifierUITestStub.isActive { return StubIdentifierModelStore() }
+        #endif
+        return LiveIdentifierModelStore()
+    }()
 }
 
 private enum PhotoIdentifierLoaderKey: DependencyKey {
-    static let liveValue: any PhotoIdentifierLoader = CoreMLPhotoIdentifierLoader()
+    static let liveValue: any PhotoIdentifierLoader = {
+        #if DEBUG
+        if IdentifierUITestStub.isActive { return StubPhotoIdentifierLoader() }
+        #endif
+        return CoreMLPhotoIdentifierLoader()
+    }()
 }

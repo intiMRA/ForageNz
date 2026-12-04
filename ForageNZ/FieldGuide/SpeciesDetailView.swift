@@ -3,7 +3,10 @@ import SwiftUI
 
 struct SpeciesDetailView: View {
     let model: InfoPageModel
-    
+    /// Opened from a photo suggestion: the lookalikes move up under a warning, ahead of
+    /// anything that says what to eat.
+    var arrivedFromPhoto = false
+
     private var species: ForageSpecies { model.species }
     
     @State var presentRecipies = false
@@ -15,7 +18,12 @@ struct SpeciesDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: .medium) {
                 header
-                
+
+                if arrivedFromPhoto {
+                    photoGuessBanner
+                    lookALike
+                }
+
                 description
                 
                 habitat
@@ -31,7 +39,9 @@ struct SpeciesDetailView: View {
                 
                 safety
 
-                lookALike
+                if !arrivedFromPhoto {
+                    lookALike
+                }
 
                 recipes
 
@@ -479,6 +489,19 @@ struct SpeciesDetailView: View {
                 .bold()
                 .foregroundStyle(.secondary)
         }
+    }
+
+    private var photoGuessBanner: some View {
+        HStack(alignment: .top, spacing: .xxSmall) {
+            CautionLevel.doNotEat.image
+                .icon(size: .small, color: .cautionDanger)
+            Text(species.lookalikes.isEmpty ? PhotoSuggestionCopy.arrivedWithoutLookalikes : PhotoSuggestionCopy.arrivedWithLookalikes)
+                .font(.footnote)
+                .italic()
+                .bold()
+                .foregroundStyle(.cautionDanger)
+        }
+        .accessibilityIdentifier("speciesDetail.photoGuessBanner")
     }
 
     private var deadlyLookalikeBanner: some View {

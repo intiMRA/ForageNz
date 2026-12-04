@@ -26,6 +26,8 @@ nonisolated struct InstalledIdentifierModels: Sendable, Equatable {
 protocol IdentifierModelStore: Sendable {
     /// The models, when a finished install matches the release this build expects.
     func installedModels() async -> InstalledIdentifierModels?
+    /// The size of the whole download, for telling the user before they start it.
+    func releaseBytes() async throws(IdentifierModelError) -> Int64
     /// Downloads what is missing (files already downloaded and intact are kept), checks every
     /// file against the release list, then compiles both models.
     func install(
@@ -90,6 +92,10 @@ actor LiveIdentifierModelStore: IdentifierModelStore {
               [models.bioclipModel, models.waikatoModel].allSatisfy({ FileManager.default.fileExists(atPath: $0.path) })
         else { return nil }
         return models
+    }
+
+    func releaseBytes() throws(IdentifierModelError) -> Int64 {
+        try loadRelease().totalBytes
     }
 
     func install(

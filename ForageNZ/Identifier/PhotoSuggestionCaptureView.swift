@@ -1,0 +1,138 @@
+import DesignLibrary
+import OSLog
+import PhotosUI
+import SwiftUI
+
+/// One to three photos of the same thing, from the camera or the library.
+struct PhotoSuggestionCaptureView: View {
+    let suggestions: PhotoSuggestionStore
+    let message: String?
+    let onSuggest: () -> Void
+
+    @State private var pickerItems: [PhotosPickerItem] = []
+    @State private var showsCamera = false
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: .medium) {
+                Text(PhotoSuggestionCopy.photosInstruction)
+                    .font(.body)
+
+                if !suggestions.photos.isEmpty {
+                    HStack(spacing: .xSmall) {
+                        ForEach(suggestions.photos) { photo in
+                            ChosenPhotoThumbnail(photo: photo) { suggestions.removePhoto(photo.id) }
+                        }
+                    }
+                }
+
+                if suggestions.canAddPhotos {
+                    addButtons
+                }
+
+                if let message {
+                    Text(message)
+                        .font(.callout)
+                        .foregroundStyle(.secondary)
+                        .accessibilityIdentifier("photoSuggestion.photoMessage")
+                }
+
+                Button(action: onSuggest) {
+                    Text("Suggest matches")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .disabled(suggestions.photos.isEmpty)
+                .accessibilityIdentifier("photoSuggestion.suggest")
+            }
+            .padding(.all, .medium)
+        }
+        .navigationTitle("Add photos")
+        .navigationBarTitleDisplayMode(.inline)
+        .task(id: pickerItems) {
+            guard !pickerItems.isEmpty else { return }
+            await add(pickerItems)
+            pickerItems = []
+        }
+        .fullScreenCover(isPresented: $showsCamera) {
+            CameraCapture { data in
+                guard let data else { return suggestions.reportUnreadablePhoto() }
+                suggestions.addPhoto(data)
+            }
+            .ignoresSafeArea()
+        }
+    }
+
+    private var addButtons: some View {
+        HStack(spacing: .small) {
+            if CameraCapture.isAvailable {
+                Button {
+                    showsCamera = true
+                } label: {
+                    Label("Take a photo", systemImage: "camera")
+                }
+                .buttonStyle(.bordered)
+            }
+
+            PhotosPicker(
+                selection: $pickerItems,
+                maxSelectionCount: suggestions.remainingPhotoSlots,
+                matching: .images
+            ) {
+                Label("Choose photos", systemImage: "photo.on.rectangle")
+            }
+            .buttonStyle(.bordered)
+        }
+    }
+
+    private static let logger = Logger(subsystem: Logging.subsystem, category: "photoSuggestions")
+
+    private func add(_ items: [PhotosPickerItem]) async {
+        for item in items {
+            do {
+                guard let data = try await item.loadTransferable(type: Data.self) else {
+                    suggestions.reportUnreadablePhoto()
+                    continue
+                }
+                suggestions.addPhoto(data)
+            } catch {
+                guard !Task.isCancelled else { return }
+                Self.logger.error("Photo from the library unreadable: \(String(describing: error), privacy: .public)")
+                suggestions.reportUnreadablePhoto()
+            }
+        }
+    }
+}
+
+private struct ChosenPhotoThumbnail: View {
+    let photo: ChosenPhoto
+    let onRemove: () -> Void
+
+    @State private var image: UIImage?
+
+    var body: some View {
+        ZStack(alignment: .topTrailing) {
+            Group {
+                if let image {
+                    Image(uiImage: image)
+                        .resizable()
+                        .scaledToFill()
+                } else {
+                    Color.secondary.opacity(Layout.cardBackgroundOpacity)
+                }
+            }
+            .frame(width: Layout.chosenPhotoSize, height: Layout.chosenPhotoSize)
+            .clipShape(Layout.rowCardShape)
+
+            Button(action: onRemove) {
+                Image(systemName: "xmark.circle.fill")
+                    .icon(size: .standard, color: .primary)
+            }
+            .accessibilityLabel("Remove photo")
+        }
+        .task(id: photo.id) {
+            let size = CGSize(width: Layout.chosenPhotoDecodeSize, height: Layout.chosenPhotoDecodeSize)
+            image = await UIImage(data: photo.data)?.byPreparingThumbnail(ofSize: size)
+        }
+    }
+}

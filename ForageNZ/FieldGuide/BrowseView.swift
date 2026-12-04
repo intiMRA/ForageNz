@@ -59,6 +59,9 @@ struct BrowseView: View {
             prompt: "Search names, months or habitats"
         )
         .toolbar {
+            ToolbarItem(placement: .topBarLeading) {
+                PhotoSuggestionButton(ordering: .bestMatchFirst)
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 SpeciesFilterMenu(filter: $filter)
             }
