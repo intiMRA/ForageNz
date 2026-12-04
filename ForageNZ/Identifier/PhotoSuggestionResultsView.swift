@@ -46,7 +46,7 @@ struct PhotoSuggestionResultsView: View {
     private var fixedBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.careRequired.image
-                .icon(size: .small, color: .cautionCare)
+                .icon(size: .small, color: CautionLevel.careRequired.color)
             Text(PhotoSuggestionCopy.resultsBanner)
                 .font(.footnote)
                 .bold()
@@ -99,11 +99,11 @@ private struct DangerLine: View {
     var body: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .small, color: .cautionDanger)
+                .icon(size: .small, color: CautionLevel.doNotEat.color)
             Text(text)
                 .font(.footnote)
                 .bold()
-                .foregroundStyle(.cautionDanger)
+                .foregroundStyle(CautionLevel.doNotEat.color)
         }
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier(identifier)

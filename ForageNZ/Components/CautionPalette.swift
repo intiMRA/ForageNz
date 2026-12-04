@@ -65,22 +65,29 @@ enum CardFill {
 /// The single mapping from safety semantics to colour. Colouring a caution affordance
 /// ad hoc at a call site is what this exists to prevent.
 extension CautionLevel {
-    /// What a badge of this caution is filled with. The three flat cases are the solid colours
-    /// they have always been — only `psychoactive` ramps, and only it is ever dimmed.
-    var tintColor: CardFill {
+    /// The solid colour for a symbol or a line of text that carries this caution — a banner's
+    /// icon, a warning sentence. Fills go through `tintColor`, which ramps `psychoactive`;
+    /// a symbol or a line of text cannot take a ramp, so it takes the ramp's middle stop.
+    var color: Color {
         switch self {
-        case .straightforward:
-            return .tint(Color(.cautionSafe))
-        case .careRequired:
-            return .tint(Color(.cautionCare))
-        case .doNotEat:
-            return .tint(Color(.cautionDanger))
-        case .psychoactive:
-            return .ramp(.init(colors: [Color(.psychoGradient1), Color(.psychoGradient2), Color(.psychoGradient3)]))
+        case .straightforward: Color(.cautionSafe)
+        case .careRequired: Color(.cautionCare)
+        case .doNotEat: Color(.cautionDanger)
+        case .psychoactive: Color(.psychoGradient2)
         // Needs design: borrows the lookalike "Not known" grey, the one colour off the
         // red-to-green scale, because "not food" is no claim about safety at all.
-        case .notFood:
-            return .tint(Color(.riskUnknown))
+        case .notFood: Color(.riskUnknown)
+        }
+    }
+
+    /// What a badge of this caution is filled with. The flat cases are `color`, the solid
+    /// colours they have always been — only `psychoactive` ramps, and only it is ever dimmed.
+    var tintColor: CardFill {
+        switch self {
+        case .straightforward, .careRequired, .doNotEat, .notFood:
+            return .tint(color)
+        case .psychoactive:
+            return .ramp(.init(colors: [Color(.psychoGradient1), Color(.psychoGradient2), Color(.psychoGradient3)]))
         }
     }
 
@@ -179,8 +186,8 @@ extension LandStatus {
     /// and this map only knows about two restrictions — it says nothing about private land,
     /// a rāhui, or a regional bylaw. Nothing recorded is the absence of an answer, not a yes.
     var tintColor: Color {
-        if contains(.marineReserve) { return Color(.cautionDanger) }
-        if contains(.conservation) { return Color(.cautionCare) }
+        if contains(.marineReserve) { return CautionLevel.doNotEat.color }
+        if contains(.conservation) { return CautionLevel.careRequired.color }
         return .secondary
     }
 

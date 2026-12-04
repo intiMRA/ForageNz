@@ -11,7 +11,7 @@ struct PhotoSuggestionWarningView: View {
             VStack(alignment: .leading, spacing: .medium) {
                 HStack(alignment: .top, spacing: .xSmall) {
                     CautionLevel.doNotEat.image
-                        .icon(size: .standard, color: .cautionDanger)
+                        .icon(size: .standard, color: CautionLevel.doNotEat.color)
                     Text(PhotoSuggestionCopy.warningTitle)
                         .font(.title2.weight(.bold))
                 }

@@ -421,7 +421,7 @@ struct SpeciesDetailView: View {
             else {
                 HStack(alignment: .top, spacing: .xxSmall) {
                     CautionLevel.careRequired.image
-                        .icon(size: .small, color: .cautionCare)
+                        .icon(size: .small, color: CautionLevel.careRequired.color)
                     Text("This entry has not been verified against a published field guide. Treat it as a starting point for your own identification, not an authority.")
                         .font(.caption)
                         .italic()
@@ -444,7 +444,7 @@ struct SpeciesDetailView: View {
     private var doNotEatBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .custom(size: 16), color: .cautionDanger)
+                .icon(size: .custom(size: 16), color: CautionLevel.doNotEat.color)
             Text("Do not eat, this entry is here so you can recognise this species and avoid it.")
                 .font(.footnote)
                 .italic()
@@ -494,12 +494,12 @@ struct SpeciesDetailView: View {
     private var photoGuessBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .small, color: .cautionDanger)
+                .icon(size: .small, color: CautionLevel.doNotEat.color)
             Text(species.lookalikes.isEmpty ? PhotoSuggestionCopy.arrivedWithoutLookalikes : PhotoSuggestionCopy.arrivedWithLookalikes)
                 .font(.footnote)
                 .italic()
                 .bold()
-                .foregroundStyle(.cautionDanger)
+                .foregroundStyle(CautionLevel.doNotEat.color)
         }
         .accessibilityIdentifier("speciesDetail.photoGuessBanner")
     }
@@ -507,12 +507,12 @@ struct SpeciesDetailView: View {
     private var deadlyLookalikeBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .custom(size: 16), color: .cautionDanger)
+                .icon(size: .custom(size: 16), color: CautionLevel.doNotEat.color)
             Text("Has a deadly lookalike, read the lookalikes section below before you harvest this.")
                 .font(.footnote)
                 .italic()
                 .bold()
-                .foregroundStyle(.cautionDanger)
+                .foregroundStyle(CautionLevel.doNotEat.color)
         }
     }
     
