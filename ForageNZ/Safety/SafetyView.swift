@@ -3,6 +3,7 @@ import SwiftUI
 
 struct SafetyView: View {
     @Environment(SpeciesStore.self) private var store
+    @Environment(\.router) private var router
 
     var body: some View {
         ScrollView {
@@ -18,6 +19,8 @@ struct SafetyView: View {
                 CollapsibleSpeciesList(accessibilityIDPrefix: "safety.psychoactive", title: "Psychoactive", species: store.psychoactive)
 
                 CollapsibleSpeciesList(accessibilityIDPrefix: "safety.deadlyLookalikes", title: "Has deadly lookalikes", species: store.withDeadlyLookalikes)
+
+                aboutLink
             }
             .padding(.horizontal, .medium)
         }
@@ -59,6 +62,21 @@ struct SafetyView: View {
 
             WhereYouAreSection()
         }
+    }
+
+    private var aboutLink: some View {
+        Button {
+            router.push(.about)
+        } label: {
+            HStack(spacing: .xxSmall) {
+                Image(systemName: "info.circle")
+                    .icon(size: .small, color: .secondary)
+                Text(AboutCopy.title)
+                    .font(.callout)
+            }
+        }
+        .padding(.vertical, .small)
+        .accessibilityIdentifier("safety.about")
     }
 
     private func makeHeader(image: Image, title: LocalizedStringKey) -> some View {

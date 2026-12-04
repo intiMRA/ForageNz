@@ -62,7 +62,7 @@ Size after conversion: about 478 MB (step 1).
 photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no better than BioCLIP 2
 + Waikato. Not chosen; re-test if a smaller version appears.
 
-**Implementation steps (owner: "implement next" starts step 1; steps 1–4 done 04/12/2026):**
+**Implementation steps (owner: "implement next" starts step 1; steps 1–5 done 04/12/2026):**
 1. **Core ML conversion, Mac** (`Tools/convert_identifier_models.py`, `.venv-bakeoff`): BioCLIP 2 image
    encoder (open_clip `hf-hub:imageomics/bioclip-2`, ViT-L/14, 224 px) via coremltools, fp16 then try
    8-bit; NZ name embeddings (labels.json species with the 344 blank columns recomputed, as in
@@ -140,6 +140,13 @@ photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no
    season needs tab-selection state the app does not have).
 5. **About screen credits** (BioCLIP 2 MIT; Aotearoa Species Classifier CC BY-NC 4.0, Univ. of
    Waikato) and README network/privacy note (one download, then offline).
+   **Done 04/12/2026** (owner: About link at the foot of the Safety tab). `ForageNZ/Safety/AboutView.swift`
+   (`Destination.about`): what the app is, the one-download-then-offline note, and a credit per model
+   with makers, licence, what was changed (Core ML, 8-bit weights; Waikato limited to its plant,
+   fungus and chromist classes) and source link; the Waikato credit also names its EfficientNetV2
+   starting checkpoint (Apache 2.0), as the Waikato README asks. Credits pinned by `AboutCopyTests`;
+   UI test `testSafetyTabOpensTheAboutPageWithTheModelCredits`. README "One exception: photo
+   suggestions" under the no-network note.
 6. Owner tries it on real plants and the lookalike pairs; record misses here; tune thresholds.
 Each step goes through the harness build loop and the code-reviewer gate before it is reported done.
 

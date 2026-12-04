@@ -989,6 +989,15 @@ asks once and remembers. They bring the graph from two pins to thirteen, `swift-
 holds with the land-status map: the boundaries ship in the bundle and `CoreLocation` reads the
 GPS, so the whole feature works with the radio off.
 
+**One exception: photo suggestions.** The first time someone opens "Suggest from a photo" the
+app offers a one-time download (about 478 MB) of the two image models from this repo's GitHub
+release `identifier-models-v1`, using `URLSession` directly (`IdentifierModelStore`). Each file's
+size and SHA-256 are checked against the bundled `identifier-models.json`. After that the
+feature runs on the phone with no signal, and photos are never uploaded or saved. Nothing else in
+the app touches the network. The models' credits (BioCLIP 2, MIT; Aotearoa Species Classifier,
+University of Waikato, CC BY-NC 4.0, which keeps the app non-commercial) are on the About page at
+the foot of the Safety tab.
+
 ## Building
 
 ```sh

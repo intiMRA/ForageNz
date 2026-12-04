@@ -193,6 +193,27 @@ final class FieldGuideUITests: XCTestCase {
         )
     }
 
+    /// The photo models' licences require their credits to be reachable in the app.
+    func testSafetyTabOpensTheAboutPageWithTheModelCredits() {
+        app.tabBars.buttons["Safety"].tap()
+
+        let about = app.buttons["safety.about"]
+        XCTAssertTrue(
+            scrollDownUntil({ about.exists && about.isHittable }),
+            "Safety screen did not show the About link"
+        )
+        about.tap()
+
+        XCTAssertTrue(
+            app.descendants(matching: .any)["about.credit.bioclip2"].waitForExistence(timeout: Self.existenceTimeout),
+            "About page did not credit BioCLIP 2"
+        )
+        XCTAssertTrue(
+            app.descendants(matching: .any)["about.credit.waikato"].exists,
+            "About page did not credit the Aotearoa Species Classifier"
+        )
+    }
+
     /// A lookalike the catalogue has its own page for opens that page — "can be confused with
     /// hemlock" is only useful in the field if you can then look at hemlock.
     func testLookalikeCardOpensItsOwnEntry() {

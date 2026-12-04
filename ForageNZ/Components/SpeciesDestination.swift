@@ -20,6 +20,8 @@ private struct SpeciesDestination: ViewModifier {
                 speciesPage(id, arrivedFromPhoto: true)
             case .list(let id):
                 ListDetailView(listID: id)
+            case .about:
+                AboutView()
             }
         }
     }
