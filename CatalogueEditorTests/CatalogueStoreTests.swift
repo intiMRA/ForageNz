@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 import Testing
 
@@ -189,6 +190,70 @@ struct CatalogueStoreTests {
         #expect(ReviewTier.lethalClaims < ReviewTier.careRequired)
         #expect(ReviewTier.careRequired < ReviewTier.straightforward)
         #expect(ReviewTier.allCases == [.lethalClaims, .careRequired, .straightforward])
+    }
+
+    // MARK: - Validation cache
+
+    /// The cache must always say what the model would: a stale answer would hide a blocking
+    /// issue in the sidebar, or report one that has already been fixed.
+    private static func cacheMatchesModel(_ store: CatalogueStore) -> Bool {
+        store.species.allSatisfy { species in
+            store.issues(for: species.id).map(\.id) == species.validationIssues.map(\.id)
+        }
+    }
+
+    @Test("loading and adding validate every entry")
+    func validationCacheAfterLoadAndAdd() throws {
+        let (store, directory) = try Self.makeCatalogue()
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        #expect(Self.cacheMatchesModel(store))
+
+        let id = try store.addSpecies(commonName: "Wild fennel")
+        #expect(Self.cacheMatchesModel(store))
+        #expect(!store.isPublishable(id), "a skeleton entry is blocked until it is filled in")
+    }
+
+    @Test("an edit revalidates the entry it changed")
+    func validationCacheFollowsEdits() throws {
+        let (store, directory) = try Self.makeCatalogue()
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let puha = try #require(store.species.first { $0.id == "puha" })
+        let before = store.issues(for: "puha").map(\.id)
+        store.update(puha.with(commonName: ""))
+
+        #expect(store.issues(for: "puha").map(\.id) != before, "emptying the name must show up")
+        #expect(Self.cacheMatchesModel(store))
+        #expect(store.unpublishableCount == store.species.count { !$0.isPublishable })
+    }
+
+    @Test("deleting an entry drops its issues")
+    func validationCacheForgetsDeleted() throws {
+        let (store, directory) = try Self.makeCatalogue()
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        store.delete(id: "puha")
+
+        #expect(store.issuesById["puha"] == nil)
+        #expect(store.unpublishableCount == store.species.count { !$0.isPublishable })
+    }
+
+    @Test("a merge revalidates the entries that came back from disk")
+    func validationCacheAfterMerge() throws {
+        let (store, directory) = try Self.makeCatalogue()
+        defer { try? FileManager.default.removeItem(at: directory) }
+
+        let puha = try #require(store.species.first { $0.id == "puha" })
+        store.update(puha.with(summary: "mine"))
+        let tutu = try #require(store.species.first { $0.id == "tutu" })
+        try Self.writeFromOutside([puha, tutu.with(commonName: "")], to: directory)
+
+        store.save()
+        store.saveMergingDiskChanges()
+
+        #expect(store.species.first { $0.id == "tutu" }?.commonName == "")
+        #expect(Self.cacheMatchesModel(store))
     }
 
     // MARK: - Failure

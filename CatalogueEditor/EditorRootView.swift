@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import DesignLibrary
 import SwiftUI
 import SwiftUINavigation
@@ -33,12 +34,11 @@ private struct ReloadWarning: Identifiable {
 
 /// A property of an entry the sidebar can narrow to.
 ///
-/// The four are genuinely different queues and the words for them are easy to confuse, which
-/// is why all four are here rather than one toggle called "unverified": `isVerified` only asks
+/// The three are genuinely different queues and the words for them are easy to confuse, which
+/// is why all three are here rather than one toggle called "unverified": `isVerified` only asks
 /// whether an entry cites a *source*, and every entry does, so that filter alone is always
 /// empty. What there is a backlog of is drafts, and what blocks a draft from shipping is a
-/// validation issue. `needsBook` cuts across all three — it says the remaining work cannot be
-/// done at a keyboard, which is the one thing the others cannot tell you.
+/// validation issue.
 enum EntryFilter: String, CaseIterable, Identifiable {
     /// Cites no source. Currently none — kept so the number is visible rather than assumed.
     case unsourced
@@ -46,8 +46,6 @@ enum EntryFilter: String, CaseIterable, Identifiable {
     case drafts
     /// Carries a blocking validation issue — the specific reason a draft cannot be promoted.
     case incomplete
-    /// Searched online and found nothing usable, so the rest has to come off a printed page.
-    case needsBook
 
     var id: String { rawValue }
 
@@ -56,7 +54,6 @@ enum EntryFilter: String, CaseIterable, Identifiable {
         case .unsourced: "Unsourced"
         case .drafts: "Drafts"
         case .incomplete: "Incomplete"
-        case .needsBook: "Book only"
         }
     }
 
@@ -65,16 +62,16 @@ enum EntryFilter: String, CaseIterable, Identifiable {
         case .unsourced: "Cites no source at all."
         case .drafts: "Marked draft, so the app never lists it."
         case .incomplete: "Has at least one blocking validation issue."
-        case .needsBook: "Searched online and found nothing — take it to a book."
         }
     }
 
-    func matches(_ species: ForageSpecies) -> Bool {
+    /// `store` holds the cached validation behind `.incomplete`.
+    @MainActor
+    func matches(_ species: ForageSpecies, in store: CatalogueStore) -> Bool {
         switch self {
         case .unsourced: !species.isVerified
         case .drafts: species.draft
-        case .incomplete: !species.isPublishable
-        case .needsBook: species.needsBookSource
+        case .incomplete: !store.isPublishable(species.id)
         }
     }
 }
@@ -97,6 +94,7 @@ struct EditorRootView: View {
                 VStack(spacing: .empty) {
                     SpeciesEditorView(
                         species: species,
+                        issues: store.issues(for: species.id),
                         photoDirectory: store.photoDirectory,
                         stagingDirectory: store.stagingDirectory,
                         catalogueURL: store.fileURL,
@@ -342,7 +340,7 @@ struct EditorRootView: View {
                     Toggle(isOn: binding(for: filter)) {
                         HStack(spacing: .xxSmall) {
                             Text(filter.label)
-                            Text("\(store.species.count(where: filter.matches))")
+                            Text("\(store.species.count { filter.matches($0, in: store) })")
                                 .foregroundStyle(.secondary)
                                 .monospacedDigit()
                         }
@@ -375,7 +373,7 @@ struct EditorRootView: View {
                     .foregroundStyle(.secondary)
             }
             Spacer(minLength: CommonPadding.xxSmall.rawValue)
-            if !species.isPublishable {
+            if !store.isPublishable(species.id) {
                 Image(systemName: "exclamationmark.triangle.fill")
                     .foregroundStyle(.red)
                     // The reasons, not a tally. A count sends you opening tabs one by one
@@ -405,7 +403,7 @@ struct EditorRootView: View {
 
     /// Every blocking issue, tagged with the tab that owns it so the tooltip says where to go.
     private func blockingSummary(for species: ForageSpecies) -> String {
-        species.blockingIssues
+        store.blockingIssues(for: species.id)
             .map { "\(EditorTab.tab(owning: $0.field).title): \($0.message)" }
             .joined(separator: "\n")
     }
@@ -422,7 +420,7 @@ struct EditorRootView: View {
     private var tiers: [TierGroup] {
         let query = search.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         let filtered = store.species.filter { species in
-            guard filters.allSatisfy({ $0.matches(species) }) else { return false }
+            guard filters.allSatisfy({ $0.matches(species, in: store) }) else { return false }
             guard !query.isEmpty else { return true }
             return species.searchableText.contains(query)
         }
@@ -442,8 +440,9 @@ struct EditorRootView: View {
             HStack(spacing: .small) {
                 Text("\(store.unverified.count) of \(store.species.count) unverified")
                     .foregroundStyle(.secondary)
-                if !store.unpublishable.isEmpty {
-                    Label("\(store.unpublishable.count) incomplete", systemImage: "exclamationmark.triangle.fill")
+                let incomplete = store.unpublishableCount
+                if incomplete > 0 {
+                    Label("\(incomplete) incomplete", systemImage: "exclamationmark.triangle.fill")
                         .foregroundStyle(.red)
                 }
             }

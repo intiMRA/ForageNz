@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 
 /// A three-way merge of the catalogue, entry by entry.

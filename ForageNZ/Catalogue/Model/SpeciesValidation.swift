@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 
 /// The parts of an entry a validation issue can point at.
@@ -22,7 +23,7 @@ public enum ValidationField: String, Sendable, Hashable, CaseIterable {
     case warnings
     case harvestEthics
     case sources
-    case needsBookSource
+    case sourcingNote
     case recipes
     case uses
     case photos
@@ -243,25 +244,11 @@ public extension ForageSpecies {
             blocking(.sources, "Remove the blank source, or fill it in.")
         }
 
-        // Advisory, never blocking: work still owed is a fact about the sources available or
-        // about who may write the text, not a defect in what the entry already says, and
-        // neither an entry nobody can finish yet nor a live page that is right but thin must
-        // fail the build.
-        let note = sourcingNote?.trimmed
-        if needsBookSource {
-            if let note, !note.isEmpty {
-                advisory(.needsBookSource, "Waiting on a book: \(note)")
-            } else {
-                // The flag alone leaves the next person exactly where an untagged entry does —
-                // knowing only that the web failed, not which shelf to reach for.
-                advisory(.needsBookSource, "Flagged as book-only with no note — say which book, and what the web failed to give.")
-            }
-        } else if let note, !note.isEmpty {
-            // A note without the flag means the evidence is already cited and what is missing
-            // is a person's sentence. Reported, because the alternative is an entry that looks
-            // finished: nothing else in the data distinguishes "cited and written" from
-            // "cited, and still owed the safety text only a person may write".
-            advisory(.needsBookSource, "Still owed a person's text: \(note)")
+        // Advisory, never blocking: work still owed is not a defect in what the entry already
+        // says, and a live page that is right but thin must not fail the build. Reported,
+        // because nothing else in the data tells "finished" from "still owed a person's text".
+        if let note = sourcingNote?.trimmed, !note.isEmpty {
+            advisory(.sourcingNote, "Still owed: \(note)")
         }
 
         return issues

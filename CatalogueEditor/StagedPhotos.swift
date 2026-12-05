@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 
 /// One candidate photo waiting for a verdict, from `Tools/fetch_catalogue_photos.py`.

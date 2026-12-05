@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import SwiftUI
 
 /// Layout values the editor needs that the app's `Layout` does not have — macOS inset

@@ -43,7 +43,6 @@ final class SpeciesStore {
 
     /// How many of those are waiting on a printed book rather than on someone's time. Debug
     /// reporting only, like `unverifiedCount`.
-    var needsBookCount: Int { catalogue.count { $0.needsBookSource } }
 
     @ObservationIgnored @Dependency(\.speciesRepository) private var repository
 

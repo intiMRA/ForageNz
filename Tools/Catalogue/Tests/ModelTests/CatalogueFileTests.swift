@@ -53,7 +53,6 @@ struct CatalogueFileTests {
                 sources: ["Somebody, A Book, p. 1"],
                 recipes: [Recipe(title: "Nothing", method: "Do not.", sourceURL: URL(string: "https://example.org/nothing"))],
                 draft: true,
-                needsBookSource: true,
                 sourcingNote: "Somebody, A Book — nothing online."
             )
         ]

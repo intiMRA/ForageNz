@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 
 /// Filesystem checks on the shipped photos.

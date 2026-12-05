@@ -307,10 +307,7 @@ rest of this file: facts only, nothing copied. The other four *Avena* drafts —
 `bristle-oat`, `slender-wild-oat`, `sterilised-oat` — are empty in exactly the same four
 fields and can be done in the same sitting.
 
-**The verdict now lives on the entry, not only here.** `wild-oat` carries
-`"needsBookSource": true` and a `sourcingNote` naming Knox and what each route failed to give,
-so the editor shows it while you work and the sidebar's **Book only** filter is the queue. This
-section stays as the evidence behind that one flag. The other four *Avena* drafts are
-deliberately **not** flagged: they are empty in the same fields, but their online sourcing has
-not actually been tried, and the flag has to mean "checked and exhausted" rather than "looks
-similar" — otherwise it stops being a reason to skip a search.
+**The verdict now lives on the entry, not only here.** `wild-oat` carries a `sourcingNote`
+naming Knox and what each route failed to give, so the editor shows it while you work. This
+section stays as the evidence behind that note. (The `needsBookSource` flag and the editor's
+**Book only** filter were removed on 05/12/2026.)

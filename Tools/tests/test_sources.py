@@ -35,8 +35,8 @@ def test_empty_containers_expand_over_two_lines() -> None:
 
 def test_booleans_do_not_render_as_integers() -> None:
     """`bool` subclasses `int`, so an `isinstance(value, int)` branch placed first writes 1."""
-    assert dump_catalogue([{"draft": True, "needsBookSource": False}]) == (
-        "[\n  {\n    \"draft\" : true,\n    \"needsBookSource\" : false\n  }\n]\n"
+    assert dump_catalogue([{"draft": True, "hidden": False}]) == (
+        "[\n  {\n    \"draft\" : true,\n    \"hidden\" : false\n  }\n]\n"
     )
 
 

@@ -42,9 +42,6 @@ struct SpeciesRow<BelowPhoto: View, BesideBadge: View>: View {
                         if model.isUnverified {
                             UnverifiedBadge()
                         }
-                        if model.needsBookSource {
-                            BookOnlyBadge()
-                        }
                     }
                     besideBadge
                 }

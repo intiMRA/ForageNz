@@ -83,7 +83,7 @@ public nonisolated enum LookalikeRisk: String, Codable, Sendable, Comparable, Ca
     ///
     /// Their *pages* are a separate problem. McNabb's descriptions are in copyright and no
     /// openly licensed one exists, so `tawai` and `umerensis` cannot be filled without a
-    /// person writing from the paper — they are drafts flagged `needsBookSource`, and the
+    /// person writing from the paper — they are drafts with a `sourcingNote`, and the
     /// cards pointing at them from saffron milk cap's page open nothing until that happens.
     /// (`sp. 'Hauroko'` is harder still: six records, no name, no description.)
     ///

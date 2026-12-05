@@ -46,25 +46,10 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
     /// tests see them, but the app never lists one — half an entry is worse than none in
     /// the field. Defaults to `false` when the key is missing.
     public let draft: Bool
-    /// Set once the web has been searched for this species and found to hold nothing usable,
-    /// so the remaining prose can only come off a printed page. `false` is the honest default
-    /// for an absent key: it means nobody has looked, **not** that a search came back clean.
-    /// Kept separate from `draft` and `isVerified` because it answers a different question —
-    /// not "is this written" or "is this cited", but "is there any point searching again".
-    public let needsBookSource: Bool
-    /// What this entry is still owed, and by whom.
-    ///
-    /// Beside `needsBookSource` it says which book to reach for and why the web could not do
-    /// it — a flag without one of these leaves the next person no better off than an untagged
-    /// entry, which is what the validation advisory is there to catch.
-    ///
-    /// It is also the channel for the other kind of unfinished entry: one whose evidence is
-    /// already gathered and cited in `sources`, where what is missing is a **person's
-    /// sentence**. Safety text is written by a person (README:261–265), so an entry can hold
-    /// every fact it needs and still be incomplete, with nothing in the data saying so. Such a
-    /// note carries no `needsBookSource`: nobody is waiting on a shelf. Both kinds raise an
-    /// advisory, never a blocking issue — work owed is not a defect in what is already there,
-    /// and a live page that is right but thin must not fail the build.
+    /// What this entry is still owed, and by whom — for example a book to check, or a
+    /// **person's sentence** where the evidence is already cited in `sources`. Safety text is
+    /// written by a person, so an entry can hold every fact it needs and still be incomplete,
+    /// with nothing else in the data saying so. Raises an advisory, never a blocking issue.
     public let sourcingNote: String?
 
     public init(
@@ -93,7 +78,6 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         photos: [SpeciesPhoto] = [],
         moreImagesURL: URL? = nil,
         draft: Bool = false,
-        needsBookSource: Bool = false,
         sourcingNote: String? = nil
     ) {
         self.id = id
@@ -121,7 +105,6 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         self.photos = photos
         self.moreImagesURL = moreImagesURL
         self.draft = draft
-        self.needsBookSource = needsBookSource
         self.sourcingNote = sourcingNote
     }
 
@@ -156,8 +139,6 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         photos = try container.decode([SpeciesPhoto].self, forKey: .photos)
         moreImagesURL = try container.decodeIfPresent(URL.self, forKey: .moreImagesURL)
         draft = try container.decodeIfPresent(Bool.self, forKey: .draft) ?? false
-        // Absent means nobody has searched, the same treatment `draft` and `habitats` get.
-        needsBookSource = try container.decodeIfPresent(Bool.self, forKey: .needsBookSource) ?? false
         sourcingNote = try container.decodeIfPresent(String.self, forKey: .sourcingNote)
     }
 
@@ -241,7 +222,6 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         photos: [SpeciesPhoto]? = nil,
         moreImagesURL: URL?? = nil,
         draft: Bool? = nil,
-        needsBookSource: Bool? = nil,
         sourcingNote: String?? = nil
     ) -> ForageSpecies {
         ForageSpecies(
@@ -270,7 +250,6 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
             photos: photos ?? self.photos,
             moreImagesURL: moreImagesURL ?? self.moreImagesURL,
             draft: draft ?? self.draft,
-            needsBookSource: needsBookSource ?? self.needsBookSource,
             sourcingNote: sourcingNote ?? self.sourcingNote
         )
     }

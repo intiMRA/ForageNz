@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 import ImageIO
 import UniformTypeIdentifiers

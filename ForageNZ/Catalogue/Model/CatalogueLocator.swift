@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 
 /// Finds the repo's `species.json` so neither the editor nor the CLI needs it configured.

@@ -14,19 +14,6 @@ struct UnverifiedBadge: View {
     }
 }
 
-/// Marks a draft whose remaining prose cannot be found online — the web has been searched and
-/// had nothing usable, so it is waiting on a printed page rather than on someone's time.
-///
-/// Sits beside `UnverifiedBadge` and under the same rule: debug builds only, and a claim about
-/// the entry rather than about the plant, so it takes no caution colour.
-struct BookOnlyBadge: View {
-    var size: Badge.Size = .small
-
-    var body: some View {
-        Badge(image: .tinted(Image(systemName: "book.closed")), title: "Book only", size: size)
-    }
-}
-
 struct Badge: View {
     enum Size {
         case small, medium, large

@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 
 /// Renders the `SpeciesID` enum from the catalogue, so a species is a compile-time value and

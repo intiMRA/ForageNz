@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 import Observation
 
@@ -21,6 +22,9 @@ final class CatalogueStore {
 
     /// Ids whose entry differs from what was loaded, so the sidebar can mark them.
     private(set) var editedIds: Set<String> = []
+    /// Each entry's validation issues, kept in step with `species`; views read this instead of
+    /// re-validating, and an edit revalidates only the entry it changed.
+    private(set) var issuesById: [String: [ValidationIssue]] = [:]
     /// Photo files dropped from an entry since the last save. Deleted on save, not on
     /// removal: an unsaved catalogue must never point at a file that is already gone.
     private(set) var pendingPhotoDeletions: [SpeciesPhoto] = []
@@ -80,6 +84,7 @@ final class CatalogueStore {
         do {
             let loadedSpecies = try CatalogueFile.load(from: fileURL)
             species = loadedSpecies
+            revalidateAll()
             loaded = Dictionary(uniqueKeysWithValues: loadedSpecies.map { ($0.id, $0) })
             editedIds = []
             pendingPhotoDeletions = []
@@ -131,6 +136,7 @@ final class CatalogueStore {
 
         let outcome = CatalogueMerge.merge(base: loaded, disk: onDisk, editor: species)
         species = outcome.species
+        revalidateAll()
         writeToDisk(fileURL)
         guard case .saved(let date) = status else { return }
         status = .merged(at: date, fromDisk: outcome.fromDisk, collisions: outcome.collisions)
@@ -223,6 +229,7 @@ final class CatalogueStore {
         )
         species.append(new)
         species.sort(by: ForageSpecies.displayOrder)
+        issuesById[id] = new.validationIssues
         editedIds.insert(id)
         status = .edited(count: editedIds.count)
         return id
@@ -232,18 +239,37 @@ final class CatalogueStore {
         guard let removed = species.first(where: { $0.id == id }) else { return }
         pendingPhotoDeletions.append(contentsOf: removed.photos)
         species.removeAll { $0.id == id }
+        issuesById[id] = nil
         editedIds.insert(id)
         status = .edited(count: editedIds.count)
     }
 
-    /// Entries that would fail the build as they stand.
-    var unpublishable: [ForageSpecies] {
-        species.filter { !$0.isPublishable }
+    /// How many entries would fail the build as they stand.
+    var unpublishableCount: Int {
+        species.count { !isPublishable($0.id) }
+    }
+
+    func issues(for id: String) -> [ValidationIssue] {
+        issuesById[id] ?? []
+    }
+
+    func blockingIssues(for id: String) -> [ValidationIssue] {
+        issues(for: id).filter { $0.severity == .blocking }
+    }
+
+    /// `true` when nothing about this entry would fail the build.
+    func isPublishable(_ id: String) -> Bool {
+        !issues(for: id).contains { $0.severity == .blocking }
+    }
+
+    private func revalidateAll() {
+        issuesById = Dictionary(uniqueKeysWithValues: species.map { ($0.id, $0.validationIssues) })
     }
 
     func update(_ updated: ForageSpecies) {
         guard let index = species.firstIndex(where: { $0.id == updated.id }) else { return }
         species[index] = updated
+        issuesById[updated.id] = updated.validationIssues
 
         if loaded[updated.id] == updated {
             editedIds.remove(updated.id)

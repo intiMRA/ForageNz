@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import Foundation
 
 /// Runs `Tools/fetch_catalogue_photos.py --top-up` for one entry, so a reviewer who has run

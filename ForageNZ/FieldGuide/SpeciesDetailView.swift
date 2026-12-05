@@ -118,12 +118,7 @@ struct SpeciesDetailView: View {
             // Debug builds only: a shipped page is never a draft. On its own line rather than
             // in the row above, which already carries three badges and has no room to wrap.
             if species.draft {
-                HStack {
-                    UnverifiedBadge()
-                    if species.needsBookSource {
-                        BookOnlyBadge()
-                    }
-                }
+                UnverifiedBadge()
                 .padding(.bottom, .xSmall)
             }
             

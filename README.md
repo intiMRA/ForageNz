@@ -476,18 +476,9 @@ citing it, so no URL is guessed. It will not write an NZOR name record into `sou
 record says the name exists and nothing about the plant, and writing one would flip
 `isVerified`, taking the entry off the pending list on the strength of a check nobody made.
 
-**When the web has nothing, say so on the entry.** Some species cannot be finished online at
-all: everything licensed is silent, and everything that speaks is all rights reserved. Turn on
-**Book only** in the editor's Sources tab and write the note beside it — which book to reach
-for, and what each route failed to give. It raises an advisory, never a blocking issue: waiting
-on a book is a fact about the sources available, not a defect in the entry. The sidebar's
-**Book only** filter is then the queue to work through with the shelf in front of you, and in a
-debug build the entry is badged in its row and on its page.
-
-Turn it on **only after searching**. Off means nobody has looked, not that a search came back
-clean — and a flag with no note leaves the next person exactly where an untagged entry does,
-which is what the advisory checks for. `wild-oat` is the worked example: see the
-*"Online sourcing exhausted"* section of `docs/langlands-fill-in.md` for what was tried.
+**When an entry is still owed something, say so on it.** Write a `sourcingNote` in the editor's
+Sources tab — which book to check, or which sentence a person still has to write. It raises an
+advisory, never a blocking issue: work still owed is not a defect in what the entry already says.
 
 ### 10. Verify
 
@@ -809,7 +800,7 @@ a window routinely wraps the new year and `seasonDescription` treats the calenda
 **`ValidationField`** — the part of an entry an issue points at: `id`, `commonName`,
 `scientificName`, `summary`, `habitat`, `habitats`, `identification`, `edibleParts`,
 `preparation`, `caution`, `months`, `lookalikes`, `warnings`, `harvestEthics`, `sources`,
-`needsBookSource`, `recipes`, `photos`. An enum rather than a string so the editor's tab-ownership `switch` is
+`sourcingNote`, `recipes`, `photos`. An enum rather than a string so the editor's tab-ownership `switch` is
 exhaustive: a field no tab claims is a compile error, not an issue the editor silently never
 shows. **`ValidationIssue.Severity`** is `blocking` (fails the build) or `advisory`.
 
@@ -951,11 +942,7 @@ can only shrink. The detail screen shows a "Not yet checked" banner until an ent
 Verified is not the same as finished: 271 entries are sourced **drafts** (see the playbook),
 hidden from the app until their safety fields are written and the draft flag cleared.
 
-A third question, separate from both: `needsBookSource` says the web has been searched for an
-entry and found to hold nothing usable, so the rest has to come off a printed page.
-`isVerified` asks whether anything is cited, `draft` asks whether anyone has finished writing,
-and this asks whether there is any point searching again. `sourcingNote` carries which book and
-why. Absent means nobody has looked — never that a search came back clean.
+A third, separate thing: `sourcingNote` says what an entry is still owed and by whom.
 
 ## Dependencies
 

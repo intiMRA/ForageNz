@@ -1,3 +1,4 @@
+// ONLY CATALOOGUE
 import DesignLibrary
 import SwiftUI
 
@@ -8,6 +9,8 @@ import SwiftUI
 /// where the gaps are without opening them.
 struct SpeciesEditorView: View {
     let species: ForageSpecies
+    /// The entry's validation issues, from the store's cache.
+    let issues: [ValidationIssue]
     let photoDirectory: URL?
     /// Where the photo fetcher's candidates wait, when there are any.
     let stagingDirectory: URL?
@@ -41,10 +44,10 @@ struct SpeciesEditorView: View {
                 case .provenance: provenanceTab
                 }
 
-                let issues = species.validationIssues.filter { tab.owns(field: $0.field) }
-                if !issues.isEmpty {
+                let tabIssues = issues.filter { tab.owns(field: $0.field) }
+                if !tabIssues.isEmpty {
                     Section("Still to fill in here") {
-                        ForEach(issues) { issue in
+                        ForEach(tabIssues) { issue in
                             HStack(alignment: .firstTextBaseline, spacing: .xSmall) {
                                 Image(systemName: issue.severity == .blocking
                                     ? "exclamationmark.circle.fill" : "info.circle")
@@ -67,7 +70,7 @@ struct SpeciesEditorView: View {
     }
 
     private func label(for tab: EditorTab) -> String {
-        let blocking = species.blockingIssues.filter { tab.owns(field: $0.field) }.count
+        let blocking = issues.count { $0.severity == .blocking && tab.owns(field: $0.field) }
         return blocking == 0 ? tab.title : "\(tab.title) (\(blocking))"
     }
 
@@ -253,20 +256,16 @@ struct SpeciesEditorView: View {
         }
 
         Section {
-            Toggle(
-                "Book only — the web has been searched and has nothing",
-                isOn: binding(\.needsBookSource) { $0.with(needsBookSource: $1) }
-            )
             LabelledField(
-                "Which book, and why",
+                "Still owed",
                 text: optionalBinding(\.sourcingNote) { $0.with(sourcingNote: $1) },
                 lines: 2...4,
-                help: "Name the book to reach for, and what the web failed to give."
+                help: "What this entry is still owed, and by whom."
             )
         } header: {
             Text("Sourcing")
         } footer: {
-            Text("Turn this on only after searching. Off means nobody has looked — not that a search came back clean.")
+            Text("For example a book to check, or safety text a person still has to write.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }
@@ -328,7 +327,7 @@ enum EditorTab: String, CaseIterable, Identifiable {
             .photos
         case .lookalikes, .warnings, .harvestEthics:
             .safety
-        case .sources, .needsBookSource, .recipes:
+        case .sources, .sourcingNote, .recipes:
             .provenance
         }
     }
