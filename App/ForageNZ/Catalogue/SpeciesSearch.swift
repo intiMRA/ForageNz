@@ -43,6 +43,8 @@ nonisolated struct SpeciesSearch: Equatable {
                 months.insert(currentMonth())
             } else if let habitat = Vocabulary.habitat(for: pair) {
                 habitats.insert(habitat)
+            } else if let group = Vocabulary.group(for: pair) {
+                groups.insert(group)
             } else {
                 index += 1
                 continue
@@ -52,7 +54,7 @@ nonisolated struct SpeciesSearch: Equatable {
 
         var terms: [String] = []
         for word in words {
-            if let group = Vocabulary.groups[word] {
+            if let group = Vocabulary.group(for: word) {
                 groups.insert(group)
             } else if let matched = Vocabulary.origins[word] {
                 origins.formUnion(matched)
@@ -215,6 +217,19 @@ extension SpeciesSearch {
             "useful": .useful
         ]
 
+        /// Words that mean a group without being its label, as typed or in the plural
+        /// ("mushrooms", "crafts").
+        static let groupSynonyms: [String: ForageGroup] = [
+            "mushroom": .fungi,
+            "cosmetic": .useful, "skincare": .useful, "skin care": .useful, "craft": .useful
+        ]
+
+        /// The group a word or two-word phrase names — a label or a synonym, as typed or in
+        /// the plural.
+        static func group(for words: String) -> ForageGroup? {
+            singularCandidates(of: words).lazy.compactMap { groups[$0] ?? groupSynonyms[$0] }.first
+        }
+
         /// "native" takes in the endemic entries too: endemic species are native ones found
         /// nowhere else, which is how `ForageOrigin.isNative` reads it.
         static let origins: [String: Set<ForageOrigin>] = [
@@ -239,12 +254,13 @@ extension SpeciesSearch {
         /// Words that mean a habitat without being its label — the words
         /// `Tools/classify_habitats.py` reads as that habitat when it classifies the catalogue's
         /// prose. Approved by the owner 25/11/2026 (docs/plans/ai-search.md, table A); add a
-        /// word here only with the same approval. "mānuka", "kānuka" and "sea" are left out:
-        /// as search words they are names, or ambiguous.
+        /// word here only with the same approval. "mānuka" and "kānuka" are left out: as
+        /// search words they are names. A name such as "sea rocket" is still found
+        /// whole (`nameBeatsFacet`).
         static let habitatSynonyms: [String: Habitat] = {
             let words: [Habitat: [String]] = [
                 .coastal: ["coastline", "seashore", "beach", "dune", "sand dune", "estuary", "saltmarsh",
-                           "tidal", "intertidal", "mangrove", "harbour", "rock pool", "seaside"],
+                           "tidal", "intertidal", "mangrove", "harbour", "rock pool", "seaside", "sea", "ocean"],
                 .forest: ["woodland", "woods", "canopy", "understorey", "plantation", "podocarp", "shelter belt"],
                 .shrubland: ["scrub", "scrubland", "gorse", "broom", "hedge", "thicket", "bracken", "regenerating"],
                 .grassland: ["paddock", "meadow", "lawn", "grass", "grassy", "farmland", "farm", "turf", "playing field"],
@@ -262,10 +278,15 @@ extension SpeciesSearch {
         /// The habitat a word or two-word phrase names — a label or an approved synonym, as
         /// typed or in the plural ("streams", "paddocks", "beaches").
         static func habitat(for words: String) -> Habitat? {
+            singularCandidates(of: words).lazy.compactMap { habitats[$0] ?? habitatSynonyms[$0] }.first
+        }
+
+        /// `words` as typed, then without a plural "es" or "s".
+        private static func singularCandidates(of words: String) -> [String] {
             var candidates = [words]
             if words.hasSuffix("es") { candidates.append(String(words.dropLast(2))) }
             if words.hasSuffix("s") { candidates.append(String(words.dropLast())) }
-            return candidates.lazy.compactMap { habitats[$0] ?? habitatSynonyms[$0] }.first
+            return candidates
         }
 
         static let months: [String: ForageMonth] = Dictionary(

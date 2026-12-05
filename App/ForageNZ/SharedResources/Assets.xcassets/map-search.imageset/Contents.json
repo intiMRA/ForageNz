@@ -1,7 +1,7 @@
 {
   "images" : [
     {
-      "filename" : "map-search-outline-1.svg",
+      "filename" : "map-search.svg",
       "idiom" : "universal"
     },
     {
@@ -11,7 +11,7 @@
           "value" : "dark"
         }
       ],
-      "filename" : "map-search-outline.svg",
+      "filename" : "map-search-dark.svg",
       "idiom" : "universal"
     }
   ],

@@ -21,9 +21,11 @@ final class ListsAndFindsUITests: XCTestCase {
 
     func testAddingASpeciesToANewListShowsItInThatList() {
         app.tabBars.buttons["Field guide"].tap()
-        let search = app.searchFields.firstMatch
-        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout), "Field guide has no search field")
-        search.tap()
+        let placeholder = app.buttons["fieldGuide.search.placeholder"]
+        XCTAssertTrue(placeholder.waitForExistence(timeout: Self.existenceTimeout), "Field guide has no search field")
+        placeholder.tap()
+        let search = app.textFields["fieldGuide.search"]
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
         search.typeText("dandelion")
 
         let bookmark = app.buttons["addToList.dandelion"]

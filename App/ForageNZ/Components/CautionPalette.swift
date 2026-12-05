@@ -191,9 +191,9 @@ extension LandStatus {
         return .secondary
     }
 
-    var symbolName: String {
-        if contains(.marineReserve) { return "hand.raised.fill" }
-        if contains(.conservation) { return "leaf.fill" }
-        return "mappin.and.ellipse"
+    var imageName: ImageResource {
+        if contains(.marineReserve) { return .fish }
+        if contains(.conservation) { return .forest }
+        return .mapSearch
     }
 }

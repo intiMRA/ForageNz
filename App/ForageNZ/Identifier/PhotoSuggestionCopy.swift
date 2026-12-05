@@ -10,11 +10,10 @@ nonisolated enum PhotoSuggestionCopy {
 
     static let warningTitle: LocalizedStringResource = "A photo is not an identification"
     static let warningPoints: [LocalizedStringResource] = [
-        "Do not eat anything you are not 100% sure of. A suggestion only tells you which pages to check. If any doubt is left after the page's identification text and every lookalike, do not eat it.",
-        "Deadly plants look like food in photos. Hemlock, tutu, foxglove, ongaonga and celery-leaved buttercup look like wild carrot, cow parsley, elderflower, docks, nettle and celery, and a photo can miss the feature that tells them apart.",
-        "The suggestions were wrong in testing on real photos: hemlock was named as celery and as wild fennel, karaka as lilly pilly, and skirt webcap as tawaka. Even when both models agreed, about 1 list in 20 did not hold the right species.",
+        "Do not eat anything you are not 100% sure of. A suggestion only tells you which pages to check. If in doubt, do not eat it.",
+        "Suggestions can be wrong, and the real species may not be in the list.",
         "Mushrooms cannot be identified from a photo. Many deadly species look like edible ones — check spore print, gills, ring and volva on the page.",
-        "Nothing leaves your phone. Photos are only read for their pixels; they are not saved or sent anywhere."
+        "Nothing leaves your phone. Photos are only read for their pixels; they are not saved or sent anywhere. It runs on your phone, not on the internet, so no connection is needed once the models are downloaded."
     ]
     static let warningAcknowledge: LocalizedStringResource = "I understand — this is not an identification"
 
@@ -31,7 +30,7 @@ nonisolated enum PhotoSuggestionCopy {
 
     // MARK: Results
 
-    static let resultsBanner: LocalizedStringResource = "Not an identification. Check the page and every lookalike. Do not eat anything you are not 100% sure of."
+    static let resultsBanner: LocalizedStringResource = "Not an identification. Do not eat anything you are not 100% sure of."
     static let poisonBanner: LocalizedStringResource = "One possible match is poisonous. Do not eat this plant on a photo match."
     static let mushroomWarning: LocalizedStringResource = "Mushrooms cannot be identified from a photo. Many deadly species look like edible ones — check spore print, gills, ring and volva on the page."
     static let lookalikePairWarning: LocalizedStringResource = "A photo can't tell these apart."
@@ -43,6 +42,6 @@ nonisolated enum PhotoSuggestionCopy {
 
     // MARK: Species page opened from a suggestion
 
-    static let arrivedWithLookalikes: LocalizedStringResource = "You got here from a photo guess. Rule out every lookalike below."
+    static let arrivedWithLookalikes: LocalizedStringResource = "You got here from a photo guess. It could be one of the lookalikes."
     static let arrivedWithoutLookalikes: LocalizedStringResource = "You got here from a photo guess. Check everything on this page before you trust it."
 }

@@ -10,7 +10,7 @@ struct SpeciesFilterMenu: View {
             facetSection(
                 "Group",
                 clearTitle: "All groups",
-                clearSymbol: "square.grid.2x2",
+                clearSymbol: "circle.dashed",
                 selection: $filter.group
             )
 
@@ -24,7 +24,7 @@ struct SpeciesFilterMenu: View {
             facetSection(
                 "Habitat",
                 clearTitle: "Any habitat",
-                clearSymbol: "map",
+                clearSymbol: "circle.dashed",
                 selection: $filter.habitat
             )
 
@@ -32,7 +32,7 @@ struct SpeciesFilterMenu: View {
                 facetSection(
                     "Other uses",
                     clearTitle: "Any use",
-                    clearSymbol: "fork.knife",
+                    clearSymbol: "circle.dashed",
                     selection: $filter.use,
                     facets: store.useKinds
                 )

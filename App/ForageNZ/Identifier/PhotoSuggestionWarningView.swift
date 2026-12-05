@@ -29,7 +29,7 @@ struct PhotoSuggestionWarningView: View {
 
                 Button(action: onAcknowledge) {
                     Text(PhotoSuggestionCopy.warningAcknowledge)
-                        .frame(maxWidth: .infinity)
+                        .frame(maxWidth: .infinity, minHeight: Layout.minimumTapHeight)
                 }
                 .buttonStyle(.borderedProminent)
                 .accessibilityIdentifier("photoSuggestion.acknowledge")

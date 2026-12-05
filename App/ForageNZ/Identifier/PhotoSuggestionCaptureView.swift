@@ -39,7 +39,7 @@ struct PhotoSuggestionCaptureView: View {
 
                 Button(action: onSuggest) {
                     Text("Suggest matches")
-                        .frame(maxWidth: .infinity)
+                        .frame(maxWidth: .infinity, minHeight: Layout.minimumTapHeight)
                 }
                 .buttonStyle(.borderedProminent)
                 .disabled(suggestions.photos.isEmpty)
@@ -70,6 +70,7 @@ struct PhotoSuggestionCaptureView: View {
                     showsCamera = true
                 } label: {
                     Label("Take a photo", systemImage: "camera")
+                        .frame(minHeight: Layout.minimumTapHeight)
                 }
                 .buttonStyle(.bordered)
             }
@@ -80,6 +81,7 @@ struct PhotoSuggestionCaptureView: View {
                 matching: .images
             ) {
                 Label("Choose photos", systemImage: "photo.on.rectangle")
+                    .frame(minHeight: Layout.minimumTapHeight)
             }
             .buttonStyle(.bordered)
         }

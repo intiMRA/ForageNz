@@ -80,9 +80,11 @@ final class FieldGuideUITests: XCTestCase {
     /// tap must come back with a reading or a note. Silence is the failure.
     func testPlainWordsButtonShowsOnlyWhereTheModelRuns() {
         app.tabBars.buttons["Field guide"].tap()
-        let search = app.searchFields.firstMatch
+        let placeholder = app.buttons["fieldGuide.search.placeholder"]
+        XCTAssertTrue(placeholder.waitForExistence(timeout: Self.existenceTimeout))
+        placeholder.tap()
+        let search = app.textFields["fieldGuide.search"]
         XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
-        search.tap()
         search.typeText("mushrooms under pine trees")
 
         let button = app.buttons["plainWordsButton"]
@@ -283,9 +285,11 @@ final class FieldGuideUITests: XCTestCase {
     private func fieldGuideRow(_ speciesID: String, searchingFor term: String) -> XCUIElement {
         app.tabBars.buttons["Field guide"].tap()
 
-        let search = app.searchFields.firstMatch
-        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout), "Field guide has no search field")
-        search.tap()
+        let placeholder = app.buttons["fieldGuide.search.placeholder"]
+        XCTAssertTrue(placeholder.waitForExistence(timeout: Self.existenceTimeout), "Field guide has no search field")
+        placeholder.tap()
+        let search = app.textFields["fieldGuide.search"]
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
         search.typeText(term)
 
         return app.buttons.containing(.staticText, identifier: "speciesRow.\(speciesID)").firstMatch

@@ -61,13 +61,11 @@ struct SpeciesPhotoStrip: View {
 
             Text(photo.caption)
                 .font(.caption)
-                .lineLimit(3)
 
             Text(photo.credit)
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .italic()
-                .lineLimit(3)
         }
         .frame(width: Layout.photoWidth)
     }

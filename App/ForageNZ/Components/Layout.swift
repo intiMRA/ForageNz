@@ -12,6 +12,10 @@ enum Layout {
     /// gutter; a chip sits at caption size and needs it brought down to the text.
     static let chipIconSize: CGFloat = 14
 
+    /// The smallest height for a tappable control: Apple's 44pt minimum hit target. Also the
+    /// height of the system search field, which the app's own search bar matches.
+    static let minimumTapHeight: CGFloat = 44
+
     static let bannerBackgroundOpacity: Double = 0.12
 
     static let cardBackgroundOpacity: Double = 0.4

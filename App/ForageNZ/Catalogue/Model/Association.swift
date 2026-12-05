@@ -39,7 +39,7 @@ public nonisolated enum AssociationKind: String, Codable, Sendable, CaseIterable
         }
     }
 
-    public var displayName: String {
+    public var displayName: LocalizedStringResource {
         switch self {
         case .mycorrhizalPartner: "Root partner"
         case .parasiteOf: "Parasite of"

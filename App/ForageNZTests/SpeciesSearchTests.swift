@@ -109,8 +109,24 @@ struct SpeciesSearchTests {
         #expect(ids("paddocks", in: species) == ["dock"])
         #expect(ids("grass", in: species) == ["dock"])
         #expect(ids("car park", in: species) == ["dock"])
+        #expect(ids("lakes", in: species) == ["cress"])
         // A synonym inside a species name does not hide that species.
         #expect(ids("mountain flax", in: species) == ["flax"])
+    }
+
+    @Test("Group words and synonyms narrow by group, in the plural and as two words")
+    func groupSynonyms() {
+        let species = [
+            makeSpecies(id: "field", commonName: "Field mushroom", group: .fungi),
+            makeSpecies(id: "flax", commonName: "Harakeke", group: .useful),
+            makeSpecies(id: "dock", commonName: "Dock", group: .greens),
+            makeSpecies(id: "blackberry", commonName: "Blackberry", group: .fruit)
+        ]
+        #expect(ids("fruits", in: species) == ["blackberry"])
+        #expect(ids("mushrooms", in: species) == ["field"])
+        #expect(ids("crafts", in: species) == ["flax"])
+        #expect(ids("skin care", in: species) == ["flax"])
+        #expect(ids("cosmetics", in: species) == ["flax"])
     }
 
     @Test("An entry named by the whole query is found even when one of its words names a facet")

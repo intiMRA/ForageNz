@@ -22,7 +22,7 @@ struct PhotoSuggestionDownloadView: View {
 
             Button(action: onDownload) {
                 Text(message == nil ? "Download" : "Try again")
-                    .frame(maxWidth: .infinity)
+                    .frame(maxWidth: .infinity, minHeight: Layout.minimumTapHeight)
             }
             .buttonStyle(.borderedProminent)
             .accessibilityIdentifier("photoSuggestion.download")

@@ -2,22 +2,33 @@ import SwiftUI
 import DesignLibrary
 
 struct BrowseView: View {
+    struct ReadingNote {
+        let query: String
+        let text: LocalizedStringResource
+    }
+    
+    struct ReadingModel {
+        let query: String
+        let search: SpeciesSearch
+    }
+    
     @Environment(SpeciesStore.self) private var store
 
     @State private var filter = SpeciesFilter()
     /// The on-device model's reading of the query it was asked about, while the query still
     /// says the same thing. Editing the query drops it.
-    @State private var reading: (query: String, search: SpeciesSearch)?
+    @State private var reading: ReadingModel?
     /// The read in flight, kept so asking again cancels it.
     @State private var readingTask: Task<Void, Never>?
     /// The query being read. The spinner shows only while the field still says it, so editing
     /// the query mid-read puts the word matches straight back.
     @State private var readingQuery: String?
     /// Set when a sentence could not be read, so the user knows why nothing changed.
-    @State private var readingNote: (query: String, text: LocalizedStringResource)?
-
+    @State private var readingNote: ReadingNote?
+    
     var body: some View {
-        let (search, results) = readingOrTyped
+        let search = readingOrTyped.search
+        let results = readingOrTyped.results
         ScrollView {
             LazyVStack {
                 OriginGuidance(origin: filter.origin)
@@ -48,20 +59,24 @@ struct BrowseView: View {
             }
             .padding(.horizontal, .xLarge)
         }
+        // Scrolling the list ends editing, as `.searchable` did.
+        .scrollDismissesKeyboard(.immediately)
         .navigationTitle("Field guide")
-        // The placement is explicit because `.automatic` renders nothing here: from iOS 26 a
-        // `.searchable` inside a `TabView` is hoisted towards the tab bar, and with no
-        // `Tab(role: .search)` to land in it disappears entirely — the field guide shipped
-        // without a search box until a UI test caught it.
-        .searchable(
-            text: $filter.query,
-            placement: .navigationBarDrawer(displayMode: .always),
-            prompt: "Search names, months or habitats"
-        )
-        .toolbar {
-            ToolbarItem(placement: .topBarLeading) {
+        // The app's own search bar rather than `.searchable`, which has no slot for the photo
+        // button inside its field.
+        .safeAreaBar(edge: .top, spacing: .zero) {
+            SearchBar(
+                text: $filter.query,
+                prompt: "Search names, months or habitats",
+                accessibilityIdentifier: "fieldGuide.search"
+            ) {
                 PhotoSuggestionButton(ordering: .bestMatchFirst)
             }
+            .padding(.horizontal, .xLarge)
+            .padding(.bottom, .xSmall)
+        }
+        .scrollEdgeEffectStyle(.soft, for: .top)
+        .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 SpeciesFilterMenu(filter: $filter)
             }
@@ -104,11 +119,16 @@ struct BrowseView: View {
             readingQuery = nil
             guard filter.query == query else { return }
             if let search, !search.isEmpty {
-                reading = (query, search)
+                reading = .init(query: query, search: search)
             } else {
-                readingNote = (query, "Couldn't read that as a search. Showing word matches.")
+                readingNote = .init(query: query, text: "Couldn't read that as a search. Showing word matches.")
             }
         }
+    }
+    
+    struct SearchAndResult {
+        let search: SpeciesSearch
+        let results: [ForageSpecies]
     }
 
     /// What the list shows: the model's reading of the query while it still applies, else the
@@ -117,14 +137,14 @@ struct BrowseView: View {
     /// "plants".
     ///
     /// Returns the results with the search, so the catalogue is filtered once per draw.
-    private var readingOrTyped: (search: SpeciesSearch, results: [ForageSpecies]) {
+    private var readingOrTyped: SearchAndResult {
         let search = currentReading ?? filter.search(currentMonth: store.currentMonth)
         let results = filter.apply(to: store.species, using: search, index: store.searchIndex)
         if currentReading != nil, results.isEmpty, search.recognisesFacets, !search.terms.isEmpty {
             let filtersOnly = search.withoutTerms
-            return (filtersOnly, filter.apply(to: store.species, using: filtersOnly, index: store.searchIndex))
+            return .init(search: filtersOnly, results: filter.apply(to: store.species, using: filtersOnly, index: store.searchIndex))
         }
-        return (search, results)
+        return .init(search: search, results: results)
     }
 
     private var currentReading: SpeciesSearch? {

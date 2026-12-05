@@ -24,13 +24,12 @@ extension Habitat: CatalogueFacet {}
 extension UseKind: CatalogueFacet {}
 
 extension UseKind {
-    /// SF Symbols for now: there is no drawn artwork for uses yet.
     var image: Image {
         switch self {
-        case .fibre: Image(systemName: "basket")
+        case .fibre: Image(.basket2)
         case .dye: Image(systemName: "paintpalette")
-        case .craft: Image(systemName: "hammer")
-        case .cosmetics: Image(systemName: "drop")
+        case .craft: Image(systemName: "hammer.fill")
+        case .cosmetics: Image(.handwashingFluid)
         }
     }
 }
@@ -57,13 +56,11 @@ extension ForageGroup {
         switch self {
         case .greens: Image(.greens)
         case .herbs: Image(.herbs)
-        // The group is singular, the image set is plural. Not worth renaming either.
         case .fruit: Image(.fruits)
         case .fungi: Image(.fungi)
         case .seaweed: Image(.seaweed)
         case .nuts: Image(.nuts)
-        // needsDesign: a system symbol until the useful-plants drawing exists.
-        case .useful: Image(systemName: "leaf")
+        case .useful: Image(.seedlingSolid)
         }
     }
 }
@@ -111,9 +108,7 @@ extension LookalikeRisk {
         case .unpalatable: .tinted(Image(.unpalatable))
         // Drawn in its own colours, and shared with `CautionLevel.psychoactive`.
         case .psychoactive: .original(Image(.psychoactive))
-        // The one with no drawing of its own: it borrows the symbol its `CautionLevel`
-        // counterpart uses, so the same claim looks the same wherever the app makes it.
-        case .edible: .tinted(Image(systemName: "checkmark.seal"))
+        case .edible: .tinted(Image(.edible))
         // Drawn for this case alone: `CautionLevel` has no "not known" counterpart to borrow
         // from, because an entry always states how much care it wants even when the
         // literature says nothing about eating it.
@@ -126,16 +121,15 @@ extension LookalikeRisk {
 
 extension CautionLevel {
     /// Mostly symbols rather than drawings — a badge this small reads better as one, and the
-    /// colour is already carrying the meaning. `psychoactive` is the exception twice over: the
-    /// only case with artwork of its own, and the only one that keeps its own colours.
+    /// colour is already carrying the meaning. `notFood` wears the Useful plants seedling, and
+    /// `psychoactive` has artwork of its own and is the only one that keeps its own colours.
     var badgeIcon: BadgeIcon {
         switch self {
         case .straightforward: .tinted(Image(systemName: "checkmark.seal"))
         case .careRequired: .tinted(Image(systemName: "exclamationmark.triangle"))
         case .doNotEat: .tinted(Image(systemName: "xmark.octagon"))
         case .psychoactive: .original(Image(.psychoactive))
-        // Needs design: the same SF leaf the Useful plants group wears.
-        case .notFood: .tinted(Image(systemName: "leaf"))
+        case .notFood: .tinted(Image(.seedlingSolid))
         }
     }
 

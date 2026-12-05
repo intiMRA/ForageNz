@@ -59,6 +59,7 @@ struct SpeciesModelFactoryTests {
         let fennel = factory.createListingRowModel(id: .wildFennel)
         #expect(fennel?.commonName == "Wild fennel")
         #expect(fennel?.seasonDescription == "Jan – Feb")
+        #expect(factory.createListingRowModel(id: .hemlock)?.seasonDescription == ForageSpecies.yearRound)
         #expect(fennel?.caution == .careRequired)
 
         // The row draws its own habitat chips, so the classification has to reach the model.

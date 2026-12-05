@@ -277,11 +277,11 @@ public nonisolated extension Array where Element == ForageMonth {
     ///
     /// Seasons are treated as circular, because southern-hemisphere seasons routinely wrap
     /// the new year — a plain numeric sort would render Nov–Feb as "Jan, Feb, Nov, Dec".
-    public var seasonDescription: String {
-        guard !isEmpty else { return "Year-round" }
+    var seasonDescription: String {
+        guard !isEmpty else { return ForageSpecies.yearRound }
         let ordered = orderedSeasonMonths
         guard ordered.count > 1 else { return ordered[0].displayName }
-        guard ordered.count < ForageMonth.count else { return "Year-round" }
+        guard ordered.count < ForageMonth.count else { return ForageSpecies.yearRound }
 
         return contiguousSeasonRuns(in: ordered)
             .map { run in
@@ -328,4 +328,5 @@ public nonisolated extension Array where Element == ForageMonth {
 
 public extension ForageSpecies {
     static let noEdibleParts = "None."
+    static let yearRound = String(localized: "Year-round")
 }

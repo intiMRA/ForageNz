@@ -52,7 +52,7 @@ struct WhereYouAreSection: View {
 
 extension WhereYouAreSection {
     struct Verdict: Equatable {
-        let symbolName: String
+        let imageName: ImageResource
         let tint: Color
         let title: String
         let detail: String
@@ -63,7 +63,7 @@ extension WhereYouAreSection {
         guard case .inside(let status) = reading else {
             return [
                 Verdict(
-                    symbolName: "globe",
+                    imageName: .globe,
                     tint: .secondary,
                     title: "Outside the map",
                     detail: "This map covers New Zealand only."
@@ -75,7 +75,7 @@ extension WhereYouAreSection {
         if status.contains(.marineReserve) {
             verdicts.append(
                 Verdict(
-                    symbolName: LandStatus.marineReserve.symbolName,
+                    imageName: LandStatus.marineReserve.imageName,
                     tint: LandStatus.marineReserve.tintColor,
                     title: "Probably a marine reserve",
                     detail: "Taking anything is prohibited here — seaweed and shellfish included. No permit covers it."
@@ -85,7 +85,7 @@ extension WhereYouAreSection {
         if status.contains(.conservation) {
             verdicts.append(
                 Verdict(
-                    symbolName: LandStatus.conservation.symbolName,
+                    imageName: LandStatus.conservation.imageName,
                     tint: LandStatus.conservation.tintColor,
                     title: "Probably conservation land",
                     detail: "Harvesting plant material on DOC land needs a permit. Confirm the boundary before you pick."
@@ -96,7 +96,7 @@ extension WhereYouAreSection {
 
         return [
             Verdict(
-                symbolName: LandStatus().symbolName,
+                imageName: LandStatus().imageName,
                 tint: LandStatus().tintColor,
                 title: "Nothing recorded here",
                 detail: "No conservation land or marine reserve within about \(LandStatusMap.approximateResolutionMetres) m. That is not permission to harvest — check who owns the ground."
@@ -109,9 +109,8 @@ extension WhereYouAreSection {
 
         var body: some View {
             HStack(alignment: .top, spacing: .small) {
-                Image(systemName: verdict.symbolName)
-                    .imageScale(.large)
-                    .foregroundStyle(verdict.tint)
+                Image(verdict.imageName)
+                    .icon(size: .standard, color: verdict.tint)
                     .frame(width: Layout.rowIconWidth)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: .xxSmall) {

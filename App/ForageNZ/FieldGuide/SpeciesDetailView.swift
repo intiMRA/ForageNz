@@ -21,7 +21,6 @@ struct SpeciesDetailView: View {
 
                 if arrivedFromPhoto {
                     photoGuessBanner
-                    lookALike
                 }
 
                 description
@@ -39,10 +38,8 @@ struct SpeciesDetailView: View {
                 
                 safety
 
-                if !arrivedFromPhoto {
-                    lookALike
-                }
-
+                lookALike
+                
                 recipes
 
                 otherUses
@@ -333,19 +330,17 @@ struct SpeciesDetailView: View {
     private var otherUses: some View {
         if !species.uses.isEmpty {
             VStack(alignment: .leading, spacing: .small) {
-                SectionHeader(image: Image(systemName: "basket"), title: "Other Uses")
+                SectionHeader(image: Image(.basket2), title: "Other Uses")
 
                 ForEach(Array(species.uses.enumerated()), id: \.offset) { index, use in
                     useView(use, index: index)
                 }
             }
-            // Owner, 26/11/2026: the whole section is a placeholder until it is designed.
-            .needsDesign()
         }
     }
 
     private func useView(_ use: SpeciesUse, index: Int) -> some View {
-        VStack(alignment: .leading, spacing: .xxSmall) {
+        VStack(alignment: .leading, spacing: .xSmall) {
             SectionHeader(
                 image: use.kind.image,
                 title: use.kind.displayName,
@@ -361,7 +356,7 @@ struct SpeciesDetailView: View {
             ForEach(use.warnings, id: \.self) { warning in
                 HStack(alignment: .top, spacing: .xSmall) {
                     Image(.outlineExclamation)
-                        .icon(size: .custom(size: 14), color: .primary)
+                        .icon(size: .small, color: .primary)
                         .accessibilityHidden(true)
                     Text(warning)
                 }
@@ -515,8 +510,8 @@ struct SpeciesDetailView: View {
         Text(
             """
             This guide describes what to check — it cannot identify a plant for you. \
-            Never eat anything you have not positively identified with an experienced \
-            forager. If you suspect poisoning, call the National Poisons Centre on \
+            Never eat anything you have not positively identified.\
+             If you suspect poisoning, call the National Poisons Centre on \
             \(PoisonsCentre.displayNumber).
             """
         )
