@@ -10,17 +10,23 @@ import DesignLibrary
 
 struct RecipeView: View {
     @Environment(\.dismiss) var dismiss
+    
+    private struct RecipeModel {
+        
+        let recipe: Recipe
+        let card: RecipeCard
+    }
 
-    private let recipes: [(recipe: Recipe, card: RecipeCard)]
+    private let recipes: [RecipeModel]
 
     init(recipies: [Recipe]) {
-        recipes = recipies.map { ($0, RecipeCard(method: $0.method)) }
+        recipes = recipies.map { .init(recipe: $0, card: .init(method: $0.method)) }
     }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: .large) {
-                ForEach(Array(recipes.enumerated()), id: \.offset) { index, entry in
+                ForEach(recipes.enumerated(), id: \.offset) { index, entry in
                     if index > 0 {
                         Divider()
                     }
@@ -70,7 +76,7 @@ private struct RecipeSection: View {
             }
 
             if !card.notes.isEmpty {
-                remark(image: Image(systemName: "lightbulb"), text: card.notes.joined(separator: .space))
+                remark(image: Image(.cilLightbulb), text: card.notes.joined(separator: .space))
             }
 
             if let sourceURL {
@@ -121,7 +127,7 @@ private struct RecipeSection: View {
 
     private var ingredients: some View {
         VStack(alignment: .leading, spacing: .xxSmall) {
-            SectionHeader(image: Image(systemName: "basket"), title: "Ingredients")
+            SectionHeader(image: Image(.basket2), title: "Ingredients")
 
             ForEach(Array(card.ingredients.enumerated()), id: \.offset) { _, group in
                 VStack(alignment: .leading, spacing: .xxxSmall) {
