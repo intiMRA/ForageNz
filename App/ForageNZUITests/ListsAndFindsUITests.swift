@@ -80,6 +80,35 @@ final class ListsAndFindsUITests: XCTestCase {
         )
     }
 
+    func testAddingASpeciesFromTheListsOwnPage() {
+        app.tabBars.buttons["Lists"].tap()
+        app.buttons["newList"].tap()
+
+        let name = app.textFields["listName"]
+        XCTAssertTrue(name.waitForExistence(timeout: Self.existenceTimeout), "The new-list editor did not open")
+        name.tap()
+        name.typeText("Picnic")
+        app.buttons["saveList"].tap()
+
+        let list = app.buttons["list.Picnic"]
+        XCTAssertTrue(list.waitForExistence(timeout: Self.existenceTimeout), "The new list is not in the Lists tab")
+        list.tap()
+        app.buttons["addSpeciesToList"].tap()
+
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout), "The species picker has no search field")
+        search.tap()
+        search.typeText("dandelion")
+        let dandelion = app.buttons["pickSpecies.dandelion"]
+        XCTAssertTrue(dandelion.waitForExistence(timeout: Self.existenceTimeout), "Dandelion is not in the picker")
+        dandelion.tap()
+
+        XCTAssertTrue(
+            app.staticTexts["speciesRow.dandelion"].waitForExistence(timeout: Self.existenceTimeout),
+            "Dandelion is not on the list's page"
+        )
+    }
+
     func testSavingAFindShowsItsCardWhichOpensTheSpecies() {
         app.tabBars.buttons["Map"].tap()
         app.buttons["addFind"].tap()

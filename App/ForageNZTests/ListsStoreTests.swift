@@ -162,6 +162,19 @@ struct ListsStoreTests {
         #expect(store.list(id: id)?.speciesIDsRaw == [])
     }
 
+    @Test("Adding puts a species in once; adding it again leaves it there")
+    func add() async throws {
+        let store = makeStore(repository: InMemoryUserDataRepository())
+        await store.loadIfNeeded()
+        let id = try #require(await store.createList(named: "Wanted")).id
+
+        await store.add(.wildFennel, toList: id)
+        #expect(store.list(id: id)?.speciesIDsRaw == ["wild-fennel"])
+
+        await store.add(.wildFennel, toList: id)
+        #expect(store.list(id: id)?.speciesIDsRaw == ["wild-fennel"])
+    }
+
     @Test("Deleting removes the list")
     func delete() async throws {
         let store = makeStore(repository: InMemoryUserDataRepository())

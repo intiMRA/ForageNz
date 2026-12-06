@@ -9,6 +9,7 @@ struct ListDetailView: View {
     @Environment(SpeciesStore.self) private var store
 
     @State private var filter = SpeciesFilter()
+    @State private var showsSpeciesPicker = false
 
     var body: some View {
         if let list = lists.list(id: listID) {
@@ -31,7 +32,7 @@ struct ListDetailView: View {
                     ContentUnavailableView(
                         "Nothing in this list",
                         image: "list-add",
-                        description: Text("Add species with the bookmark on any card in the field guide.")
+                        description: Text("Add species with the + button, or with the bookmark on any card in the field guide.")
                     )
                 } else if results.isEmpty, !members.species.isEmpty {
                     SpeciesFilterEmptyState(query: filter.query)
@@ -44,12 +45,25 @@ struct ListDetailView: View {
             .padding(.horizontal, .medium)
         }
         .navigationTitle(list.name)
+        .sheet(isPresented: $showsSpeciesPicker) {
+            SpeciesPickerView(title: "Add to \(list.name)", excluding: Set(members.species.compactMap(\.typedID))) { species in
+                Task { await lists.add(species, toList: list.id) }
+            }
+        }
         .searchable(
             text: $filter.query,
             placement: .navigationBarDrawer(displayMode: .always),
             prompt: "Search this list"
         )
         .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button {
+                    showsSpeciesPicker = true
+                } label: {
+                    Label("Add species", systemImage: "plus")
+                }
+                .accessibilityIdentifier("addSpeciesToList")
+            }
             ToolbarItem(placement: .topBarTrailing) {
                 SpeciesFilterMenu(filter: $filter)
             }

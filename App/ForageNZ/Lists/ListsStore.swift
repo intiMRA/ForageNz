@@ -100,6 +100,14 @@ final class ListsStore {
         }
     }
 
+    /// Adds `species` to the list; does nothing if it is already there.
+    func add(_ species: SpeciesID, toList id: SpeciesListSnapshot.ID) async {
+        guard list(id: id)?.contains(species) == false else { return }
+        await perform { () async throws(UserDataError) in
+            try await repository.add(species, toList: id)
+        }
+    }
+
     /// Takes the raw id so an entry the guide no longer has can be removed.
     func remove(speciesIDRaw: String, fromList id: SpeciesListSnapshot.ID) async {
         await perform { () async throws(UserDataError) in

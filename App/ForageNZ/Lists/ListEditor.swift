@@ -53,33 +53,50 @@ private struct ListEditor: View {
 
     var body: some View {
         NavigationStack {
-            Form {
-                TextField("Name", text: $name)
-                    .accessibilityIdentifier("listName")
-
-                Section {
-                    NavigationLink {
-                        ListSymbolPicker(selection: $symbolName)
-                    } label: {
-                        LabeledContent("Icon") {
-                            if let symbolName {
-                                Image(systemName: symbolName)
-                            } else {
-                                Text("None")
+            ScrollView {
+                VStack(alignment: .leading, spacing: .xxSmall) {
+                    HStack {
+                        // Drawn here rather than with `.roundedBorder`, whose border keeps the
+                        // system field's fixed height and ignores the minimum height.
+                        TextField("Name", text: $name)
+                            .textFieldStyle(.plain)
+                            .padding(.horizontal, .small)
+                            .frame(minHeight: Layout.minimumTapHeight)
+                            .background(.background, in: Layout.rowCardShape)
+                            .overlay(Layout.rowCardShape.stroke(.separator))
+                            .accessibilityIdentifier("listName")
+                        Spacer()
+                        NavigationLink {
+                            ListSymbolPicker(selection: $symbolName)
+                        } label: {
+                            HStack(spacing: .xSmall) {
+                                if let symbolName {
+                                    Image(systemName: symbolName)
+                                        .icon(size: .standard, color: .primary)
+                                    Button {
+                                        self.symbolName = nil
+                                    }
+                                    label: {
+                                        Image(systemName: "minus.circle")
+                                            .icon(size: .small, color: .cautionDanger)
+                                    }
+                                    .accessibilityIdentifier("removeListIcon")
+                                }
+                                else {
+                                    Image(systemName: "plus")
+                                        .icon(size: .small, color: .primary)
+                                    Text("Icon")
+                                        .bold()
+                                }
+                                
                             }
                         }
+                        .foregroundStyle(.primary)
+                        .accessibilityIdentifier("chooseListIcon")
                     }
-                    .accessibilityIdentifier("chooseListIcon")
-
-                    if symbolName != nil {
-                        Button("Remove icon", role: .destructive) {
-                            symbolName = nil
-                        }
-                        .accessibilityIdentifier("removeListIcon")
-                    }
-                } footer: {
-                    Text("Optional. Shown next to the list’s name.")
+                   
                 }
+                .padding(.horizontal, .medium)
             }
             .navigationTitle(title)
             .navigationBarTitleDisplayMode(.inline)

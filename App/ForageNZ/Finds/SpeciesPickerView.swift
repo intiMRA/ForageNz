@@ -1,8 +1,11 @@
 import DesignLibrary
 import SwiftUI
 
-/// Picks the species for a new find.
+/// Picks a species: for a new find, or to add to a list.
 struct SpeciesPickerView: View {
+    var title: LocalizedStringResource = "What did you find?"
+    /// Species not offered, such as those already in the list being added to.
+    var excluding: Set<SpeciesID> = []
     let onPick: (SpeciesID) -> Void
 
     @Environment(SpeciesStore.self) private var store
@@ -12,7 +15,9 @@ struct SpeciesPickerView: View {
     @State private var query = ""
 
     private var results: [ForageSpecies] {
-        SpeciesFilter(query: query).apply(to: store.species, currentMonth: store.currentMonth, index: store.searchIndex)
+        SpeciesFilter(query: query)
+            .apply(to: store.species, currentMonth: store.currentMonth, index: store.searchIndex)
+            .filter { species in species.typedID.map { !excluding.contains($0) } ?? true }
     }
 
     var body: some View {
@@ -43,7 +48,7 @@ struct SpeciesPickerView: View {
                 placement: .navigationBarDrawer(displayMode: .always),
                 prompt: "Search names or description"
             )
-            .navigationTitle("What did you find?")
+            .navigationTitle(Text(title))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {

@@ -263,7 +263,11 @@ final class FieldGuideUITests: XCTestCase {
         XCTAssertTrue(broom.waitForExistence(timeout: Self.existenceTimeout), "Scotch broom row not found")
         broom.tap()
 
-        let recipes = app.buttons["speciesDetail.useRecipes.0"]
+        // Matched by prefix, not index: the dye is the only Scotch broom use with recipes, and
+        // the order of its uses changes as the catalogue grows.
+        let recipes = app.buttons
+            .matching(NSPredicate(format: "identifier BEGINSWITH %@", "speciesDetail.useRecipes."))
+            .firstMatch
         XCTAssertTrue(recipes.waitForExistence(timeout: Self.existenceTimeout), "No recipes button for the dye use")
         XCTAssertTrue(
             scrollDownUntil({ recipes.isHittable }),

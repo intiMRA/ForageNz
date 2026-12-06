@@ -48,29 +48,36 @@ struct ListsView: View {
                 }
             }
         case .loaded:
-            List {
-                ForEach(lists.lists) { list in
-                    Button {
-                        router.push(.list(list.id))
-                    } label: {
-                        LabeledContent {
-                            Text(list.speciesIDsRaw.count, format: .number)
+            ScrollView {
+                LazyVStack {
+                    ForEach(lists.lists) { list in
+                        Button {
+                            router.push(.list(list.id))
                         } label: {
-                            ListLabel(list: list)
+                            VStack {
+                                HStack(spacing: .xSmall) {
+                                    ListLabel(list: list)
+                                    Text(list.speciesIDsRaw.count, format: .number)
+                                    Spacer()
+                                    Image(.chevronRight)
+                                }
+                                Divider()
+                            }
+                            .frame(minHeight: Layout.minimumTapHeight)
                         }
-                        .contentShape(Rectangle())
-                    }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("list.\(list.name)")
-                    .swipeActions {
-                        Button("Delete", role: .destructive) {
-                            Task { await lists.deleteList(list.id) }
-                        }
-                        Button("Edit") {
-                            lists.editorRequest = .edit(list.id)
+                        .foregroundStyle(.primary)
+                        .accessibilityIdentifier("list.\(list.name)")
+                        .swipeActions {
+                            Button("Delete", role: .destructive) {
+                                Task { await lists.deleteList(list.id) }
+                            }
+                            Button("Edit") {
+                                lists.editorRequest = .edit(list.id)
+                            }
                         }
                     }
                 }
+                .padding(.all, .medium)
             }
         }
     }
