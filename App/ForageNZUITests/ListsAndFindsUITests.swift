@@ -109,6 +109,50 @@ final class ListsAndFindsUITests: XCTestCase {
         )
     }
 
+    func testSwipingAListOffersDelete() {
+        app.tabBars.buttons["Lists"].tap()
+        app.buttons["newList"].tap()
+        let name = app.textFields["listName"]
+        XCTAssertTrue(name.waitForExistence(timeout: Self.existenceTimeout), "The new-list editor did not open")
+        name.tap()
+        name.typeText("Gone")
+        app.buttons["saveList"].tap()
+
+        let list = app.buttons["list.Gone"]
+        XCTAssertTrue(list.waitForExistence(timeout: Self.existenceTimeout), "The new list is not in the Lists tab")
+        list.swipeLeft()
+        let delete = app.buttons["Delete"]
+        XCTAssertTrue(delete.waitForExistence(timeout: Self.existenceTimeout), "Swiping a list does not offer Delete")
+        delete.tap()
+
+        XCTAssertTrue(list.waitForNonExistence(timeout: Self.existenceTimeout), "The list was not deleted")
+    }
+
+    /// The remove button sits inside the icon link's label; tapping it must only clear the icon.
+    func testRemovingTheIconDoesNotOpenThePicker() {
+        app.tabBars.buttons["Lists"].tap()
+        app.buttons["newList"].tap()
+        let name = app.textFields["listName"]
+        XCTAssertTrue(name.waitForExistence(timeout: Self.existenceTimeout), "The new-list editor did not open")
+        app.buttons["chooseListIcon"].tap()
+
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout), "The icon picker has no search field")
+        search.tap()
+        search.typeText("leaf")
+        let leaf = app.buttons["listSymbol.leaf"]
+        XCTAssertTrue(leaf.waitForExistence(timeout: Self.existenceTimeout), "The leaf icon is not in the picker")
+        leaf.tap()
+
+        let remove = app.buttons["removeListIcon"]
+        XCTAssertTrue(remove.waitForExistence(timeout: Self.existenceTimeout), "No remove button after picking an icon")
+        remove.tap()
+
+        XCTAssertTrue(remove.waitForNonExistence(timeout: Self.existenceTimeout), "The icon was not removed")
+        XCTAssertFalse(app.buttons["listSymbol.leaf"].exists, "Removing the icon opened the picker")
+        XCTAssertTrue(name.exists, "Removing the icon left the editor")
+    }
+
     func testSavingAFindShowsItsCardWhichOpensTheSpecies() {
         app.tabBars.buttons["Map"].tap()
         app.buttons["addFind"].tap()

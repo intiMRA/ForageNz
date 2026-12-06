@@ -118,12 +118,23 @@ nonisolated struct SuggestionRules: Sendable {
                 order.append(name.name)
                 continue
             }
-            totals[name.name] = ScoredName(name: name.name, score: total.score + name.score, kingdom: total.kingdom,
-                                           taxa: total.taxa + name.taxa.filter { !total.taxa.contains($0) })
+            totals[name.name] = ScoredName(
+                name: name.name,
+                score: total.score + name.score,
+                kingdom: total.kingdom,
+                taxa: total.taxa + name.taxa.filter { !total.taxa.contains($0) }
+            )
         }
         let count = Double(lists.count)
         return order.compactMap { totals[$0] }
-            .map { ScoredName(name: $0.name, score: $0.score / count, kingdom: $0.kingdom, taxa: $0.taxa) }
+            .map {
+                ScoredName(
+                    name: $0.name,
+                    score: $0.score / count,
+                    kingdom: $0.kingdom,
+                    taxa: $0.taxa
+                )
+            }
             .stableSorted(descendingBy: \.score)
     }
 

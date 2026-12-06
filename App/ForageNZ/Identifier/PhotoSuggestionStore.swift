@@ -65,7 +65,7 @@ final class PhotoSuggestionStore {
     func download() async {
         stage = .downloading(IdentifierDownloadProgress(completedBytes: 0, totalBytes: releaseBytes ?? 0))
         do {
-            models = try await modelStore.install { progress in
+            models = try await modelStore.install { [weak self] progress in
                 Task { @MainActor [weak self] in self?.receive(progress) }
             }
             stage = .choosingPhotos(message: nil)

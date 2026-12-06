@@ -20,9 +20,13 @@ nonisolated struct IdentifierCatalogue: Sendable {
             SpeciesID(rawValue: species.id).map { Entry(id: $0, species: species) }
         }
         byName = Dictionary(grouping: finished) { $0.species.scientificName.foldedSpeciesName }
-        byTaxon = Dictionary(grouping: finished.compactMap { entry in entry.species.iNaturalistTaxon.map { ($0, entry) } },
+        byTaxon = Dictionary(grouping: finished.compactMap { entry in
+            entry.species.iNaturalistTaxon.map { ($0, entry) }
+        },
                              by: \.0)
-            .mapValues { $0.map(\.1) }
+        .mapValues {
+            $0.map(\.1)
+        }
     }
 
     func entries(for name: ScoredName) -> [Entry] {

@@ -48,37 +48,42 @@ struct ListsView: View {
                 }
             }
         case .loaded:
-            ScrollView {
-                LazyVStack {
-                    ForEach(lists.lists) { list in
-                        Button {
-                            router.push(.list(list.id))
-                        } label: {
-                            VStack {
-                                HStack(spacing: .xSmall) {
-                                    ListLabel(list: list)
-                                    Text(list.speciesIDsRaw.count, format: .number)
-                                    Spacer()
-                                    Image(.chevronRight)
-                                }
-                                Divider()
+            // A plain List rather than a scroll view: swipe actions only work on List rows.
+            // Its own separators, insets and background are off so the rows draw as designed.
+            List {
+                ForEach(lists.lists) { list in
+                    Button {
+                        router.push(.list(list.id))
+                    } label: {
+                        VStack {
+                            HStack(spacing: .xSmall) {
+                                ListLabel(list: list)
+                                Text(list.speciesIDsRaw.count, format: .number)
+                                Spacer()
+                                Image(.chevronRight)
                             }
-                            .frame(minHeight: Layout.minimumTapHeight)
+                            Divider()
                         }
-                        .foregroundStyle(.primary)
-                        .accessibilityIdentifier("list.\(list.name)")
-                        .swipeActions {
-                            Button("Delete", role: .destructive) {
-                                Task { await lists.deleteList(list.id) }
-                            }
-                            Button("Edit") {
-                                lists.editorRequest = .edit(list.id)
-                            }
+                        .frame(minHeight: Layout.minimumTapHeight)
+                        .padding(.horizontal, .medium)
+                    }
+                    .foregroundStyle(.primary)
+                    .accessibilityIdentifier("list.\(list.name)")
+                    .listRowInsets(EdgeInsets())
+                    .listRowSeparator(.hidden)
+                    .listRowBackground(Color.clear)
+                    .swipeActions {
+                        Button("Delete", role: .destructive) {
+                            Task { await lists.deleteList(list.id) }
+                        }
+                        Button("Edit") {
+                            lists.editorRequest = .edit(list.id)
                         }
                     }
                 }
-                .padding(.all, .medium)
             }
+            .listStyle(.plain)
+            .scrollContentBackground(.hidden)
         }
     }
 }

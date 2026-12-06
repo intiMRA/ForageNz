@@ -11,7 +11,8 @@ struct PhotoSuggestionButton: View {
         Button {
             isPresented = true
         } label: {
-            Label(PhotoSuggestionCopy.entryButton, systemImage: "camera.viewfinder")
+            Image(systemName: "camera.viewfinder")
+                .icon(size: .standard, color: .primary)
         }
         .accessibilityIdentifier("photoSuggestion.open")
         .fullScreenCover(isPresented: $isPresented) {
