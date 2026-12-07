@@ -1125,7 +1125,7 @@ Owner 03/12/2026: 'get everything that was previousely shipped ready to ship and
 | French lavender | Burnable bundles of 12+ stems, 20 cm, natural twine, dried 3–4 weeks | [New Earth Energies](https://newearthenergies.org/home-made-smudge-sticks/) | Reiki shop page, no author, ritual framing |
 | Rose geranium | Geranium vinegar for the bath and hair | Sue Goetz, wsmag.net (17/06/2014) | Written 03/12/2026: the page metadata names the author; the salt bag (mixes in peppermint geranium) still out |
 | Chickweed | Lip balm, 45 ml infused oil to 15 g beeswax | [Melbourne Foraging Collective](https://www.melbourneforagingcollective.com/post/winner-winner-chickweed-dinner) (30/09/2026) | Business blog, no author |
-| Self-heal | Dye: about 113 g flowers and stems per 450 g alum wool or silk, an hour's simmer, 8 hours' steep, 'a shade of green' | [Herbal Roots Zine](https://herbalrootszine.com/what-heals-all-and-makes-a-great-dye-too/) (Kristine Brown, 27/08/2012) | One method page; Plants For A Future gives part and olive green only |
+| Self-heal | Dye: about 113 g flowers and stems per 450 g alum wool or silk, an hour's simmer, 8 hours' steep, 'a shade of green' | [Herbal Roots Zine](https://herbalrootszine.com/what-heals-all-and-makes-a-great-dye-too/) (Kristine Brown, 27/08/2012) | Written 07/12/2026: second source Ria Burns, South West Colour Library (2023; equal weight plant to yarn, 80 °C for an hour, alum); entry drafted for the use review |
 | Sweet chestnut | Fibre: inner-bark 2-ply cordage | [Jack Raven Bushcraft](https://www.jackravenbushcraft.co.uk/sweet-chestnut-bark-cordage/) (04/05/2016, + retting post 02/07/2024) | One author; Jon's Bushcraft lists the material without a method |
 | Cherry laurel | Dye: leaves green on alum wool; berries weaker | Eberhard Prinz; Yarn in my Pocket | Written 03/12/2026: Prinz gives the leaf method (400 g per 100 g wool) |
 | Celery | Children's celery-stalk stamp prints | [Donna Erickson, The Signal](https://signalscv.com/2020/04/donnas-day-print-roses-in-bloom-with-celery-stalk-stamp/) (18/04/2020); [Design in Play](https://designinplay.com/2016/02/01/celery-print-flowers/) | Done 03/12/2026 (owner 'yes'): written into celery's craft use with a 'Celery rose stamp' card; entry stays shipped |
@@ -1133,6 +1133,14 @@ Owner 03/12/2026: 'get everything that was previousely shipped ready to ship and
 | Tree of heaven | Bark and leaf paper | Applied Sciences 2023, 13(16), 9185; PFAF | No home method |
 
 **Held-leads follow-up (03/12/2026, owner '2 no other sources anywhere?'):** walnut ink, cherry laurel dye and rose geranium vinegar written (above). Still no second source: European plum leaves, French lavender bundles, chickweed lip balm (only a mixed-herb balm, CT Grant), self-heal dye, sweet chestnut cordage — the shared web-search budget ran out part-way, so self-heal and chestnut were searched only lightly.
+
+**Research round 07/12/2026 (owner: 'research' the one-source leads; three searches of 8+ queries each):**
+- Self-heal dye — **written** (see the table).
+- European plum leaf bath — second page found, held for the owner: Fran Rushworth, Wool – Tribulations of Hand Spinning and Herbal Dyeing, 'Dyeing Wool with Birch and Plum Tree Leaves using Alum Mordant at Various Concentrations' (25/05/2018): 150 g fresh pruned leaves simmered an hour, 25 g yarn with 10% alum simmered an hour and left overnight, pale yellowish green, lemon after a soda-ash soak. Neither page names the species ('plum trees'), as with hawthorn's two pages; the colours differ (beige-pink vs yellow-green). Weaker: a 2024 Scientific Reports paper on 'plum-tree leaves' (no home recipe).
+- French lavender bundles — no page names Lavandula stoechas with a method. 6jars 'An's recipes: Lavender Smudge Sticks' (24/10/2011) says 'French Lavender' (no Latin; 'French lavender' is L. dentata in some countries); Appalachian Botanical names English and French lavender together. Useful Temperate Plants names L. stoechas stems burnt as incense, no method (PFAF/UTP count as one source).
+- Chickweed lip balm — none: every lip balm naming chickweed is CT Grant's (Nerdy Farm Wife, Unruly Gardening) or a shop with no method; chickweed salves are not lip balms.
+- Sweet chestnut cordage — only a one-sentence forum method (Bushcraft UK, lannyman8: 'chestnut' inner bark boiled in lye, split, twisted; no amounts, species inferred); Pure Bushcraft says sweet chestnut bark is not a good cordage material. Not written (lye would also need its handling warning and a real method).
+- Kōwhai flower dye — none beyond Birgit Moffatt; Ali Brown, Te Mara Reo, Zealandia and the NZ Journal of Forestry Science kōwhai review name flowers (and bark, Tipa 2004) without a method.
 
 ## Uses sweep (03/12/2026)
 

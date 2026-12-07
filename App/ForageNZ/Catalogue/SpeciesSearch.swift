@@ -282,10 +282,18 @@ extension SpeciesSearch {
         }
 
         /// `words` as typed, then without a plural "es" or "s".
+        ///
+        /// "es" comes off only after the endings English adds it to ("beaches", "marshes",
+        /// "grasses", "boxes"); "s" never comes off a word ending in "ss", "us" or "is", which
+        /// are not plurals ("moss", "humus", "this").
         private static func singularCandidates(of words: String) -> [String] {
             var candidates = [words]
-            if words.hasSuffix("es") { candidates.append(String(words.dropLast(2))) }
-            if words.hasSuffix("s") { candidates.append(String(words.dropLast())) }
+            if words.hasSuffix("es"), ["ches", "shes", "sses", "xes", "zes"].contains(where: words.hasSuffix) {
+                candidates.append(String(words.dropLast(2)))
+            }
+            if words.hasSuffix("s"), !["ss", "us", "is"].contains(where: words.hasSuffix) {
+                candidates.append(String(words.dropLast()))
+            }
             return candidates
         }
 

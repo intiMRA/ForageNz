@@ -53,7 +53,7 @@ struct PhotoSuggestionCopyTests {
         let pinned: [(LocalizedStringResource, String)] = [
             (PhotoSuggestionCopy.warningAcknowledge, "I understand — this is not an identification"),
             (PhotoSuggestionCopy.resultsBanner, "Not an identification. Do not eat anything you are not 100% sure of."),
-            (PhotoSuggestionCopy.poisonBanner, "One possible match is poisonous. Do not eat this plant on a photo match."),
+            (PhotoSuggestionCopy.poisonBanner, "One possible match is poisonous. Do not eat it on a photo match."),
             (PhotoSuggestionCopy.mushroomWarning, "Mushrooms cannot be identified from a photo. Many deadly species look like edible ones — check spore print, gills, ring and volva on the page."),
             (PhotoSuggestionCopy.lookalikePairWarning, "A photo can't tell these apart."),
             (PhotoSuggestionCopy.possibleMatches, "Possible matches"),

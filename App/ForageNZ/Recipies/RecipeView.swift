@@ -102,10 +102,13 @@ private struct RecipeSection: View {
         VStack(alignment: .leading, spacing: .xxSmall) {
             HStack(alignment: .firstTextBaseline, spacing: .xxSmall) {
                 Image(.chefHat)
-                    .icon(size: .standard, color: .primary)
+                    .icon(size: .small, color: .primary)
+                    .accessibilityHidden(true)
+                // One step above the section headers below it (callout), as the card's title,
+                // with the same small icon they use.
                 Text(title)
-                    .font(.title3)
-                    .bold()
+                    .font(.headline)
+                    .accessibilityAddTraits(.isHeader)
             }
 
             if !card.yield.isEmpty {

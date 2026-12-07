@@ -440,7 +440,10 @@ struct SpeciesDetailView: View {
             CautionLevel.doNotEat.image
                 .icon(size: .small, color: CautionLevel.doNotEat.color)
                 .accessibilityHidden(true)
-            Text("Do not eat, this entry is here so you can recognise this species and avoid it.")
+            // An entry with a use is not only here to be avoided (Antarctic beech, owner 07/12/2026).
+            Text(species.uses.isEmpty
+                 ? "Do not eat, this entry is here so you can recognise this species and avoid it."
+                 : "Do not eat. This entry is here so you can recognise this species, and for its other uses below.")
                 .font(.footnote)
                 .italic()
                 .bold()
@@ -448,12 +451,12 @@ struct SpeciesDetailView: View {
         }
     }
     
-    /// Not designed yet, and painted so — see `needsDesign()`. The wording is a placeholder:
-    /// the plain fact a not-food page needs, that it is here for its other uses and not as food.
+    /// The plain fact a not-food page needs: it is here for its other uses, not as food. Drawn
+    /// like the do-not-eat banner, in the not-food badge's colour.
     private var notFoodBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.notFood.image
-                .icon(size: .small, color: .secondary)
+                .icon(size: .small, color: CautionLevel.notFood.color)
                 .accessibilityHidden(true)
             Text("This is not food. It is in the guide for its other uses.")
                 .font(.footnote)
@@ -461,7 +464,6 @@ struct SpeciesDetailView: View {
                 .bold()
                 .foregroundStyle(.secondary)
         }
-        .needsDesign()
     }
 
     /// Neither of the other banners fits a `psychoactive` entry: "do not eat" is the wrong

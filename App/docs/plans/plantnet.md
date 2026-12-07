@@ -197,7 +197,7 @@ How that is enforced in the design, not just in prose:
 5. **Danger always wins.** Any "Do not eat" or "Psychoactive" species in either model's top 5 —
    averaged over the photos, or in any single photo's own top 5 (07/12/2026, so a plant that fills
    one photo of three is not averaged out) — is listed with the red warning, whatever its score, and a red banner leads the list: "One possible match is
-   poisonous. Do not eat this plant on a photo match." This fires even when the top match is a
+   poisonous. Do not eat it on a photo match." ('it', not 'this plant', since 07/12/2026: the match can be a mushroom) This fires even when the top match is a
    safe edible.
 6. **No confidence theatre.** No green ticks, no "high confidence" labels, no single "best match"
    hero card, no scores. When the models do not agree well enough the answer is "No confident

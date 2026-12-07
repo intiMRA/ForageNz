@@ -67,12 +67,24 @@ struct FindsMapView: View {
 
     private func map(_ pins: [FindPinModel]) -> some View {
         Map(position: $position, selection: $selectedFindID) {
+            // The blue dot, once the user has allowed location. Nothing is stored or sent.
+            UserAnnotation()
             ForEach(pins) { pin in
                 Annotation(pin.commonName ?? String(localized: "No longer in the guide"), coordinate: CLLocationCoordinate2D(pin.coordinate), anchor: .center) {
                     FindPinView(group: pin.group, caution: pin.caution, isSelected: pin.id == selectedFindID)
                 }
                 .tag(pin.id)
             }
+        }
+        .mapControls {
+            MapCompass()
+            MapScaleView()
+        }
+        // Our own button, not `MapUserLocationButton`: that one never asks for permission, so
+        // on a fresh install it spins forever. This goes through the same one-fix path as
+        // placing a find, which asks, waits for a good fix and says why when it cannot.
+        .overlay(alignment: .topTrailing) {
+            locationButton
         }
         .onMapCameraChange(frequency: .continuous) { context in
             centre = Coordinate(context.region.center)
@@ -165,6 +177,27 @@ struct FindsMapView: View {
             .disabled(isPlacing)
             .accessibilityIdentifier("addFind")
         }
+    }
+
+    private var locationButton: some View {
+        Button {
+            Task { await moveToCurrentLocation() }
+        } label: {
+            Group {
+                if finds.isLocating {
+                    ProgressView()
+                } else {
+                    Image(systemName: "location")
+                        .icon(size: .standard, color: .accent)
+                }
+            }
+            .frame(width: Layout.minimumTapHeight, height: Layout.minimumTapHeight)
+            .conditionalGlass(in: Circle(), isInteractive: true)
+        }
+        .disabled(finds.isLocating)
+        .accessibilityLabel(Text("Show my location"))
+        .accessibilityIdentifier("showMyLocation")
+        .padding(.all, .medium)
     }
 
     private func moveToCurrentLocation() async {

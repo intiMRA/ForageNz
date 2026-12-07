@@ -31,7 +31,7 @@ nonisolated enum PhotoSuggestionCopy {
     // MARK: Results
 
     static let resultsBanner: LocalizedStringResource = "Not an identification. Do not eat anything you are not 100% sure of."
-    static let poisonBanner: LocalizedStringResource = "One possible match is poisonous. Do not eat this plant on a photo match."
+    static let poisonBanner: LocalizedStringResource = "One possible match is poisonous. Do not eat it on a photo match."
     static let mushroomWarning: LocalizedStringResource = "Mushrooms cannot be identified from a photo. Many deadly species look like edible ones — check spore print, gills, ring and volva on the page."
     static let lookalikePairWarning: LocalizedStringResource = "A photo can't tell these apart."
     static let possibleMatches: LocalizedStringResource = "Possible matches"

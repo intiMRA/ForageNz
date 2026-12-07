@@ -114,6 +114,19 @@ struct SpeciesSearchTests {
         #expect(ids("mountain flax", in: species) == ["flax"])
     }
 
+    @Test("Plurals read as their facet word only where English makes them so")
+    func pluralRule() {
+        typealias Vocabulary = SpeciesSearch.Vocabulary
+        #expect(Vocabulary.habitat(for: "beaches") == .coastal)
+        #expect(Vocabulary.habitat(for: "dunes") == .coastal)
+        #expect(Vocabulary.habitat(for: "grasses") == .grassland)
+        #expect(Vocabulary.habitat(for: "paddocks") == .grassland)
+        #expect(Vocabulary.group(for: "mushrooms") == .fungi)
+        // "es" comes off only after ch/sh/ss/x/z, and "s" never off "ss"/"us"/"is".
+        #expect(Vocabulary.habitat(for: "seaes") == nil)
+        #expect(Vocabulary.habitat(for: "grasss") == nil)
+    }
+
     @Test("Group words and synonyms narrow by group, in the plural and as two words")
     func groupSynonyms() {
         let species = [
