@@ -14,33 +14,39 @@ struct RootView: View {
     @State private var listsRouter = Router()
     @State private var mapRouter = Router()
     @State private var safetyRouter = Router()
-    /// Set once loading has taken longer than a second.
-    @State private var showsSlowLoading = false
+    /// Set once the loading screen has been up for `minimumLoadingTime`.
+    @State private var hasShownLoading = false
 
-    /// The launch screen's basket, at the same size and place, so launch hands over to the
-    /// loading screen with no change at all. The launch screen is a still image and cannot
-    /// carry text, so none appears here either unless loading is slow: then a spinner fades in
-    /// below the basket. VoiceOver hears what is happening throughout.
+    /// The launch screen's basket (`UILaunchScreen` in Info.plist) at the same size, place and
+    /// colour, with the spinner and its line below. The launch screen is a still image and
+    /// cannot carry them, so they appear here; the screen then stays up for at least
+    /// `minimumLoadingTime`, so the line is read rather than flashed.
     private var loading: some View {
         Image(.launchLogo)
             .resizable()
             .scaledToFit()
             .frame(width: Layout.launchLogoWidth)
             .overlay(alignment: .bottom) {
-                ProgressView()
-                    .opacity(showsSlowLoading ? 1 : 0)
-                    .animation(.easeIn, value: showsSlowLoading)
-                    .alignmentGuide(.bottom) { dimensions in dimensions[.top] - CommonPadding.xLarge.rawValue }
+                VStack(spacing: .xSmall) {
+                    ProgressView()
+                        .tint(Color(uiColor: .label))
+                    Text("Loading the field guide…")
+                        .font(.callout.weight(.semibold))
+                        .foregroundStyle(Color(uiColor: .label))
+                }
+                .fixedSize()
+                .alignmentGuide(.bottom) { dimensions in dimensions[.top] - CommonPadding.xLarge.rawValue }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Color(.launchBackground))
             .ignoresSafeArea()
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(Text("Loading the field guide…"))
             .task {
-                try? await Task.sleep(for: .seconds(1))
-                showsSlowLoading = true
+                try? await Task.sleep(for: Self.minimumLoadingTime)
+                hasShownLoading = true
             }
     }
+
+    private static let minimumLoadingTime: Duration = .seconds(2)
 
     var body: some View {
         Group {
@@ -57,6 +63,8 @@ struct RootView: View {
                         Task { await store.loadIfNeeded() }
                     }
                 }
+            case .loaded where !hasShownLoading:
+                loading
             case .loaded:
                 tabs
             }

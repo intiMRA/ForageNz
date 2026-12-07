@@ -15,8 +15,8 @@ enum Layout {
     /// height of the system search field, which the app's own search bar matches.
     static let minimumTapHeight: CGFloat = 44
 
-    /// The basket on the launch screen and the loading screen after it; the launch image's
-    /// @1x width, so the two draw it the same size.
+    /// The basket on the launch screen and the loading screen after it: the width
+    /// `LaunchScreen.storyboard` gives it, so the two draw it the same size.
     static let launchLogoWidth: CGFloat = 200
 
     static let bannerBackgroundOpacity: Double = 0.12

@@ -40,5 +40,13 @@ extension EnvironmentValues {
     /// Defaults to a router nothing is looking at, so a screen that is used outside a
     /// `NavigationStack` still compiles and simply goes nowhere. `RootView` injects a real one
     /// per tab; the UI tests are what catch it if that wiring is ever dropped.
-    @Entry var router = Router()
+    @Entry var router = Router.unattached
+}
+
+extension Router {
+    /// The one router screens outside any tab's stack share. Made once: an `@Entry` default is
+    /// evaluated on every read, so a fresh `Router()` there would invalidate dependents each time.
+    /// `nonisolated(unsafe)` for the same reason `Router` is not `@MainActor` (see above): the
+    /// default is read from `@Entry`'s nonisolated context, but only ever used by view bodies.
+    nonisolated(unsafe) static let unattached = Router()
 }

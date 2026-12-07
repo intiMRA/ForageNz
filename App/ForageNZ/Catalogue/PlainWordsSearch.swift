@@ -24,6 +24,16 @@ enum PlainWordsSearch {
         SystemLanguageModel.default.isAvailable
     }
 
+    /// The iOS 27 SDK renamed `sampling:` to `samplingMode:` and deprecated the old label; the
+    /// project still builds with the iOS 26 SDK too, where only the old one exists.
+    private static var greedy: GenerationOptions {
+        #if compiler(>=6.3)
+        GenerationOptions(samplingMode: .greedy)
+        #else
+        GenerationOptions(sampling: .greedy)
+        #endif
+    }
+
     /// Whether a query is long enough to be worth the model's time: more than four characters,
     /// not counting spaces at either end.
     nonisolated static func isWorthReading(_ query: String) -> Bool {
@@ -41,7 +51,7 @@ enum PlainWordsSearch {
             let response = try await session.respond(
                 to: query,
                 generating: SearchReading.self,
-                options: GenerationOptions(sampling: .greedy)
+                options: Self.greedy
             )
             let search = response.content.search(keepingWordsFrom: query)
             logger.info("Plain-words search read \(search.terms.count) words and \(search.recognisesFacets ? "some" : "no") filters")

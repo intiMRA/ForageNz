@@ -193,7 +193,7 @@ extension LandStatus {
 
     var imageName: ImageResource {
         if contains(.marineReserve) { return .fish }
-        if contains(.conservation) { return .forest }
+        if contains(.conservation) { return .reserve }
         return .mapSearch
     }
 }
