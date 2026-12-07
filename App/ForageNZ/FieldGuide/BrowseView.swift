@@ -57,7 +57,7 @@ struct BrowseView: View {
                     SpeciesFilterEmptyState(query: filter.query)
                 }
             }
-            .padding(.horizontal, .xLarge)
+            .padding(.horizontal, .medium)
         }
         // Scrolling the list ends editing, as `.searchable` did.
         .scrollDismissesKeyboard(.immediately)
@@ -72,7 +72,7 @@ struct BrowseView: View {
             ) {
                 PhotoSuggestionButton(ordering: .bestMatchFirst)
             }
-            .padding(.horizontal, .xLarge)
+            .padding(.horizontal, .medium)
             .padding(.bottom, .xSmall)
         }
         .scrollEdgeEffectStyle(.soft, for: .top)

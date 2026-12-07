@@ -153,13 +153,13 @@ struct SpeciesDetailView: View {
     }
     
     private var howToFindIt: some View {
-        textSection(image: Image(.search), title: "How To Find It", text: species.identification.text)
+        textSection(image: Image(.search), title: "How to find it", text: species.identification.text)
     }
 
     @ViewBuilder
     private var edibleParts: some View {
         if !species.edibleParts.isBlank {
-            textSection(image: Image(.forkKnife), title: "Edible Parts", text: species.edibleParts.text)
+            textSection(image: Image(.forkKnife), title: "Edible parts", text: species.edibleParts.text)
         }
     }
 
@@ -242,7 +242,7 @@ struct SpeciesDetailView: View {
     private var lookALike: some View {
         if !species.lookalikes.isEmpty {
             VStack(alignment: .leading, spacing: .empty) {
-                SectionHeader(image: Image(.outlineQuestion), title: "Look Alike")
+                SectionHeader(image: Image(.outlineQuestion), title: "Lookalikes")
                     .padding(.bottom, .xSmall)
 
                 cardStrip(model.lookalikeCards) { LookalikeCardView(model: $0) }
@@ -256,7 +256,7 @@ struct SpeciesDetailView: View {
     private var growsWith: some View {
         if !model.associationCards.isEmpty {
             VStack(alignment: .leading, spacing: .empty) {
-                SectionHeader(image: Image(systemName: "tree"), title: "Grows With")
+                SectionHeader(image: Image(systemName: "tree"), title: "Grows with")
                     .padding(.bottom, .xSmall)
 
                 cardStrip(model.associationStripCards) { AssociationCardView(model: $0) }
@@ -330,7 +330,7 @@ struct SpeciesDetailView: View {
     private var otherUses: some View {
         if !species.uses.isEmpty {
             VStack(alignment: .leading, spacing: .small) {
-                SectionHeader(image: Image(.basket2), title: "Other Uses")
+                SectionHeader(image: Image(.basket2), title: "Other uses")
 
                 ForEach(Array(species.uses.enumerated()), id: \.offset) { index, use in
                     useView(use, index: index)
@@ -434,7 +434,7 @@ struct SpeciesDetailView: View {
     private var doNotEatBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .custom(size: 16), color: CautionLevel.doNotEat.color)
+                .icon(size: .small, color: CautionLevel.doNotEat.color)
             Text("Do not eat, this entry is here so you can recognise this species and avoid it.")
                 .font(.footnote)
                 .italic()
@@ -443,22 +443,12 @@ struct SpeciesDetailView: View {
         }
     }
     
-    /// Not designed yet, and painted so — see `needsDesign()`.
-    ///
-    /// The wording is a placeholder with the same status as the colour. Neither of the other
-    /// two banners fits a `psychoactive` entry: "do not eat" is the wrong reason, since nothing
-    /// here is poisonous, and "before you harvest this" is the wrong instruction for a species
-    /// whose active compounds are controlled drugs. What this should say is the owner's
-    /// sentence; until it exists the page says something rather than nothing, in a colour that
-    /// cannot be mistaken for finished.
-    /// Not designed yet either, and the wording is a placeholder: the plain fact a not-food
-    /// page needs, that it is here for its other uses and not as food.
+    /// Not designed yet, and painted so — see `needsDesign()`. The wording is a placeholder:
+    /// the plain fact a not-food page needs, that it is here for its other uses and not as food.
     private var notFoodBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.notFood.image
-                .resizable()
-                .scaledToFit()
-                .frame(width: 16, height: 16)
+                .icon(size: .small, color: .secondary)
             Text("This is not food. It is in the guide for its other uses.")
                 .font(.footnote)
                 .italic()
@@ -468,11 +458,16 @@ struct SpeciesDetailView: View {
         .needsDesign()
     }
 
+    /// Neither of the other banners fits a `psychoactive` entry: "do not eat" is the wrong
+    /// reason, since nothing here is poisonous, and "before you harvest this" is the wrong
+    /// instruction for a species whose active compounds are controlled drugs. The artwork keeps
+    /// its own colours, so it is sized by hand rather than tinted with `.icon`.
     private var psychoactiveBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.psychoactive.image
                 .resizable()
-                .frame(width: 16, height: 16)
+                .scaledToFit()
+                .frame(width: IconSize.small.value(), height: IconSize.small.value())
             Text("This is not food. Its active compounds are controlled drugs — read the safety notes below.")
                 .font(.footnote)
                 .italic()
@@ -497,7 +492,7 @@ struct SpeciesDetailView: View {
     private var deadlyLookalikeBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .custom(size: 16), color: CautionLevel.doNotEat.color)
+                .icon(size: .small, color: CautionLevel.doNotEat.color)
             Text("Has a deadly lookalike, read the lookalikes section below before you harvest this.")
                 .font(.footnote)
                 .italic()

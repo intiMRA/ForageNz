@@ -80,6 +80,7 @@ private struct ListEditor: View {
                                         Image(systemName: "minus.circle")
                                             .icon(size: .small, color: .cautionDanger)
                                     }
+                                    .accessibilityLabel(Text("Remove icon"))
                                     .accessibilityIdentifier("removeListIcon")
                                 }
                                 else {

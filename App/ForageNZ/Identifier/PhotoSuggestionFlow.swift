@@ -14,6 +14,7 @@ struct PhotoSuggestionButton: View {
             Image(systemName: "camera.viewfinder")
                 .icon(size: .standard, color: .primary)
         }
+        .accessibilityLabel(Text(PhotoSuggestionCopy.entryButton))
         .accessibilityIdentifier("photoSuggestion.open")
         .fullScreenCover(isPresented: $isPresented) {
             PhotoSuggestionFlow(catalogue: IdentifierCatalogue(species: store.species), ordering: ordering)

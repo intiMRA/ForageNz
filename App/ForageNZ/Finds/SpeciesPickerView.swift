@@ -46,7 +46,7 @@ struct SpeciesPickerView: View {
             .searchable(
                 text: $query,
                 placement: .navigationBarDrawer(displayMode: .always),
-                prompt: "Search names or description"
+                prompt: "Search names, months or habitats"
             )
             .navigationTitle(Text(title))
             .navigationBarTitleDisplayMode(.inline)

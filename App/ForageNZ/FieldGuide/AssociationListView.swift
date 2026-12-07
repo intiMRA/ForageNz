@@ -1,7 +1,7 @@
 import DesignLibrary
 import SwiftUI
 
-/// Every partner of one species, for a page whose "Grows With" strip stops at
+/// Every partner of one species, for a page whose "Grows with" strip stops at
 /// `InfoPageModel.associationStripLimit` cards. The same cards as the strip, stacked, so a
 /// partner reads the same in both places.
 struct AssociationListView: View {

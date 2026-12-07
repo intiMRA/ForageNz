@@ -120,12 +120,13 @@ extension LookalikeRisk {
 }
 
 extension CautionLevel {
-    /// Mostly symbols rather than drawings — a badge this small reads better as one, and the
-    /// colour is already carrying the meaning. `notFood` wears the Useful plants seedling, and
+    /// Care and do-not-eat are symbols — a badge this small reads better as one, and the colour
+    /// is already carrying the meaning. `straightforward` shares the edible lookalike drawing so
+    /// the same claim looks the same, `notFood` wears the Useful plants seedling, and
     /// `psychoactive` has artwork of its own and is the only one that keeps its own colours.
     var badgeIcon: BadgeIcon {
         switch self {
-        case .straightforward: .tinted(Image(systemName: "checkmark.seal"))
+        case .straightforward: .tinted(Image(.edible))
         case .careRequired: .tinted(Image(systemName: "exclamationmark.triangle"))
         case .doNotEat: .tinted(Image(systemName: "xmark.octagon"))
         case .psychoactive: .original(Image(.psychoactive))

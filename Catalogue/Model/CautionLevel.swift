@@ -34,7 +34,7 @@ public nonisolated enum CautionLevel: String, Codable, Sendable, CaseIterable {
 
     public var shortLabel: LocalizedStringResource {
         switch self {
-        case .straightforward: "OK"
+        case .straightforward: "Easy"
         case .careRequired: "Care"
         case .doNotEat: "Danger"
         case .psychoactive: "Psychoactive"
