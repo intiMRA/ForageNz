@@ -76,6 +76,14 @@ struct BrowseView: View {
             .padding(.bottom, .xSmall)
         }
         .scrollEdgeEffectStyle(.soft, for: .top)
+        // A read the query has moved on from is stopped, not just ignored: the on-device model
+        // is slow and its answer would be thrown away.
+        .onChange(of: filter.query) {
+            guard let readingQuery, readingQuery != filter.query else { return }
+            readingTask?.cancel()
+            self.readingQuery = nil
+        }
+        .onDisappear { readingTask?.cancel() }
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 SpeciesFilterMenu(filter: $filter)
@@ -96,11 +104,14 @@ struct BrowseView: View {
                 HStack(spacing: .xxSmall) {
                     Spacer()
                     Image(systemName: "sparkle.magnifyingglass")
-                        .icon(size: .standard, color: .accent)
+                        .icon(size: .small, color: .accent)
+                        .accessibilityHidden(true)
                     Text("Search in plain words")
                         .font(.caption)
                         .foregroundStyle(.accent)
                 }
+                .frame(minHeight: Layout.minimumTapHeight)
+                .contentShape(.rect)
             }
             .accessibilityIdentifier("plainWordsButton")
         }

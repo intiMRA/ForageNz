@@ -108,13 +108,28 @@ final class PhotoSuggestionStore {
         } catch .cancelled {
             stage = .choosingPhotos(message: nil)
         } catch {
-            stage = .choosingPhotos(message: error.userMessage)
+            switch error {
+            case .modelUnloadable, .filesUnreadable:
+                await offerDownloadAgain(after: error)
+            default:
+                stage = .choosingPhotos(message: error.userMessage)
+            }
         }
     }
 
     func startOver() {
         photos.removeAll()
         stage = .choosingPhotos(message: nil)
+    }
+
+    /// The installed models would not load: forget the install and offer the download again,
+    /// rather than leaving a message that says to download while never offering it.
+    private func offerDownloadAgain(after error: IdentifierInferenceError) async {
+        await modelStore.discardInstall()
+        models = nil
+        identifier = nil
+        releaseBytes = try? await modelStore.releaseBytes()
+        stage = .needsDownload(bytes: releaseBytes, message: error.userMessage)
     }
 
     private func loadedIdentifier(_ models: InstalledIdentifierModels) async throws(IdentifierInferenceError) -> any PhotoIdentifier {

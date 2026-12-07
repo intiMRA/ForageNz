@@ -3264,8 +3264,6 @@
 				<string>ForageNZ checks your position against DOC's conservation and marine reserve boundaries, and, when you choose, uses it to place a find on your map. Boundary checks happen on your device and work without a signal. Your finds stay on your device unless you turn on iCloud sync.</string>
 				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
 				<string>YES</string>
-				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
-				<string>YES</string>
 				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations</key>
 				<string>UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight</string>
 				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
@@ -4018,8 +4016,6 @@
 				<key>INFOPLIST_KEY_NSLocationWhenInUseUsageDescription</key>
 				<string>ForageNZ checks your position against DOC's conservation and marine reserve boundaries, and, when you choose, uses it to place a find on your map. Boundary checks happen on your device and work without a signal. Your finds stay on your device unless you turn on iCloud sync.</string>
 				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
-				<string>YES</string>
-				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
 				<string>YES</string>
 				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations</key>
 				<string>UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight</string>

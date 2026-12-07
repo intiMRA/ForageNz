@@ -92,7 +92,8 @@ enum BadgeIcon {
     case original(Image)
 
     /// The artwork itself, for the places that draw it outside a badge — the detail page's
-    /// banners, which are `careRequired` and `doNotEat` and so always tinted.
+    /// banners. Each banner sizes and colours it itself: the psychoactive artwork keeps its own
+    /// colours, the others are tinted.
     var image: Image {
         switch self {
         case .tinted(let image), .original(let image): image

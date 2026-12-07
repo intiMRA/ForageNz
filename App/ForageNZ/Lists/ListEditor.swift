@@ -44,6 +44,9 @@ private struct ListEditor: View {
 
     @State private var name: String
     @State private var symbolName: String?
+    @State private var isSaving = false
+    /// Why the last save was refused, shown in the sheet so the name typed is not lost.
+    @State private var failure: String?
 
     init(request: ListsStore.EditorRequest, editing list: SpeciesListSnapshot?) {
         self.request = request
@@ -79,6 +82,8 @@ private struct ListEditor: View {
                                     label: {
                                         Image(systemName: "minus.circle")
                                             .icon(size: .small, color: .cautionDanger)
+                                            .frame(width: Layout.minimumTapHeight, height: Layout.minimumTapHeight)
+                                            .contentShape(.rect)
                                     }
                                     .accessibilityLabel(Text("Remove icon"))
                                     .accessibilityIdentifier("removeListIcon")
@@ -89,13 +94,18 @@ private struct ListEditor: View {
                                     Text("Icon")
                                         .bold()
                                 }
-                                
                             }
                         }
                         .foregroundStyle(.primary)
                         .accessibilityIdentifier("chooseListIcon")
                     }
-                   
+
+                    if let failure {
+                        Text(failure)
+                            .font(.footnote)
+                            .foregroundStyle(.cautionDanger)
+                            .accessibilityIdentifier("listEditorError")
+                    }
                 }
                 .padding(.horizontal, .medium)
             }
@@ -111,7 +121,7 @@ private struct ListEditor: View {
                     Button("Save") {
                         save()
                     }
-                    .disabled(name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                    .disabled(isSaving || name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
                     .accessibilityIdentifier("saveList")
                 }
             }
@@ -122,15 +132,26 @@ private struct ListEditor: View {
         if case .edit = request { "Edit list" } else { "New list" }
     }
 
+    /// Closes only once the list is saved. A refused name (blank, or taken) keeps the sheet
+    /// open with what was typed and says why, instead of closing and losing it.
     private func save() {
         let (entered, symbol) = (name, symbolName)
-        dismiss()
+        isSaving = true
+        failure = nil
         Task {
+            let saved: Bool
             switch request {
             case .create(let species):
-                await lists.createList(named: entered, symbolName: symbol, adding: species)
+                saved = await lists.createList(named: entered, symbolName: symbol, adding: species) != nil
             case .edit(let id):
-                await lists.updateList(id, name: entered, symbolName: symbol)
+                saved = await lists.updateList(id, name: entered, symbolName: symbol)
+            }
+            isSaving = false
+            if saved {
+                dismiss()
+            } else {
+                failure = lists.errorMessage ?? String(localized: "The list could not be saved. Try again.")
+                lists.errorMessage = nil
             }
         }
     }

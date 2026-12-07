@@ -47,8 +47,8 @@ struct SafetyView: View {
         VStack(alignment: .leading) {
             makeHeader(image: Image(.outlineQuestion), title: "Ground rules")
 
-            ForEach(Self.groundRuleLines, id: \.self) { rule in
-                Text(rule)
+            ForEach(Self.groundRuleLines.indices, id: \.self) { index in
+                Text(Self.groundRuleLines[index])
                     .font(.callout)
                     .foregroundStyle(.secondary)
                     .italic()
@@ -88,6 +88,8 @@ struct SafetyView: View {
                 .font(.title3)
                 .bold()
         }
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
     }
 
     /// One localised sentence with a link run on the number, rather than markdown: the `tel:`
@@ -102,7 +104,9 @@ struct SafetyView: View {
         return advice
     }
 
-    private static let groundRuleLines = [
+    /// Resources, not plain strings: `Text(String)` shows a string as written and never looks
+    /// it up in the string catalogue, so these rules would stay English in any translation.
+    private static let groundRuleLines: [LocalizedStringResource] = [
         "This app describes what to check. It cannot identify a plant for you, and a photo is not an identification.",
         "Never eat anything you have not confirmed with an experienced forager or a reliable field guide.",
         "Eat a small amount of anything new the first time, and only one new species at a time.",

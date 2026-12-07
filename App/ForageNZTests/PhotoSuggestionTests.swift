@@ -52,27 +52,25 @@ struct PhotoSuggestionCopyTests {
     func pinnedWarnings() {
         let pinned: [(LocalizedStringResource, String)] = [
             (PhotoSuggestionCopy.warningAcknowledge, "I understand — this is not an identification"),
-            (PhotoSuggestionCopy.resultsBanner, "Not an identification. Check the page and every lookalike. Do not eat anything you are not 100% sure of."),
+            (PhotoSuggestionCopy.resultsBanner, "Not an identification. Do not eat anything you are not 100% sure of."),
             (PhotoSuggestionCopy.poisonBanner, "One possible match is poisonous. Do not eat this plant on a photo match."),
             (PhotoSuggestionCopy.mushroomWarning, "Mushrooms cannot be identified from a photo. Many deadly species look like edible ones — check spore print, gills, ring and volva on the page."),
             (PhotoSuggestionCopy.lookalikePairWarning, "A photo can't tell these apart."),
             (PhotoSuggestionCopy.possibleMatches, "Possible matches"),
             (PhotoSuggestionCopy.noConfidentMatch, "No confident match"),
-            (PhotoSuggestionCopy.arrivedWithLookalikes, "You got here from a photo guess. Rule out every lookalike below."),
+            (PhotoSuggestionCopy.arrivedWithLookalikes, "You got here from a photo guess. It could be one of the lookalikes."),
         ]
         for (copy, expected) in pinned {
             #expect(String(localized: copy) == expected)
         }
     }
 
-    @Test("The warning page names each danger the plan lists")
+    @Test("The warning page keeps each point the plan lists")
     func warningPagePoints() {
         let points = PhotoSuggestionCopy.warningPoints.map { String(localized: $0) }
         let required = [
             "Do not eat anything you are not 100% sure of.",
-            "Deadly plants look like food in photos.",
-            "hemlock was named as celery and as wild fennel",
-            "about 1 list in 20 did not hold the right species",
+            "Suggestions can be wrong, and the real species may not be in the list.",
             "Mushrooms cannot be identified from a photo.",
             "Nothing leaves your phone.",
         ]
@@ -181,6 +179,20 @@ private actor RecordingModelStore: IdentifierModelStore {
 
     func install(progress: @escaping @Sendable (IdentifierDownloadProgress) -> Void) throws(IdentifierModelError) -> InstalledIdentifierModels {
         try installResult.get()
+    }
+
+    func discardInstall() async { installed = nil }
+}
+
+private actor FailingLoader: PhotoIdentifierLoader {
+    let error: IdentifierInferenceError
+
+    init(_ error: IdentifierInferenceError) {
+        self.error = error
+    }
+
+    func load(_ models: InstalledIdentifierModels) async throws(IdentifierInferenceError) -> any PhotoIdentifier {
+        throw error
     }
 }
 
@@ -360,6 +372,18 @@ struct PhotoSuggestionStoreTests {
         #expect(store.photos.count == 1, "The photos stay so the user can swap the bad one")
     }
 
+    @Test("Models that will not load are forgotten and the download is offered again")
+    func unloadableModelsOfferTheDownload() async throws {
+        let modelStore = RecordingModelStore(installed: try installed(), installResult: .success(try installed()))
+        let store = makeStore(modelStore: modelStore, loader: FailingLoader(.modelUnloadable(name: "A", description: "corrupt")), photos: [photo()])
+        await store.acknowledgeWarning()
+        await store.suggest()
+        let message = IdentifierInferenceError.modelUnloadable(name: "A", description: "corrupt").userMessage
+        #expect(store.stage == .needsDownload(bytes: 1_000, message: message))
+        #expect(await modelStore.installed == nil)
+        #expect(store.photos.count == 1, "The photos stay for after the download")
+    }
+
     @Test("A stopped check goes back to the photos without an error")
     func inferenceCancelled() async throws {
         let loader = CountingLoader(identifier: FixedIdentifier(result: .failure(.cancelled)))
@@ -386,6 +410,8 @@ private actor BlockingModelStore: IdentifierModelStore {
     func installedModels() -> InstalledIdentifierModels? { nil }
 
     func releaseBytes() throws(IdentifierModelError) -> Int64 { 10 }
+
+    func discardInstall() async {}
 
     func install(progress: @escaping @Sendable (IdentifierDownloadProgress) -> Void) async throws(IdentifierModelError) -> InstalledIdentifierModels {
         started = true

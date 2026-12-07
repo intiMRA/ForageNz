@@ -14,17 +14,17 @@ nonisolated enum IdentifierModelError: Error, Sendable, Equatable {
     var userMessage: String {
         switch self {
         case .releaseListMissing, .releaseListUnreadable:
-            "The photo suggestions are missing from this build of the app."
+            String(localized: "The photo suggestions are missing from this build of the app.")
         case let .notEnoughSpace(needed, _):
-            "Photo suggestions need \(ByteCountFormatter.string(fromByteCount: needed, countStyle: .file)) of free space on this phone."
+            String(localized: "Photo suggestions need \(ByteCountFormatter.string(fromByteCount: needed, countStyle: .file)) of free space on this phone.")
         case .downloadFailed, .httpStatus:
-            "The photo suggestions could not be downloaded. Check your connection and try again."
+            String(localized: "The photo suggestions could not be downloaded. Check your connection and try again.")
         case .checksumMismatch:
-            "A downloaded file was damaged. Try the download again."
+            String(localized: "A downloaded file was damaged. Try the download again.")
         case .storage, .compileFailed:
-            "The photo suggestions could not be set up on this phone."
+            String(localized: "The photo suggestions could not be set up on this phone.")
         case .cancelled:
-            "The download was stopped."
+            String(localized: "The download was stopped.")
         }
     }
 }
@@ -39,13 +39,13 @@ nonisolated enum IdentifierInferenceError: Error, Sendable, Equatable {
     var userMessage: String {
         switch self {
         case .modelUnloadable, .filesUnreadable:
-            "The photo suggestions could not be started. Try downloading them again."
+            String(localized: "The photo suggestions could not be started. Try downloading them again.")
         case .unreadablePhoto:
-            "That photo could not be read."
+            String(localized: "That photo could not be read.")
         case .predictionFailed:
-            "The photo could not be checked. Try again."
+            String(localized: "The photo could not be checked. Try again.")
         case .cancelled:
-            "Stopped."
+            String(localized: "Stopped.")
         }
     }
 }

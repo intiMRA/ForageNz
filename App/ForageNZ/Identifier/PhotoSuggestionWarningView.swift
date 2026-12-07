@@ -16,6 +16,7 @@ struct PhotoSuggestionWarningView: View {
                         .font(.title2.weight(.bold))
                 }
                 .accessibilityElement(children: .combine)
+                .accessibilityAddTraits(.isHeader)
                 .accessibilityIdentifier("photoSuggestion.warningTitle")
 
                 ForEach(PhotoSuggestionCopy.warningPoints.indices, id: \.self) { index in

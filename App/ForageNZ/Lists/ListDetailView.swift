@@ -78,6 +78,12 @@ struct ListDetailView: View {
         }
     }
 
+    /// A removed entry's id as words ("wild-fennel" → "Wild fennel"): its name went with it.
+    static func readableName(_ idRaw: String) -> String {
+        let words = idRaw.replacingOccurrences(of: "-", with: " ")
+        return words.prefix(1).uppercased() + words.dropFirst()
+    }
+
     /// Entries the guide no longer has. Shown so the user can take them out; never removed
     /// behind their back.
     private func missingSection(_ idsRaw: [String], in list: SpeciesListSnapshot) -> some View {
@@ -88,7 +94,7 @@ struct ListDetailView: View {
                 .padding(.vertical, .xSmall)
             ForEach(idsRaw, id: \.self) { idRaw in
                 HStack {
-                    Text(idRaw)
+                    Text(Self.readableName(idRaw))
                         .foregroundStyle(.secondary)
                     Spacer()
                     Button("Remove", role: .destructive) {

@@ -3,13 +3,13 @@ import SwiftUI
 
 struct SpeciesDetailView: View {
     let model: InfoPageModel
-    /// Opened from a photo suggestion: the lookalikes move up under a warning, ahead of
-    /// anything that says what to eat.
+    /// Opened from a photo suggestion: a banner at the top says the page was reached from a
+    /// photo guess and could be one of the lookalikes. The sections keep their usual order.
     var arrivedFromPhoto = false
 
     private var species: ForageSpecies { model.species }
     
-    @State var presentRecipies = false
+    @State private var presentRecipies = false
     @State private var presentPartners = false
     /// The use whose recipes are showing. Food recipes have their own sheet above.
     @State private var useRecipes: UseRecipes?
@@ -112,7 +112,8 @@ struct SpeciesDetailView: View {
             }
             .padding(.bottom, .xSmall)
 
-            // Debug builds only: a shipped page is never a draft. On its own line rather than
+            // Seen only in debug builds, which can show drafts: `SpeciesStore` withholds them
+            // from a shipped build, so a shipped page is never a draft. On its own line rather than
             // in the row above, which already carries three badges and has no room to wrap.
             if species.draft {
                 UnverifiedBadge()
@@ -181,14 +182,8 @@ struct SpeciesDetailView: View {
     private var safety: some View {
         if showsSafety {
             VStack(alignment: .leading, spacing: .empty) {
-                HStack(spacing: .xxSmall) {
-                    Image(.outlineExclamation)
-                        .icon(size: .custom(size: 16), color: .primary)
-                    Text("Safety")
-                        .font(.footnote)
-                        .bold()
-                }
-                .padding(.bottom, .xSmall)
+                SectionHeader(image: Image(.outlineExclamation), title: "Safety")
+                    .padding(.bottom, .xSmall)
 
                 VStack(alignment: .leading, spacing: .xxSmall) {
                     ForEach(species.warnings, id: \.self) { warning in
@@ -268,13 +263,16 @@ struct SpeciesDetailView: View {
                         HStack(spacing: .xxSmall) {
                             Image(systemName: "apple.meditate")
                                 .icon(size: .small, color: .accent)
+                                .accessibilityHidden(true)
                             Text("More symbiosis partners · \(model.associationCards.count) in all")
                             Spacer()
                             Image(.chevronRight)
                                 .icon(size: .small, color: .accent)
+                                .accessibilityHidden(true)
                         }
+                        .frame(minHeight: Layout.minimumTapHeight)
+                        .contentShape(.rect)
                     }
-                    .padding(.top, .xSmall)
                     .accessibilityIdentifier("speciesDetail.morePartners")
                 }
             }
@@ -312,17 +310,19 @@ struct SpeciesDetailView: View {
                 HStack(spacing: .xxSmall) {
                     Image(.chefHat)
                         .icon(size: .small, color: .accent)
+                        .accessibilityHidden(true)
                     Text("How can I cook it? \(model.species.recipes.count) recipes")
                     Spacer()
                     Image(.chevronRight)
                         .icon(size: .small, color: .accent)
+                        .accessibilityHidden(true)
                 }
+                .frame(minHeight: Layout.minimumTapHeight)
+                .contentShape(.rect)
             }
         }
     }
     
-    /// Not designed yet, and painted so — see `needsDesign()`.
-    ///
     /// Fibre, dye, craft and cosmetics (`docs/plans/useful-plants.md`). Shown on every caution
     /// level: a plant nobody may eat can still be worth gathering for dye, and each use's own
     /// warnings say what handling it asks of you.
@@ -372,13 +372,16 @@ struct SpeciesDetailView: View {
                     HStack(spacing: .xxSmall) {
                         use.kind.image
                             .icon(size: .small, color: .accent)
+                            .accessibilityHidden(true)
                         Text("How can I make it? \(use.recipes.count) recipes")
                         Spacer()
                         Image(.chevronRight)
                             .icon(size: .small, color: .accent)
+                            .accessibilityHidden(true)
                     }
+                    .frame(minHeight: Layout.minimumTapHeight)
+                    .contentShape(.rect)
                 }
-                .padding(.top, .xxxSmall)
                 .accessibilityIdentifier("speciesDetail.useRecipes.\(index)")
             }
         }
@@ -412,6 +415,7 @@ struct SpeciesDetailView: View {
                 HStack(alignment: .top, spacing: .xxSmall) {
                     CautionLevel.careRequired.image
                         .icon(size: .small, color: CautionLevel.careRequired.color)
+                        .accessibilityHidden(true)
                     Text("This entry has not been verified against a published field guide. Treat it as a starting point for your own identification, not an authority.")
                         .font(.caption)
                         .italic()
@@ -435,6 +439,7 @@ struct SpeciesDetailView: View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
                 .icon(size: .small, color: CautionLevel.doNotEat.color)
+                .accessibilityHidden(true)
             Text("Do not eat, this entry is here so you can recognise this species and avoid it.")
                 .font(.footnote)
                 .italic()
@@ -449,6 +454,7 @@ struct SpeciesDetailView: View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.notFood.image
                 .icon(size: .small, color: .secondary)
+                .accessibilityHidden(true)
             Text("This is not food. It is in the guide for its other uses.")
                 .font(.footnote)
                 .italic()
@@ -480,6 +486,7 @@ struct SpeciesDetailView: View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
                 .icon(size: .small, color: CautionLevel.doNotEat.color)
+                .accessibilityHidden(true)
             Text(species.lookalikes.isEmpty ? PhotoSuggestionCopy.arrivedWithoutLookalikes : PhotoSuggestionCopy.arrivedWithLookalikes)
                 .font(.footnote)
                 .italic()
@@ -493,6 +500,7 @@ struct SpeciesDetailView: View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
                 .icon(size: .small, color: CautionLevel.doNotEat.color)
+                .accessibilityHidden(true)
             Text("Has a deadly lookalike, read the lookalikes section below before you harvest this.")
                 .font(.footnote)
                 .italic()

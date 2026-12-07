@@ -6,6 +6,8 @@ struct FindsListView: View {
     let onDelete: (FindPinModel.ID) -> Void
 
     @Environment(\.router) private var router
+    /// The find a swipe asked to delete, held while the user confirms — as the map's card does.
+    @State private var pendingDelete: FindPinModel.ID?
 
     var body: some View {
         if pins.isEmpty {
@@ -35,8 +37,18 @@ struct FindsListView: View {
                 .disabled(pin.speciesID == nil)
                 .swipeActions {
                     Button("Delete", role: .destructive) {
-                        onDelete(pin.id)
+                        pendingDelete = pin.id
                     }
+                }
+            }
+            .confirmationDialog(
+                "Delete this find?",
+                isPresented: Binding(get: { pendingDelete != nil }, set: { if !$0 { pendingDelete = nil } }),
+                titleVisibility: .visible
+            ) {
+                Button("Delete", role: .destructive) {
+                    if let pendingDelete { onDelete(pendingDelete) }
+                    pendingDelete = nil
                 }
             }
         }

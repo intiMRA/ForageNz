@@ -58,7 +58,7 @@ final class WhereYouAreStore {
                 state = .failed(message: error.userMessage)
             } else {
                 Self.logger.error("Land status check failed: \(String(describing: error), privacy: .public)")
-                state = .failed(message: "Could not work out where you are.")
+                state = .failed(message: String(localized: "Could not work out where you are."))
             }
         }
     }

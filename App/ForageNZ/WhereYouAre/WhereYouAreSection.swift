@@ -38,7 +38,7 @@ struct WhereYouAreSection: View {
         }
     }
 
-    private func checkButton(title: String) -> some View {
+    private func checkButton(title: LocalizedStringKey) -> some View {
         Button(title) {
             Task { await store.check() }
         }
@@ -65,8 +65,8 @@ extension WhereYouAreSection {
                 Verdict(
                     imageName: .globe,
                     tint: .secondary,
-                    title: "Outside the map",
-                    detail: "This map covers New Zealand only."
+                    title: String(localized: "Outside the map"),
+                    detail: String(localized: "This map covers New Zealand only.")
                 )
             ]
         }
@@ -77,8 +77,8 @@ extension WhereYouAreSection {
                 Verdict(
                     imageName: LandStatus.marineReserve.imageName,
                     tint: LandStatus.marineReserve.tintColor,
-                    title: "Probably a marine reserve",
-                    detail: "Taking anything is prohibited here — seaweed and shellfish included. No permit covers it."
+                    title: String(localized: "Probably a marine reserve"),
+                    detail: String(localized: "Taking anything is prohibited here — seaweed and shellfish included. No permit covers it.")
                 )
             )
         }
@@ -87,8 +87,8 @@ extension WhereYouAreSection {
                 Verdict(
                     imageName: LandStatus.conservation.imageName,
                     tint: LandStatus.conservation.tintColor,
-                    title: "Probably conservation land",
-                    detail: "Harvesting plant material on DOC land needs a permit. Confirm the boundary before you pick."
+                    title: String(localized: "Probably conservation land"),
+                    detail: String(localized: "Harvesting plant material on DOC land needs a permit. Confirm the boundary before you pick.")
                 )
             )
         }
@@ -98,8 +98,8 @@ extension WhereYouAreSection {
             Verdict(
                 imageName: LandStatus().imageName,
                 tint: LandStatus().tintColor,
-                title: "Nothing recorded here",
-                detail: "No conservation land or marine reserve within about \(LandStatusMap.approximateResolutionMetres) m. That is not permission to harvest — check who owns the ground."
+                title: String(localized: "Nothing recorded here"),
+                detail: String(localized: "No conservation land or marine reserve within about \(LandStatusMap.approximateResolutionMetres) m. That is not permission to harvest — check who owns the ground.")
             )
         ]
     }
@@ -122,6 +122,7 @@ extension WhereYouAreSection {
                 }
             }
             .padding(.vertical, .xxSmall)
+            .accessibilityElement(children: .combine)
         }
     }
 }

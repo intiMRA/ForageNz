@@ -13,13 +13,17 @@ import DesignLibrary
 ///
 /// It draws no title of its own. Each caller owns its heading, because the two disagree about
 /// what a heading is — the species row wants "Habitat:" in the same footnote style as its
-/// "Group:" and "Season:" siblings, the detail page wants a `createSectionHeader` matching its
+/// "Group:" and "Season:" siblings, the detail page wants a `SectionHeader` matching its
 /// other sections. Keeping the title here meant the detail page could not draw one for an
 /// entry with no classified habitats, since this view renders nothing at all in that case.
 struct HabitatView: View {
     let habitats: [Habitat]
     let layoutDirection: LayoutDirection
     var includeName: Bool = false
+
+    private var names: String {
+        habitats.map { String(localized: $0.displayName) }.joined(separator: ", ")
+    }
 
     var body: some View {
         if !habitats.isEmpty {
@@ -35,9 +39,14 @@ struct HabitatView: View {
                     }
                     .environment(\.layoutDirection, layoutDirection)
                     .fixedSize()
+                    // The drawings carry the meaning, so VoiceOver reads their names — once, as
+                    // a list — unless the names are written out below anyway.
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(Text(names))
+                    .accessibilityHidden(includeName)
                 
                 if includeName {
-                    Text(habitats.map { String(localized: $0.displayName) }.joined(separator: ", "))
+                    Text(names)
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)

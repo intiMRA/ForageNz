@@ -118,6 +118,47 @@ struct IdentifierModelStoreTests {
         #expect(try fixture.folder.resourceValues(forKeys: [.isExcludedFromBackupKey]).isExcludedFromBackup == true)
     }
 
+    @Test func anInstallMissingItsNamesFileIsNotReportedAsInstalled() async throws {
+        let fixture = Fixture()
+        let store = fixture.store(StubDownloader(contents: fixture.contents))
+        let installed = try await store.install { _ in }
+
+        try FileManager.default.removeItem(at: installed.bioclipNames)
+
+        #expect(await store.installedModels() == nil)
+    }
+
+    @Test func discardingAnInstallOffersTheDownloadAgain() async throws {
+        let fixture = Fixture()
+        let store = fixture.store(StubDownloader(contents: fixture.contents))
+        _ = try await store.install { _ in }
+
+        await store.discardInstall()
+
+        #expect(await store.installedModels() == nil)
+    }
+
+    @Test func installRemovesWhatAnEarlierRunLeftBehind() async throws {
+        let fixture = Fixture()
+        let files = FileManager.default
+        let stale = [
+            fixture.folder.appending(path: "Old.mlmodelc"),
+            fixture.folder.appending(path: "partial/old-asset"),
+            fixture.folder.appending(path: "downloads/old-names.f16"),
+        ]
+        for url in stale {
+            try files.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try Data("old".utf8).write(to: url)
+        }
+
+        let installed = try await fixture.store(StubDownloader(contents: fixture.contents)).install { _ in }
+
+        for url in stale {
+            #expect(!files.fileExists(atPath: url.path), "\(url.lastPathComponent) was left behind")
+        }
+        #expect(files.fileExists(atPath: installed.bioclipNames.path))
+    }
+
     @Test func progressEndsAtTheReleaseTotal() async throws {
         let fixture = Fixture()
         let reports = Mutex<[IdentifierDownloadProgress]>([])

@@ -38,7 +38,8 @@ struct SpeciesRow<BelowPhoto: View, BesideBadge: View>: View {
                             color: model.caution.tintColor,
                             forgroundColor: model.caution.badgeForeground
                         )
-                        // Debug builds only — a shipped row is never unverified.
+                        // Seen only in debug builds: `SpeciesStore` withholds drafts from a
+                        // shipped build, so a shipped row is never unverified.
                         if model.isUnverified {
                             UnverifiedBadge()
                         }
@@ -64,8 +65,9 @@ struct SpeciesRow<BelowPhoto: View, BesideBadge: View>: View {
                 .font(.footnote)
             model.group.image
                 .icon(size: .standard, color: .primary)
+                .accessibilityLabel(Text(model.group.displayName))
         }
-        
+
     }
     
     /// Nothing at all for an unclassified entry — an empty space where a line belongs reads

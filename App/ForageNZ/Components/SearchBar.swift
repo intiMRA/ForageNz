@@ -40,6 +40,8 @@ struct SearchBar<Accessory: View>: View {
                     } label: {
                         Image(systemName: "xmark.circle.fill")
                             .foregroundStyle(.secondary)
+                            .frame(minWidth: Layout.minimumTapHeight, minHeight: Layout.minimumTapHeight)
+                            .contentShape(.rect)
                     }
                     .accessibilityLabel(Text("Clear search"))
                 }

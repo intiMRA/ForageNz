@@ -10,11 +10,14 @@ enum Layout {
 
     /// The drawn classification artwork inside a chip. The art is 24pt, sized for the row
     /// gutter; a chip sits at caption size and needs it brought down to the text.
-    static let chipIconSize: CGFloat = 14
 
     /// The smallest height for a tappable control: Apple's 44pt minimum hit target. Also the
     /// height of the system search field, which the app's own search bar matches.
     static let minimumTapHeight: CGFloat = 44
+
+    /// The basket on the launch screen and the loading screen after it; the launch image's
+    /// @1x width, so the two draw it the same size.
+    static let launchLogoWidth: CGFloat = 200
 
     static let bannerBackgroundOpacity: Double = 0.12
 
@@ -41,13 +44,6 @@ enum Layout {
     /// The square thumbnail on a list card.
     static let thumbnailSize: CGFloat = 100
 
-    /// How much of the next lookalike card is left on screen, so the row reads as scrollable
-    /// without a visible indicator.
-    ///
-    /// The cards are deliberately almost the full width: `howToTell` is a paragraph — the
-    /// whole test for separating two species — and the narrower the card, the more it becomes
-    /// a column of three-word lines. This is the smallest peek that still looks deliberate.
-    static let lookalikeCardPeek: CGFloat = 28
 
     /// Drop shadow shared by every list card.
     static let cardShadowRadius: CGFloat = 1

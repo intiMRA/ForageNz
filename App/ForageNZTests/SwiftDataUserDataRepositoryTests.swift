@@ -80,6 +80,24 @@ struct SwiftDataUserDataRepositoryTests {
         }
     }
 
+    @Test("Two entries for one species, as iCloud merges from two devices, show once, where first added")
+    func syncedDuplicatesShowOnce() async throws {
+        let container = try UserDataContainer.make(syncEnabled: false, inMemory: true)
+        let context = ModelContext(container)
+        let list = StoredSpeciesList(name: "Wanted", symbolName: nil, createdAt: .now)
+        context.insert(list)
+        let start = Date.now
+        for (raw, offset) in [("wild-fennel", 0.0), ("hemlock", 1.0), ("wild-fennel", 2.0)] {
+            let entry = StoredListEntry(speciesIDRaw: raw, addedAt: start.addingTimeInterval(offset))
+            context.insert(entry)
+            entry.list = list
+        }
+        try context.save()
+
+        let repository = SwiftDataUserDataRepository(modelContainer: container)
+        #expect(try await repository.lists().first?.speciesIDsRaw == ["wild-fennel", "hemlock"])
+    }
+
     @Test("A stored entry for a species the catalogue no longer has still loads")
     func unknownSpeciesLoads() async throws {
         let container = try UserDataContainer.make(syncEnabled: false, inMemory: true)

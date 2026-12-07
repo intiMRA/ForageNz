@@ -5,21 +5,29 @@ struct PhotoSuggestionButton: View {
     let ordering: SuggestionOrdering
 
     @Environment(SpeciesStore.self) private var store
-    @State private var isPresented = false
+    /// Built when the button is tapped rather than in the cover's content, which SwiftUI
+    /// re-evaluates on every redraw of the screen behind it.
+    @State private var presented: PresentedCatalogue?
 
     var body: some View {
         Button {
-            isPresented = true
+            presented = PresentedCatalogue(catalogue: IdentifierCatalogue(species: store.species))
         } label: {
             Image(systemName: "camera.viewfinder")
                 .icon(size: .standard, color: .primary)
         }
         .accessibilityLabel(Text(PhotoSuggestionCopy.entryButton))
         .accessibilityIdentifier("photoSuggestion.open")
-        .fullScreenCover(isPresented: $isPresented) {
-            PhotoSuggestionFlow(catalogue: IdentifierCatalogue(species: store.species), ordering: ordering)
+        .fullScreenCover(item: $presented) { presented in
+            PhotoSuggestionFlow(catalogue: presented.catalogue, ordering: ordering)
         }
     }
+}
+
+/// One opening of the photo suggestions; a fresh id each tap gives each run a fresh store.
+private struct PresentedCatalogue: Identifiable {
+    let id = UUID()
+    let catalogue: IdentifierCatalogue
 }
 
 /// The screens of one run, in their own navigation stack so a suggestion opens its species
@@ -62,7 +70,7 @@ struct PhotoSuggestionFlow: View {
         case .warning:
             PhotoSuggestionWarningView { run { await suggestions.acknowledgeWarning() } }
         case .checkingInstall:
-            ProgressView()
+            ProgressView("Getting ready…")
         case let .needsDownload(bytes, message):
             PhotoSuggestionDownloadView(bytes: bytes, message: message) { run { await suggestions.download() } }
         case .downloading(let progress):
@@ -72,8 +80,17 @@ struct PhotoSuggestionFlow: View {
                 run { await suggestions.suggest() }
             }
         case .checking:
-            ProgressView("Checking the photos…")
-                .accessibilityIdentifier("photoSuggestion.checking")
+            VStack(spacing: .medium) {
+                ProgressView("Checking the photos…")
+                    .accessibilityIdentifier("photoSuggestion.checking")
+                Button(role: .cancel) {
+                    work?.cancel()
+                } label: {
+                    Text("Stop")
+                        .frame(minHeight: Layout.minimumTapHeight)
+                        .contentShape(.rect)
+                }
+            }
         case .results(let result):
             PhotoSuggestionResultsView(
                 model: factory.createPhotoSuggestionsModel(result),

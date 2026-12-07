@@ -35,8 +35,9 @@ struct SpeciesRowButton: View {
             // Beside the button, not in its label: a control inside a button's label gets the
             // button's tap instead of its own.
             .overlay(alignment: .topLeading) {
+                // No padding: the menu's 44 pt tap area already puts its drawn button 8 pt in
+                // from the corner, where the padding used to.
                 AddToListMenu(speciesID: id)
-                    .padding(.all, .xSmall)
             }
         }
     }

@@ -53,6 +53,8 @@ struct BundledPhoto: View {
     ///
     /// It is also far cheaper: a 100pt slot was decoding four tiles of a 1024px image.
     nonisolated static func image(named fileName: String, maxPixelSize: Int) -> UIImage? {
+        // An entry with no photo asks with an empty name; there is nothing to look up.
+        guard !fileName.isEmpty else { return nil }
         let key = BundledPhotoCache.Key(fileName: fileName, maxPixelSize: maxPixelSize)
         if let cached = BundledPhotoCache.shared.image(for: key) {
             return cached

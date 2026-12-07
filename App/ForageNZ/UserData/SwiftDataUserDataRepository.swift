@@ -177,12 +177,18 @@ actor SwiftDataUserDataRepository: SpeciesListsRepository, FindsRepository {
 }
 
 private extension SpeciesListSnapshot {
+    /// Two devices adding the same species while apart both save an entry, and iCloud keeps
+    /// both; the list shows it once, where it was first added.
     init(_ list: StoredSpeciesList) {
+        var seen = Set<String>()
         self.init(
             id: list.id,
             name: list.name,
             createdAt: list.createdAt,
-            speciesIDsRaw: (list.entries ?? []).sorted { $0.addedAt < $1.addedAt }.map(\.speciesIDRaw),
+            speciesIDsRaw: (list.entries ?? [])
+                .sorted { $0.addedAt < $1.addedAt }
+                .map(\.speciesIDRaw)
+                .filter { seen.insert($0).inserted },
             symbolName: list.symbolName
         )
     }

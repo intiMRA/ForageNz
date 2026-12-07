@@ -9,7 +9,7 @@ import SwiftUI
 import DesignLibrary
 
 struct RecipeView: View {
-    @Environment(\.dismiss) var dismiss
+    @Environment(\.dismiss) private var dismiss
     
     private struct RecipeModel {
         

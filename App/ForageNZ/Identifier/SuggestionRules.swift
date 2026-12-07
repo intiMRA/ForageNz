@@ -29,8 +29,8 @@ nonisolated struct PhotoSuggestions: Sendable, Equatable {
     /// Empty means no confident match, including when the models agree on a plant the guide
     /// does not have.
     let matches: [Suggestion]
-    /// Do-not-eat entries in either model's top 5 that are not already among `matches`, shown
-    /// with the red warning whatever their score.
+    /// Do-not-eat and psychoactive entries in either model's top 5 — averaged or in any single
+    /// photo — that are not already among `matches`, shown with a warning whatever their score.
     let dangers: [SpeciesID]
 }
 
@@ -56,11 +56,19 @@ nonisolated struct SuggestionRules: Sendable {
                        isOutOfSeason: Self.isOutOfSeason(entry.species, ordering: ordering))
         }
 
-        let dangerNames = (bioclip.prefix(thresholds.dangerRankLimit) + waikato.prefix(thresholds.dangerRankLimit))
+        // Dangers are read from each photo's own lists as well as the averages: a do-not-eat
+        // plant that fills one photo of three would otherwise have its score divided by three
+        // and could drop out of the averaged top 5 without a warning.
+        let limit = thresholds.dangerRankLimit
+        let perPhoto: [ScoredName] = photos.flatMap { photo in
+            Array(photo.bioclip.stableSorted(descendingBy: \.score).prefix(limit))
+                + Array(photo.waikato.stableSorted(descendingBy: \.score).prefix(limit))
+        }
+        let dangerNames = (Array(bioclip.prefix(limit)) + Array(waikato.prefix(limit)) + perPhoto)
             .stableSorted(descendingBy: \.score)
         let matchedIDs = Set(matchedEntries.map(\.id))
         let dangers = Self.uniqueEntries(dangerNames, in: catalogue)
-            .filter { $0.species.caution == .doNotEat && !matchedIDs.contains($0.id) }
+            .filter { Self.isDanger($0.species.caution) && !matchedIDs.contains($0.id) }
             .map(\.id)
 
         return PhotoSuggestions(basis: matches.isEmpty ? .none : basis, matches: matches, dangers: dangers)
@@ -104,6 +112,12 @@ nonisolated struct SuggestionRules: Sendable {
         case .chromista: return thresholds.seaweedFallbackScore
         case .plantae, .archaeplastida: return thresholds.plantFallbackScore
         }
+    }
+
+    /// Shown in the dangers list whatever their score: poisonous species, and psychoactive ones,
+    /// whose active compounds are controlled drugs.
+    private static func isDanger(_ caution: CautionLevel) -> Bool {
+        caution == .doNotEat || caution == .psychoactive
     }
 
     /// Mean score per name over the photos, highest first. A name missing from a photo's list

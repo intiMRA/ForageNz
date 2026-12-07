@@ -1,3 +1,4 @@
+import DesignLibrary
 import SwiftUI
 
 struct RootView: View {
@@ -13,12 +14,39 @@ struct RootView: View {
     @State private var listsRouter = Router()
     @State private var mapRouter = Router()
     @State private var safetyRouter = Router()
+    /// Set once loading has taken longer than a second.
+    @State private var showsSlowLoading = false
+
+    /// The launch screen's basket, at the same size and place, so launch hands over to the
+    /// loading screen with no change at all. The launch screen is a still image and cannot
+    /// carry text, so none appears here either unless loading is slow: then a spinner fades in
+    /// below the basket. VoiceOver hears what is happening throughout.
+    private var loading: some View {
+        Image(.launchLogo)
+            .resizable()
+            .scaledToFit()
+            .frame(width: Layout.launchLogoWidth)
+            .overlay(alignment: .bottom) {
+                ProgressView()
+                    .opacity(showsSlowLoading ? 1 : 0)
+                    .animation(.easeIn, value: showsSlowLoading)
+                    .alignmentGuide(.bottom) { dimensions in dimensions[.top] - CommonPadding.xLarge.rawValue }
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .ignoresSafeArea()
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text("Loading the field guide…"))
+            .task {
+                try? await Task.sleep(for: .seconds(1))
+                showsSlowLoading = true
+            }
+    }
 
     var body: some View {
         Group {
             switch store.loadState {
             case .idle, .loading:
-                ProgressView("Loading the field guide…")
+                loading
             case .failed(let message):
                 ContentUnavailableView {
                     Label("Field guide unavailable", systemImage: "exclamationmark.triangle")

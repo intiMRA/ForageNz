@@ -3,7 +3,8 @@ import Synchronization
 
 protocol ModelFileDownloader: Sendable {
     /// Downloads `url` to `destination`, replacing anything there; `progress` gets the bytes of
-    /// this file written so far.
+    /// this file written so far. A download that drops part way resumes from where it stopped
+    /// on the next call, when the server allows it.
     func download(
         _ asset: String,
         from url: URL,
@@ -23,10 +24,17 @@ nonisolated struct URLSessionModelFileDownloader: ModelFileDownloader {
         to destination: URL,
         progress: @escaping @Sendable (Int64) -> Void
     ) async throws(IdentifierModelError) {
-        let delegate = DownloadDelegate(asset: asset, destination: destination, progress: progress)
+        let resumeFile = destination.appendingPathExtension("resume")
+        let delegate = DownloadDelegate(asset: asset, destination: destination, resumeFile: resumeFile, progress: progress)
         let session = URLSession(configuration: configuration, delegate: delegate, delegateQueue: nil)
         defer { session.finishTasksAndInvalidate() }
-        let task = session.downloadTask(with: url)
+        let task: URLSessionDownloadTask
+        if let resumeData = try? Data(contentsOf: resumeFile) {
+            try? FileManager.default.removeItem(at: resumeFile)
+            task = session.downloadTask(withResumeData: resumeData)
+        } else {
+            task = session.downloadTask(with: url)
+        }
 
         let result = await withTaskCancellationHandler {
             await withCheckedContinuation { continuation in
@@ -43,6 +51,8 @@ nonisolated struct URLSessionModelFileDownloader: ModelFileDownloader {
 private nonisolated final class DownloadDelegate: NSObject, URLSessionDownloadDelegate, Sendable {
     private let asset: String
     private let destination: URL
+    /// Where the resume data of a dropped download is kept for the next attempt.
+    private let resumeFile: URL
     private let progress: @Sendable (Int64) -> Void
     private let state = Mutex(State())
 
@@ -51,9 +61,10 @@ private nonisolated final class DownloadDelegate: NSObject, URLSessionDownloadDe
         var failure: IdentifierModelError?
     }
 
-    init(asset: String, destination: URL, progress: @escaping @Sendable (Int64) -> Void) {
+    init(asset: String, destination: URL, resumeFile: URL, progress: @escaping @Sendable (Int64) -> Void) {
         self.asset = asset
         self.destination = destination
+        self.resumeFile = resumeFile
         self.progress = progress
     }
 
@@ -81,6 +92,10 @@ private nonisolated final class DownloadDelegate: NSObject, URLSessionDownloadDe
         let outcome: Result<Void, IdentifierModelError>
         let recorded = state.withLock { $0.failure }
         if let error {
+            if let resumeData = (error as NSError).userInfo[NSURLSessionDownloadTaskResumeData] as? Data {
+                try? FileManager.default.createDirectory(at: resumeFile.deletingLastPathComponent(), withIntermediateDirectories: true)
+                try? resumeData.write(to: resumeFile, options: .atomic)
+            }
             outcome = .failure((error as? URLError)?.code == .cancelled
                 ? .cancelled
                 : .downloadFailed(asset: asset, description: error.localizedDescription))

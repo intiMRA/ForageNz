@@ -21,7 +21,17 @@ struct FindsMapView: View {
     var body: some View {
         let pins = finds.finds.map(models.createFindPinModel)
         Group {
-            if showsList {
+            if case .failed(let message) = finds.loadState {
+                ContentUnavailableView {
+                    Label("Finds unavailable", systemImage: "exclamationmark.triangle")
+                } description: {
+                    Text(message)
+                } actions: {
+                    Button("Try again") {
+                        Task { await finds.loadIfNeeded() }
+                    }
+                }
+            } else if showsList {
                 FindsListView(pins: pins) { id in
                     Task { await finds.deleteFind(id) }
                 }
@@ -136,6 +146,9 @@ struct FindsMapView: View {
         ToolbarItem(placement: .topBarTrailing) {
             Button {
                 showsList.toggle()
+                // Placing happens on the map; leaving it ends the placement, or "+" would stay
+                // greyed out over a list with no cross to place.
+                isPlacing = false
             } label: {
                 Label(showsList ? "Show map" : "Show as list", systemImage: showsList ? "map" : "list.bullet")
             }

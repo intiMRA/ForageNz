@@ -40,7 +40,13 @@ struct SpeciesPickerView: View {
                             }
                         }
                     }
+                    .accessibilityElement(children: .combine)
                     .accessibilityIdentifier("pickSpecies.\(id.rawValue)")
+                }
+            }
+            .overlay {
+                if results.isEmpty {
+                    ContentUnavailableView.search(text: query)
                 }
             }
             .searchable(

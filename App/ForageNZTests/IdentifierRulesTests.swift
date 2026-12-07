@@ -264,6 +264,24 @@ struct SuggestionRulesTests {
         #expect(rules.suggest(from: [outside], catalogue: catalogue, ordering: .bestMatchFirst).dangers.isEmpty)
     }
 
+    @Test("A do-not-eat plant filling one photo of three is warned of, though averaging would drop it")
+    func dangerInOnePhoto() {
+        let filler = (1...5).map { name("filler \($0)", 0.1) }
+        let onePhoto = PhotoScores(bioclip: [name("conium maculatum", 0.2)] + filler, waikato: [])
+        let others = PhotoScores(bioclip: filler.map { name($0.name, 0.3) }, waikato: [])
+        let result = rules.suggest(from: [onePhoto, others, others], catalogue: catalogue, ordering: .bestMatchFirst)
+        #expect(result.dangers == [.hemlock])
+    }
+
+    @Test("A psychoactive species in either top 5 is listed among the dangers")
+    func psychoactiveDanger() {
+        let withLibertyCap = IdentifierCatalogue(species: [
+            makeSpecies(id: .libertyCap, scientificName: "Psilocybe semilanceata", group: .fungi, caution: .psychoactive)
+        ])
+        let photo = PhotoScores(bioclip: [name("x y", 0.5), name("psilocybe semilanceata", 0.01, kingdom: .fungi)], waikato: [])
+        #expect(rules.suggest(from: [photo], catalogue: withLibertyCap, ordering: .bestMatchFirst).dangers == [.libertyCap])
+    }
+
     @Test("Opened from In season, out-of-season matches move below and are labelled")
     func inSeasonOrdering() {
         let photo = PhotoScores(

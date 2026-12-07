@@ -12,11 +12,11 @@ nonisolated enum LandStatusRepositoryError: Error, Sendable, Equatable {
     var userMessage: String {
         switch self {
         case .mapMissing:
-            "The land map is missing from this build of the app."
+            String(localized: "The land map is missing from this build of the app.")
         case .mapUnreadable:
-            "The land map could not be read."
+            String(localized: "The land map could not be read.")
         case .mapImplausible:
-            "The land map in this build is wrong, so it is not being used."
+            String(localized: "The land map in this build is wrong, so it is not being used.")
         }
     }
 }

@@ -175,6 +175,24 @@ struct ListsStoreTests {
         #expect(store.list(id: id)?.speciesIDsRaw == ["wild-fennel"])
     }
 
+    @Test("Renaming reports whether it saved, so the editor stays open on a refused name")
+    func renameReportsOutcome() async throws {
+        let store = makeStore(repository: InMemoryUserDataRepository())
+        await store.loadIfNeeded()
+        let wanted = try #require(await store.createList(named: "Wanted")).id
+        _ = await store.createList(named: "Walks")
+
+        #expect(await store.updateList(wanted, name: "Weeds", symbolName: nil))
+        #expect(await store.updateList(wanted, name: "walks", symbolName: nil) == false)
+        #expect(store.errorMessage != nil)
+    }
+
+    @Test("A removed entry's id reads as words")
+    func readableName() {
+        #expect(ListDetailView.readableName("wild-fennel") == "Wild fennel")
+        #expect(ListDetailView.readableName("hemlock") == "Hemlock")
+    }
+
     @Test("Deleting removes the list")
     func delete() async throws {
         let store = makeStore(repository: InMemoryUserDataRepository())

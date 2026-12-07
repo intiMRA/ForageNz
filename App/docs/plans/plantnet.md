@@ -46,8 +46,8 @@ label (a plant can be found outside its harvest window, so they are never hidden
 
 **Screens:** full-page warning every time the identifier opens ("I understand — this is not an
 identification"; no "don't show again"); capture of 1–3 photos; results headed "Possible matches",
-no percentages, the fixed banner "Not an identification. Check the page and every lookalike. Do not
-eat anything you are not 100% sure of."; any mushroom in the results adds "Mushrooms cannot be
+no percentages, the fixed banner "Not an identification. Do not eat anything you are not 100% sure
+of." (owner shortened it, 05/12/2026); any mushroom in the results adds "Mushrooms cannot be
 identified from a photo. Many deadly species look like edible ones — check spore print, gills, ring
 and volva on the page." Nothing is saved to Finds or the map (owner: not needed).
 
@@ -152,6 +152,12 @@ Each step goes through the harness build loop and the code-reviewer gate before 
 
 ## ⚠️ The rule this has to fit: a photo match is never an identification
 
+> **Owner change, 05/12/2026:** the in-app warning page now has four points: "Do not eat anything
+> you are not 100% sure of. A suggestion only tells you which pages to check. If in doubt, do not
+> eat it."; "Suggestions can be wrong, and the real species may not be in the list."; the mushroom
+> point; and the privacy point. The named deadly plants and the bake-off error rates below are kept
+> here as the reasoning, but are no longer quoted on the warning page.
+
 **The photo identifier is a guess from a picture. It is wrong often enough to kill someone who eats
 on it.** Every screen it adds must say so, in words a tired person on a hillside cannot miss, and
 nothing it adds may make eating easier to decide:
@@ -177,18 +183,20 @@ How that is enforced in the design, not just in prose:
    with a button that reads "I understand — this is not an identification". No "don't show
    again". It is shown every time the identifier opens.
 2. **Results never say "this is".** The list is headed "Possible matches" with a fixed banner:
-   "Not an identification. Check the page and every lookalike. Do not eat anything you are not
-   100% sure of." The banner cannot be dismissed or scrolled away. No scores or percentages are
+   "Not an identification. Do not eat anything you are not 100% sure of." (owner shortened it
+   from "…Check the page and every lookalike…", 05/12/2026) The banner cannot be dismissed or scrolled away. No scores or percentages are
    shown.
 3. **No edibility on the results screen.** No "edible" badge, no edible parts, no recipes. The
    only caution shown is the catalogue's own *danger* badges ("Do not eat", "Psychoactive"),
    so a match never hides a warning.
-4. **Lookalikes come first.** Opening a suggested entry from the identifier lands on its page
-   with the lookalike cards expanded above edible parts, and a banner "You got here from a photo
-   guess. Rule out every lookalike below." If any of the listed species is a catalogue lookalike
+4. **The page says it was a guess.** Opening a suggested entry from the identifier lands on its
+   page under a banner "You got here from a photo guess. It could be one of the lookalikes." The
+   lookalike cards stay in their usual place on the page (owner, 05/12/2026: the same order on
+   every page; it was "lookalikes first, …Rule out every lookalike below.") If any of the listed species is a catalogue lookalike
    of another listed species, the results screen says so in red: "A photo can't tell these apart."
-5. **Danger always wins.** Any "Do not eat" species in either model's top 5 is listed with the
-   red warning, whatever its score, and a red banner leads the list: "One possible match is
+5. **Danger always wins.** Any "Do not eat" or "Psychoactive" species in either model's top 5 —
+   averaged over the photos, or in any single photo's own top 5 (07/12/2026, so a plant that fills
+   one photo of three is not averaged out) — is listed with the red warning, whatever its score, and a red banner leads the list: "One possible match is
    poisonous. Do not eat this plant on a photo match." This fires even when the top match is a
    safe edible.
 6. **No confidence theatre.** No green ticks, no "high confidence" labels, no single "best match"

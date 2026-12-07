@@ -33,6 +33,11 @@ protocol IdentifierModelStore: Sendable {
     func install(
         progress: @escaping @Sendable (IdentifierDownloadProgress) -> Void
     ) async throws(IdentifierModelError) -> InstalledIdentifierModels
+    /// Forgets a finished install whose models would not load, so the next run offers the
+    /// download again instead of failing the same way every time.
+    /// Removes the marker and the compiled models; the names and classes files stay, since
+    /// the next install checks each against its hash and fetches any that fail.
+    func discardInstall() async
 }
 
 protocol ModelCompiler: Sendable {
@@ -89,7 +94,8 @@ actor LiveIdentifierModelStore: IdentifierModelStore {
         let models = InstalledIdentifierModels(folder: folder, release: release)
         guard let data = try? Data(contentsOf: folder.appending(path: IdentifierModelStorePaths.marker)),
               (try? JSONDecoder().decode(IdentifierModelRelease.self, from: data)) == release,
-              [models.bioclipModel, models.waikatoModel].allSatisfy({ FileManager.default.fileExists(atPath: $0.path) })
+              [models.bioclipModel, models.waikatoModel, models.bioclipNames, models.bioclipClasses, models.waikatoClasses]
+                .allSatisfy({ FileManager.default.fileExists(atPath: $0.path) })
         else { return nil }
         return models
     }
@@ -140,7 +146,36 @@ actor LiveIdentifierModelStore: IdentifierModelStore {
         for package in [release.bioclip.package, release.waikato.package] {
             try? FileManager.default.removeItem(at: downloads.appending(path: package))
         }
+        Self.removeLeftovers(in: folder, keeping: release)
         return InstalledIdentifierModels(folder: folder, release: release)
+    }
+
+    func discardInstall() async {
+        guard let release = try? loadRelease(), let folder = try? folder() else { return }
+        let models = InstalledIdentifierModels(folder: folder, release: release)
+        for url in [folder.appending(path: IdentifierModelStorePaths.marker), models.bioclipModel, models.waikatoModel] {
+            try? FileManager.default.removeItem(at: url)
+        }
+    }
+
+    /// Deletes what an earlier release or an interrupted run left behind: `partial/`, compiled
+    /// models under other names, and downloads the current release does not list.
+    private static func removeLeftovers(in folder: URL, keeping release: IdentifierModelRelease) {
+        let fileManager = FileManager.default
+        let keptTopLevel: Set<String> = [
+            IdentifierModelStorePaths.downloads,
+            IdentifierModelStorePaths.marker,
+            IdentifierModelStorePaths.compiledName(of: release.bioclip.package),
+            IdentifierModelStorePaths.compiledName(of: release.waikato.package)
+        ]
+        for name in (try? fileManager.contentsOfDirectory(atPath: folder.path)) ?? [] where !keptTopLevel.contains(name) {
+            try? fileManager.removeItem(at: folder.appending(path: name))
+        }
+        let downloads = folder.appending(path: IdentifierModelStorePaths.downloads)
+        let listed = Set(release.files.compactMap { $0.path.split(separator: "/").first.map(String.init) })
+        for name in (try? fileManager.contentsOfDirectory(atPath: downloads.path)) ?? [] where !listed.contains(name) {
+            try? fileManager.removeItem(at: downloads.appending(path: name))
+        }
     }
 
     static func applicationSupportFolder() throws(IdentifierModelError) -> URL {

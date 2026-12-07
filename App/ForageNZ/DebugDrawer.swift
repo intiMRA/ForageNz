@@ -1,7 +1,4 @@
-//
-//  DebugDrawer.swift
-//  ForageNZ
-//
+import SwiftUI
 
 /// A drawer of development switches, and the two ways to open it.
 ///
@@ -12,9 +9,6 @@
 ///
 /// Strings are `Text(verbatim:)` throughout, so developer wording never reaches the String
 /// Catalog and never asks anyone to translate it.
-
-import SwiftUI
-
 extension View {
     /// Opens the debug drawer on ⌘D or a two-finger double tap, and keeps `store` in step with
     /// whatever the drawer's flags say. Nothing at all in a release build.

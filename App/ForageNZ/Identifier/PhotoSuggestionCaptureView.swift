@@ -20,8 +20,10 @@ struct PhotoSuggestionCaptureView: View {
 
                 if !suggestions.photos.isEmpty {
                     HStack(spacing: .xSmall) {
-                        ForEach(suggestions.photos) { photo in
-                            ChosenPhotoThumbnail(photo: photo) { suggestions.removePhoto(photo.id) }
+                        ForEach(Array(suggestions.photos.enumerated()), id: \.element.id) { index, photo in
+                            ChosenPhotoThumbnail(photo: photo, number: index + 1, count: suggestions.photos.count) {
+                                suggestions.removePhoto(photo.id)
+                            }
                         }
                     }
                 }
@@ -108,6 +110,9 @@ struct PhotoSuggestionCaptureView: View {
 
 private struct ChosenPhotoThumbnail: View {
     let photo: ChosenPhoto
+    /// Its place among the chosen photos, so VoiceOver can tell the remove buttons apart.
+    let number: Int
+    let count: Int
     let onRemove: () -> Void
 
     @State private var image: UIImage?
@@ -125,12 +130,16 @@ private struct ChosenPhotoThumbnail: View {
             }
             .frame(width: Layout.chosenPhotoSize, height: Layout.chosenPhotoSize)
             .clipShape(Layout.rowCardShape)
+            .accessibilityElement()
+            .accessibilityLabel(Text("Photo \(number) of \(count)"))
 
             Button(action: onRemove) {
                 Image(systemName: "xmark.circle.fill")
                     .icon(size: .standard, color: .primary)
+                    .frame(width: Layout.minimumTapHeight, height: Layout.minimumTapHeight)
+                    .contentShape(.rect)
             }
-            .accessibilityLabel("Remove photo")
+            .accessibilityLabel(Text("Remove photo \(number) of \(count)"))
         }
         .task(id: photo.id) {
             let size = CGSize(width: Layout.chosenPhotoDecodeSize, height: Layout.chosenPhotoDecodeSize)

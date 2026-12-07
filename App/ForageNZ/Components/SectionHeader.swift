@@ -14,6 +14,7 @@ struct SectionHeader: View {
         HStack(alignment: alignment, spacing: .xxSmall) {
             image
                 .icon(size: .small, color: .primary)
+                .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: .empty) {
                 Text(title)
                     .font(.callout)
@@ -26,5 +27,8 @@ struct SectionHeader: View {
                 }
             }
         }
+        // VoiceOver users move through a species page by its headings.
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isHeader)
     }
 }

@@ -59,6 +59,8 @@ struct FindCard: View {
         } label: {
             Image(systemName: "xmark.circle.fill")
                 .icon(size: .standard, color: .secondary)
+                .frame(width: Layout.minimumTapHeight, height: Layout.minimumTapHeight)
+                .contentShape(.rect)
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Delete")

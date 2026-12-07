@@ -1,6 +1,6 @@
 import Foundation
 
-/// Passed by the UI tests so the photo suggestion screens run without the 479 MB models: the
+/// Passed by the UI tests so the photo suggestion screens run without the 478 MB models: the
 /// models read as installed, every photo gets the same recorded-style scores, and the photo
 /// screen starts with one placeholder photo (a UI test cannot drive the system photo picker).
 nonisolated enum IdentifierUITestStub {
@@ -38,6 +38,9 @@ nonisolated enum IdentifierUITestStub {
 
 #if DEBUG
 nonisolated struct StubIdentifierModelStore: IdentifierModelStore {
+    /// The stub's install is the bundled fixture; there is nothing to forget.
+    func discardInstall() async {}
+
     func installedModels() async -> InstalledIdentifierModels? {
         guard let release = try? IdentifierModelRelease.bundled() else { return nil }
         return InstalledIdentifierModels(folder: FileManager.default.temporaryDirectory, release: release)

@@ -124,6 +124,9 @@ final class ListsAndFindsUITests: XCTestCase {
         let delete = app.buttons["Delete"]
         XCTAssertTrue(delete.waitForExistence(timeout: Self.existenceTimeout), "Swiping a list does not offer Delete")
         delete.tap()
+        let confirm = app.buttons["Delete list"]
+        XCTAssertTrue(confirm.waitForExistence(timeout: Self.existenceTimeout), "Deleting a list does not ask first")
+        confirm.tap()
 
         XCTAssertTrue(list.waitForNonExistence(timeout: Self.existenceTimeout), "The list was not deleted")
     }
@@ -151,6 +154,78 @@ final class ListsAndFindsUITests: XCTestCase {
         XCTAssertTrue(remove.waitForNonExistence(timeout: Self.existenceTimeout), "The icon was not removed")
         XCTAssertFalse(app.buttons["listSymbol.leaf"].exists, "Removing the icon opened the picker")
         XCTAssertTrue(name.exists, "Removing the icon left the editor")
+    }
+
+    func testATakenNameKeepsTheEditorOpenWithWhatWasTyped() {
+        app.tabBars.buttons["Lists"].tap()
+        for attempt in 0..<2 {
+            app.buttons["newList"].tap()
+            let name = app.textFields["listName"]
+            XCTAssertTrue(name.waitForExistence(timeout: Self.existenceTimeout), "The new-list editor did not open")
+            name.tap()
+            name.typeText("Twice")
+            app.buttons["saveList"].tap()
+            if attempt == 0 {
+                XCTAssertTrue(app.buttons["list.Twice"].waitForExistence(timeout: Self.existenceTimeout))
+            }
+        }
+        XCTAssertTrue(
+            app.staticTexts["listEditorError"].waitForExistence(timeout: Self.existenceTimeout),
+            "A taken name closed the editor instead of saying why"
+        )
+        XCTAssertEqual(app.textFields["listName"].value as? String, "Twice", "The name typed was lost")
+    }
+
+    func testAListsPickerLeavesOutSpeciesAlreadyInIt() {
+        app.tabBars.buttons["Lists"].tap()
+        app.buttons["newList"].tap()
+        let name = app.textFields["listName"]
+        XCTAssertTrue(name.waitForExistence(timeout: Self.existenceTimeout))
+        name.tap()
+        name.typeText("Once")
+        app.buttons["saveList"].tap()
+        let list = app.buttons["list.Once"]
+        XCTAssertTrue(list.waitForExistence(timeout: Self.existenceTimeout))
+        list.tap()
+
+        for expectInPicker in [true, false] {
+            app.buttons["addSpeciesToList"].tap()
+            let search = app.searchFields.firstMatch
+            XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
+            search.tap()
+            search.typeText("dandelion")
+            let dandelion = app.buttons["pickSpecies.dandelion"]
+            if expectInPicker {
+                XCTAssertTrue(dandelion.waitForExistence(timeout: Self.existenceTimeout))
+                dandelion.tap()
+                XCTAssertTrue(app.staticTexts["speciesRow.dandelion"].waitForExistence(timeout: Self.existenceTimeout))
+            } else {
+                XCTAssertFalse(dandelion.waitForExistence(timeout: 2), "A species already in the list is offered again")
+            }
+        }
+    }
+
+    func testDeletingAFindFromTheListAsksFirst() {
+        app.tabBars.buttons["Map"].tap()
+        app.buttons["addFind"].tap()
+        app.buttons["chooseFindSpecies"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
+        search.tap()
+        search.typeText("dandelion")
+        let dandelion = app.buttons["pickSpecies.dandelion"]
+        XCTAssertTrue(dandelion.waitForExistence(timeout: Self.existenceTimeout))
+        dandelion.tap()
+
+        app.buttons["toggleFindsList"].tap()
+        let row = app.buttons.containing(.staticText, identifier: "Dandelion").firstMatch
+        XCTAssertTrue(row.waitForExistence(timeout: Self.existenceTimeout), "The find is not in the list")
+        row.swipeLeft()
+        app.buttons["Delete"].firstMatch.tap()
+        let confirm = app.sheets.buttons["Delete"].firstMatch
+        XCTAssertTrue(confirm.waitForExistence(timeout: Self.existenceTimeout), "Deleting a find from the list does not ask first")
+        confirm.tap()
+        XCTAssertTrue(row.waitForNonExistence(timeout: Self.existenceTimeout), "The find was not deleted")
     }
 
     func testSavingAFindShowsItsCardWhichOpensTheSpecies() {

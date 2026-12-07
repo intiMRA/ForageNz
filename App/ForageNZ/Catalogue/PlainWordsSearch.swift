@@ -24,9 +24,10 @@ enum PlainWordsSearch {
         SystemLanguageModel.default.isAvailable
     }
 
-    /// Whether a query is long enough to be worth the model's time: more than four characters.
+    /// Whether a query is long enough to be worth the model's time: more than four characters,
+    /// not counting spaces at either end.
     nonisolated static func isWorthReading(_ query: String) -> Bool {
-        query.count > 4
+        query.trimmingCharacters(in: .whitespacesAndNewlines).count > 4
     }
 
     /// The model's reading of `query`, or `nil` if it could not read it.

@@ -82,11 +82,13 @@ struct SpeciesCardTitle: View {
                 .accessibilityIdentifier(accessibilityIdentifier)
                 .foregroundStyle(.primary)
 
-            Text(scientificName ?? "")
-                .font(.caption)
-                .italic()
-                .foregroundStyle(.secondary)
-                .padding(.bottom, .xSmall)
+            if let scientificName {
+                Text(scientificName)
+                    .font(.caption)
+                    .italic()
+                    .foregroundStyle(.secondary)
+                    .padding(.bottom, .xSmall)
+            }
         }
     }
 }

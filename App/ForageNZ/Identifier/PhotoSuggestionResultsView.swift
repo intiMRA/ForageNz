@@ -31,7 +31,11 @@ struct PhotoSuggestionResultsView: View {
                     section(PhotoSuggestionCopy.possiblyPoisonous, rows: model.dangers)
                 }
 
-                Button("Try other photos", action: onTryOtherPhotos)
+                Button(action: onTryOtherPhotos) {
+                    Text("Try other photos")
+                        .frame(minHeight: Layout.minimumTapHeight)
+                        .contentShape(.rect)
+                }
                     .accessibilityIdentifier("photoSuggestion.tryAgain")
             }
             .padding(.all, .medium)
@@ -76,7 +80,11 @@ struct PhotoSuggestionResultsView: View {
             Text(PhotoSuggestionCopy.noConfidentMatchAdvice)
                 .font(.callout)
                 .foregroundStyle(.secondary)
-            Button("Back to the guide", action: onClose)
+            Button(action: onClose) {
+                Text("Back to the guide")
+                    .frame(minHeight: Layout.minimumTapHeight)
+                    .contentShape(.rect)
+            }
         }
         .accessibilityIdentifier("photoSuggestion.noMatch")
     }

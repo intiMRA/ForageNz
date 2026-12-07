@@ -75,11 +75,15 @@ final class ListsStore {
         return list(id: created.id)
     }
 
-    /// Saves a new name and icon; `symbolName` `nil` takes the icon off.
-    func updateList(_ id: SpeciesListSnapshot.ID, name rawName: String, symbolName: String?) async {
+    /// Saves a new name and icon; `symbolName` `nil` takes the icon off. Returns whether it saved.
+    @discardableResult
+    func updateList(_ id: SpeciesListSnapshot.ID, name rawName: String, symbolName: String?) async -> Bool {
+        var saved = false
         await perform { () async throws(UserDataError) in
             try await repository.updateList(id, name: try validatedName(rawName, renaming: id), symbolName: symbolName)
+            saved = true
         }
+        return saved
     }
 
     func deleteList(_ id: SpeciesListSnapshot.ID) async {

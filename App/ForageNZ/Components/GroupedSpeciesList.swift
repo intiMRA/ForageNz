@@ -15,6 +15,7 @@ struct GroupedSpeciesList: View {
                         .bold()
                         .font(.headline)
                         .padding(.vertical, .xSmall)
+                        .accessibilityAddTraits(.isHeader)
                     ForEach(items) { item in
                         SpeciesRowButton(species: item)
                     }

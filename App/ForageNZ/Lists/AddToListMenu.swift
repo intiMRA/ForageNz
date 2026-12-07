@@ -39,10 +39,12 @@ struct AddToListMenu: View {
                         .padding(.all, .xxxSmall)
                         .conditionalGlass(in: Circle(), isInteractive: true)
                 })
-                
+                // The drawn button is about 28 pt; the tappable area is the full minimum.
+                .frame(width: Layout.minimumTapHeight, height: Layout.minimumTapHeight)
+                .contentShape(.rect)
         }
         .accessibilityLabel("Add to list")
-        .accessibilityValue(lists.isListed(speciesID) ? "In a list" : "")
+        .accessibilityValue(lists.isListed(speciesID) ? Text("In a list") : Text(verbatim: ""))
         .accessibilityIdentifier("addToList.\(speciesID.rawValue)")
     }
 }
