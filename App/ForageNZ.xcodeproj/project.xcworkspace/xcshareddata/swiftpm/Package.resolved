@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/intiMRA/Desing-Library-SPM",
       "state" : {
-        "branch" : "foraging-app",
-        "revision" : "eca1ad68d7cd04bf617daa6e1789ef8014ead2df"
+        "branch" : "main",
+        "revision" : "a086bd67e7c7b21ada92d78e710aa9b586b063ca"
       }
     },
     {
@@ -80,15 +80,6 @@
       "state" : {
         "revision" : "b476cc5761057d8d857de063fe7ac8daecf5c06b",
         "version" : "1.17.1"
-      }
-    },
-    {
-      "identity" : "swift-issue-reporting",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/pointfreeco/swift-issue-reporting",
-      "state" : {
-        "revision" : "75b000cea2ca6d7527a57e1b9cc0bdf21a9abe9f",
-        "version" : "2.1.1"
       }
     },
     {

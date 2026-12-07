@@ -1379,7 +1379,7 @@
 			<key>requirement</key>
 			<dict>
 				<key>branch</key>
-				<string>foraging-app</string>
+				<string>main</string>
 				<key>kind</key>
 				<string>branch</string>
 			</dict>
