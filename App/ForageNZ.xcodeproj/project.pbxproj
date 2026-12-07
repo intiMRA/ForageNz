@@ -166,6 +166,17 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>11A88F37BEB4F499B34315C7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.xml</string>
+			<key>path</key>
+			<string>PrivacyInfo.xcprivacy</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
 		<key>127491906F4FBD552B7675BE</key>
 		<dict>
 			<key>buildActionMask</key>
@@ -398,6 +409,7 @@
 				<string>9F5008342D304A10A3E24A19</string>
 				<string>06E8FEEBF61ABF304600979E</string>
 				<string>93CFD6605976C844540E1F2C</string>
+				<string>DBB2F966D0FE47D6D9467CEC</string>
 			</array>
 			<key>isa</key>
 			<string>PBXResourcesBuildPhase</string>
@@ -1944,6 +1956,7 @@
 				<string>04B19F5173E05C2042951736</string>
 				<string>817A298659AD6F2CD63D0228</string>
 				<string>A1C0DE0000000000CA7A1009</string>
+				<string>11A88F37BEB4F499B34315C7</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -3252,12 +3265,18 @@
 				<string>Apple Development</string>
 				<key>CODE_SIGN_STYLE</key>
 				<string>Automatic</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>1</string>
 				<key>DEVELOPMENT_TEAM</key>
 				<string>6K524MKAFK</string>
 				<key>GENERATE_INFOPLIST_FILE</key>
 				<string>YES</string>
 				<key>INFOPLIST_FILE</key>
 				<string>ForageNZ/Info.plist</string>
+				<key>INFOPLIST_KEY_ITSAppUsesNonExemptEncryption</key>
+				<string>NO</string>
+				<key>INFOPLIST_KEY_LSApplicationCategoryType</key>
+				<string>public.app-category.reference</string>
 				<key>INFOPLIST_KEY_NSCameraUsageDescription</key>
 				<string>ForageNZ uses the camera only when you take a photo for photo suggestions. The photo is checked on your phone and is not saved or sent anywhere.</string>
 				<key>INFOPLIST_KEY_NSLocationWhenInUseUsageDescription</key>
@@ -3275,6 +3294,8 @@
 				</array>
 				<key>LOCALIZATION_PREFERS_STRING_CATALOGS</key>
 				<string>YES</string>
+				<key>MARKETING_VERSION</key>
+				<string>1.0</string>
 				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
 				<string>nz.co.intialbuquerque.ForageNZ</string>
 				<key>PRODUCT_NAME</key>
@@ -3870,6 +3891,13 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>DBB2F966D0FE47D6D9467CEC</key>
+		<dict>
+			<key>fileRef</key>
+			<string>11A88F37BEB4F499B34315C7</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>DBD4F47E08118369C1720304</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -4005,12 +4033,18 @@
 				<string>Apple Development</string>
 				<key>CODE_SIGN_STYLE</key>
 				<string>Automatic</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>1</string>
 				<key>DEVELOPMENT_TEAM</key>
 				<string>6K524MKAFK</string>
 				<key>GENERATE_INFOPLIST_FILE</key>
 				<string>YES</string>
 				<key>INFOPLIST_FILE</key>
 				<string>ForageNZ/Info.plist</string>
+				<key>INFOPLIST_KEY_ITSAppUsesNonExemptEncryption</key>
+				<string>NO</string>
+				<key>INFOPLIST_KEY_LSApplicationCategoryType</key>
+				<string>public.app-category.reference</string>
 				<key>INFOPLIST_KEY_NSCameraUsageDescription</key>
 				<string>ForageNZ uses the camera only when you take a photo for photo suggestions. The photo is checked on your phone and is not saved or sent anywhere.</string>
 				<key>INFOPLIST_KEY_NSLocationWhenInUseUsageDescription</key>
@@ -4028,6 +4062,8 @@
 				</array>
 				<key>LOCALIZATION_PREFERS_STRING_CATALOGS</key>
 				<string>YES</string>
+				<key>MARKETING_VERSION</key>
+				<string>1.0</string>
 				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
 				<string>nz.co.intialbuquerque.ForageNZ</string>
 				<key>PRODUCT_NAME</key>

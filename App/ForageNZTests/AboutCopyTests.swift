@@ -26,4 +26,49 @@ struct AboutCopyTests {
     func offlineNote() {
         #expect(String(localized: AboutCopy.photoSuggestionsOffline) == "Photo suggestions use the two models below. They are downloaded once, the first time you use the feature, and then run on your phone without a signal. Your photos never leave your phone.")
     }
+
+    @Test("The page says what happens to the reader's data")
+    func privacyNote() {
+        #expect(String(localized: AboutCopy.privacy) == "ForageNZ collects nothing about you. It has no accounts, no advertising and no tracking. Your lists and finds are kept on your phone and, if you use iCloud, in your own iCloud, where only you can read them. Your location is used on your phone to show where you are and what land you are on. It is not sent anywhere.")
+    }
+
+    @Test("The page says the app is free and non-commercial, which its licences depend on")
+    func nonCommercialNote() {
+        #expect(String(localized: AboutCopy.sources).hasPrefix("ForageNZ is free and non-commercial."))
+    }
+
+    @Test("Each source is credited with its licence", arguments: [
+        ("flora", ["CC BY-NC-SA 4.0", "CC BY 3.0 NZ", "Manaaki Whenua – Landcare Research"]),
+        ("wikipedia", ["CC BY-SA 4.0"]),
+        ("nztcs", ["CC BY 4.0", "Department of Conservation"]),
+        ("teara", ["CC BY-NC 3.0 NZ"]),
+        ("inaturalist", ["CC0", "CC BY", "CC BY-NC", "resized"])
+    ])
+    func contentCredits(id: String, mentions: [String]) throws {
+        let credit = try #require(AboutCopy.contentCredits.first { $0.id == id })
+        let text = String(localized: credit.credit)
+        for mention in mentions {
+            #expect(text.contains(mention), "\(id) does not mention \(mention)")
+        }
+        #expect(URL(string: credit.url) != nil)
+    }
+
+    @Test("Each library is credited with its copyright holder and licence, and the MIT notice is carried in full")
+    func softwareCredits() {
+        let credits = Dictionary(uniqueKeysWithValues: AboutCopy.softwareCredits.map { ($0.id, String(localized: $0.credit)) })
+        #expect(credits["pointfree"] == "Copyright © Point-Free, Inc. MIT licence, below.")
+        #expect(credits["lottie"] == "Copyright © Airbnb, Inc. Apache License 2.0.")
+        #expect(credits["swiftCollections"] == "Copyright © Apple Inc. and the Swift project authors. Apache License 2.0 with Runtime Library Exception.")
+        #expect(AboutCopy.mitLicence.contains("The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software."))
+        #expect(AboutCopy.mitLicence.contains("WITHOUT WARRANTY OF ANY KIND"))
+    }
+
+    @Test("The app carries a version and build number, and the page shows them")
+    func version() {
+        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
+        let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String
+        #expect(version?.isEmpty == false)
+        #expect(build?.isEmpty == false)
+        #expect(AboutCopy.version(of: .main) == "Version \(version ?? "") (\(build ?? ""))")
+    }
 }

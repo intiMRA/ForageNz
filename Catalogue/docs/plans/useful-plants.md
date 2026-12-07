@@ -1178,3 +1178,10 @@ Owner 03/12/2026: 'do another sweep and see if you can find any interesting/usef
 ## Owner answers (03/12/2026)
 
 Celery stamp approved and written (above). Stinging nettle: cosmetics (new kind) written — a cooled strong leaf infusion as a final hair rinse (Rebecca Desnos's herbalist interview; PFAF hair wash), the 'strengthening', 'tonic' and 'antidandruff' claims left out; the entry is a draft for the use review. Sweet violet: 'Violet syrup' card swapped to Lavender and Lovage's (owner 'sure'), so the 29/11 'near-duplicate' note above no longer applies.
+
+## Owner answers 08/12/2026
+
+- European plum leaf dye: written (owner: 'yes'). The Fox and the Knight names the European plum, so the 03/12 note that neither page names the species was wrong for that page; Wool Tribulations is the second page. One card. Entry is a draft until the owner reviews the wording.
+- French lavender bundles: left as they are (owner: 'leave').
+- Self-heal: approved and shipped with its dye use.
+- Eleven do-not-eat entries with uses and no poison (antarctic beech, aspen, Atlas cedar, balm of Gilead poplar, black alder, Canadian poplar, grey poplar, Japanese cedar, Lombardy poplar, weeping willow, Yunnan poplar): caution changed to Not food.

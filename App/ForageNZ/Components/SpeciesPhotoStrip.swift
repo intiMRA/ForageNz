@@ -73,7 +73,8 @@ struct SpeciesPhotoStrip: View {
 
 /// Every photo of one species, one at a time and full screen, swiped between like Photos.
 /// The caption and credit stay on screen: the credit is a licence obligation wherever the
-/// photo is shown, and the caption says which feature to look at once zoomed in.
+/// photo is shown, and the caption says which feature to look at once zoomed in. The credit
+/// links to the photo's own page, where its licence is stated in full.
 ///
 /// Swiping the photo up or down off the screen closes it, as in Photos, with the species page
 /// showing through as it goes.
@@ -149,22 +150,42 @@ private struct FullScreenPhotoViewer: View {
         .opacity(isDragging ? 0 : 1)
     }
 
+    /// Only the link takes touches: a drag that starts on the caption or the panel still
+    /// reaches the photo beneath, so it can be swiped away from anywhere.
     private func captionPanel(_ photo: SpeciesPhoto) -> some View {
         VStack(alignment: .leading, spacing: .xxSmall) {
             Text(photo.caption)
                 .font(.callout)
+                .allowsHitTesting(false)
             Text(photo.credit)
                 .font(.caption)
                 .italic()
                 .opacity(0.8)
+                .allowsHitTesting(false)
+            if let url = photo.sourceURL {
+                Link(destination: url) {
+                    Label("View the original photo", systemImage: "safari")
+                        .font(.caption)
+                        .underline()
+                        .frame(minHeight: Layout.minimumTapHeight)
+                }
+                // One element: the icon alone would otherwise be offered as an image.
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("View the original photo")
+                .accessibilityAddTraits(.isLink)
+                .accessibilityHint("Requires internet connection.")
+                .accessibilityIdentifier("photoViewer.source")
+            }
         }
         .foregroundStyle(.white)
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.all, .medium)
         // Clear of the page dots, which sit at the very bottom.
         .padding(.bottom, .large)
-        .background(.black.opacity(0.5))
-        .allowsHitTesting(false)
+        .background {
+            Color.black.opacity(0.5)
+                .allowsHitTesting(false)
+        }
         .opacity(isDragging ? 0 : 1)
     }
 

@@ -134,8 +134,14 @@ final class FieldGuideUITests: XCTestCase {
 
         let close = app.buttons["photoViewer.close"]
         XCTAssertTrue(close.waitForExistence(timeout: Self.existenceTimeout), "Photo did not open full screen")
-        app.images.firstMatch.doubleTap()
-        app.images.firstMatch.pinch(withScale: 2, velocity: 1)
+        XCTAssertTrue(
+            app.links["photoViewer.source"].waitForExistence(timeout: Self.existenceTimeout),
+            "The photo does not link to its original"
+        )
+        // Aimed at the middle of the screen, where the photo is: the first image in the tree is
+        // no longer the photo now the caption carries a link.
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.4)).doubleTap()
+        app.pinch(withScale: 2, velocity: 1)
 
         close.tap()
         XCTAssertTrue(

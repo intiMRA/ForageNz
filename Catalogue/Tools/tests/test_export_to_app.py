@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from export_to_app import copy_if_changed, plan_photos
@@ -76,7 +77,7 @@ def test_export_copies_the_data_and_deletes_dropped_photos(tmp_path: Path, monke
 
     assert export_to_app.export(app, dry_run=False) == 0
 
-    assert (app / export_to_app.APP_SPECIES).read_bytes() == b"[]"
+    assert json.loads((app / export_to_app.APP_SPECIES).read_text()) == []
     assert (app / export_to_app.APP_SPECIES_ID).read_bytes() == b"enum SpeciesID {}"
     assert sorted(path.name for path in (app / export_to_app.APP_PHOTOS).iterdir()) == ["new.heic"]
 
@@ -98,3 +99,34 @@ def test_a_failing_step_stops_the_export() -> None:
 
     assert not run_step(["sh", "-c", "exit 3"], timeout=5)
     assert run_step(["true"], timeout=5)
+
+
+def test_the_app_copy_carries_citations_and_not_the_working_log(
+    tmp_path: Path, monkeypatch
+) -> None:
+    import export_to_app
+
+    entry = {
+        "id": "nettle",
+        "summary": {"sources": ["Flora, 'Urtica' (owner's PDF, restated)"], "text": "Stings."},
+        "sources": ['Sweep 01/11/2026 (owner /goal "fix it"): summary shortened.'],
+    }
+    source = tmp_path / "Catalogue"
+    write(source / "species.json", json.dumps([entry]).encode())
+    write(source / "SpeciesID.swift", b"enum SpeciesID {}")
+    (source / "Photos").mkdir()
+    monkeypatch.setattr(export_to_app, "SPECIES", source / "species.json")
+    monkeypatch.setattr(export_to_app, "SPECIES_ID", source / "SpeciesID.swift")
+    monkeypatch.setattr(export_to_app, "PHOTOS", source / "Photos")
+    app = tmp_path / "App"
+    (app / "ForageNZ.xcodeproj").mkdir(parents=True)
+
+    assert export_to_app.export(app, dry_run=False) == 0
+    exported = app / export_to_app.APP_SPECIES
+    [shipped] = json.loads(exported.read_text())
+    assert shipped["sources"] == ["Flora, 'Urtica' (restated)"]
+    assert shipped["summary"] == {"sources": ["Flora, 'Urtica' (restated)"], "text": "Stings."}
+
+    written = exported.stat().st_mtime_ns
+    assert export_to_app.export(app, dry_run=False) == 0
+    assert exported.stat().st_mtime_ns == written
