@@ -228,6 +228,29 @@ final class ListsAndFindsUITests: XCTestCase {
         XCTAssertTrue(row.waitForNonExistence(timeout: Self.existenceTimeout), "The find was not deleted")
     }
 
+    /// The delete button overlays the card's top trailing corner; tapping it must not open the species.
+    func testDeletingAFindFromItsCardAsksFirst() {
+        app.tabBars.buttons["Map"].tap()
+        app.buttons["addFind"].tap()
+        app.buttons["chooseFindSpecies"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
+        search.tap()
+        search.typeText("dandelion")
+        let dandelion = app.buttons["pickSpecies.dandelion"]
+        XCTAssertTrue(dandelion.waitForExistence(timeout: Self.existenceTimeout))
+        dandelion.tap()
+
+        let card = app.staticTexts["speciesRow.dandelion"]
+        XCTAssertTrue(card.waitForExistence(timeout: Self.existenceTimeout), "The saved find has no card")
+        app.buttons["deleteFind"].tap()
+        let confirm = app.sheets.buttons["Delete"].firstMatch
+        XCTAssertTrue(confirm.waitForExistence(timeout: Self.existenceTimeout), "Deleting a find from its card does not ask first")
+        XCTAssertFalse(app.staticTexts["speciesDetail.scientificName"].exists, "The delete button opened the species page")
+        confirm.tap()
+        XCTAssertTrue(card.waitForNonExistence(timeout: Self.existenceTimeout), "The find was not deleted")
+    }
+
     func testSavingAFindShowsItsCardWhichOpensTheSpecies() {
         app.tabBars.buttons["Map"].tap()
         app.buttons["addFind"].tap()

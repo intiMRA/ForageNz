@@ -14,14 +14,10 @@ struct FindCard: View {
     var body: some View {
         Group {
             if let id = pin.speciesID, let model = models.createListingRowModel(id: id) {
-                // A tap on the card rather than a `Button` around it: a control inside a
-                // button's label gets the button's tap, and the delete button lives inside.
                 // The row's `Spacer`s take every point they are offered, and a safe-area inset
                 // offers the whole screen; pinning to the ideal height makes it the list's card.
                 SpeciesRow(model: model) {
                     foundDate
-                } besideBadge: {
-                    deleteButton
                 }
                 .fixedSize(horizontal: false, vertical: true)
                 .contentShape(Rectangle())
@@ -30,6 +26,17 @@ struct FindCard: View {
                 .accessibilityAddTraits(.isButton)
                 .accessibilityAction { router.push(.species(id)) }
                 .accessibilityIdentifier("findCard")
+                // Over the card, not inside it: a control inside a tappable row gets the
+                // row's tap instead of its own.
+                .overlay(alignment: .topTrailing) {
+                    deleteButton {
+                        Image(systemName: "xmark")
+                            .icon(size: .small, color: .primary)
+                            .padding(.all, .xSmall)
+                            .conditionalGlass(in: Circle(), isInteractive: true)
+                            .padding(.all, .xSmall)
+                    }
+                }
             } else {
                 HStack(alignment: .top) {
                     VStack(alignment: .leading, spacing: .xxSmall) {
@@ -38,7 +45,10 @@ struct FindCard: View {
                         foundDate
                     }
                     Spacer()
-                    deleteButton
+                    deleteButton {
+                        Image(systemName: "xmark.circle.fill")
+                            .icon(size: .standard, color: .secondary)
+                    }
                 }
                 .padding(.all, .small)
                 .conditionalGlass(in: Layout.cardShape)
@@ -53,17 +63,17 @@ struct FindCard: View {
             .foregroundStyle(.secondary)
     }
 
-    private var deleteButton: some View {
+    private func deleteButton(@ViewBuilder icon: () -> some View) -> some View {
         Button {
             confirmsDelete = true
         } label: {
-            Image(systemName: "xmark.circle.fill")
-                .icon(size: .standard, color: .secondary)
-                .frame(width: Layout.minimumTapHeight, height: Layout.minimumTapHeight)
+            icon()
+                .frame(minWidth: Layout.minimumTapHeight, minHeight: Layout.minimumTapHeight)
                 .contentShape(.rect)
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Delete")
+        .accessibilityIdentifier("deleteFind")
         .confirmationDialog("Delete this find?", isPresented: $confirmsDelete, titleVisibility: .visible) {
             Button("Delete", role: .destructive, action: onDelete)
         }

@@ -1,12 +1,11 @@
 import DesignLibrary
 import SwiftUI
 
-/// `belowPhoto` and `besideBadge` are for cards that carry a little more than the listing —
-/// the map's find card puts its date and delete button there. Lists leave them empty.
-struct SpeciesRow<BelowPhoto: View, BesideBadge: View>: View {
+/// `belowPhoto` is for cards that carry a little more than the listing — the map's find card
+/// puts its date there. Lists leave it empty.
+struct SpeciesRow<BelowPhoto: View>: View {
     let model: ListingRowModel
     @ViewBuilder var belowPhoto: BelowPhoto
-    @ViewBuilder var besideBadge: BesideBadge
 
     var body: some View {
         SpeciesCard(background: model.caution.rowBackground) {
@@ -29,22 +28,19 @@ struct SpeciesRow<BelowPhoto: View, BesideBadge: View>: View {
             HStack(alignment: .top) {
                 infoView
                 Spacer()
-                HStack(alignment: .top, spacing: .xxSmall) {
-                    VStack(alignment: .trailing, spacing: .xxSmall) {
-                        Badge(
-                            image: model.caution.badgeIcon,
-                            title: model.caution.shortLabel,
-                            size: .small,
-                            color: model.caution.tintColor,
-                            forgroundColor: model.caution.badgeForeground
-                        )
-                        // Seen only in debug builds: `SpeciesStore` withholds drafts from a
-                        // shipped build, so a shipped row is never unverified.
-                        if model.isUnverified {
-                            UnverifiedBadge()
-                        }
+                VStack(alignment: .trailing, spacing: .xxSmall) {
+                    Badge(
+                        image: model.caution.badgeIcon,
+                        title: model.caution.shortLabel,
+                        size: .small,
+                        color: model.caution.tintColor,
+                        forgroundColor: model.caution.badgeForeground
+                    )
+                    // Seen only in debug builds: `SpeciesStore` withholds drafts from a
+                    // shipped build, so a shipped row is never unverified.
+                    if model.isUnverified {
+                        UnverifiedBadge()
                     }
-                    besideBadge
                 }
             }
             
@@ -113,8 +109,8 @@ struct SpeciesRow<BelowPhoto: View, BesideBadge: View>: View {
     }
 }
 
-extension SpeciesRow where BelowPhoto == EmptyView, BesideBadge == EmptyView {
+extension SpeciesRow where BelowPhoto == EmptyView {
     init(model: ListingRowModel) {
-        self.init(model: model, belowPhoto: { EmptyView() }, besideBadge: { EmptyView() })
+        self.init(model: model, belowPhoto: { EmptyView() })
     }
 }

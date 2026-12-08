@@ -31,6 +31,17 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>02E285741A3CB1808AB512AB</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>FindsMapViewModelTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
 		<key>04B19F5173E05C2042951736</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -525,6 +536,13 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>284E7B2A7E0B2F3E9A289FE1</key>
+		<dict>
+			<key>fileRef</key>
+			<string>694B6043D800780905E7C870</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>28C9F846A387965332FFDD41</key>
 		<dict>
 			<key>fileRef</key>
@@ -604,11 +622,10 @@
 				<string>CBFA72B5C5F97F5E8D92B3D0</string>
 				<string>A63D5EE60CF7481F6A95C3AD</string>
 				<string>A910A2D47D7457ADB387DF05</string>
+				<string>694B6043D800780905E7C870</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
-			<key>name</key>
-			<string>Lists</string>
 			<key>path</key>
 			<string>Lists</string>
 			<key>sourceTree</key>
@@ -1054,6 +1071,24 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>4AD6425619AB4DD601A9145D</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ListEditorViewModelTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>4B5F405D44F09FC19531172D</key>
+		<dict>
+			<key>fileRef</key>
+			<string>4AD6425619AB4DD601A9145D</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>4BB7620AB24EB7A8E15ADEB9</key>
 		<dict>
 			<key>fileRef</key>
@@ -1255,6 +1290,8 @@
 			<string>1</string>
 			<key>isa</key>
 			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.json</string>
 			<key>path</key>
 			<string>identifier-models.json</string>
 			<key>sourceTree</key>
@@ -1333,8 +1370,6 @@
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
-			<key>name</key>
-			<string>Fixtures</string>
 			<key>path</key>
 			<string>Fixtures</string>
 			<key>sourceTree</key>
@@ -1446,6 +1481,7 @@
 				<string>09A9E85DA08B2A7D3ED5C7C9</string>
 				<string>7AC2A93A771996BA6E78A54D</string>
 				<string>A55C1A7E0F1D4C2B9E3A1B02</string>
+				<string>6EDDF4AF128456207372E4A8</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -1460,6 +1496,17 @@
 			<string>55C6D5333F8A7A09C3B0043D</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
+		</dict>
+		<key>694B6043D800780905E7C870</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ListEditorViewModel.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
 		</dict>
 		<key>69837CA567DFF8DEDAF98C62</key>
 		<dict>
@@ -1514,6 +1561,7 @@
 		<dict>
 			<key>children</key>
 			<array>
+				<string>8AC1EA9730C7832E0069DAA5</string>
 				<string>B3AF13D1629E5656EC9FBA40</string>
 				<string>9BF20B4529AACF074E7700D9</string>
 				<string>EE102D10E219B5E57D316069</string>
@@ -1522,10 +1570,21 @@
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
-			<key>name</key>
-			<string>Finds</string>
 			<key>path</key>
 			<string>Finds</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>6EDDF4AF128456207372E4A8</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>name</key>
+			<string>BrowseViewModel.swift</string>
+			<key>path</key>
+			<string>FieldGuide/BrowseViewModel.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
@@ -2013,6 +2072,24 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>8AC1EA9730C7832E0069DAA5</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>FindsMapViewModel.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>8AC1EA9830C783330069DAA5</key>
+		<dict>
+			<key>fileRef</key>
+			<string>8AC1EA9730C7832E0069DAA5</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>8ACD48F13062428200B39C86</key>
 		<dict>
 			<key>isa</key>
@@ -2162,6 +2239,9 @@
 				<string>2E303758ADA6FCACEBE30740</string>
 				<string>471E60B1BED7DE942A41BD10</string>
 				<string>351E9F949B037175BE70508F</string>
+				<string>02E285741A3CB1808AB512AB</string>
+				<string>4AD6425619AB4DD601A9145D</string>
+				<string>F6313DEDC9948912EE4870BF</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -2680,6 +2760,13 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>A5E552A7EC7B8288BCEF05EF</key>
+		<dict>
+			<key>fileRef</key>
+			<string>02E285741A3CB1808AB512AB</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>A63D5EE60CF7481F6A95C3AD</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -2740,6 +2827,8 @@
 			<string>1</string>
 			<key>isa</key>
 			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.json</string>
 			<key>path</key>
 			<string>list-symbols.json</string>
 			<key>sourceTree</key>
@@ -2830,6 +2919,7 @@
 				<string>F27751D8CED545496FD78F35</string>
 				<string>3051F7D755D087F3893A3429</string>
 				<string>79283BD4101F75B425C68128</string>
+				<string>8AC1EA9830C783330069DAA5</string>
 				<string>02CDE9468E43EE78B39EBDF1</string>
 				<string>A9FA1FF0BA4B27F742DAD556</string>
 				<string>15886EDB209E6B1080D7691F</string>
@@ -2869,6 +2959,8 @@
 				<string>A49704BCF66778C885DB6F4E</string>
 				<string>C787D4AC868D6805370FC280</string>
 				<string>EC550DAA275840CA820771B2</string>
+				<string>CB56EB111112F9E4898F480D</string>
+				<string>284E7B2A7E0B2F3E9A289FE1</string>
 			</array>
 			<key>isa</key>
 			<string>PBXSourcesBuildPhase</string>
@@ -3246,6 +3338,13 @@
 			<string>Safety</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
+		</dict>
+		<key>C4ABC89EB557623E11F85A8C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>F6313DEDC9948912EE4870BF</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
 		</dict>
 		<key>C4F9C7556E69CB706DEBBF8D</key>
 		<dict>
@@ -3646,6 +3745,13 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>CB56EB111112F9E4898F480D</key>
+		<dict>
+			<key>fileRef</key>
+			<string>6EDDF4AF128456207372E4A8</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>CBFA72B5C5F97F5E8D92B3D0</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -3711,6 +3817,9 @@
 				<string>9625C660790C7BFF300B290B</string>
 				<string>E4E2E4C30BD7DBA20651DB73</string>
 				<string>D012166691693743D103D25E</string>
+				<string>A5E552A7EC7B8288BCEF05EF</string>
+				<string>4B5F405D44F09FC19531172D</string>
+				<string>C4ABC89EB557623E11F85A8C</string>
 			</array>
 			<key>isa</key>
 			<string>PBXSourcesBuildPhase</string>
@@ -3745,8 +3854,6 @@
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
-			<key>name</key>
-			<string>UserData</string>
 			<key>path</key>
 			<string>UserData</string>
 			<key>sourceTree</key>
@@ -3986,8 +4093,6 @@
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
-			<key>name</key>
-			<string>Identifier</string>
 			<key>path</key>
 			<string>Identifier</string>
 			<key>sourceTree</key>
@@ -4379,8 +4484,21 @@
 			<string>1</string>
 			<key>isa</key>
 			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.json</string>
 			<key>path</key>
 			<string>identifier-cases.json</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>F6313DEDC9948912EE4870BF</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BrowseViewModelTests.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>

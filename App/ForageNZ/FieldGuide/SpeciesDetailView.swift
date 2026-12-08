@@ -9,10 +9,7 @@ struct SpeciesDetailView: View {
 
     private var species: ForageSpecies { model.species }
     
-    @State private var presentRecipies = false
-    @State private var presentPartners = false
-    /// The use whose recipes are showing. Food recipes have their own sheet above.
-    @State private var useRecipes: UseRecipes?
+    @State private var sheet: Sheet?
     
     var body: some View {
         ScrollView {
@@ -55,19 +52,16 @@ struct SpeciesDetailView: View {
         }
         .navigationTitle(species.commonName)
         .navigationBarTitleDisplayMode(.inline)
-        .sheet(isPresented: $presentRecipies) {
+        .sheet(item: $sheet) { presented in
             NavigationStack {
-                RecipeView(recipies: model.species.recipes)
-            }
-        }
-        .sheet(item: $useRecipes) { selection in
-            NavigationStack {
-                RecipeView(recipies: selection.recipes)
-            }
-        }
-        .sheet(isPresented: $presentPartners) {
-            NavigationStack {
-                AssociationListView(speciesName: species.commonName, cards: model.associationCards)
+                switch presented {
+                case .recipes:
+                    RecipeView(recipies: model.species.recipes)
+                case .useRecipes(_, let recipes):
+                    RecipeView(recipies: recipes)
+                case .partners:
+                    AssociationListView(speciesName: species.commonName, cards: model.associationCards)
+                }
             }
         }
         .toolbar {
@@ -258,7 +252,7 @@ struct SpeciesDetailView: View {
 
                 if model.hasMoreAssociations {
                     Button {
-                        presentPartners = true
+                        sheet = .partners
                     } label: {
                         HStack(spacing: .xxSmall) {
                             Image(systemName: "apple.meditate")
@@ -305,7 +299,7 @@ struct SpeciesDetailView: View {
     private var recipes: some View {
         if !species.recipes.isEmpty {
             Button {
-                presentRecipies = true
+                sheet = .recipes
             } label: {
                 HStack(spacing: .xxSmall) {
                     Image(.chefHat)
@@ -367,7 +361,7 @@ struct SpeciesDetailView: View {
 
             if !use.recipes.isEmpty {
                 Button {
-                    useRecipes = UseRecipes(id: index, recipes: use.recipes)
+                    sheet = .useRecipes(index: index, recipes: use.recipes)
                 } label: {
                     HStack(spacing: .xxSmall) {
                         use.kind.image
@@ -527,9 +521,21 @@ struct SpeciesDetailView: View {
     
 }
 
-/// One use's recipes, for `sheet(item:)`.
-private struct UseRecipes: Identifiable {
-    /// The use's position on the page; two uses of one kind are allowed.
-    let id: Int
-    let recipes: [Recipe]
+/// The sheets the species page can show, one at a time.
+private enum Sheet: Identifiable {
+    /// The food recipes.
+    case recipes
+    /// One use's recipes. `index` is the use's position on the page; two uses of one kind are
+    /// allowed.
+    case useRecipes(index: Int, recipes: [Recipe])
+    /// Every species this one grows with.
+    case partners
+
+    var id: String {
+        switch self {
+        case .recipes: "recipes"
+        case .useRecipes(let index, _): "useRecipes.\(index)"
+        case .partners: "partners"
+        }
+    }
 }

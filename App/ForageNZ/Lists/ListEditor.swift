@@ -37,21 +37,13 @@ private struct ListEditorHost: ViewModifier {
 }
 
 private struct ListEditor: View {
-    let request: ListsStore.EditorRequest
-
     @Environment(ListsStore.self) private var lists
     @Environment(\.dismiss) private var dismiss
 
-    @State private var name: String
-    @State private var symbolName: String?
-    @State private var isSaving = false
-    /// Why the last save was refused, shown in the sheet so the name typed is not lost.
-    @State private var failure: String?
+    @State private var viewModel: ListEditorViewModel
 
     init(request: ListsStore.EditorRequest, editing list: SpeciesListSnapshot?) {
-        self.request = request
-        _name = State(initialValue: list?.name ?? "")
-        _symbolName = State(initialValue: list?.symbolName)
+        _viewModel = State(initialValue: ListEditorViewModel(request: request, editing: list))
     }
 
     var body: some View {
@@ -61,7 +53,7 @@ private struct ListEditor: View {
                     HStack {
                         // Drawn here rather than with `.roundedBorder`, whose border keeps the
                         // system field's fixed height and ignores the minimum height.
-                        TextField("Name", text: $name)
+                        TextField("Name", text: $viewModel.name)
                             .textFieldStyle(.plain)
                             .padding(.horizontal, .small)
                             .frame(minHeight: Layout.minimumTapHeight)
@@ -70,14 +62,14 @@ private struct ListEditor: View {
                             .accessibilityIdentifier("listName")
                         Spacer()
                         NavigationLink {
-                            ListSymbolPicker(selection: $symbolName)
+                            ListSymbolPicker(selection: $viewModel.symbolName)
                         } label: {
                             HStack(spacing: .xSmall) {
-                                if let symbolName {
+                                if let symbolName = viewModel.symbolName {
                                     Image(systemName: symbolName)
                                         .icon(size: .standard, color: .primary)
                                     Button {
-                                        self.symbolName = nil
+                                        viewModel.symbolName = nil
                                     }
                                     label: {
                                         Image(systemName: "minus.circle")
@@ -100,7 +92,7 @@ private struct ListEditor: View {
                         .accessibilityIdentifier("chooseListIcon")
                     }
 
-                    if let failure {
+                    if let failure = viewModel.failure {
                         Text(failure)
                             .font(.footnote)
                             .foregroundStyle(.cautionDanger)
@@ -119,9 +111,12 @@ private struct ListEditor: View {
                 }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Save") {
-                        save()
+                        guard viewModel.beginSaving() else { return }
+                        Task {
+                            if await viewModel.save(to: lists) { dismiss() }
+                        }
                     }
-                    .disabled(isSaving || name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                    .disabled(!viewModel.canSave)
                     .accessibilityIdentifier("saveList")
                 }
             }
@@ -129,30 +124,6 @@ private struct ListEditor: View {
     }
 
     private var title: LocalizedStringKey {
-        if case .edit = request { "Edit list" } else { "New list" }
-    }
-
-    /// Closes only once the list is saved. A refused name (blank, or taken) keeps the sheet
-    /// open with what was typed and says why, instead of closing and losing it.
-    private func save() {
-        let (entered, symbol) = (name, symbolName)
-        isSaving = true
-        failure = nil
-        Task {
-            let saved: Bool
-            switch request {
-            case .create(let species):
-                saved = await lists.createList(named: entered, symbolName: symbol, adding: species) != nil
-            case .edit(let id):
-                saved = await lists.updateList(id, name: entered, symbolName: symbol)
-            }
-            isSaving = false
-            if saved {
-                dismiss()
-            } else {
-                failure = lists.errorMessage ?? String(localized: "The list could not be saved. Try again.")
-                lists.errorMessage = nil
-            }
-        }
+        viewModel.isEditing ? "Edit list" : "New list"
     }
 }
