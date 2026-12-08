@@ -28,7 +28,7 @@ public nonisolated enum CautionLevel: String, Codable, Sendable, CaseIterable {
         case .careRequired: "Care required"
         case .doNotEat: "Do not eat"
         case .psychoactive: "Psychoactive"
-        case .notFood: "Not food"
+        case .notFood: "Not edible"
         }
     }
 
@@ -38,7 +38,7 @@ public nonisolated enum CautionLevel: String, Codable, Sendable, CaseIterable {
         case .careRequired: "Care"
         case .doNotEat: "Danger"
         case .psychoactive: "Psychoactive"
-        case .notFood: "Not food"
+        case .notFood: "Not edible"
         }
     }
 

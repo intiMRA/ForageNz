@@ -9,6 +9,9 @@ final class FieldGuideUITests: XCTestCase {
     /// moving, so these only have to be larger than any real screen — a count tuned to the
     /// catalogue's current size is a test that goes red the next time an entry ships.
     private static let maxSwipes = 40
+    /// The same backstop for a list scrolled inside its own frame, where each swipe covers
+    /// only a few rows.
+    private static let maxListSwipes = 200
 
     private var app: XCUIApplication!
 
@@ -194,11 +197,29 @@ final class FieldGuideUITests: XCTestCase {
         )
         doNotEatToggle.tap()
 
+        // The rows sit in their own fixed-height scroll view inside the page, so the drags go
+        // on that list, not on the screen: a swipe on the screen moves the page and the list
+        // never loads the rows further down.
+        let rows = app.staticTexts.matching(NSPredicate(format: "identifier BEGINSWITH 'speciesRow.'"))
+        XCTAssertTrue(rows.firstMatch.waitForExistence(timeout: Self.existenceTimeout), "The do-not-eat list has no rows")
+        // The list opens below the toggle, which may be at the foot of the screen: bring it up
+        // first, so it is on screen to drag.
+        app.swipeUp()
         let tutu = app.staticTexts["speciesRow.tutu"]
-        XCTAssertTrue(
-            scrollDownUntil({ tutu.exists && tutu.isHittable }),
-            "Safety screen did not list Tutu among the do-not-eat species"
-        )
+        // The list takes the disclosure group's identifier, so it is the scroll view by that
+        // name; the button of the same name is the toggle.
+        let list = app.scrollViews["safety.doNotEat.toggle"]
+        XCTAssertTrue(list.waitForExistence(timeout: Self.existenceTimeout), "The do-not-eat rows are not in a scroll view")
+        var drags = 0
+        while !tutu.exists && drags < Self.maxListSwipes {
+            // The list is lazy: a drag that loads nothing new has reached its end.
+            let before = rows.allElementsBoundByIndex.last?.identifier
+            let start = list.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.8))
+            start.press(forDuration: 0.05, thenDragTo: list.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)))
+            drags += 1
+            if rows.allElementsBoundByIndex.last?.identifier == before { break }
+        }
+        XCTAssertTrue(tutu.exists, "Safety screen did not list Tutu among the do-not-eat species")
     }
 
     /// The photo models' licences require their credits to be reachable in the app.

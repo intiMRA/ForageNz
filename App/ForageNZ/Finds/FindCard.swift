@@ -74,8 +74,9 @@ struct FindCard: View {
         .buttonStyle(.plain)
         .accessibilityLabel("Delete")
         .accessibilityIdentifier("deleteFind")
-        .confirmationDialog("Delete this find?", isPresented: $confirmsDelete, titleVisibility: .visible) {
+        .alert("Delete this find?", isPresented: $confirmsDelete) {
             Button("Delete", role: .destructive, action: onDelete)
+            Button("Cancel", role: .cancel) {}
         }
     }
 }

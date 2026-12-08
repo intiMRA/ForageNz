@@ -27,20 +27,7 @@ struct AssociationCardView: View {
 
     private var card: some View {
         SpeciesCard(background: model.caution.rowBackground) {
-            VStack(alignment: .leading) {
-                SpeciesThumbnail(fileName: model.photoFileName)
-                Spacer()
-                if !model.caution.isHarvestable {
-                    Badge(
-                        image: model.caution.badgeIcon,
-                        title: model.caution.displayName,
-                        size: .small,
-                        color: model.caution.tintColor,
-                        forgroundColor: model.caution.badgeForeground,
-                        fontWeight: .regular
-                    )
-                }
-            }
+            SpeciesThumbnail(fileName: model.photoFileName)
 
             VStack(alignment: .leading, spacing: .empty) {
                 SpeciesCardTitle(
@@ -56,6 +43,20 @@ struct AssociationCardView: View {
             .padding(.bottom, .xxSmall)
 
             Spacer()
+
+            // Top trailing, where a list row carries its caution badge. Below the photo it
+            // was cut off whenever the note was short: nothing made the card taller than
+            // its thumbnail.
+            if !model.caution.isHarvestable {
+                Badge(
+                    image: model.caution.badgeIcon,
+                    title: model.caution.displayName,
+                    size: .small,
+                    color: model.caution.tintColor,
+                    forgroundColor: model.caution.badgeForeground,
+                    fontWeight: .regular
+                )
+            }
         }
     }
 }

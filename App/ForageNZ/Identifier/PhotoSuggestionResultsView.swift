@@ -10,33 +10,38 @@ struct PhotoSuggestionResultsView: View {
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: .medium) {
-                if model.showsPoisonBanner {
-                    DangerLine(text: PhotoSuggestionCopy.poisonBanner, identifier: "photoSuggestion.poisonBanner")
-                }
-                if model.showsMushroomWarning {
-                    DangerLine(text: PhotoSuggestionCopy.mushroomWarning, identifier: "photoSuggestion.mushroomWarning")
-                }
-                if !model.lookalikePairs.isEmpty {
-                    lookalikePairs
-                }
+            // The stack is only as wide as its text, and a scroll view centres that; the
+            // spacer pushes it to the leading edge.
+            HStack(spacing: .empty) {
+                VStack(alignment: .leading, spacing: .medium) {
+                    if model.showsPoisonBanner {
+                        DangerLine(text: PhotoSuggestionCopy.poisonBanner, identifier: "photoSuggestion.poisonBanner")
+                    }
+                    if model.showsMushroomWarning {
+                        DangerLine(text: PhotoSuggestionCopy.mushroomWarning, identifier: "photoSuggestion.mushroomWarning")
+                    }
+                    if !model.lookalikePairs.isEmpty {
+                        lookalikePairs
+                    }
 
-                if model.hasConfidentMatch {
-                    section(PhotoSuggestionCopy.possibleMatches, rows: model.matches)
-                } else {
-                    noConfidentMatch
-                }
+                    if model.hasConfidentMatch {
+                        section(PhotoSuggestionCopy.possibleMatches, rows: model.matches)
+                    } else {
+                        noConfidentMatch
+                    }
 
-                if !model.dangers.isEmpty {
-                    section(PhotoSuggestionCopy.possiblyPoisonous, rows: model.dangers)
-                }
+                    if !model.dangers.isEmpty {
+                        section(PhotoSuggestionCopy.possiblyPoisonous, rows: model.dangers)
+                    }
 
-                Button(action: onTryOtherPhotos) {
-                    Text("Try other photos")
-                        .frame(minHeight: Layout.minimumTapHeight)
-                        .contentShape(.rect)
+                    Button(action: onTryOtherPhotos) {
+                        Text("Try other photos")
+                            .frame(minHeight: Layout.minimumTapHeight)
+                            .contentShape(.rect)
+                    }
+                        .accessibilityIdentifier("photoSuggestion.tryAgain")
                 }
-                    .accessibilityIdentifier("photoSuggestion.tryAgain")
+                Spacer(minLength: .zero)
             }
             .padding(.all, .medium)
         }

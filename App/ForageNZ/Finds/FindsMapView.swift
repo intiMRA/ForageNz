@@ -56,12 +56,15 @@ struct FindsMapView: View {
     }
 
     private func map(_ pins: [FindPinModel]) -> some View {
-        Map(position: $viewModel.position, selection: $viewModel.selectedFindID) {
+        // Read here, in the body: the map's content closure is not tracked for observation,
+        // so a selection read only inside it never redraws the pins.
+        let selectedFindID = viewModel.selectedFindID
+        return Map(position: $viewModel.position, selection: $viewModel.selectedFindID) {
             // The blue dot, once the user has allowed location. Nothing is stored or sent.
             UserAnnotation()
             ForEach(pins) { pin in
                 Annotation(pin.commonName ?? String(localized: "No longer in the guide"), coordinate: CLLocationCoordinate2D(pin.coordinate), anchor: .center) {
-                    FindPinView(group: pin.group, caution: pin.caution, isSelected: pin.id == viewModel.selectedFindID)
+                    FindPinView(group: pin.group, caution: pin.caution, isSelected: pin.id == selectedFindID)
                 }
                 .tag(pin.id)
             }

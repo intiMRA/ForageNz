@@ -333,7 +333,7 @@
     },
     "No species match the current filters.": {},
     "Not an identification. Do not eat anything you are not 100% sure of.": {},
-    "Not food": {},
+    "Not edible": {},
     "Not known": {},
     "Nothing in season matches the current filters.": {
       "comment": "A message displayed when there are no species in season that match the current filters.",

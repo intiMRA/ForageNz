@@ -41,15 +41,15 @@ struct FindsListView: View {
                     }
                 }
             }
-            .confirmationDialog(
+            .alert(
                 "Delete this find?",
-                isPresented: Binding(get: { pendingDelete != nil }, set: { if !$0 { pendingDelete = nil } }),
-                titleVisibility: .visible
+                isPresented: Binding(get: { pendingDelete != nil }, set: { if !$0 { pendingDelete = nil } })
             ) {
                 Button("Delete", role: .destructive) {
                     if let pendingDelete { onDelete(pendingDelete) }
                     pendingDelete = nil
                 }
+                Button("Cancel", role: .cancel) {}
             }
         }
     }

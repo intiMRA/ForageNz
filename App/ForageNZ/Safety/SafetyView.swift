@@ -121,20 +121,27 @@ private struct CollapsibleSpeciesList: View {
     let accessibilityIDPrefix: String
     let title: LocalizedStringKey
     let species: [ForageSpecies]
+    static let viewSize: CGFloat = 400
     @State private var isExpanded = false
 
     var body: some View {
         if !species.isEmpty {
             DisclosureGroup(isExpanded: $isExpanded) {
-                ForEach(species) { item in
-                    SpeciesRowButton(species: item)
+                ScrollView {
+                    LazyVStack {
+                        ForEach(species) { item in
+                            SpeciesRowButton(species: item)
+                        }
+                    }
                 }
+                .frame(height: Self.viewSize)
             } label: {
                 Text(title)
                     .font(.title3)
                     .bold()
             }
             .accessibilityIdentifier("\(accessibilityIDPrefix).toggle")
+            .animation(.default, value: isExpanded)
         }
     }
 }

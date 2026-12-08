@@ -124,7 +124,7 @@ final class ListsAndFindsUITests: XCTestCase {
         let delete = app.buttons["Delete"]
         XCTAssertTrue(delete.waitForExistence(timeout: Self.existenceTimeout), "Swiping a list does not offer Delete")
         delete.tap()
-        let confirm = app.buttons["Delete list"]
+        let confirm = app.alerts.buttons["Delete list"]
         XCTAssertTrue(confirm.waitForExistence(timeout: Self.existenceTimeout), "Deleting a list does not ask first")
         confirm.tap()
 
@@ -222,7 +222,7 @@ final class ListsAndFindsUITests: XCTestCase {
         XCTAssertTrue(row.waitForExistence(timeout: Self.existenceTimeout), "The find is not in the list")
         row.swipeLeft()
         app.buttons["Delete"].firstMatch.tap()
-        let confirm = app.sheets.buttons["Delete"].firstMatch
+        let confirm = app.alerts.buttons["Delete"].firstMatch
         XCTAssertTrue(confirm.waitForExistence(timeout: Self.existenceTimeout), "Deleting a find from the list does not ask first")
         confirm.tap()
         XCTAssertTrue(row.waitForNonExistence(timeout: Self.existenceTimeout), "The find was not deleted")
@@ -244,7 +244,7 @@ final class ListsAndFindsUITests: XCTestCase {
         let card = app.staticTexts["speciesRow.dandelion"]
         XCTAssertTrue(card.waitForExistence(timeout: Self.existenceTimeout), "The saved find has no card")
         app.buttons["deleteFind"].tap()
-        let confirm = app.sheets.buttons["Delete"].firstMatch
+        let confirm = app.alerts.buttons["Delete"].firstMatch
         XCTAssertTrue(confirm.waitForExistence(timeout: Self.existenceTimeout), "Deleting a find from its card does not ask first")
         XCTAssertFalse(app.staticTexts["speciesDetail.scientificName"].exists, "The delete button opened the species page")
         confirm.tap()

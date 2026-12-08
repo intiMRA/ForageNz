@@ -379,6 +379,9 @@ struct SpeciesDetailView: View {
                 .accessibilityIdentifier("speciesDetail.useRecipes.\(index)")
             }
         }
+        // The link's tap height leaves room below it; a use without one gets the same room,
+        // so the next use (or section) starts the same distance down either way.
+        .padding(.bottom, use.recipes.isEmpty ? .small : .empty)
     }
 
     @ViewBuilder

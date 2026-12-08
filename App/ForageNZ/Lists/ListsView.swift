@@ -88,10 +88,9 @@ struct ListsView: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .confirmationDialog(
+            .alert(
                 "Delete “\(pendingDelete?.name ?? "")”?",
-                isPresented: Binding(get: { pendingDelete != nil }, set: { if !$0 { pendingDelete = nil } }),
-                titleVisibility: .visible
+                isPresented: Binding(get: { pendingDelete != nil }, set: { if !$0 { pendingDelete = nil } })
             ) {
                 Button("Delete list", role: .destructive) {
                     if let pendingDelete {
@@ -99,6 +98,7 @@ struct ListsView: View {
                     }
                     pendingDelete = nil
                 }
+                Button("Cancel", role: .cancel) {}
             } message: {
                 Text("The species stay in the guide.")
             }

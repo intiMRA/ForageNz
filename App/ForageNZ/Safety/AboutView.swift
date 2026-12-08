@@ -7,31 +7,36 @@ import SwiftUI
 struct AboutView: View {
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: .medium) {
-                Text(AboutCopy.summary)
-                    .font(.body)
+            // The stack is only as wide as its longest line, and a scroll view centres that;
+            // the spacer pushes it to the leading edge on a screen wider than the text.
+            HStack(spacing: .empty) {
+                VStack(alignment: .leading, spacing: .medium) {
+                    Text(AboutCopy.summary)
+                        .font(.body)
 
-                section(AboutCopy.privacyHeading, text: AboutCopy.privacy)
+                    section(AboutCopy.privacyHeading, text: AboutCopy.privacy)
 
-                section(AboutCopy.photoSuggestionsHeading, text: AboutCopy.photoSuggestionsOffline)
-                credits(AboutCopy.modelCredits)
+                    section(AboutCopy.photoSuggestionsHeading, text: AboutCopy.photoSuggestionsOffline)
+                    credits(AboutCopy.modelCredits)
 
-                section(AboutCopy.sourcesHeading, text: AboutCopy.sources)
-                credits(AboutCopy.contentCredits)
+                    section(AboutCopy.sourcesHeading, text: AboutCopy.sources)
+                    credits(AboutCopy.contentCredits)
 
-                section(AboutCopy.softwareHeading, text: AboutCopy.software)
-                credits(AboutCopy.softwareCredits)
-                Text(AboutCopy.mitLicence)
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-                    .accessibilityIdentifier("about.mitLicence")
-
-                if let version = AboutCopy.version(of: .main) {
-                    Text(version)
+                    section(AboutCopy.softwareHeading, text: AboutCopy.software)
+                    credits(AboutCopy.softwareCredits)
+                    Text(AboutCopy.mitLicence)
                         .font(.footnote)
                         .foregroundStyle(.secondary)
-                        .accessibilityIdentifier("about.version")
+                        .accessibilityIdentifier("about.mitLicence")
+
+                    if let version = AboutCopy.version(of: .main) {
+                        Text(version)
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                            .accessibilityIdentifier("about.version")
+                    }
                 }
+                Spacer(minLength: .zero)
             }
             .padding(.all, .medium)
         }
