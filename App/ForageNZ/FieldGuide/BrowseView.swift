@@ -47,8 +47,11 @@ struct BrowseView: View {
         .scrollDismissesKeyboard(.immediately)
         .navigationTitle("Field guide")
         // The app's own search bar rather than `.searchable`, which has no slot for the photo
-        // button inside its field.
-        .safeAreaBar(edge: .top, spacing: .zero) {
+        // button inside its field. An inset rather than a `safeAreaBar`, where the bar's focus
+        // state does not work (see `SearchBar`) and the large title was washed out. Nothing
+        // sits behind the bar: its glass floats over the rows, as the tab bar's does
+        // (owner 10/12/2026, after a solid band behind it looked wrong).
+        .safeAreaInset(edge: .top, spacing: .zero) {
             SearchBar(
                 text: $viewModel.filter.query,
                 prompt: "Search names, months or habitats",

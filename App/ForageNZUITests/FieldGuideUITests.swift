@@ -206,9 +206,7 @@ final class FieldGuideUITests: XCTestCase {
         // first, so it is on screen to drag.
         app.swipeUp()
         let tutu = app.staticTexts["speciesRow.tutu"]
-        // The list takes the disclosure group's identifier, so it is the scroll view by that
-        // name; the button of the same name is the toggle.
-        let list = app.scrollViews["safety.doNotEat.toggle"]
+        let list = app.scrollViews["safety.doNotEat.list"]
         XCTAssertTrue(list.waitForExistence(timeout: Self.existenceTimeout), "The do-not-eat rows are not in a scroll view")
         var drags = 0
         while !tutu.exists && drags < Self.maxListSwipes {
@@ -306,6 +304,107 @@ final class FieldGuideUITests: XCTestCase {
             app.staticTexts["Acid-yellow wool dye"].waitForExistence(timeout: Self.existenceTimeout),
             "The use's recipe sheet did not show its recipe"
         )
+    }
+
+    // MARK: - Search bar
+
+    /// Cancel was on screen and did nothing: editing only ended when the field reported losing
+    /// focus, and inside a `safeAreaBar` that report never came (owner 09/12/2026).
+    func testCancelEndsEditingAndKeepsTheQuery() {
+        startSearching("pine")
+
+        let cancel = app.buttons["Cancel"]
+        XCTAssertTrue(cancel.waitForExistence(timeout: Self.existenceTimeout), "Editing shows no Cancel button")
+        cancel.tap()
+
+        assertSearchIsNotBeingEdited(showing: "pine")
+    }
+
+    func testReturnKeyEndsEditing() {
+        startSearching("pine\n")
+
+        assertSearchIsNotBeingEdited(showing: "pine")
+    }
+
+    func testScrollingTheResultsEndsEditing() {
+        startSearching("pine")
+        app.swipeUp()
+
+        assertSearchIsNotBeingEdited(showing: "pine")
+    }
+
+    /// The keyboard must not come back over the tab bar when a pushed page is closed.
+    func testComingBackFromASpeciesLeavesTheSearchUnedited() {
+        let dandelion = fieldGuideRow("dandelion", searchingFor: "dandelion")
+        XCTAssertTrue(dandelion.waitForExistence(timeout: Self.existenceTimeout))
+        dandelion.tap()
+        XCTAssertTrue(app.staticTexts["speciesDetail.scientificName"].waitForExistence(timeout: Self.existenceTimeout))
+        app.navigationBars.buttons.firstMatch.tap()
+
+        assertSearchIsNotBeingEdited(showing: "dandelion")
+    }
+
+    func testClearingTheQueryKeepsEditingUntilCancel() {
+        startSearching("pine")
+        app.buttons["Clear search"].tap()
+
+        let field = app.textFields["fieldGuide.search"]
+        XCTAssertTrue(field.exists, "Clearing the query ended editing")
+        XCTAssertEqual(field.value as? String, "Search names, months or habitats", "Clearing did not empty the field")
+        app.buttons["Cancel"].tap()
+
+        assertSearchIsNotBeingEdited(showing: "")
+    }
+
+    func testEditingAgainAfterCancelAddsToTheQuery() {
+        startSearching("pine")
+        app.buttons["Cancel"].tap()
+        let placeholder = app.buttons["fieldGuide.search.placeholder"]
+        XCTAssertTrue(placeholder.waitForExistence(timeout: Self.existenceTimeout))
+        placeholder.tap()
+
+        let search = app.textFields["fieldGuide.search"]
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout), "Tapping the bar again did not start editing")
+        search.typeText(" nut")
+        XCTAssertEqual(search.value as? String, "pine nut", "Editing again did not keep the query")
+        app.buttons["Cancel"].tap()
+
+        assertSearchIsNotBeingEdited(showing: "pine nut")
+    }
+
+    /// The reason the bar swaps its field for a placeholder: UIKit hands the first responder
+    /// back when a sheet closes, which brought the keyboard up over the tab bar.
+    func testClosingTheNewListSheetDoesNotBringTheKeyboardBack() {
+        startSearching("dandelion")
+        app.buttons["addToList.dandelion"].tap()
+        app.buttons["New list…"].tap()
+        let name = app.textFields["listName"]
+        XCTAssertTrue(name.waitForExistence(timeout: Self.existenceTimeout), "The new-list editor did not open")
+        name.tap()
+        name.typeText("Wanted")
+        app.buttons["saveList"].tap()
+
+        assertSearchIsNotBeingEdited(showing: "dandelion")
+    }
+
+    private func startSearching(_ text: String) {
+        app.tabBars.buttons["Field guide"].tap()
+        let placeholder = app.buttons["fieldGuide.search.placeholder"]
+        XCTAssertTrue(placeholder.waitForExistence(timeout: Self.existenceTimeout), "Field guide has no search field")
+        placeholder.tap()
+        let search = app.textFields["fieldGuide.search"]
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
+        search.typeText(text)
+    }
+
+    /// Not editing means the placeholder stands in for the field, with the query on it, and
+    /// neither Cancel nor the keyboard is left on screen.
+    private func assertSearchIsNotBeingEdited(showing query: String, file: StaticString = #filePath, line: UInt = #line) {
+        let placeholder = app.buttons["fieldGuide.search.placeholder"]
+        XCTAssertTrue(placeholder.waitForExistence(timeout: Self.existenceTimeout), "The search is still being edited", file: file, line: line)
+        XCTAssertEqual(placeholder.value as? String, query, "The query was not kept", file: file, line: line)
+        XCTAssertTrue(app.buttons["Cancel"].waitForNonExistence(timeout: Self.existenceTimeout), "Cancel is still on screen", file: file, line: line)
+        XCTAssertTrue(app.keyboards.firstMatch.waitForNonExistence(timeout: Self.existenceTimeout), "The keyboard is still up", file: file, line: line)
     }
 
     /// Opens the Field guide and searches for a row rather than assuming it is rendered.

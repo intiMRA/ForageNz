@@ -117,6 +117,13 @@ struct SafetyView: View {
     ]
 }
 
+/// A titled list of species that opens and closes in place.
+///
+/// Drawn by hand rather than with a `DisclosureGroup`: closing one did not clip its content,
+/// so the 400 pt list slid down over the rows below it and the tab bar before it vanished
+/// (owner 10/12/2026). Here the list's frame is what animates, from its full height to
+/// nothing, and the rows are clipped to it. The list stays in the hierarchy while closed, so
+/// it opens again where it was left.
 private struct CollapsibleSpeciesList: View {
     let accessibilityIDPrefix: String
     let title: LocalizedStringKey
@@ -126,7 +133,26 @@ private struct CollapsibleSpeciesList: View {
 
     var body: some View {
         if !species.isEmpty {
-            DisclosureGroup(isExpanded: $isExpanded) {
+            VStack(alignment: .leading, spacing: .empty) {
+                Button {
+                    withAnimation { isExpanded.toggle() }
+                } label: {
+                    HStack {
+                        Text(title)
+                            .font(.title3)
+                            .bold()
+                        Spacer()
+                        Image(.chevronRight)
+                            .icon(size: .small, color: .primary)
+                            .rotationEffect(.degrees(isExpanded ? 90 : 0))
+                            .accessibilityHidden(true)
+                    }
+                    .frame(minHeight: Layout.minimumTapHeight)
+                    .contentShape(.rect)
+                }
+                .accessibilityIdentifier("\(accessibilityIDPrefix).toggle")
+                .accessibilityValue(isExpanded ? Text("Expanded") : Text("Collapsed"))
+
                 ScrollView {
                     LazyVStack {
                         ForEach(species) { item in
@@ -134,14 +160,11 @@ private struct CollapsibleSpeciesList: View {
                         }
                     }
                 }
-                .frame(height: Self.viewSize)
-            } label: {
-                Text(title)
-                    .font(.title3)
-                    .bold()
+                .frame(height: isExpanded ? Self.viewSize : 0)
+                .clipped()
+                .accessibilityHidden(!isExpanded)
+                .accessibilityIdentifier("\(accessibilityIDPrefix).list")
             }
-            .accessibilityIdentifier("\(accessibilityIDPrefix).toggle")
-            .animation(.default, value: isExpanded)
         }
     }
 }

@@ -26617,7 +26617,7 @@
     ],
     "caution" : "straightforward",
     "commonName" : "European plum",
-    "draft" : true,
+    "draft" : false,
     "edibleParts" : {
       "sources" : [
         "BBC Food, 'Plum recipes' and 'Plum jam' (Pam Corbin) (restated)",
@@ -61723,6 +61723,174 @@
     ],
     "warnings" : [
       "Published food uses of angelica are for Angelica archangelica, the true herbal angelica, which is not known as a naturalised plant in New Zealand. No food use of this species was found in a trusted source."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "careRequired",
+    "commonName" : "Potato",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "Slaughter, R.J., Beasley, D.M.G., Lambie, B.S., Wilkins, G.T. & Schep, L.J. 2012. 'Poisonous plants in New Zealand: a review of those that are most commonly enquired about to the National Poisons Centre', New Zealand Medical Journal 125(1367): 87–118 (©NZMA, restated), https://www.orc.govt.nz/media/thfizihc/nz-medical-journal-poisonous-plants-in-new-zealand-a-review-of-those-most-commonly-enquired-about-to-the-national-poisons-centre.pdf, retrieved 10/12/2026",
+        "Ministry for Primary Industries, 'Natural toxins in vegetables and beans', https://www.mpi.govt.nz/food-safety-home/safe-eat/natural-toxins-in-vegetables-and-beans, retrieved 10/12/2026 — restated",
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Solanum tuberosum L.', https://floraseries.landcareresearch.co.nz/taxa/2f23a401-07ee-4953-b734-269a9f7c43cb, retrieved 10/12/2026 — abbreviations spelled out, restated",
+        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Solanum tuberosum . Potato.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/c0a376bd-5a07-4681-9684-17ff1138fedf, retrieved 10/12/2026 — restated",
+        "Plants For A Future, 'Solanum tuberosum' (the page is its Andigena entry; PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Solanum+tuberosum, retrieved 10/12/2026"
+      ],
+      "text" : "The tubers, cooked. Use only tubers that are not green and have not sprouted. No other part of the plant is food."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Solanum tuberosum L.', https://floraseries.landcareresearch.co.nz/taxa/2f23a401-07ee-4953-b734-269a9f7c43cb, retrieved 10/12/2026 — abbreviations spelled out, restated",
+        "New Zealand Institute for Crop & Food Research, application GMF98008 to field test potatoes in containment (Environmental Protection Authority), https://www.epa.govt.nz/assets/FileAPI/hsno-ar/GMF98008/e1d7a78ecc/GMF98008-Application-GMF98008.pdf, retrieved 10/12/2026 — restated",
+        "New Zealand Plant Conservation Network, 'Solanum tuberosum' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/solanum-tuberosum/, retrieved 10/12/2026"
+      ],
+      "text" : "Commonly on waste land, rubbish dumps, around old dwellings, camp sites, and coastal beaches where people go. It usually comes up where household or garden waste has been dumped, and persists on old garden sites."
+    },
+    "habitats" : [
+      "disturbed",
+      "urban",
+      "coastal"
+    ],
+    "id" : "potato",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Solanum tuberosum L.', https://floraseries.landcareresearch.co.nz/taxa/2f23a401-07ee-4953-b734-269a9f7c43cb, retrieved 10/12/2026 — abbreviations spelled out, restated"
+      ],
+      "text" : "A perennial herb without prickles, hairless to hairy, with underground stems (rhizomes) that end in large tubers. The stems grow to about 1 m tall, are more or less winged and branch freely. The leaves are up to about 40 cm long and divided into 5–9 main leaflets, mostly stalked and smooth-edged, with one at the tip and small, very unequal, broad leaflets between them. The main leaflets are usually up to 12 (rarely 15) cm long and 7 (rarely 8) cm wide, broadly egg-shaped to oblong, more or less heart-shaped and often lopsided at the base, and usually blunt at the tip. Wild plants are smaller in leaf than garden ones. The flowers are in loose clusters of a few to 15 on long, slender stalks; each is 2–4 cm across, white to mauve or purple, with triangular, wavy lobes that bend back. The fruit is a round or nearly round green berry 1–3 cm across. It flowers from November to April.\nThe oldest kind, which persists on old cultivation sites, mostly has purplish stems and flowers, long purplish rhizomes and irregular, elongated, purple tubers."
+    },
+    "lookalikes" : [
+
+    ],
+    "maoriName" : "Rīwai, taewa, parareka, hīwai",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/53858",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Flowering plant with mauve flowers",
+        "credit" : "(c) naturewatchwidow, some rights reserved (CC BY)",
+        "fileName" : "potato-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/265129924"
+      },
+      {
+        "caption" : "White flowers above divided leaves",
+        "credit" : "no rights reserved",
+        "fileName" : "potato-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/36734859"
+      },
+      {
+        "caption" : "Green berries: poisonous",
+        "credit" : "(c) kmehrtens, some rights reserved (CC BY-NC)",
+        "fileName" : "potato-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/265347438"
+      },
+      {
+        "caption" : "Leafy patch in rough growth",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "potato-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/19076190"
+      }
+    ],
+    "plannedUses" : [
+
+    ],
+    "preparation" : {
+      "sources" : [
+        "Ministry for Primary Industries, 'Natural toxins in vegetables and beans', https://www.mpi.govt.nz/food-safety-home/safe-eat/natural-toxins-in-vegetables-and-beans, retrieved 10/12/2026 — restated"
+      ],
+      "text" : "Cut away any green or damaged parts before cooking, and do not eat the sprouts. Cooking does not destroy the toxins: do not eat a potato that tastes bitter after cooking. Store potatoes in a dark, cool, dry place."
+    },
+    "recipes" : [
+      {
+        "method" : "Starter: 400 g floury potatoes; 300 g plain flour; 55 g caster sugar. Bread: 260 g (1 cup) of the starter; 350 g plain flour; 110 g caster sugar; 125 ml hot water; 20 ml (1 Australian tablespoon) melted butter; 5 ml (1 teaspoon) caster sugar, for sprinkling. For the starter, peel and slice the potatoes and cook them in boiling, salted water for 10 minutes or until tender. Drain, mash until smooth and leave to cool, then put the mash in a large container with room for it to ferment. Add the flour and sugar and mix to a dough-like consistency. Cover with a tight-fitting lid and leave in a warm place to ferment, for up to 3 days in cold weather or 1 day in warm weather; it is ready when it begins to rise and bubble. For the bread, put the starter in a bowl with the flour, sugar and hot water, stir to a soft dough and knead for 3 minutes, until smooth. Butter a 1 litre loaf tin generously, add the dough, cover with a tea towel and leave in a warm, draught-free place for 2 hours or until doubled in size. Heat the oven to 180 °C (160 °C fan). Bake for 45 minutes, take it out, brush with the melted butter and sprinkle with the teaspoon of sugar, then bake a further 15 minutes, until golden and just caramelised on top. Slice and serve hot with butter, mānuka honey or golden syrup.",
+        "sourceURL" : "https://www.sbs.com.au/food/recipes/maori-potato-bread-rewena-paraoa",
+        "title" : "Rēwena parāoa (Māori potato bread)"
+      },
+      {
+        "method" : "Serves 4–8. 45 ml (3 tablespoons) olive oil; 2 red onions, sliced; 5 ml (1 teaspoon) salt; 750 g small waxy taewa (Māori potatoes; the recipe used Karuparerā) or new potatoes; 4 cloves garlic, thickly sliced; 2 green capsicums, seeded and thickly sliced. Heat the oil in a large, heavy-based casserole dish over medium heat and add the onions and salt. Cook, stirring, for about 10 minutes, until they start to brown. Cut the taewa into even-sized pieces (halves or quarters) and stir them into the onions with the garlic and capsicum. Stir well, turn the heat to low, cover and cook for around 40 minutes, stirring occasionally, until tender.",
+        "sourceURL" : "https://www.cuisine.co.nz/recipe/braised-potatoes/",
+        "title" : "Braised taewa"
+      },
+      {
+        "method" : "Serves 4. Potato peel; 5–10 ml (1–2 teaspoons) oil; salt and pepper; a seasoning if you like: cumin, paprika, chilli powder, rosemary or oregano. Use peel only from potatoes with no green on them and no sprouts (see the warnings). Heat the oven to 180 °C. Wash the potatoes, then peel them with a peeler; peel does not keep well, so cook it straight away. Put the peel in a bowl, drizzle with the oil, add salt, pepper and your seasoning (the recipe used smoked paprika and garlic powder) and mix by hand until evenly coated. Spread in an even layer on a baking tray and bake for 8–10 minutes, until slightly brown and crunchy; watch them, as they burn quickly. Serve immediately with a dipping sauce, such as sour cream and chives.",
+        "sourceURL" : "https://lovefoodhatewaste.co.nz/recipes/potato-peel-crisps/",
+        "title" : "Potato peel crisps"
+      },
+      {
+        "method" : "Makes 4 large rösti. 1 kg roasting potatoes, washed and peeled; 10 ml (2 teaspoons) flaky sea salt; 5 ml (1 teaspoon) freshly ground black pepper; 200 ml vegetable oil, for frying; 100 g unsalted butter. Heat the oven to 180 °C. Grate the potatoes into a large bowl, squeeze out the excess water, put them in a clean bowl and season with the salt and pepper. Divide into four even portions. Heat a large non-stick frying pan (at least 27 cm across) and add about 50 ml of the oil. Once it is hot and starting to release vapour, add 25 g of the butter and one portion of potato, and press it with a spatula into a round pancake no more than 1 cm thick at its deepest. Adjust the heat so it fries gently. As soon as the base starts to turn golden, flip it with a fish slice and fry the second side until crisp and golden, then lift it onto an oven tray. Repeat with the other three portions. Put all the rösti in the oven for 10 minutes to finish cooking, and serve immediately.",
+        "sourceURL" : "https://potatoesnz.co.nz/recipe/rosti-potatoes/",
+        "title" : "Rösti"
+      },
+      {
+        "method" : "Serves 4 as a side. 500 g floury potatoes (the recipe used Maris Piper), cut into even-sized pieces; 1 large egg, beaten; 125 g plain flour, plus plenty extra for shaping; a splash of olive oil; a knob of butter, for frying; a few rosemary leaves (optional). Steam the potatoes for 15–20 minutes, until tender. Mash them well, ideally with a potato ricer. Add the egg and seasoning, mix briefly with a fork, then sift over the flour and bring together into a dough; it should feel dry to the touch but not crumbly, so add more flour if needed. Knead a few times on a floured surface. Bring a large pan of water to the boil. Split the dough into tennis-ball-sized pieces, roll each into a finger-width rope, dust with flour and cut into bite-sized pieces. Boil in batches for about 1 minute, or until they bob to the surface, lift out with a slotted spoon and cool in a single layer on a plate. Drizzle with the oil and toss gently. To serve, heat the butter in a frying pan, with the rosemary if using, and fry the gnocchi in batches until crisp and golden.",
+        "sourceURL" : "https://www.bbcgoodfoodme.com/recipes/pan-fried-potato-gnocchi/",
+        "title" : "Pan-fried potato gnocchi"
+      },
+      {
+        "method" : "Serves 4 (about 12 boxty). 450 g floury potatoes, peeled and divided into two 225 g portions; 225 g plain flour; 5 ml (1 teaspoon) baking powder; 5 ml (1 teaspoon) fine salt; 1 ml (¼ teaspoon) freshly ground black pepper; 150 ml buttermilk, plus a little extra if needed; 1 medium egg, lightly beaten; 30 g butter, for frying, plus a little sunflower oil. Cut one portion of potato into even chunks, boil in lightly salted water for 15–18 minutes, until completely tender, drain well, mash smooth and leave to cool. Finely grate the other portion raw onto a clean tea towel, gather it up and squeeze hard over a bowl. Leave the liquid for 10–20 minutes so the white starch settles, pour off the watery liquid and scrape the starch back in with the grated potato. Mix the mash and the grated potato with a fork until even. Sift in the flour, baking powder, salt and pepper and stir to rough crumbs. Add the egg and buttermilk and stir gently to a thick, slightly sticky batter that drops slowly from a spoon; if it is too stiff, add buttermilk a tablespoon at a time. Heat the oven to 100 °C (80 °C fan) with a baking tray in it. Heat a large, heavy frying pan over medium heat with a small knob of butter and a little oil. When the butter foams, drop in heaped tablespoons of batter and press them into rounds 8–10 cm across and 1 cm thick. Cook for 4–5 minutes, until deep golden underneath and set at the edges, then flip and cook 3–4 minutes more; they are done when the centre feels firm to a light press. Break the first one open to check there is no wet, raw potato inside, and if they brown too fast, turn the heat down and cook them longer. Keep the cooked boxty warm in the oven while you fry the rest, and serve hot.",
+        "sourceURL" : "https://lovetovisitireland.com/boxty-recipe-the-beloved-potato-pancake-of-county-leitrim/",
+        "title" : "Boxty (Irish potato pancakes)"
+      },
+      {
+        "method" : "Serves 2–4. 1 kg potatoes, peeled; 250 g curly kale, well washed and finely sliced, thick stalks discarded; 100 ml milk; 100 g butter; salt and freshly ground black pepper. Cook the potatoes in a covered pan of boiling salted water for 15–20 minutes, until tender. Meanwhile, heat a knob of the butter and 30 ml (2 tablespoons) water in a heavy-based pan with a lid. When the butter has melted, add the kale with a pinch of salt, cover, shake well and cook over high heat for 1 minute; shake again and cook another minute. Drain off any liquid and season with pepper. Drain the potatoes, add the milk and mash until smooth, then beat in the kale and the remaining butter. Season to taste. Finely chopped spring onions, added with the milk, or Savoy cabbage, cooked like the kale, can take the kale's place.",
+        "sourceURL" : "https://goodfoodireland.ie/colcannon-good-food-ireland/",
+        "title" : "Colcannon"
+      },
+      {
+        "method" : "Makes 12 lefse about 15 cm across. 269 g peeled, cooked and riced boiling potato; 53 g plain flour, divided; 28 g butter, softened; 28 g (about 30 ml) milk or cream; a scant 4 ml (¾ teaspoon) table salt; 5 ml (1 teaspoon) sugar. Stir the hot riced potato with 10 g of the flour and the butter, milk or cream, salt and sugar, mixing gently until just combined; the hot potato melts the butter. Refrigerate for several hours or overnight, which makes the dough easier to roll. Gently but thoroughly stir in the remaining 43 g flour. Heat a griddle to about 190 °C, or a frying pan over medium heat. Divide the dough into 12 pieces of about 30 g. One at a time, roll a piece into a ball, pat it into a 10 cm circle on a well-floured surface, then roll it out to about 15 cm across and about 2 mm thick. Cook for about 1 minute, until speckled with brown spots, flip and cook the other side for about 1 minute. Fan the cooked lefse out on a lined tray or plate so they do not stick. Serve warm or at room temperature, spread with softened butter and rolled up or folded into quarters; sprinkle with sugar or cinnamon sugar for a sweet one.",
+        "sourceURL" : "https://www.kingarthurbaking.com/recipes/lefse-norwegian-potato-flatbread-recipe",
+        "title" : "Lefse (Norwegian potato flatbread)"
+      },
+      {
+        "method" : "Serves 6, or 12 as tapas. 680 g waxy potatoes (about 4 medium); 1 medium onion, about 200 g (optional); 475 ml mild or extra-virgin olive oil, for poaching; 6 large eggs; 7.5 ml (1½ teaspoons) coarse salt, divided. Peel the potatoes, cut them in halves or quarters lengthwise and slice about 3 mm thick. Halve and thinly slice the onion. Toss both with 5 ml (1 teaspoon) of the salt. Pour the oil into a 25 cm non-stick frying pan and heat over medium heat until a slice of potato sizzles gently (about 120 °C). Add the potatoes and onion; the oil should almost cover them. Cook for 20–25 minutes, turning now and then and lowering the heat if they brown or sizzle hard, until completely tender and breaking apart when pressed. Drain in a colander over a heatproof bowl and keep the oil. Beat the eggs with the remaining salt until just combined, add the warm potatoes and onion, press gently so some slices break, and leave to stand for 10–15 minutes. Wipe out the pan, add 15 ml (1 tablespoon) of the saved oil and heat over medium-high heat. Pour in the egg mixture, spread it level and turn the heat to medium-low. Cook for 3–4 minutes, shaking the pan and running a spatula round the edge, until the bottom is golden and the edges are set but the middle is still loose. Put a flat plate wider than the pan upside down over it and flip both in one move. Slide the tortilla back in, uncooked side down, and tuck in the edges. Cook for 3–4 minutes more, so that the egg is fully set. Slide onto a plate, rest for 5–10 minutes and cut into wedges. Serve warm or at room temperature.",
+        "sourceURL" : "https://blog.amigofoods.com/tortilla-espanola/",
+        "title" : "Tortilla española"
+      },
+      {
+        "method" : "Serves 2. 453 g baby potatoes; 50 g coarse salt; 1 slice of lemon, 2 cm thick (optional); 1 bay leaf (optional). The skin is eaten, so use only potatoes with no green on them (see the warnings). Wash and scrub the potatoes well. Put the potatoes, salt and bay leaf in a medium pot and add enough water to nearly cover them, with the water 1–2 cm below the top of the potatoes. If using the lemon, squeeze half its juice in and drop the slice in. Cover, bring to the boil on high heat, then take off the lid and turn down to medium to keep a simmer. Cook for 25–30 minutes, stirring gently about three times, until a fork goes easily into the largest potato. Drain off any water left, take out the bay leaf and lemon and turn the heat to low. Shake the pot every fifteen seconds for around three minutes, until the potatoes are lightly wrinkled and evenly covered with a thin layer of salt. Take them out of the pot immediately and serve hot or at room temperature, with mojo sauce or alioli.",
+        "sourceURL" : "https://www.thefieryvegetarian.com/papas-arrugadas-canarian-wrinkled-potatoes/",
+        "title" : "Papas arrugadas (Canarian wrinkled potatoes)"
+      }
+    ],
+    "scientificName" : "Solanum tuberosum",
+    "sources" : [
+      "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Solanum tuberosum L.', https://floraseries.landcareresearch.co.nz/taxa/2f23a401-07ee-4953-b734-269a9f7c43cb, retrieved 10/12/2026 — abbreviations spelled out, restated",
+      "New Zealand Plant Conservation Network, 'Solanum tuberosum' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/solanum-tuberosum/, retrieved 10/12/2026",
+      "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Solanum tuberosum . Potato.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/c0a376bd-5a07-4681-9684-17ff1138fedf, retrieved 10/12/2026 — restated",
+      "Te Ara – the Encyclopedia of New Zealand, 'Pigs and potatoes' (Kai Pākehā – introduced foods, page 2; CC BY-NC 3.0 NZ), https://teara.govt.nz/en/kai-pakeha-introduced-foods/page-2, read in the Internet Archive's 2024 copy, retrieved 10/12/2026 — restated",
+      "Te Ara – the Encyclopedia of New Zealand, 'Taewa (Māori potatoes)' (CC BY-NC 3.0 NZ), https://teara.govt.nz/en/photograph/12138/taewa-maori-potatoes, read in the Internet Archive's 2024 copy, retrieved 10/12/2026 — restated",
+      "New Zealand Institute for Crop & Food Research, application GMF98008 to field test potatoes in containment (Environmental Protection Authority), https://www.epa.govt.nz/assets/FileAPI/hsno-ar/GMF98008/e1d7a78ecc/GMF98008-Application-GMF98008.pdf, retrieved 10/12/2026 — restated",
+      "Slaughter, R.J., Beasley, D.M.G., Lambie, B.S., Wilkins, G.T. & Schep, L.J. 2012. 'Poisonous plants in New Zealand: a review of those that are most commonly enquired about to the National Poisons Centre', New Zealand Medical Journal 125(1367): 87–118 (©NZMA, restated), https://www.orc.govt.nz/media/thfizihc/nz-medical-journal-poisonous-plants-in-new-zealand-a-review-of-those-most-commonly-enquired-about-to-the-national-poisons-centre.pdf, retrieved 10/12/2026",
+      "Ministry for Primary Industries, 'Natural toxins in vegetables and beans', https://www.mpi.govt.nz/food-safety-home/safe-eat/natural-toxins-in-vegetables-and-beans, retrieved 10/12/2026 — restated",
+      "Plants For A Future, 'Solanum tuberosum' (the page is its Andigena entry; PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Solanum+tuberosum, retrieved 10/12/2026"
+    ],
+    "sourcingNote" : "Text is owed; the note is in the catalogue.",
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Solanum tuberosum L.', https://floraseries.landcareresearch.co.nz/taxa/2f23a401-07ee-4953-b734-269a9f7c43cb, retrieved 10/12/2026 — abbreviations spelled out, restated",
+        "New Zealand Plant Conservation Network, 'Solanum tuberosum' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/solanum-tuberosum/, retrieved 10/12/2026",
+        "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Solanum tuberosum . Potato.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/c0a376bd-5a07-4681-9684-17ff1138fedf, retrieved 10/12/2026 — restated",
+        "Te Ara – the Encyclopedia of New Zealand, 'Pigs and potatoes' (Kai Pākehā – introduced foods, page 2; CC BY-NC 3.0 NZ), https://teara.govt.nz/en/kai-pakeha-introduced-foods/page-2, read in the Internet Archive's 2024 copy, retrieved 10/12/2026 — restated",
+        "Te Ara – the Encyclopedia of New Zealand, 'Taewa (Māori potatoes)' (CC BY-NC 3.0 NZ), https://teara.govt.nz/en/photograph/12138/taewa-maori-potatoes, read in the Internet Archive's 2024 copy, retrieved 10/12/2026 — restated",
+        "New Zealand Institute for Crop & Food Research, application GMF98008 to field test potatoes in containment (Environmental Protection Authority), https://www.epa.govt.nz/assets/FileAPI/hsno-ar/GMF98008/e1d7a78ecc/GMF98008-Application-GMF98008.pdf, retrieved 10/12/2026 — restated"
+      ],
+      "text" : "One of New Zealand's most important food plants, and one that also comes up wild where tubers have been dumped or left behind. Only the tubers are food; the green parts, and tubers that have been exposed to light, are poisonous.\nIn New Zealand (Flora of New Zealand): North, South and Stewart Islands; Kermadec, Chatham, Auckland and Campbell Islands. Naturalised from the Andes, first recorded in 1853. Potatoes are recorded as having escaped from cultivation in many places, but the species is rarely fully naturalised and is usually only a casual: wild patches tend to come and go and seldom keep themselves going for long.\nCaptain Cook presumably brought the first potatoes, on his visits between 1769 and 1777. Māori quickly adopted them: they could be grown like kūmara and tolerated cooler conditions. Taewa is the name for a number of traditional Māori varieties. The earliest kind grown here still persists on old cultivation sites, where it may be more or less wild."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "The green berries, green tubers, flowers, leaves and seeds are poisonous. Fresh tubers that have not turned green are the only part to eat.",
+      "All potatoes contain natural toxins called solanines, usually at low levels. Sprouts and bitter-tasting peel can hold more, and tubers that have been exposed to light turn green and toxic. Bruising and attack by pests also make the plant produce more.",
+      "Cooking does not destroy the toxins. Do not eat a potato, or a part of one, that is green or sprouting, or one that tastes bitter after cooking.",
+      "Solanine poisoning mostly affects the gut and the nerves. Mild poisoning may bring nausea, vomiting, diarrhoea, fever, headache and sweating; severe stomach ache and deaths have been reported overseas."
     ]
   },
   {

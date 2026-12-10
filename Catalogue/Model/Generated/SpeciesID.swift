@@ -356,6 +356,7 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case porcini = "porcini"
     case poroporo = "poroporo"
     case portugueseAngelica = "portuguese-angelica"
+    case potato = "potato"
     case pricklyLettuce = "prickly-lettuce"
     case pricklyMingimingi = "prickly-mingimingi"
     case pricklyPear = "prickly-pear"
