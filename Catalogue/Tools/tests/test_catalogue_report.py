@@ -338,3 +338,51 @@ def test_absence_corrections_list_only_dated_corrections_of_a_not_in_new_zealand
     assert rows[0]["text"].endswith("That was wrong. More.")
     html = "\n".join(report.render_absence(rows))
     assert 'id="absence"' in html and "Amaranthus powellii" in html
+
+
+def new_draft(id_: str, name: str, group: str = "fruit", **fields: object) -> dict:
+    return {"id": id_, "commonName": id_, "scientificName": name, "group": group, "draft": True, **fields}
+
+
+def test_new_drafts_are_batched_by_group_with_a_genus_together_and_no_batch_over_the_limit():
+    coprosmas = [new_draft(f"coprosma-{i:02}", f"Coprosma sp{i}") for i in range(12)]
+    fig = new_draft("fig", "Ficus carica")
+    shipped = {**new_draft("apple", "Malus domestica"), "draft": False}
+    use_review = new_draft("plum", "Prunus domestica", plannedUses=["dye"])
+    [batch] = report.new_draft_batches([*coprosmas, fig, shipped, use_review])
+    assert batch["key"] == "fruit" and len(batch["rows"]) == 13
+    assert [(s["label"], len(s["rows"])) for s in batch["subs"]] == [
+        ("Coprosma 1 of 2", 10), ("Coprosma 2 of 2", 2), ("Other species", 1),
+    ]
+
+
+def test_a_new_draft_row_says_what_the_draft_still_needs():
+    draft = new_draft(
+        "fig", "Ficus carica", caution="careRequired", warnings=[], lookalikes=[], photos=[], habitats=[],
+        habitat={"text": "", "sources": []},
+        sources=["NZ presence 10/12/2026: iNaturalist NZ 210 wild research-grade observations. OWED: Flora and Biota herbarium wild-specimen check."],
+    )
+    assert report.still_needed(draft) == [
+        "photos", "New Zealand habitat", "a warning or lookalike card", "Flora and Biota presence check",
+    ]
+    assert ">210<" in report.new_draft_row(draft)
+
+
+def test_candidates_are_read_from_their_plan_table_and_grouped_by_batch_in_plan_order():
+    plan = "\n".join([
+        "## Candidates",
+        "| Species | Batch | Why it was not written | Lead (unchecked) | My view |",
+        "|---|---|---|---|---|",
+        "| Agar weed (*Pterocladia lucida*) | Seaweeds | No source | Te Ara [page](https://teara.govt.nz/x) | Plausible. |",
+        "| Bay bolete (*Imleria badia*) | Fungi | Presence | PDD | Not convinced. |",
+        "| Gutweed (*Ulva intestinalis*) | Seaweeds | No source | Aonori | Name the species. |",
+        "## Notes",
+        "| Not a row | Seaweeds | x | y | z |",
+    ])
+    rows = report.parse_new_candidates(plan)
+    assert [r["species"] for r in rows] == ["Agar weed (*Pterocladia lucida*)", "Bay bolete (*Imleria badia*)", "Gutweed (*Ulva intestinalis*)"]
+    batches = report.candidate_batches(rows)
+    assert [(b["label"], len(b["rows"])) for b in batches] == [("Seaweeds", 2), ("Fungi", 1)]
+    html = "\n".join(report.render_new_species([], batches))
+    assert 'id="new-species"' in html and '<span class="sci">Pterocladia lucida</span>' in html
+    assert '<a href="https://teara.govt.nz/x">page</a>' in html and "Not convinced." in html

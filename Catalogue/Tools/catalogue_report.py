@@ -47,6 +47,7 @@ from use_leads import parse as parse_use_leads
 REPO = pathlib.Path(__file__).resolve().parent.parent
 SPECIES = REPO / "Data" / "species.json"
 LEADS = REPO / "docs" / "association-leads.json"
+NEW_SPECIES_PLAN = REPO / "docs" / "plans" / "new-species.md"
 
 Entry = dict[str, Any]
 
@@ -1432,6 +1433,154 @@ def render_uses(batches: list[dict[str, Any]]) -> list[str]:
     return out
 
 
+#: A sub-batch of new drafts or candidates is one sitting's work, so none is longer than this.
+NEW_BATCH_SIZE = 10
+WILD_RECORDS = re.compile(r"iNaturalist NZ (\d+) wild research-grade")
+#: The words a new draft's presence line carries until its Flora and Biota check is done.
+PRESENCE_OWED = "OWED: Flora and Biota"
+
+
+def chunked(label: str, rows: list[Any]) -> list[dict[str, Any]]:
+    """`rows` as sub-batches of at most `NEW_BATCH_SIZE`, numbered when there is more than one."""
+    parts = [rows[i : i + NEW_BATCH_SIZE] for i in range(0, len(rows), NEW_BATCH_SIZE)]
+    if len(parts) == 1:
+        return [{"label": label, "rows": rows}]
+    return [{"label": f"{label} {i} of {len(parts)}", "rows": part} for i, part in enumerate(parts, 1)]
+
+
+def still_needed(entry: Entry) -> list[str]:
+    """What a new draft lacks before it can be reviewed, in the order it is usually filled."""
+    needs = []
+    if not entry.get("photos"):
+        needs.append("photos")
+    if not prose(entry, "habitat") or not entry.get("habitats"):
+        needs.append("New Zealand habitat")
+    if entry.get("caution") == "careRequired" and not entry.get("warnings") and not entry.get("lookalikes"):
+        needs.append("a warning or lookalike card")
+    if any(PRESENCE_OWED in line for line in entry.get("sources", [])):
+        needs.append("Flora and Biota presence check")
+    return needs
+
+
+def new_draft_batches(entries: list[Entry]) -> list[dict[str, Any]]:
+    """Drafts that are new species rather than use reviews, one batch per app group, each split
+    into sub-batches of at most `NEW_BATCH_SIZE`: a genus with two or more drafts first, then the
+    rest in name order (owner 10/12/2026: smaller batches, to be worked in the report)."""
+    batches = []
+    for key, label in GROUPS:
+        drafts = sorted(
+            (e for e in entries if e["group"] == key and e.get("draft") and not e.get("uses") and not e.get("plannedUses")),
+            key=lambda e: (e["commonName"].lower(), e["id"]),
+        )
+        if not drafts:
+            continue
+        by_genus: dict[str, list[Entry]] = collections.defaultdict(list)
+        for e in drafts:
+            by_genus[genus_of(e)].append(e)
+        subs: list[dict[str, Any]] = []
+        for genus in sorted(g for g, members in by_genus.items() if len(members) > 1):
+            subs.extend(chunked(genus, by_genus[genus]))
+        rest = [e for e in drafts if len(by_genus[genus_of(e)]) == 1]
+        if rest:
+            subs.extend(chunked("Other species", rest))
+        batches.append({"key": key, "label": label, "rows": drafts, "subs": subs})
+    return batches
+
+
+def parse_new_candidates(plan_text: str) -> list[dict[str, str]]:
+    """Rows of the *Candidates* table in `docs/plans/new-species.md`: species not yet written."""
+    rows: list[dict[str, str]] = []
+    inside = False
+    for line in plan_text.splitlines():
+        if line.startswith("## "):
+            inside = line.startswith("## Candidates")
+            continue
+        if not inside or not line.startswith("|") or line.startswith("|---"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 5 or cells[0] == "Species":
+            continue
+        rows.append(dict(zip(["species", "batch", "why", "lead", "view"], cells[:5], strict=True)))
+    return rows
+
+
+def candidate_batches(candidates: list[dict[str, str]]) -> list[dict[str, Any]]:
+    """Candidates grouped by the plan's batch name, in the plan's order, in sub-batches."""
+    by_batch: dict[str, list[dict[str, str]]] = {}
+    for row in candidates:
+        by_batch.setdefault(row["batch"], []).append(row)
+    return [sub for name, rows in by_batch.items() for sub in chunked(name, rows)]
+
+
+def new_draft_row(entry: Entry) -> str:
+    records = next((m.group(1) for line in entry.get("sources", []) if (m := WILD_RECORDS.search(line))), "")
+    needs = still_needed(entry)
+    need_cell = f'<ul class="list">{"".join(f"<li>{esc(n)}</li>" for n in needs)}</ul>' if needs else TICK
+    return (
+        f'<tr><td><a href="#e-{esc(entry["id"])}"><b>{esc(entry["commonName"])}</b></a><br>'
+        f'<span class="sci">{esc(entry.get("scientificName", ""))}</span><br><code>{esc(entry["id"])}</code></td>'
+        f"<td>{esc(prose(entry, 'edibleParts')) or chr(8212)}</td>"
+        f"<td>{esc(records) or chr(8212)}</td>"
+        f"<td>{need_cell}</td></tr>"
+    )
+
+
+def render_new_species(drafts: list[dict[str, Any]], candidates: list[dict[str, Any]]) -> list[str]:
+    draft_count = sum(len(b["rows"]) for b in drafts)
+    candidate_count = sum(len(b["rows"]) for b in candidates)
+    out = [
+        f'<h2 class="group" id="new-species">New species next<small>{draft_count} drafts to finish and '
+        f"{candidate_count} candidates to check, in batches of at most {NEW_BATCH_SIZE}</small></h2>",
+        '<p class="lede">Species from the owner\'s list of 10/12/2026. <b>Drafts</b> are already in the catalogue and '
+        "hidden from the app; each row says what it still needs, and it leaves the list when the owner clears its "
+        "draft flag. <b>Candidates</b> are not written: the lead is another agent\'s unchecked claim and the view is "
+        "this report\'s author\'s opinion, both from the <em>Candidates</em> table in "
+        "<code>docs/plans/new-species.md</code>. A candidate becomes a draft only after its page is read, its "
+        "presence is checked and the owner agrees.</p>",
+        "<nav>",
+    ]
+    for b in drafts:
+        out.append(f'<a href="#new-{b["key"]}">Drafts: {esc(b["label"])} · {len(b["rows"])}</a>')
+    if candidates:
+        out.append(f'<a href="#new-candidates">Candidates · {candidate_count}</a>')
+    out.append("</nav>")
+    for b in drafts:
+        out.append(f'<section class="cluster" id="new-{b["key"]}"><div class="head">')
+        out.append(f"<h3>Drafts: {esc(b['label'])}</h3>")
+        out.append(f'<div class="chips"><span class="chip on">{len(b["rows"])} drafts</span>')
+        out.append(f'<span class="chip">{len(b["subs"])} sub-batches</span></div></div>')
+        out.append('<nav class="subs">')
+        for i, sub in enumerate(b["subs"]):
+            out.append(f'<a href="#new-{b["key"]}-{i}">{esc(sub["label"])} · {len(sub["rows"])}</a>')
+        out.append("</nav>")
+        for i, sub in enumerate(b["subs"]):
+            out.append(f'<h4 id="new-{b["key"]}-{i}">{esc(sub["label"])} <span class="dim">· {len(sub["rows"])}</span></h4>')
+            out.append('<div class="scroll"><table><thead><tr><th>Entry</th><th>Edible parts</th>'
+                       "<th>Wild NZ records</th><th>Still needed</th></tr></thead><tbody>")
+            out.extend(new_draft_row(e) for e in sub["rows"])
+            out.append("</tbody></table></div>")
+        out.append("</section>")
+    if candidates:
+        out.append('<section class="cluster" id="new-candidates"><div class="head"><h3>Candidates</h3>')
+        out.append(f'<div class="chips"><span class="chip on">{candidate_count} to check</span>')
+        out.append(f'<span class="chip">{len(candidates)} sub-batches</span></div></div>')
+        out.append('<nav class="subs">')
+        for i, sub in enumerate(candidates):
+            out.append(f'<a href="#new-candidates-{i}">{esc(sub["label"])} · {len(sub["rows"])}</a>')
+        out.append("</nav>")
+        for i, sub in enumerate(candidates):
+            out.append(f'<h4 id="new-candidates-{i}">{esc(sub["label"])} <span class="dim">· {len(sub["rows"])}</span></h4>')
+            out.append('<div class="scroll"><table><thead><tr><th>Species</th><th>Why it was not written</th>'
+                       "<th>Lead (unchecked)</th><th>View</th></tr></thead><tbody>")
+            for row in sub["rows"]:
+                species = re.sub(r"\*([^*]+)\*", r'<span class="sci">\1</span>', esc(row["species"]))
+                out.append(f"<tr><td>{species}</td><td>{esc(row['why'])}</td>"
+                           f"<td>{lead_text(row['lead'])}</td><td>{esc(row['view'])}</td></tr>")
+            out.append("</tbody></table></div>")
+        out.append("</section>")
+    return out
+
+
 def open_leads(batches: list[dict[str, Any]]) -> bool:
     """Whether any lead is still to research: an open pair, or a host the fungus is not linked to."""
     return any(r["open"] or any(not h["linked"] for h in r["hosts"]) for b in batches for r in b["rows"])
@@ -1442,9 +1591,12 @@ def render(
     leads: dict[str, Any] | None = None,
     use_leads: dict[str, list[dict[str, Any]]] | None = None,
     recipe_required: list[dict[str, str]] | None = None,
+    new_candidates: list[dict[str, str]] | None = None,
 ) -> str:
     filed = file_by_group(entries)
     uses = use_batches(entries, use_leads or {})
+    new_drafts = new_draft_batches(entries)
+    candidates = candidate_batches(new_candidates or [])
     # With every lead linked or declined the section has nothing to say, so it is left out
     # (owner 25/11/2026: "if so you can delete the link next section").
     batches = link_batches(entries, leads) if leads else []
@@ -1477,6 +1629,8 @@ def render(
     out.append("</div><nav>")
     if show_links:
         out.append('<a href="#links">Link next</a>')
+    if new_drafts or candidates:
+        out.append('<a href="#new-species">New species next</a>')
     if uses:
         out.append('<a href="#uses">Other uses next</a>')
     if recipe_required:
@@ -1492,6 +1646,8 @@ def render(
 
     if show_links:
         out.extend(render_links(batches))
+    if new_drafts or candidates:
+        out.extend(render_new_species(new_drafts, candidates))
     if uses:
         out.extend(render_uses(uses))
     if recipe_required:
@@ -1551,7 +1707,8 @@ def main() -> None:
     out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     plan_text = PLAN.read_text()
-    out.write_text(render(entries, leads, parse_use_leads(plan_text), parse_recipe_required(plan_text)))
+    candidates = parse_new_candidates(NEW_SPECIES_PLAN.read_text()) if NEW_SPECIES_PLAN.exists() else []
+    out.write_text(render(entries, leads, parse_use_leads(plan_text), parse_recipe_required(plan_text), candidates))
     print(f"{len(entries)} entries → {out}")
 
 
