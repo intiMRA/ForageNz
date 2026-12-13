@@ -26,6 +26,17 @@ struct ShippedCatalogueTests {
         }
     }
 
+    /// Drafts included: an app decodes every entry, so one dangling id stops the whole
+    /// exported catalogue loading.
+    @Test("Every lookalike and partner opens an entry the catalogue has")
+    func referencesResolve() throws {
+        for (id, issues) in CatalogueReferences.dangling(in: try Self.catalogue()) {
+            for issue in issues {
+                Issue.record("\(id) · \(issue.label): \(issue.message)")
+            }
+        }
+    }
+
     @Test("Every draft is sourced and unfinished, never a way to ship an unchecked entry")
     func draftsAreStubsNotShippedContent() throws {
         for entry in try Self.catalogue() where entry.draft {

@@ -136,14 +136,14 @@ struct SpeciesValidationTests {
     func lookalikeNeedsHowToTell() {
         let species = makeSpecies(
             caution: .careRequired,
-            lookalikes: [Lookalike(name: "Hemlock", risk: .deadly, howToTell: "   ", entry: .hemlock)]
+            lookalikes: [Lookalike(name: "Hemlock", risk: .deadly, howToTell: "   ", entry: "hemlock")]
         )
         #expect(labels(species, severity: .blocking).contains("lookalikes[0]"))
     }
 
     @Test("A species cannot name itself as a lookalike")
     func selfLookalikeBlocks() {
-        let selfie = Lookalike(name: "Itself", risk: .toxic, howToTell: "Look harder.", entry: .hemlock)
+        let selfie = Lookalike(name: "Itself", risk: .toxic, howToTell: "Look harder.", entry: "hemlock")
         let species = makeSpecies(id: "hemlock", caution: .careRequired, lookalikes: [selfie])
         #expect(labels(species, severity: .blocking).contains("lookalikes[0]"))
         #expect(makeSpecies(id: "wild-fennel", caution: .careRequired, lookalikes: [selfie]).isPublishable)
@@ -151,14 +151,14 @@ struct SpeciesValidationTests {
 
     @Test("A species cannot name itself as a partner")
     func selfAssociationBlocks() {
-        let selfie = Association(kind: .mycorrhizalPartner, entry: .birchBolete, note: "Under birch.")
+        let selfie = Association(kind: .mycorrhizalPartner, entry: "birch-bolete", note: "Under birch.")
         #expect(labels(makeSpecies(id: "birch-bolete", associations: [selfie]), severity: .blocking).contains("associations[0]"))
         #expect(makeSpecies(id: "silver-birch", associations: [selfie]).isPublishable)
     }
 
     @Test("A partner card with no note is blocking")
     func associationNeedsNote() {
-        let blank = Association(kind: .mycorrhizalPartner, entry: .birchBolete, note: "  ")
+        let blank = Association(kind: .mycorrhizalPartner, entry: "birch-bolete", note: "  ")
         #expect(labels(makeSpecies(associations: [blank]), severity: .blocking).contains("associations[0]"))
     }
 
@@ -169,7 +169,7 @@ struct SpeciesValidationTests {
 
     @Test("A deadly lookalike cannot sit on a straightforward entry")
     func deadlyLookalikeRaisesCaution() {
-        let deadly = Lookalike(name: "Hemlock", risk: .deadly, howToTell: "Purple-blotched stem.", entry: .hemlock)
+        let deadly = Lookalike(name: "Hemlock", risk: .deadly, howToTell: "Purple-blotched stem.", entry: "hemlock")
         #expect(fields(makeSpecies(caution: .straightforward, lookalikes: [deadly]), severity: .blocking).contains(.caution))
         #expect(makeSpecies(caution: .careRequired, lookalikes: [deadly]).isPublishable)
     }

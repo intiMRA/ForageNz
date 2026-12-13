@@ -1,0 +1,8 @@
+{
+  "exportApp" : "../App",
+  "name" : "ForageNZ",
+  "region" : {
+    "inaturalistPlaceID" : 6803,
+    "name" : "New Zealand"
+  }
+}

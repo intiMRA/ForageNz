@@ -134,7 +134,7 @@ struct CatalogueTests {
     func speciesIDMatchesCatalogue() async throws {
         let ids = Set(try await loadCatalogue().map(\.id))
         let cases = Set(SpeciesID.allCases.map(\.rawValue))
-        #expect(ids.subtracting(cases).isEmpty, "in the catalogue but not in SpeciesID — re-run the catalogue export (Catalogue/Tools/export_to_app.py): \(ids.subtracting(cases))")
+        #expect(ids.subtracting(cases).isEmpty, "in the catalogue but not in SpeciesID — re-run the catalogue export (the editor's Export, or catalogue-tool --export): \(ids.subtracting(cases))")
         #expect(cases.subtracting(ids).isEmpty, "in SpeciesID but not in the catalogue — stale case: \(cases.subtracting(ids))")
     }
 

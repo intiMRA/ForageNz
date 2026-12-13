@@ -11,6 +11,7 @@ import UniformTypeIdentifiers
 //
 //   swift run catalogue-tool --normalise   rewrite in the canonical shape
 //   swift run catalogue-tool --check       report blocking validation issues, non-zero if any
+//   swift run catalogue-tool --export <app> copy the catalogue into an app
 
 let arguments = CommandLine.arguments
 
@@ -67,16 +68,6 @@ if arguments.contains("--normalise") {
         exit(1)
     }
     print("Normalised \(species.count) entries in \(url.path(percentEncoded: false))")
-    do {
-        switch try SpeciesIDGenerator.regenerate(for: species, catalogueURL: url) {
-        case .unchanged: print("SpeciesID enum already matches the catalogue")
-        case .rewritten: print("Regenerated \(SpeciesIDGenerator.relativePath) — rebuild before referencing new species")
-        case .notInRepo: FileHandle.standardError.write(Data("Catalogue is outside the repo; SpeciesID enum not regenerated\n".utf8))
-        }
-    } catch {
-        FileHandle.standardError.write(Data("Couldn't regenerate SpeciesID: \(error)\n".utf8))
-        exit(1)
-    }
     exit(0)
 }
 
@@ -313,11 +304,37 @@ if let flag = arguments.firstIndex(of: "--attach") {
     exit(failed == 0 ? 0 : 1)
 }
 
+// Copy the catalogue into an app. Nothing is written while anything blocks.
+if let flag = arguments.firstIndex(of: "--export") {
+    guard arguments.count > flag + 1 else {
+        FileHandle.standardError.write(Data("--export needs the app's folder\n".utf8))
+        exit(2)
+    }
+    let dryRun = arguments.contains("--dry-run")
+    let layout = CatalogueLayout(speciesFile: url)
+    do {
+        let target = try AppTarget(folder: URL(fileURLWithPath: arguments[flag + 1]))
+        let plan = try AppExport.plan(species: loadCatalogue(), layout: layout, target: target)
+        if !dryRun { try AppExport.apply(plan, layout: layout) }
+        print(plan.summary(dryRun: dryRun))
+        exit(0)
+    } catch let failure as AppTarget.Failure {
+        FileHandle.standardError.write(Data("\(failure.message)\n".utf8))
+    } catch AppExport.Failure.blocked(let blockers) {
+        for blocker in blockers { print(blocker.description) }
+        FileHandle.standardError.write(Data("\(blockers.count) blocking issue(s): nothing exported.\n".utf8))
+    } catch {
+        FileHandle.standardError.write(Data("Export failed: \(error)\n".utf8))
+    }
+    exit(1)
+}
+
 if arguments.contains("--check") {
     let species = loadCatalogue()
     var blocking = 0
+    let dangling = CatalogueReferences.dangling(in: species)
     for entry in species {
-        for issue in entry.blockingIssues {
+        for issue in entry.blockingIssues + (dangling[entry.id] ?? []) {
             print("\(entry.id) · \(issue.label): \(issue.message)")
             blocking += 1
         }
@@ -337,7 +354,8 @@ catalogue-tool — headless catalogue maintenance
   --index                build the photo match index and report its separation
   --evaluate <dir>       leave-one-out accuracy over a directory of labelled photos
   --openset <in> <out>   open-set separation between catalogue and unknown photos
-  --catalogue <path>     use a different catalogue file
+  --export <app folder>  copy the catalogue into an app; --dry-run reports without writing
+  --catalogue <path>     use a different catalogue: its folder or its species.json
 
 The editor with a window is the CatalogueEditor scheme in CatalogueEditor.xcodeproj.
 """)

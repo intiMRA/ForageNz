@@ -13,6 +13,30 @@ private enum Destination {
     case adding(AddDraft)
     case deleting(ForageSpecies)
     case reloading(ReloadWarning)
+    case creating(NewCatalogueDraft)
+    case exporting(ExportPreview)
+    case leaving(LeaveWarning)
+    case refused(Refusal)
+}
+
+/// A catalogue change waiting on what to do with unsaved edits.
+private struct LeaveWarning: Identifiable {
+    let id = UUID()
+    let command: EditorSession.Command
+    let editedCount: Int
+}
+
+/// Something the editor would not do, and why.
+private struct Refusal: Identifiable {
+    let id = UUID()
+    let message: String
+}
+
+/// What the folder picker is choosing a folder for.
+private enum FolderPurpose {
+    case openCatalogue
+    case newCatalogue
+    case exportApp
 }
 
 /// The add form's own state, so it lives and dies with the presentation.
@@ -76,7 +100,9 @@ enum EntryFilter: String, CaseIterable, Identifiable {
 }
 
 struct EditorRootView: View {
-    let store: CatalogueStore
+    let session: EditorSession
+
+    private var store: CatalogueStore { session.store }
 
     @State private var selectedId: String?
     @State private var search = ""
@@ -84,6 +110,8 @@ struct EditorRootView: View {
     /// together is the drafts that still fail validation, which is the queue worth working.
     @State private var filters: Set<EntryFilter> = []
     @State private var destination: Destination?
+    @State private var isPickingFolder = false
+    @State private var folderPurpose = FolderPurpose.openCatalogue
 
     var body: some View {
         NavigationSplitView {
@@ -94,13 +122,24 @@ struct EditorRootView: View {
                     SpeciesEditorView(
                         species: species,
                         issues: store.issues(for: species.id),
+                        speciesIDs: store.species.map(\.id),
                         photoDirectory: store.photoDirectory,
                         stagingDirectory: store.stagingDirectory,
                         catalogueURL: store.fileURL,
+                        region: store.settings.region,
                         onChange: { store.update($0) },
                         onRemovePhoto: { store.schedulePhotoDeletion($0) }
                     )
                     saveBar
+                }
+            } else if store.layout == nil {
+                ContentUnavailableView {
+                    Label("No catalogue open", systemImage: "books.vertical")
+                } description: {
+                    Text("A catalogue is a folder with its species file, its photos and its settings.")
+                } actions: {
+                    Button("New Catalogue…") { perform(.newCatalogue) }
+                    Button("Open Catalogue…") { perform(.openCatalogue) }
                 }
             } else {
                 ContentUnavailableView(
@@ -115,6 +154,7 @@ struct EditorRootView: View {
             ToolbarItem(placement: .primaryAction) {
                 Button("Add species", systemImage: "plus") { startAdding() }
                     .keyboardShortcut("n")
+                    .disabled(store.layout == nil)
             }
             ToolbarItem(placement: .primaryAction) {
                 Button("Sync", systemImage: "arrow.clockwise") { startReloading() }
@@ -126,6 +166,19 @@ struct EditorRootView: View {
                     .disabled(!store.hasUnsavedChanges)
                     .keyboardShortcut("s")
             }
+            ToolbarItem(placement: .primaryAction) {
+                Button("Export", systemImage: "square.and.arrow.up") { perform(.export) }
+                    .disabled(store.layout == nil || store.hasUnsavedChanges)
+                    .help("Copy the catalogue into its app (⇧⌘E). Save first: the export reads what is on disk.")
+            }
+        }
+        .onChange(of: session.command) { _, command in
+            guard let command else { return }
+            session.command = nil
+            perform(command)
+        }
+        .fileImporter(isPresented: $isPickingFolder, allowedContentTypes: [.folder]) { result in
+            if case .success(let folder) = result { picked(folder) }
         }
         .alert("species.json changed on disk", isPresented: .constant(store.diskChangedUnderneathUs)) {
             Button("Merge — keep both") { store.saveMergingDiskChanges() }
@@ -157,6 +210,40 @@ struct EditorRootView: View {
             Button("Cancel", role: .cancel) {}
         } message: { species in
             Text("\(species.commonName) will be removed from the catalogue when you save.")
+        }
+        .sheet(item: $destination.creating) { $draft in
+            NewCatalogueSheet(draft: $draft, onCreate: { commitCreate(draft: $draft) }, onCancel: { destination = nil })
+        }
+        .sheet(item: $destination.exporting) { $preview in
+            ExportSheet(
+                preview: preview,
+                onExport: { write($0, for: preview) },
+                onChangeApp: { pickFolder(for: .exportApp) },
+                onCancel: { destination = nil }
+            )
+        }
+        .alert(item: $destination.leaving) { _ in
+            Text("Save changes first?")
+        } actions: { warning in
+            Button("Save") {
+                store.save()
+                if !store.hasUnsavedChanges { proceed(with: warning.command) }
+            }
+            .keyboardShortcut(.defaultAction)
+            Button("Discard changes", role: .destructive) { proceed(with: warning.command) }
+            Button("Cancel", role: .cancel) {}
+        } message: { warning in
+            Text(
+                "\(warning.editedCount) \(warning.editedCount == 1 ? "entry has" : "entries have") "
+                + "unsaved changes in \(store.displayName)."
+            )
+        }
+        .alert(item: $destination.refused) { _ in
+            Text("That didn't work")
+        } actions: { _ in
+            Button("OK", role: .cancel) {}
+        } message: { refusal in
+            Text(refusal.message)
         }
         .alert(item: $destination.reloading) { _ in
             Text("Discard unsaved changes?")
@@ -211,6 +298,121 @@ struct EditorRootView: View {
         }
         .padding(.all, .large)
         .frame(width: EditorLayout.addSheetWidth)
+    }
+
+    // MARK: - Catalogues and export
+
+    /// Carries out a menu or toolbar request, asking about unsaved edits before leaving the
+    /// catalogue they belong to.
+    private func perform(_ command: EditorSession.Command) {
+        switch command {
+        case .newCatalogue, .openCatalogue, .open:
+            guard store.hasUnsavedChanges else { return proceed(with: command) }
+            destination = .leaving(LeaveWarning(command: command, editedCount: store.editedIds.count))
+        case .export:
+            startExport()
+        case .chooseExportApp:
+            pickFolder(for: .exportApp)
+        }
+    }
+
+    private func proceed(with command: EditorSession.Command) {
+        switch command {
+        case .newCatalogue: pickFolder(for: .newCatalogue)
+        case .openCatalogue: pickFolder(for: .openCatalogue)
+        case .open(let root): open(root)
+        case .export, .chooseExportApp: break
+        }
+    }
+
+    private func pickFolder(for purpose: FolderPurpose) {
+        // A sheet and the folder picker cannot be up together.
+        destination = nil
+        folderPurpose = purpose
+        isPickingFolder = true
+    }
+
+    private func picked(_ folder: URL) {
+        switch folderPurpose {
+        case .openCatalogue:
+            open(folder)
+        case .newCatalogue:
+            if session.holdsCatalogue(folder) {
+                refuse(EditorSession.OpenFailure.alreadyACatalogue(folder.path(percentEncoded: false)).message)
+            } else {
+                destination = .creating(NewCatalogueDraft(folder: folder))
+            }
+        case .exportApp:
+            do {
+                try store.setExportApp(folder)
+                startExport()
+            } catch {
+                refuse(error.message)
+            }
+        }
+    }
+
+    private func open(_ root: URL) {
+        do {
+            try session.open(root: root)
+            selectedId = nil
+        } catch {
+            refuse(error.message)
+        }
+    }
+
+    private func commitCreate(draft: Binding<NewCatalogueDraft>) {
+        guard let settings = draft.wrappedValue.settings else { return }
+        do {
+            try session.create(at: draft.wrappedValue.folder, settings: settings)
+            selectedId = nil
+            destination = nil
+        } catch {
+            draft.wrappedValue.error = error.message
+        }
+    }
+
+    private func refuse(_ message: String) {
+        destination = .refused(Refusal(message: message))
+    }
+
+    /// Shows what an export would change. With no app chosen yet, asks for one first.
+    private func startExport() {
+        guard let appFolder = store.exportAppFolder else { return pickFolder(for: .exportApp) }
+        let preview = ExportPreview(appFolder: appFolder)
+        destination = .exporting(preview)
+        Task {
+            do throws(CatalogueStore.ExportFailure) {
+                update(preview, to: .ready(try await store.exportPlan()))
+            } catch {
+                update(preview, to: state(for: error))
+            }
+        }
+    }
+
+    private func write(_ plan: AppExport.Plan, for preview: ExportPreview) {
+        update(preview, to: .writing(plan))
+        Task {
+            do throws(CatalogueStore.ExportFailure) {
+                try await store.export(plan)
+                destination = nil
+            } catch {
+                update(preview, to: state(for: error))
+            }
+        }
+    }
+
+    private func state(for failure: CatalogueStore.ExportFailure) -> ExportPreview.State {
+        if case .blocked(let blockers) = failure { return .blocked(blockers) }
+        return .refused(failure.message)
+    }
+
+    /// Moves the export sheet on, unless it has been closed or replaced since the work began.
+    private func update(_ preview: ExportPreview, to state: ExportPreview.State) {
+        guard case .exporting(let current) = destination, current.id == preview.id else { return }
+        var next = current
+        next.state = state
+        destination = .exporting(next)
     }
 
     private func startAdding() {
@@ -293,13 +495,13 @@ struct EditorRootView: View {
                         Label(message, systemImage: "exclamationmark.triangle.fill")
                             .foregroundStyle(.red)
                             .lineLimit(2)
+                    case .exported(let summary):
+                        Label(summary, systemImage: "square.and.arrow.up.circle.fill")
+                            .foregroundStyle(.green)
+                            .lineLimit(2)
                     case .clean:
                         Text("No unsaved changes")
                             .foregroundStyle(.secondary)
-                    }
-                    if store.needsRebuildForSpeciesIDs {
-                        Label("SpeciesID regenerated — rebuild before picking new species as a lookalike page", systemImage: "hammer")
-                            .foregroundStyle(.orange)
                     }
                 }
                 .font(.callout)
@@ -347,6 +549,9 @@ struct EditorRootView: View {
                     .help(filter.help)
                 }
 
+                Text(store.displayName)
+                    .font(.caption)
+                    .bold()
                 Text(store.displayPath)
                     .font(.caption2)
                     .foregroundStyle(.secondary)
@@ -455,6 +660,10 @@ struct EditorRootView: View {
             let summary = Self.mergeLabel(at: date, fromDisk: fromDisk, collisions: collisions)
             Text(summary)
                 .foregroundStyle(collisions.isEmpty ? .green : .orange)
+                .help(summary)
+        case .exported(let summary):
+            Text(summary)
+                .foregroundStyle(.green)
                 .help(summary)
         case .failed(let message):
             Label(message, systemImage: "exclamationmark.triangle.fill")

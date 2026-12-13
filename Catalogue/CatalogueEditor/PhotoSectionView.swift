@@ -12,6 +12,8 @@ struct PhotoSectionView: View {
     let stagingDirectory: URL?
     /// The catalogue on disk, which the photo fetcher reads when asked for more candidates.
     let catalogueURL: URL?
+    /// Where the catalogue's photos come from, which the fetcher keeps to unless told otherwise.
+    let region: CatalogueSettings.Region
     let onChange: (ForageSpecies) -> Void
     let onRemovePhoto: (SpeciesPhoto) -> Void
 
@@ -21,11 +23,11 @@ struct PhotoSectionView: View {
     /// What the last fetch reported — including "nothing usable", which is a real answer for
     /// an endemic with few observers and must not look like a failure.
     @State private var fetchReport: String?
-    /// Ticked, because the catalogue is a New Zealand one and its habitat prose is written
-    /// about here. Untick it for a species that looks the same wherever it grows — an
-    /// introduced plant with almost no local records — and the fetcher will fall back to
-    /// overseas observations for whatever New Zealand cannot supply.
-    @State private var newZealandOnly = true
+    /// Ticked, because the catalogue's habitat prose is written about its own region. Untick
+    /// it for a species that looks the same wherever it grows — an introduced plant with
+    /// almost no local records — and the fetcher will fall back to overseas observations for
+    /// whatever the region cannot supply.
+    @State private var regionOnly = true
 
     private var wantedPhotoCount: Int {
         CataloguePhotos.recommendedCount(hasDeadlyLookalike: species.highestLookalikeRisk == .deadly)
@@ -71,13 +73,13 @@ struct PhotoSectionView: View {
                     .disabled(isFetching || catalogueURL == nil || stagingDirectory == nil)
                     .help(fetchHelp)
 
-                Toggle("New Zealand only", isOn: $newZealandOnly)
+                Toggle("\(region.name) only", isOn: $regionOnly)
                     .toggleStyle(.checkbox)
                     .font(.caption)
                     .disabled(isFetching)
                     .help(
                         "Untick only for a species that looks the same wherever it grows. "
-                        + "New Zealand frames are still taken first; overseas ones fill what "
+                        + "\(region.name) frames are still taken first; overseas ones fill what "
                         + "is left, and keeping one means saying why in this entry's sources."
                     )
 
@@ -176,8 +178,8 @@ struct PhotoSectionView: View {
                     .font(.caption)
                     .foregroundStyle(candidate.credit.isEmpty ? .red : .primary)
 
-                if !candidate.inNewZealand {
-                    Label("Outside New Zealand", systemImage: "globe")
+                if !candidate.inRegion {
+                    Label("Outside \(region.name)", systemImage: "globe")
                         .font(.caption2)
                         .foregroundStyle(.orange)
                         .help(
@@ -234,7 +236,7 @@ struct PhotoSectionView: View {
     }
 
     private var fetchHelp: String {
-        "Ask iNaturalist for more \(newZealandOnly ? "NZ, " : "")research-grade, CC0/CC-BY candidates — "
+        "Ask iNaturalist for more \(regionOnly ? "\(region.name), " : "")research-grade, CC0/CC-BY candidates — "
         + "\(PhotoFetcher.reviewSlack) beyond the \(wantedPhotoCount) this entry wants, so there is "
         + "something to reject. Reads the saved catalogue, so save first if you have just kept or "
         + "removed photos."
@@ -248,20 +250,20 @@ struct PhotoSectionView: View {
 
         Task {
             defer { isFetching = false }
-            do {
+            do throws(PhotoFetcher.Failure) {
                 let outcome = try await PhotoFetcher.topUp(
                     speciesId: species.id,
                     target: wantedPhotoCount,
                     catalogueURL: catalogueURL,
                     stagingDirectory: stagingDirectory,
-                    worldwide: !newZealandOnly
+                    placeID: region.inaturalistPlaceID,
+                    worldwide: !regionOnly
                 )
                 fetchReport = outcome.message
                 reloadStaged()
             } catch {
                 fetchReport = nil
-                importError = (error as? PhotoFetcher.Failure)?.errorDescription
-                    ?? error.localizedDescription
+                importError = error.errorDescription
             }
         }
     }

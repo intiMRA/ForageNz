@@ -5,7 +5,7 @@ and, just as importantly, what will hurt you.
 
 This is the iOS app. Its catalogue data (`ForageNZ/Catalogue/species.json`, `Photos/`,
 `Model/Generated/SpeciesID.swift`) is a copy exported from the catalogue project (`../Catalogue`,
-`Tools/export_to_app.py`) — edit the catalogue there, not here.
+the editor's Export or `catalogue-tool --export`) — edit the catalogue there, not here.
 
 ## Why it's shaped this way
 

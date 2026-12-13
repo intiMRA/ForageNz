@@ -92,7 +92,7 @@ public extension ForageSpecies {
 
         for (index, lookalike) in lookalikes.enumerated() {
             if lookalike.name.trimmed.isEmpty { blocking(.lookalikes, at: index, "Lookalike needs a name.") }
-            if lookalike.entry.rawValue == id {
+            if lookalike.entry == id {
                 blocking(.lookalikes, at: index, "A species cannot be its own lookalike — pick the page this card should open.")
             }
             if lookalike.howToTell.trimmed.isEmpty {
@@ -101,7 +101,7 @@ public extension ForageSpecies {
         }
 
         for (index, association) in associations.enumerated() {
-            if association.entry.rawValue == id {
+            if association.entry == id {
                 blocking(.associations, at: index, "A species cannot be its own partner — pick the page this card should open.")
             }
             if association.note.trimmed.isEmpty {

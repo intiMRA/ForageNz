@@ -1,1955 +1,829 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-	<key>archiveVersion</key>
-	<string>1</string>
-	<key>classes</key>
-	<dict/>
-	<key>objectVersion</key>
-	<string>54</string>
-	<key>objects</key>
-	<dict>
-		<key>01278F56014EF705D13C52BF</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array/>
-			<key>isa</key>
-			<string>PBXResourcesBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>047AF412753DE64D1A1346F2</key>
-		<dict>
-			<key>explicitFileType</key>
-			<string>wrapper.cfbundle</string>
-			<key>includeInIndex</key>
-			<string>0</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>path</key>
-			<string>CatalogueEditorUITests.xctest</string>
-			<key>sourceTree</key>
-			<string>BUILT_PRODUCTS_DIR</string>
-		</dict>
-		<key>04B19F5173E05C2042951736</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>folder.assetcatalog</string>
-			<key>name</key>
-			<string>Colors.xcassets</string>
-			<key>path</key>
-			<string>Colors.xcassets</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>07A7F205698F30A7C79C9D9B</key>
-		<dict>
-			<key>fileRef</key>
-			<string>5E12BAA997F082B29A294ACA</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>08C28C6DA10AE33F73F5B94C</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>wrapper.framework</string>
-			<key>name</key>
-			<string>Cocoa.framework</string>
-			<key>path</key>
-			<string>Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework</string>
-			<key>sourceTree</key>
-			<string>DEVELOPER_DIR</string>
-		</dict>
-		<key>0D483DA6766DF83939148112</key>
-		<dict>
-			<key>containerPortal</key>
-			<string>1D3393DFDFFF00F04CDA6DF3</string>
-			<key>isa</key>
-			<string>PBXContainerItemProxy</string>
-			<key>proxyType</key>
-			<string>1</string>
-			<key>remoteGlobalIDString</key>
-			<string>59A6A517C248344E43789972</string>
-			<key>remoteInfo</key>
-			<string>CatalogueEditor</string>
-		</dict>
-		<key>15EA9295A599C2D6B7CCD646</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array>
-				<string>B5B2E727A8C90D23680110B5</string>
-			</array>
-			<key>isa</key>
-			<string>PBXSourcesBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>16020BFCDA4491686721448A</key>
-		<dict>
-			<key>fileRef</key>
-			<string>A01BA2E911FCB343C07DAD39</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>1D3393DFDFFF00F04CDA6DF3</key>
-		<dict>
-			<key>attributes</key>
-			<dict>
-				<key>BuildIndependentTargetsInParallel</key>
-				<string>YES</string>
-				<key>LastSwiftUpdateCheck</key>
-				<string>1600</string>
-				<key>LastUpgradeCheck</key>
-				<string>2610</string>
-			</dict>
-			<key>buildConfigurationList</key>
-			<string>9846665B244C4B9A61517302</string>
-			<key>compatibilityVersion</key>
-			<string>Xcode 3.2</string>
-			<key>developmentRegion</key>
-			<string>en</string>
-			<key>hasScannedForEncodings</key>
-			<string>0</string>
-			<key>isa</key>
-			<string>PBXProject</string>
-			<key>knownRegions</key>
-			<array>
-				<string>en</string>
-				<string>Base</string>
-			</array>
-			<key>mainGroup</key>
-			<string>74F580B8BCAC7AE1BA708F7C</string>
-			<key>packageReferences</key>
-			<array>
-				<string>AA0000000000000000000001</string>
-				<string>AA0000000000000000000002</string>
-				<string>657237127B68D0589BA6C34C</string>
-			</array>
-			<key>productRefGroup</key>
-			<string>1EAF7E4DE18E3DAE6C74AAC9</string>
-			<key>projectDirPath</key>
-			<string></string>
-			<key>projectRoot</key>
-			<string></string>
-			<key>targets</key>
-			<array>
-				<string>59A6A517C248344E43789972</string>
-				<string>BDB4B6D0E38E2FEB2917F750</string>
-				<string>78262E2616EA6496F2A11A05</string>
-			</array>
-		</dict>
-		<key>1EAF7E4DE18E3DAE6C74AAC9</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>20B1543CD87D475CBC78AD1B</string>
-				<string>047AF412753DE64D1A1346F2</string>
-				<string>4430CA485A2948687D079B77</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>name</key>
-			<string>Products</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>1F3373787418320EA4A022EF</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>BUNDLE_LOADER</key>
-				<string>$(TEST_HOST)</string>
-				<key>CODE_SIGNING_REQUIRED</key>
-				<string>NO</string>
-				<key>CODE_SIGN_IDENTITY</key>
-				<string>-</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>GENERATE_INFOPLIST_FILE</key>
-				<string>YES</string>
-				<key>MACOSX_DEPLOYMENT_TARGET</key>
-				<string>14.0</string>
-				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>nz.co.intialbuquerque.CatalogueEditorTests</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>SDKROOT</key>
-				<string>macosx</string>
-				<key>SUPPORTED_PLATFORMS</key>
-				<string>macosx</string>
-				<key>SWIFT_VERSION</key>
-				<string>6.0</string>
-				<key>TARGETED_DEVICE_FAMILY</key>
-				<string></string>
-				<key>TEST_HOST</key>
-				<string>$(BUILT_PRODUCTS_DIR)/CatalogueEditor.app/Contents/MacOS/CatalogueEditor</string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Debug</string>
-		</dict>
-		<key>20B1543CD87D475CBC78AD1B</key>
-		<dict>
-			<key>explicitFileType</key>
-			<string>wrapper.application</string>
-			<key>includeInIndex</key>
-			<string>0</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>path</key>
-			<string>CatalogueEditor.app</string>
-			<key>sourceTree</key>
-			<string>BUILT_PRODUCTS_DIR</string>
-		</dict>
-		<key>21B8BE3236AB36D01FBF5AF3</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>EditorLayout.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>264ED09A988065B705F34E20</key>
-		<dict>
-			<key>fileRef</key>
-			<string>791DF0D2BB9C0D5A58110687</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>32DE44C23D14D4BC82BAF21F</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>BUNDLE_LOADER</key>
-				<string>$(TEST_HOST)</string>
-				<key>CODE_SIGNING_REQUIRED</key>
-				<string>NO</string>
-				<key>CODE_SIGN_IDENTITY</key>
-				<string>-</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>GENERATE_INFOPLIST_FILE</key>
-				<string>YES</string>
-				<key>MACOSX_DEPLOYMENT_TARGET</key>
-				<string>14.0</string>
-				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>nz.co.intialbuquerque.CatalogueEditorTests</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>SDKROOT</key>
-				<string>macosx</string>
-				<key>SUPPORTED_PLATFORMS</key>
-				<string>macosx</string>
-				<key>SWIFT_VERSION</key>
-				<string>6.0</string>
-				<key>TARGETED_DEVICE_FAMILY</key>
-				<string></string>
-				<key>TEST_HOST</key>
-				<string>$(BUILT_PRODUCTS_DIR)/CatalogueEditor.app/Contents/MacOS/CatalogueEditor</string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Release</string>
-		</dict>
-		<key>3340E7E52369AC6B3BE30F84</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>ALWAYS_SEARCH_USER_PATHS</key>
-				<string>NO</string>
-				<key>ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS</key>
-				<string>YES</string>
-				<key>CLANG_ANALYZER_NONNULL</key>
-				<string>YES</string>
-				<key>CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION</key>
-				<string>YES_AGGRESSIVE</string>
-				<key>CLANG_CXX_LANGUAGE_STANDARD</key>
-				<string>gnu++14</string>
-				<key>CLANG_CXX_LIBRARY</key>
-				<string>libc++</string>
-				<key>CLANG_ENABLE_MODULES</key>
-				<string>YES</string>
-				<key>CLANG_ENABLE_OBJC_ARC</key>
-				<string>YES</string>
-				<key>CLANG_ENABLE_OBJC_WEAK</key>
-				<string>YES</string>
-				<key>CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING</key>
-				<string>YES</string>
-				<key>CLANG_WARN_BOOL_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_COMMA</key>
-				<string>YES</string>
-				<key>CLANG_WARN_CONSTANT_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS</key>
-				<string>YES</string>
-				<key>CLANG_WARN_DIRECT_OBJC_ISA_USAGE</key>
-				<string>YES_ERROR</string>
-				<key>CLANG_WARN_DOCUMENTATION_COMMENTS</key>
-				<string>YES</string>
-				<key>CLANG_WARN_EMPTY_BODY</key>
-				<string>YES</string>
-				<key>CLANG_WARN_ENUM_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_INFINITE_RECURSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_INT_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_NON_LITERAL_NULL_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF</key>
-				<string>YES</string>
-				<key>CLANG_WARN_OBJC_LITERAL_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_OBJC_ROOT_CLASS</key>
-				<string>YES_ERROR</string>
-				<key>CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER</key>
-				<string>YES</string>
-				<key>CLANG_WARN_RANGE_LOOP_ANALYSIS</key>
-				<string>YES</string>
-				<key>CLANG_WARN_STRICT_PROTOTYPES</key>
-				<string>YES</string>
-				<key>CLANG_WARN_SUSPICIOUS_MOVE</key>
-				<string>YES</string>
-				<key>CLANG_WARN_UNGUARDED_AVAILABILITY</key>
-				<string>YES_AGGRESSIVE</string>
-				<key>CLANG_WARN_UNREACHABLE_CODE</key>
-				<string>YES</string>
-				<key>CLANG_WARN__DUPLICATE_METHOD_MATCH</key>
-				<string>YES</string>
-				<key>COPY_PHASE_STRIP</key>
-				<string>NO</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>DEBUG_INFORMATION_FORMAT</key>
-				<string>dwarf-with-dsym</string>
-				<key>ENABLE_NS_ASSERTIONS</key>
-				<string>NO</string>
-				<key>ENABLE_STRICT_OBJC_MSGSEND</key>
-				<string>YES</string>
-				<key>ENABLE_USER_SCRIPT_SANDBOXING</key>
-				<string>YES</string>
-				<key>GCC_C_LANGUAGE_STANDARD</key>
-				<string>gnu11</string>
-				<key>GCC_NO_COMMON_BLOCKS</key>
-				<string>YES</string>
-				<key>GCC_WARN_64_TO_32_BIT_CONVERSION</key>
-				<string>YES</string>
-				<key>GCC_WARN_ABOUT_RETURN_TYPE</key>
-				<string>YES_ERROR</string>
-				<key>GCC_WARN_UNDECLARED_SELECTOR</key>
-				<string>YES</string>
-				<key>GCC_WARN_UNINITIALIZED_AUTOS</key>
-				<string>YES_AGGRESSIVE</string>
-				<key>GCC_WARN_UNUSED_FUNCTION</key>
-				<string>YES</string>
-				<key>GCC_WARN_UNUSED_VARIABLE</key>
-				<string>YES</string>
-				<key>MTL_ENABLE_DEBUG_INFO</key>
-				<string>NO</string>
-				<key>MTL_FAST_MATH</key>
-				<string>YES</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>STRING_CATALOG_GENERATE_SYMBOLS</key>
-				<string>YES</string>
-				<key>SWIFT_COMPILATION_MODE</key>
-				<string>wholemodule</string>
-				<key>SWIFT_EMIT_LOC_STRINGS</key>
-				<string>YES</string>
-				<key>SWIFT_OPTIMIZATION_LEVEL</key>
-				<string>-O</string>
-				<key>SWIFT_VERSION</key>
-				<string>5.0</string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Release</string>
-		</dict>
-		<key>3470D031916E85148313F362</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array>
-				<string>264ED09A988065B705F34E20</string>
-				<string>9259C8452BDD7F338B28B7A0</string>
-				<string>C4A71E0C5D2F48A19B3C0772</string>
-				<string>B07C79F23F1BB365C0EEFFBE</string>
-				<string>ADCE358E9BDD4BA324F73087</string>
-				<string>16020BFCDA4491686721448A</string>
-				<string>D7E1A40C3B5642A981C0E116</string>
-				<string>D7E1A40C3B5642A981C0E118</string>
-				<string>AF7EF03860A44072C5F3F471</string>
-				<string>CA7A10000000000000000003</string>
-				<string>CA7A10000000000000000006</string>
-				<string>CA7A10000000000000000009</string>
-				<string>CA7A1000000000000000000C</string>
-				<string>CA7A1000000000000000000F</string>
-				<string>CA7A10000000000000000012</string>
-				<string>8ADBF4A5306655F900B20F41</string>
-				<string>CA7A10000000000000000015</string>
-				<string>CA7A1000000000000000001B</string>
-				<string>CA7A1000000000000000001E</string>
-				<string>CA7A10000000000000000021</string>
-				<string>CA7A10000000000000000024</string>
-				<string>CA7A10000000000000000027</string>
-				<string>CA7A1000000000000000002A</string>
-				<string>CA7A1000000000000000002D</string>
-				<string>CA7A10000000000000000030</string>
-				<string>A1C0DE0000000000CA7A1008</string>
-				<string>427F19E65882EA68C6C6B0B6</string>
-				<string>E3C01D365E85295EE1DB4CBC</string>
-				<string>9FBCD80401D74B2453FD524A</string>
-				<string>483EFD56ED838ED53F89F00E</string>
-				<string>9C237A6C650B0B4ABFB615D2</string>
-			</array>
-			<key>isa</key>
-			<string>PBXSourcesBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>379A67A4DBE0673BE86F5BD5</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array>
-				<string>A4579F5824712EB55154CB9C</string>
-			</array>
-			<key>isa</key>
-			<string>PBXFrameworksBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>427F19E65882EA68C6C6B0B6</key>
-		<dict>
-			<key>fileRef</key>
-			<string>D90B10EF78BEEEED358AB658</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>4430CA485A2948687D079B77</key>
-		<dict>
-			<key>explicitFileType</key>
-			<string>wrapper.cfbundle</string>
-			<key>includeInIndex</key>
-			<string>0</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>path</key>
-			<string>CatalogueEditorTests.xctest</string>
-			<key>sourceTree</key>
-			<string>BUILT_PRODUCTS_DIR</string>
-		</dict>
-		<key>483EFD56ED838ED53F89F00E</key>
-		<dict>
-			<key>fileRef</key>
-			<string>A9340D6437D61FE276F0E07C</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>54B1194C63DA68FD324E24A4</key>
-		<dict>
-			<key>buildConfigurations</key>
-			<array>
-				<string>D563EF4568E7161A158C7B57</string>
-				<string>7D46B46FB4FF33E6741A5F1B</string>
-			</array>
-			<key>defaultConfigurationIsVisible</key>
-			<string>0</string>
-			<key>defaultConfigurationName</key>
-			<string>Release</string>
-			<key>isa</key>
-			<string>XCConfigurationList</string>
-		</dict>
-		<key>5706423444FC78CF32466E6E</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array>
-				<string>6DCD0099345F124C7C49EED0</string>
-				<string>A1C0DE0000000000CA7A100B</string>
-			</array>
-			<key>isa</key>
-			<string>PBXResourcesBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>59A07CD9D21AEFD694FBCCA2</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array>
-				<string>AA20000000000000000003AA</string>
-				<string>AA20000000000000000004AA</string>
-				<string>993520DE95024A3F666F3E9E</string>
-				<string>B2C190BEA9AAEE9C45BC3959</string>
-			</array>
-			<key>isa</key>
-			<string>PBXFrameworksBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>59A6A517C248344E43789972</key>
-		<dict>
-			<key>buildConfigurationList</key>
-			<string>70E77FAB5437F8D15DB804AA</string>
-			<key>buildPhases</key>
-			<array>
-				<string>3470D031916E85148313F362</string>
-				<string>59A07CD9D21AEFD694FBCCA2</string>
-				<string>5706423444FC78CF32466E6E</string>
-			</array>
-			<key>buildRules</key>
-			<array/>
-			<key>dependencies</key>
-			<array/>
-			<key>isa</key>
-			<string>PBXNativeTarget</string>
-			<key>name</key>
-			<string>CatalogueEditor</string>
-			<key>packageProductDependencies</key>
-			<array>
-				<string>AA10000000000000000003AA</string>
-				<string>AA10000000000000000004AA</string>
-				<string>A99949573DBF46AF74F6D6F3</string>
-			</array>
-			<key>productName</key>
-			<string>CatalogueEditor</string>
-			<key>productReference</key>
-			<string>20B1543CD87D475CBC78AD1B</string>
-			<key>productType</key>
-			<string>com.apple.product-type.application</string>
-		</dict>
-		<key>5E12BAA997F082B29A294ACA</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>EditorUITests.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>657237127B68D0589BA6C34C</key>
-		<dict>
-			<key>isa</key>
-			<string>XCRemoteSwiftPackageReference</string>
-			<key>repositoryURL</key>
-			<string>https://github.com/intiMRA/Desing-Library-SPM</string>
-			<key>requirement</key>
-			<dict>
-				<key>branch</key>
-				<string>foraging-app</string>
-				<key>kind</key>
-				<string>branch</string>
-			</dict>
-		</dict>
-		<key>6B041368BA457787D2DE937A</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>CatalogueStoreTests.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>6BDBC513CB04CB9AE280E8C9</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>CautionPalette.swift</string>
-			<key>path</key>
-			<string>CautionPalette.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>6DCD0099345F124C7C49EED0</key>
-		<dict>
-			<key>fileRef</key>
-			<string>04B19F5173E05C2042951736</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>700A9389B975D4F187041D41</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
-				<string>AppIcon</string>
-				<key>ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME</key>
-				<string>AccentColor</string>
-				<key>CODE_SIGNING_ALLOWED</key>
-				<string>YES</string>
-				<key>CODE_SIGNING_REQUIRED</key>
-				<string>NO</string>
-				<key>CODE_SIGN_ENTITLEMENTS</key>
-				<string></string>
-				<key>CODE_SIGN_IDENTITY</key>
-				<string>-</string>
-				<key>COMBINE_HIDPI_IMAGES</key>
-				<string>YES</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>ENABLE_APP_SANDBOX</key>
-				<string>NO</string>
-				<key>ENABLE_HARDENED_RUNTIME</key>
-				<string>YES</string>
-				<key>GENERATE_INFOPLIST_FILE</key>
-				<string>YES</string>
-				<key>INFOPLIST_KEY_LSApplicationCategoryType</key>
-				<string>public.app-category.developer-tools</string>
-				<key>INFOPLIST_KEY_NSHumanReadableCopyright</key>
-				<string></string>
-				<key>LD_RUNPATH_SEARCH_PATHS</key>
-				<array>
-					<string>$(inherited)</string>
-					<string>@executable_path/../Frameworks</string>
-				</array>
-				<key>MACOSX_DEPLOYMENT_TARGET</key>
-				<string>14.0</string>
-				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>nz.co.intialbuquerque.CatalogueEditor</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>SDKROOT</key>
-				<string>macosx</string>
-				<key>SUPPORTED_PLATFORMS</key>
-				<string>macosx</string>
-				<key>SWIFT_VERSION</key>
-				<string>6.0</string>
-				<key>TARGETED_DEVICE_FAMILY</key>
-				<string></string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Debug</string>
-		</dict>
-		<key>70E77FAB5437F8D15DB804AA</key>
-		<dict>
-			<key>buildConfigurations</key>
-			<array>
-				<string>CE3F0ACF060C3A3CB4CC4576</string>
-				<string>700A9389B975D4F187041D41</string>
-			</array>
-			<key>defaultConfigurationIsVisible</key>
-			<string>0</string>
-			<key>defaultConfigurationName</key>
-			<string>Release</string>
-			<key>isa</key>
-			<string>XCConfigurationList</string>
-		</dict>
-		<key>711F335DDFF6CDD5644F0103</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>08C28C6DA10AE33F73F5B94C</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>name</key>
-			<string>OS X</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>742697A39C4A61E814C14BA4</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>8ADBF4A3306655F900B20F41</string>
-				<string>9F8CC792C3B5AB840AEDE328</string>
-				<string>A9340D6437D61FE276F0E07C</string>
-				<string>CA7A10000000000000000001</string>
-				<string>CA7A10000000000000000004</string>
-				<string>CA7A10000000000000000007</string>
-				<string>CA7A1000000000000000000A</string>
-				<string>CA7A1000000000000000000D</string>
-				<string>CA7A10000000000000000010</string>
-				<string>CA7A10000000000000000013</string>
-				<string>CA7A10000000000000000019</string>
-				<string>CA7A1000000000000000001C</string>
-				<string>CA7A1000000000000000001F</string>
-				<string>CA7A10000000000000000022</string>
-				<string>CA7A10000000000000000025</string>
-				<string>CA7A10000000000000000028</string>
-				<string>CA7A1000000000000000002B</string>
-				<string>CA7A1000000000000000002E</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>path</key>
-			<string>Model</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>74F580B8BCAC7AE1BA708F7C</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>742697A39C4A61E814C14BA4</string>
-				<string>A6762F76BD7B3B49B0EDB6CF</string>
-				<string>89A81489E415CD72F663CA81</string>
-				<string>A1702A9F428559A610CBD60E</string>
-				<string>84BF8D98239583AA755112F6</string>
-				<string>EDAA54BA5FF98C3FFF333A66</string>
-				<string>1EAF7E4DE18E3DAE6C74AAC9</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>78262E2616EA6496F2A11A05</key>
-		<dict>
-			<key>buildConfigurationList</key>
-			<string>A6D544791DD55F7F47046D5A</string>
-			<key>buildPhases</key>
-			<array>
-				<string>15EA9295A599C2D6B7CCD646</string>
-				<string>379A67A4DBE0673BE86F5BD5</string>
-				<string>FBAD43CA588B132AC288E66E</string>
-			</array>
-			<key>buildRules</key>
-			<array/>
-			<key>dependencies</key>
-			<array>
-				<string>9C80D7806298FB436622B1B6</string>
-			</array>
-			<key>isa</key>
-			<string>PBXNativeTarget</string>
-			<key>name</key>
-			<string>CatalogueEditorTests</string>
-			<key>productName</key>
-			<string>CatalogueEditorTests</string>
-			<key>productReference</key>
-			<string>4430CA485A2948687D079B77</string>
-			<key>productType</key>
-			<string>com.apple.product-type.bundle.unit-test</string>
-		</dict>
-		<key>791DF0D2BB9C0D5A58110687</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>CatalogueEditorApp.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>7B432E867DB0ED01A38C768B</key>
-		<dict>
-			<key>fileRef</key>
-			<string>08C28C6DA10AE33F73F5B94C</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>7D46B46FB4FF33E6741A5F1B</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>CODE_SIGNING_REQUIRED</key>
-				<string>NO</string>
-				<key>CODE_SIGN_IDENTITY</key>
-				<string>-</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>GENERATE_INFOPLIST_FILE</key>
-				<string>YES</string>
-				<key>MACOSX_DEPLOYMENT_TARGET</key>
-				<string>14.0</string>
-				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>nz.co.intialbuquerque.CatalogueEditorUITests</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>SDKROOT</key>
-				<string>macosx</string>
-				<key>SUPPORTED_PLATFORMS</key>
-				<string>macosx</string>
-				<key>SWIFT_VERSION</key>
-				<string>6.0</string>
-				<key>TARGETED_DEVICE_FAMILY</key>
-				<string></string>
-				<key>TEST_TARGET_NAME</key>
-				<string>CatalogueEditor</string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Debug</string>
-		</dict>
-		<key>84BF8D98239583AA755112F6</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>5E12BAA997F082B29A294ACA</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>path</key>
-			<string>CatalogueEditorUITests</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>85BFC4E628BC358C20BD2F71</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>ALWAYS_SEARCH_USER_PATHS</key>
-				<string>NO</string>
-				<key>ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS</key>
-				<string>YES</string>
-				<key>CLANG_ANALYZER_NONNULL</key>
-				<string>YES</string>
-				<key>CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION</key>
-				<string>YES_AGGRESSIVE</string>
-				<key>CLANG_CXX_LANGUAGE_STANDARD</key>
-				<string>gnu++14</string>
-				<key>CLANG_CXX_LIBRARY</key>
-				<string>libc++</string>
-				<key>CLANG_ENABLE_MODULES</key>
-				<string>YES</string>
-				<key>CLANG_ENABLE_OBJC_ARC</key>
-				<string>YES</string>
-				<key>CLANG_ENABLE_OBJC_WEAK</key>
-				<string>YES</string>
-				<key>CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING</key>
-				<string>YES</string>
-				<key>CLANG_WARN_BOOL_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_COMMA</key>
-				<string>YES</string>
-				<key>CLANG_WARN_CONSTANT_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS</key>
-				<string>YES</string>
-				<key>CLANG_WARN_DIRECT_OBJC_ISA_USAGE</key>
-				<string>YES_ERROR</string>
-				<key>CLANG_WARN_DOCUMENTATION_COMMENTS</key>
-				<string>YES</string>
-				<key>CLANG_WARN_EMPTY_BODY</key>
-				<string>YES</string>
-				<key>CLANG_WARN_ENUM_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_INFINITE_RECURSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_INT_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_NON_LITERAL_NULL_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF</key>
-				<string>YES</string>
-				<key>CLANG_WARN_OBJC_LITERAL_CONVERSION</key>
-				<string>YES</string>
-				<key>CLANG_WARN_OBJC_ROOT_CLASS</key>
-				<string>YES_ERROR</string>
-				<key>CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER</key>
-				<string>YES</string>
-				<key>CLANG_WARN_RANGE_LOOP_ANALYSIS</key>
-				<string>YES</string>
-				<key>CLANG_WARN_STRICT_PROTOTYPES</key>
-				<string>YES</string>
-				<key>CLANG_WARN_SUSPICIOUS_MOVE</key>
-				<string>YES</string>
-				<key>CLANG_WARN_UNGUARDED_AVAILABILITY</key>
-				<string>YES_AGGRESSIVE</string>
-				<key>CLANG_WARN_UNREACHABLE_CODE</key>
-				<string>YES</string>
-				<key>CLANG_WARN__DUPLICATE_METHOD_MATCH</key>
-				<string>YES</string>
-				<key>COPY_PHASE_STRIP</key>
-				<string>NO</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>DEBUG_INFORMATION_FORMAT</key>
-				<string>dwarf</string>
-				<key>ENABLE_STRICT_OBJC_MSGSEND</key>
-				<string>YES</string>
-				<key>ENABLE_TESTABILITY</key>
-				<string>YES</string>
-				<key>ENABLE_USER_SCRIPT_SANDBOXING</key>
-				<string>YES</string>
-				<key>GCC_C_LANGUAGE_STANDARD</key>
-				<string>gnu11</string>
-				<key>GCC_DYNAMIC_NO_PIC</key>
-				<string>NO</string>
-				<key>GCC_NO_COMMON_BLOCKS</key>
-				<string>YES</string>
-				<key>GCC_OPTIMIZATION_LEVEL</key>
-				<string>0</string>
-				<key>GCC_PREPROCESSOR_DEFINITIONS</key>
-				<array>
-					<string>DEBUG=1</string>
-					<string>$(inherited)</string>
-				</array>
-				<key>GCC_WARN_64_TO_32_BIT_CONVERSION</key>
-				<string>YES</string>
-				<key>GCC_WARN_ABOUT_RETURN_TYPE</key>
-				<string>YES_ERROR</string>
-				<key>GCC_WARN_UNDECLARED_SELECTOR</key>
-				<string>YES</string>
-				<key>GCC_WARN_UNINITIALIZED_AUTOS</key>
-				<string>YES_AGGRESSIVE</string>
-				<key>GCC_WARN_UNUSED_FUNCTION</key>
-				<string>YES</string>
-				<key>GCC_WARN_UNUSED_VARIABLE</key>
-				<string>YES</string>
-				<key>MTL_ENABLE_DEBUG_INFO</key>
-				<string>INCLUDE_SOURCE</string>
-				<key>MTL_FAST_MATH</key>
-				<string>YES</string>
-				<key>ONLY_ACTIVE_ARCH</key>
-				<string>YES</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>STRING_CATALOG_GENERATE_SYMBOLS</key>
-				<string>YES</string>
-				<key>SWIFT_ACTIVE_COMPILATION_CONDITIONS</key>
-				<string>DEBUG</string>
-				<key>SWIFT_EMIT_LOC_STRINGS</key>
-				<string>YES</string>
-				<key>SWIFT_OPTIMIZATION_LEVEL</key>
-				<string>-Onone</string>
-				<key>SWIFT_VERSION</key>
-				<string>5.0</string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Debug</string>
-		</dict>
-		<key>89A81489E415CD72F663CA81</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>791DF0D2BB9C0D5A58110687</string>
-				<string>C4A71E0B5D2F48A19B3C0771</string>
-				<string>A1001C8B591D460EC849D511</string>
-				<string>F493CBE757E2E16D66F2DB00</string>
-				<string>21B8BE3236AB36D01FBF5AF3</string>
-				<string>E230F2A934A37C1CF47C7C24</string>
-				<string>A01BA2E911FCB343C07DAD39</string>
-				<string>B9A08516B887C616C0C2D6B0</string>
-				<string>D7E1A40C3B5642A981C0E115</string>
-				<string>D7E1A40C3B5642A981C0E117</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>path</key>
-			<string>CatalogueEditor</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>8ADBF4A3306655F900B20F41</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>String+Separators.swift</string>
-			<key>path</key>
-			<string>String+Separators.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>8ADBF4A5306655F900B20F41</key>
-		<dict>
-			<key>fileRef</key>
-			<string>8ADBF4A3306655F900B20F41</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>9259C8452BDD7F338B28B7A0</key>
-		<dict>
-			<key>fileRef</key>
-			<string>A1001C8B591D460EC849D511</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>9846665B244C4B9A61517302</key>
-		<dict>
-			<key>buildConfigurations</key>
-			<array>
-				<string>85BFC4E628BC358C20BD2F71</string>
-				<string>3340E7E52369AC6B3BE30F84</string>
-			</array>
-			<key>defaultConfigurationIsVisible</key>
-			<string>0</string>
-			<key>defaultConfigurationName</key>
-			<string>Release</string>
-			<key>isa</key>
-			<string>XCConfigurationList</string>
-		</dict>
-		<key>993520DE95024A3F666F3E9E</key>
-		<dict>
-			<key>fileRef</key>
-			<string>08C28C6DA10AE33F73F5B94C</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>9C237A6C650B0B4ABFB615D2</key>
-		<dict>
-			<key>fileRef</key>
-			<string>9F8CC792C3B5AB840AEDE328</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>9C80D7806298FB436622B1B6</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXTargetDependency</string>
-			<key>name</key>
-			<string>CatalogueEditor</string>
-			<key>target</key>
-			<string>59A6A517C248344E43789972</string>
-			<key>targetProxy</key>
-			<string>B7CFF9DB2E01505EEB9828A6</string>
-		</dict>
-		<key>9F8CC792C3B5AB840AEDE328</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>SpeciesUse.swift</string>
-			<key>path</key>
-			<string>SpeciesUse.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>9FBCD80401D74B2453FD524A</key>
-		<dict>
-			<key>fileRef</key>
-			<string>21B8BE3236AB36D01FBF5AF3</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>A01BA2E911FCB343C07DAD39</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>PhotoSectionView.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>A1001C8B591D460EC849D511</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>CatalogueStore.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>A1702A9F428559A610CBD60E</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>6B041368BA457787D2DE937A</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>path</key>
-			<string>CatalogueEditorTests</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>A1C0DE0000000000CA7A1006</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>CatalogueArtwork.swift</string>
-			<key>path</key>
-			<string>CatalogueArtwork.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>A1C0DE0000000000CA7A1008</key>
-		<dict>
-			<key>fileRef</key>
-			<string>A1C0DE0000000000CA7A1006</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>A1C0DE0000000000CA7A1009</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>folder.assetcatalog</string>
-			<key>name</key>
-			<string>Catalogue.xcassets</string>
-			<key>path</key>
-			<string>Catalogue.xcassets</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>A1C0DE0000000000CA7A100B</key>
-		<dict>
-			<key>fileRef</key>
-			<string>A1C0DE0000000000CA7A1009</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>A4579F5824712EB55154CB9C</key>
-		<dict>
-			<key>fileRef</key>
-			<string>08C28C6DA10AE33F73F5B94C</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>A6762F76BD7B3B49B0EDB6CF</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>04B19F5173E05C2042951736</string>
-				<string>6BDBC513CB04CB9AE280E8C9</string>
-				<string>A1C0DE0000000000CA7A1006</string>
-				<string>A1C0DE0000000000CA7A1009</string>
-				<string>D90B10EF78BEEEED358AB658</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>path</key>
-			<string>Shared</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>A6986FDFCA9F157ECB23F5C3</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array>
-				<string>7B432E867DB0ED01A38C768B</string>
-			</array>
-			<key>isa</key>
-			<string>PBXFrameworksBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>A6D544791DD55F7F47046D5A</key>
-		<dict>
-			<key>buildConfigurations</key>
-			<array>
-				<string>32DE44C23D14D4BC82BAF21F</string>
-				<string>1F3373787418320EA4A022EF</string>
-			</array>
-			<key>defaultConfigurationIsVisible</key>
-			<string>0</string>
-			<key>defaultConfigurationName</key>
-			<string>Release</string>
-			<key>isa</key>
-			<string>XCConfigurationList</string>
-		</dict>
-		<key>A9340D6437D61FE276F0E07C</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>Association.swift</string>
-			<key>path</key>
-			<string>Association.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>A99949573DBF46AF74F6D6F3</key>
-		<dict>
-			<key>isa</key>
-			<string>XCSwiftPackageProductDependency</string>
-			<key>package</key>
-			<string>657237127B68D0589BA6C34C</string>
-			<key>productName</key>
-			<string>DesignLibrary</string>
-		</dict>
-		<key>AA0000000000000000000001</key>
-		<dict>
-			<key>isa</key>
-			<string>XCRemoteSwiftPackageReference</string>
-			<key>repositoryURL</key>
-			<string>https://github.com/pointfreeco/swift-dependencies</string>
-			<key>requirement</key>
-			<dict>
-				<key>kind</key>
-				<string>upToNextMajorVersion</string>
-				<key>minimumVersion</key>
-				<string>1.17.1</string>
-			</dict>
-		</dict>
-		<key>AA0000000000000000000002</key>
-		<dict>
-			<key>isa</key>
-			<string>XCRemoteSwiftPackageReference</string>
-			<key>repositoryURL</key>
-			<string>https://github.com/pointfreeco/swift-navigation</string>
-			<key>requirement</key>
-			<dict>
-				<key>kind</key>
-				<string>exactVersion</string>
-				<key>version</key>
-				<string>2.7.0</string>
-			</dict>
-		</dict>
-		<key>AA10000000000000000003AA</key>
-		<dict>
-			<key>isa</key>
-			<string>XCSwiftPackageProductDependency</string>
-			<key>package</key>
-			<string>AA0000000000000000000001</string>
-			<key>productName</key>
-			<string>Dependencies</string>
-		</dict>
-		<key>AA10000000000000000004AA</key>
-		<dict>
-			<key>isa</key>
-			<string>XCSwiftPackageProductDependency</string>
-			<key>package</key>
-			<string>AA0000000000000000000002</string>
-			<key>productName</key>
-			<string>SwiftUINavigation</string>
-		</dict>
-		<key>AA20000000000000000003AA</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-			<key>productRef</key>
-			<string>AA10000000000000000003AA</string>
-		</dict>
-		<key>AA20000000000000000004AA</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-			<key>productRef</key>
-			<string>AA10000000000000000004AA</string>
-		</dict>
-		<key>ADCE358E9BDD4BA324F73087</key>
-		<dict>
-			<key>fileRef</key>
-			<string>B9A08516B887C616C0C2D6B0</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>AF7EF03860A44072C5F3F471</key>
-		<dict>
-			<key>fileRef</key>
-			<string>F493CBE757E2E16D66F2DB00</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>B07C79F23F1BB365C0EEFFBE</key>
-		<dict>
-			<key>fileRef</key>
-			<string>E230F2A934A37C1CF47C7C24</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>B2C190BEA9AAEE9C45BC3959</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-			<key>productRef</key>
-			<string>A99949573DBF46AF74F6D6F3</string>
-		</dict>
-		<key>B5B2E727A8C90D23680110B5</key>
-		<dict>
-			<key>fileRef</key>
-			<string>6B041368BA457787D2DE937A</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>B7CFF9DB2E01505EEB9828A6</key>
-		<dict>
-			<key>containerPortal</key>
-			<string>1D3393DFDFFF00F04CDA6DF3</string>
-			<key>isa</key>
-			<string>PBXContainerItemProxy</string>
-			<key>proxyType</key>
-			<string>1</string>
-			<key>remoteGlobalIDString</key>
-			<string>59A6A517C248344E43789972</string>
-			<key>remoteInfo</key>
-			<string>CatalogueEditor</string>
-		</dict>
-		<key>B9A08516B887C616C0C2D6B0</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>SpeciesEditorView.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>B9DCD60C02FAA1D766CB761D</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array>
-				<string>07A7F205698F30A7C79C9D9B</string>
-			</array>
-			<key>isa</key>
-			<string>PBXSourcesBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-		<key>BDB4B6D0E38E2FEB2917F750</key>
-		<dict>
-			<key>buildConfigurationList</key>
-			<string>54B1194C63DA68FD324E24A4</string>
-			<key>buildPhases</key>
-			<array>
-				<string>B9DCD60C02FAA1D766CB761D</string>
-				<string>A6986FDFCA9F157ECB23F5C3</string>
-				<string>01278F56014EF705D13C52BF</string>
-			</array>
-			<key>buildRules</key>
-			<array/>
-			<key>dependencies</key>
-			<array>
-				<string>F875C5AC2E620CEB3DC5C06B</string>
-			</array>
-			<key>isa</key>
-			<string>PBXNativeTarget</string>
-			<key>name</key>
-			<string>CatalogueEditorUITests</string>
-			<key>productName</key>
-			<string>CatalogueEditorUITests</string>
-			<key>productReference</key>
-			<string>047AF412753DE64D1A1346F2</string>
-			<key>productType</key>
-			<string>com.apple.product-type.bundle.ui-testing</string>
-		</dict>
-		<key>C4A71E0B5D2F48A19B3C0771</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>CatalogueMerge.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>C4A71E0C5D2F48A19B3C0772</key>
-		<dict>
-			<key>fileRef</key>
-			<string>C4A71E0B5D2F48A19B3C0771</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000001</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>CatalogueFile.swift</string>
-			<key>path</key>
-			<string>CatalogueFile.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000003</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000001</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000004</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>CatalogueLocator.swift</string>
-			<key>path</key>
-			<string>CatalogueLocator.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000006</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000004</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000007</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>CautionLevel.swift</string>
-			<key>path</key>
-			<string>CautionLevel.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000009</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000007</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A1000000000000000000A</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>ForageGroup.swift</string>
-			<key>path</key>
-			<string>ForageGroup.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A1000000000000000000C</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000000A</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A1000000000000000000D</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>ForageMonth.swift</string>
-			<key>path</key>
-			<string>ForageMonth.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A1000000000000000000F</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000000D</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000010</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>ForageSpecies.swift</string>
-			<key>path</key>
-			<string>ForageSpecies.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000012</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000010</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000013</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>Habitat.swift</string>
-			<key>path</key>
-			<string>Habitat.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000015</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000013</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000019</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>PhotoAudit.swift</string>
-			<key>path</key>
-			<string>PhotoAudit.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A1000000000000000001B</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000019</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A1000000000000000001C</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>PhotoImporter.swift</string>
-			<key>path</key>
-			<string>PhotoImporter.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A1000000000000000001E</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000001C</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A1000000000000000001F</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>Recipe.swift</string>
-			<key>path</key>
-			<string>Recipe.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000021</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000001F</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000022</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>SourcedText.swift</string>
-			<key>path</key>
-			<string>SourcedText.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000024</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000022</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000025</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>SpeciesIDGenerator.swift</string>
-			<key>path</key>
-			<string>SpeciesIDGenerator.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000027</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000025</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A10000000000000000028</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>SpeciesPhoto.swift</string>
-			<key>path</key>
-			<string>SpeciesPhoto.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A1000000000000000002A</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000028</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A1000000000000000002B</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>SpeciesValidation.swift</string>
-			<key>path</key>
-			<string>SpeciesValidation.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A1000000000000000002D</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000002B</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CA7A1000000000000000002E</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>SpeciesID.swift</string>
-			<key>path</key>
-			<string>Generated/SpeciesID.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>CA7A10000000000000000030</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000002E</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>CE3F0ACF060C3A3CB4CC4576</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
-				<string>AppIcon</string>
-				<key>ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME</key>
-				<string>AccentColor</string>
-				<key>CODE_SIGNING_ALLOWED</key>
-				<string>YES</string>
-				<key>CODE_SIGNING_REQUIRED</key>
-				<string>NO</string>
-				<key>CODE_SIGN_ENTITLEMENTS</key>
-				<string></string>
-				<key>CODE_SIGN_IDENTITY</key>
-				<string>-</string>
-				<key>COMBINE_HIDPI_IMAGES</key>
-				<string>YES</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>ENABLE_APP_SANDBOX</key>
-				<string>NO</string>
-				<key>ENABLE_HARDENED_RUNTIME</key>
-				<string>YES</string>
-				<key>GENERATE_INFOPLIST_FILE</key>
-				<string>YES</string>
-				<key>INFOPLIST_KEY_LSApplicationCategoryType</key>
-				<string>public.app-category.developer-tools</string>
-				<key>INFOPLIST_KEY_NSHumanReadableCopyright</key>
-				<string></string>
-				<key>LD_RUNPATH_SEARCH_PATHS</key>
-				<array>
-					<string>$(inherited)</string>
-					<string>@executable_path/../Frameworks</string>
-				</array>
-				<key>MACOSX_DEPLOYMENT_TARGET</key>
-				<string>14.0</string>
-				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>nz.co.intialbuquerque.CatalogueEditor</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>SDKROOT</key>
-				<string>macosx</string>
-				<key>SUPPORTED_PLATFORMS</key>
-				<string>macosx</string>
-				<key>SWIFT_VERSION</key>
-				<string>6.0</string>
-				<key>TARGETED_DEVICE_FAMILY</key>
-				<string></string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Release</string>
-		</dict>
-		<key>D563EF4568E7161A158C7B57</key>
-		<dict>
-			<key>buildSettings</key>
-			<dict>
-				<key>CODE_SIGNING_REQUIRED</key>
-				<string>NO</string>
-				<key>CODE_SIGN_IDENTITY</key>
-				<string>-</string>
-				<key>DEAD_CODE_STRIPPING</key>
-				<string>YES</string>
-				<key>GENERATE_INFOPLIST_FILE</key>
-				<string>YES</string>
-				<key>MACOSX_DEPLOYMENT_TARGET</key>
-				<string>14.0</string>
-				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
-				<string>nz.co.intialbuquerque.CatalogueEditorUITests</string>
-				<key>PRODUCT_NAME</key>
-				<string>$(TARGET_NAME)</string>
-				<key>SDKROOT</key>
-				<string>macosx</string>
-				<key>SUPPORTED_PLATFORMS</key>
-				<string>macosx</string>
-				<key>SWIFT_VERSION</key>
-				<string>6.0</string>
-				<key>TARGETED_DEVICE_FAMILY</key>
-				<string></string>
-				<key>TEST_TARGET_NAME</key>
-				<string>CatalogueEditor</string>
-			</dict>
-			<key>isa</key>
-			<string>XCBuildConfiguration</string>
-			<key>name</key>
-			<string>Release</string>
-		</dict>
-		<key>D7E1A40C3B5642A981C0E115</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>StagedPhotos.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>D7E1A40C3B5642A981C0E116</key>
-		<dict>
-			<key>fileRef</key>
-			<string>D7E1A40C3B5642A981C0E115</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>D7E1A40C3B5642A981C0E117</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>PhotoFetcher.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>D7E1A40C3B5642A981C0E118</key>
-		<dict>
-			<key>fileRef</key>
-			<string>D7E1A40C3B5642A981C0E117</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>D90B10EF78BEEEED358AB658</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>name</key>
-			<string>Layout.swift</string>
-			<key>path</key>
-			<string>Layout.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>E230F2A934A37C1CF47C7C24</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>EditorRootView.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>E3C01D365E85295EE1DB4CBC</key>
-		<dict>
-			<key>fileRef</key>
-			<string>6BDBC513CB04CB9AE280E8C9</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>EDAA54BA5FF98C3FFF333A66</key>
-		<dict>
-			<key>children</key>
-			<array>
-				<string>711F335DDFF6CDD5644F0103</string>
-			</array>
-			<key>isa</key>
-			<string>PBXGroup</string>
-			<key>name</key>
-			<string>Frameworks</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>F493CBE757E2E16D66F2DB00</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>EditorFields.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>F875C5AC2E620CEB3DC5C06B</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXTargetDependency</string>
-			<key>name</key>
-			<string>CatalogueEditor</string>
-			<key>target</key>
-			<string>59A6A517C248344E43789972</string>
-			<key>targetProxy</key>
-			<string>0D483DA6766DF83939148112</string>
-		</dict>
-		<key>FBAD43CA588B132AC288E66E</key>
-		<dict>
-			<key>buildActionMask</key>
-			<string>2147483647</string>
-			<key>files</key>
-			<array/>
-			<key>isa</key>
-			<string>PBXResourcesBuildPhase</string>
-			<key>runOnlyForDeploymentPostprocessing</key>
-			<string>0</string>
-		</dict>
-	</dict>
-	<key>rootObject</key>
-	<string>1D3393DFDFFF00F04CDA6DF3</string>
-</dict>
-</plist>
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07A7F205698F30A7C79C9D9B /* EditorUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E12BAA997F082B29A294ACA /* EditorUITests.swift */; };
+		16020BFCDA4491686721448A /* PhotoSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01BA2E911FCB343C07DAD39 /* PhotoSectionView.swift */; };
+		264ED09A988065B705F34E20 /* CatalogueEditorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 791DF0D2BB9C0D5A58110687 /* CatalogueEditorApp.swift */; };
+		427F19E65882EA68C6C6B0B6 /* Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90B10EF78BEEEED358AB658 /* Layout.swift */; };
+		483EFD56ED838ED53F89F00E /* Association.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9340D6437D61FE276F0E07C /* Association.swift */; };
+		6DCD0099345F124C7C49EED0 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04B19F5173E05C2042951736 /* Colors.xcassets */; };
+		7A1F43DD86F2ECC3331496DD /* EditorSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57F72C4F396E43A99076FC2 /* EditorSessionTests.swift */; };
+		7B432E867DB0ED01A38C768B /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 08C28C6DA10AE33F73F5B94C /* Cocoa.framework */; };
+		7DF010F555D9BE2DE391B179 /* EditorSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F50030490870E5DF340175D /* EditorSession.swift */; };
+		82BBF6A8EFD9D3BF9E497267 /* CatalogueLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BB2475DE463EBD1153DA24F /* CatalogueLayout.swift */; };
+		8393616B3B3FF02255978BCA /* CatalogueSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8186DA6996AAD668AC17090 /* CatalogueSheets.swift */; };
+		8ADBF4A5306655F900B20F41 /* String+Separators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ADBF4A3306655F900B20F41 /* String+Separators.swift */; };
+		9259C8452BDD7F338B28B7A0 /* CatalogueStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1001C8B591D460EC849D511 /* CatalogueStore.swift */; };
+		993520DE95024A3F666F3E9E /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 08C28C6DA10AE33F73F5B94C /* Cocoa.framework */; };
+		9C237A6C650B0B4ABFB615D2 /* SpeciesUse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F8CC792C3B5AB840AEDE328 /* SpeciesUse.swift */; };
+		9D7B4EC5F12DB1751053CF17 /* CatalogueReferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5DBF7C9DF9BDD3DB07BBAEB /* CatalogueReferences.swift */; };
+		9FBCD80401D74B2453FD524A /* EditorLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B8BE3236AB36D01FBF5AF3 /* EditorLayout.swift */; };
+		A1C0DE0000000000CA7A1008 /* CatalogueArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE0000000000CA7A1006 /* CatalogueArtwork.swift */; };
+		A1C0DE0000000000CA7A100B /* Catalogue.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE0000000000CA7A1009 /* Catalogue.xcassets */; };
+		A4579F5824712EB55154CB9C /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 08C28C6DA10AE33F73F5B94C /* Cocoa.framework */; };
+		AA20000000000000000003AA /* Dependencies in Frameworks */ = {isa = PBXBuildFile; productRef = AA10000000000000000003AA /* Dependencies */; };
+		AA20000000000000000004AA /* SwiftUINavigation in Frameworks */ = {isa = PBXBuildFile; productRef = AA10000000000000000004AA /* SwiftUINavigation */; };
+		ADCE358E9BDD4BA324F73087 /* SpeciesEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A08516B887C616C0C2D6B0 /* SpeciesEditorView.swift */; };
+		AF7EF03860A44072C5F3F471 /* EditorFields.swift in Sources */ = {isa = PBXBuildFile; fileRef = F493CBE757E2E16D66F2DB00 /* EditorFields.swift */; };
+		B07C79F23F1BB365C0EEFFBE /* EditorRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E230F2A934A37C1CF47C7C24 /* EditorRootView.swift */; };
+		B2C190BEA9AAEE9C45BC3959 /* DesignLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = A99949573DBF46AF74F6D6F3 /* DesignLibrary */; };
+		B5B2E727A8C90D23680110B5 /* CatalogueStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B041368BA457787D2DE937A /* CatalogueStoreTests.swift */; };
+		C4A71E0C5D2F48A19B3C0772 /* CatalogueMerge.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A71E0B5D2F48A19B3C0771 /* CatalogueMerge.swift */; };
+		CA7A10000000000000000003 /* CatalogueFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000001 /* CatalogueFile.swift */; };
+		CA7A10000000000000000006 /* CatalogueLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000004 /* CatalogueLocator.swift */; };
+		CA7A10000000000000000009 /* CautionLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000007 /* CautionLevel.swift */; };
+		CA7A1000000000000000000C /* ForageGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A1000000000000000000A /* ForageGroup.swift */; };
+		CA7A1000000000000000000F /* ForageMonth.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A1000000000000000000D /* ForageMonth.swift */; };
+		CA7A10000000000000000012 /* ForageSpecies.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000010 /* ForageSpecies.swift */; };
+		CA7A10000000000000000015 /* Habitat.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000013 /* Habitat.swift */; };
+		CA7A1000000000000000001B /* PhotoAudit.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000019 /* PhotoAudit.swift */; };
+		CA7A1000000000000000001E /* PhotoImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A1000000000000000001C /* PhotoImporter.swift */; };
+		CA7A10000000000000000021 /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A1000000000000000001F /* Recipe.swift */; };
+		CA7A10000000000000000024 /* SourcedText.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000022 /* SourcedText.swift */; };
+		CA7A10000000000000000027 /* SpeciesIDGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000025 /* SpeciesIDGenerator.swift */; };
+		CA7A1000000000000000002A /* SpeciesPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A10000000000000000028 /* SpeciesPhoto.swift */; };
+		CA7A1000000000000000002D /* SpeciesValidation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A1000000000000000002B /* SpeciesValidation.swift */; };
+		CCE9767E404E8F844415CCC6 /* AppExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93052B5FD38988D832A52ACA /* AppExport.swift */; };
+		D0276861C97D8ECD5B7E2EB3 /* CatalogueLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 013C1ADCD378303A6297294B /* CatalogueLibrary.swift */; };
+		D3824CA9A040531E1A09FE48 /* CatalogueSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEE4769D17E5BB94A6FE2305 /* CatalogueSettings.swift */; };
+		D7E1A40C3B5642A981C0E116 /* StagedPhotos.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7E1A40C3B5642A981C0E115 /* StagedPhotos.swift */; };
+		D7E1A40C3B5642A981C0E118 /* PhotoFetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7E1A40C3B5642A981C0E117 /* PhotoFetcher.swift */; };
+		DDAE2C3571322ABFC5F08057 /* PublicSources.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C341E69D409702EF174F3C8 /* PublicSources.swift */; };
+		E3C01D365E85295EE1DB4CBC /* CautionPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BDBC513CB04CB9AE280E8C9 /* CautionPalette.swift */; };
+		EFF3D23385887B8CCF2B7403 /* AppTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 647B0F30C070373A493179CA /* AppTarget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0D483DA6766DF83939148112 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D3393DFDFFF00F04CDA6DF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 59A6A517C248344E43789972;
+			remoteInfo = CatalogueEditor;
+		};
+		B7CFF9DB2E01505EEB9828A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D3393DFDFFF00F04CDA6DF3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 59A6A517C248344E43789972;
+			remoteInfo = CatalogueEditor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		013C1ADCD378303A6297294B /* CatalogueLibrary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueLibrary.swift; sourceTree = "<group>"; };
+		047AF412753DE64D1A1346F2 /* CatalogueEditorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatalogueEditorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		04B19F5173E05C2042951736 /* Colors.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Colors.xcassets; path = Colors.xcassets; sourceTree = "<group>"; };
+		08C28C6DA10AE33F73F5B94C /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		0BB2475DE463EBD1153DA24F /* CatalogueLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueLayout.swift; sourceTree = "<group>"; };
+		20B1543CD87D475CBC78AD1B /* CatalogueEditor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CatalogueEditor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		21B8BE3236AB36D01FBF5AF3 /* EditorLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditorLayout.swift; sourceTree = "<group>"; };
+		2F50030490870E5DF340175D /* EditorSession.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditorSession.swift; sourceTree = "<group>"; };
+		4430CA485A2948687D079B77 /* CatalogueEditorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CatalogueEditorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E12BAA997F082B29A294ACA /* EditorUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditorUITests.swift; sourceTree = "<group>"; };
+		647B0F30C070373A493179CA /* AppTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppTarget.swift; sourceTree = "<group>"; };
+		6B041368BA457787D2DE937A /* CatalogueStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueStoreTests.swift; sourceTree = "<group>"; };
+		6BDBC513CB04CB9AE280E8C9 /* CautionPalette.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CautionPalette.swift; path = CautionPalette.swift; sourceTree = "<group>"; };
+		791DF0D2BB9C0D5A58110687 /* CatalogueEditorApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueEditorApp.swift; sourceTree = "<group>"; };
+		8ADBF4A3306655F900B20F41 /* String+Separators.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "String+Separators.swift"; path = "String+Separators.swift"; sourceTree = "<group>"; };
+		93052B5FD38988D832A52ACA /* AppExport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppExport.swift; sourceTree = "<group>"; };
+		9C341E69D409702EF174F3C8 /* PublicSources.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PublicSources.swift; sourceTree = "<group>"; };
+		9F8CC792C3B5AB840AEDE328 /* SpeciesUse.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesUse.swift; path = SpeciesUse.swift; sourceTree = "<group>"; };
+		A01BA2E911FCB343C07DAD39 /* PhotoSectionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoSectionView.swift; sourceTree = "<group>"; };
+		A1001C8B591D460EC849D511 /* CatalogueStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueStore.swift; sourceTree = "<group>"; };
+		A1C0DE0000000000CA7A1006 /* CatalogueArtwork.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CatalogueArtwork.swift; path = CatalogueArtwork.swift; sourceTree = "<group>"; };
+		A1C0DE0000000000CA7A1009 /* Catalogue.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Catalogue.xcassets; path = Catalogue.xcassets; sourceTree = "<group>"; };
+		A5DBF7C9DF9BDD3DB07BBAEB /* CatalogueReferences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueReferences.swift; sourceTree = "<group>"; };
+		A8186DA6996AAD668AC17090 /* CatalogueSheets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueSheets.swift; sourceTree = "<group>"; };
+		A9340D6437D61FE276F0E07C /* Association.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Association.swift; path = Association.swift; sourceTree = "<group>"; };
+		B9A08516B887C616C0C2D6B0 /* SpeciesEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpeciesEditorView.swift; sourceTree = "<group>"; };
+		C4A71E0B5D2F48A19B3C0771 /* CatalogueMerge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueMerge.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000001 /* CatalogueFile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CatalogueFile.swift; path = CatalogueFile.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000004 /* CatalogueLocator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CatalogueLocator.swift; path = CatalogueLocator.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000007 /* CautionLevel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CautionLevel.swift; path = CautionLevel.swift; sourceTree = "<group>"; };
+		CA7A1000000000000000000A /* ForageGroup.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ForageGroup.swift; path = ForageGroup.swift; sourceTree = "<group>"; };
+		CA7A1000000000000000000D /* ForageMonth.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ForageMonth.swift; path = ForageMonth.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000010 /* ForageSpecies.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ForageSpecies.swift; path = ForageSpecies.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000013 /* Habitat.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Habitat.swift; path = Habitat.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000019 /* PhotoAudit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhotoAudit.swift; path = PhotoAudit.swift; sourceTree = "<group>"; };
+		CA7A1000000000000000001C /* PhotoImporter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhotoImporter.swift; path = PhotoImporter.swift; sourceTree = "<group>"; };
+		CA7A1000000000000000001F /* Recipe.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Recipe.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000022 /* SourcedText.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SourcedText.swift; path = SourcedText.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000025 /* SpeciesIDGenerator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesIDGenerator.swift; path = SpeciesIDGenerator.swift; sourceTree = "<group>"; };
+		CA7A10000000000000000028 /* SpeciesPhoto.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesPhoto.swift; path = SpeciesPhoto.swift; sourceTree = "<group>"; };
+		CA7A1000000000000000002B /* SpeciesValidation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesValidation.swift; path = SpeciesValidation.swift; sourceTree = "<group>"; };
+		D7E1A40C3B5642A981C0E115 /* StagedPhotos.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StagedPhotos.swift; sourceTree = "<group>"; };
+		D7E1A40C3B5642A981C0E117 /* PhotoFetcher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoFetcher.swift; sourceTree = "<group>"; };
+		D90B10EF78BEEEED358AB658 /* Layout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Layout.swift; path = Layout.swift; sourceTree = "<group>"; };
+		DEE4769D17E5BB94A6FE2305 /* CatalogueSettings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogueSettings.swift; sourceTree = "<group>"; };
+		E230F2A934A37C1CF47C7C24 /* EditorRootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditorRootView.swift; sourceTree = "<group>"; };
+		F493CBE757E2E16D66F2DB00 /* EditorFields.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditorFields.swift; sourceTree = "<group>"; };
+		F57F72C4F396E43A99076FC2 /* EditorSessionTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EditorSessionTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		379A67A4DBE0673BE86F5BD5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4579F5824712EB55154CB9C /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59A07CD9D21AEFD694FBCCA2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA20000000000000000003AA /* Dependencies in Frameworks */,
+				AA20000000000000000004AA /* SwiftUINavigation in Frameworks */,
+				993520DE95024A3F666F3E9E /* Cocoa.framework in Frameworks */,
+				B2C190BEA9AAEE9C45BC3959 /* DesignLibrary in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6986FDFCA9F157ECB23F5C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B432E867DB0ED01A38C768B /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1EAF7E4DE18E3DAE6C74AAC9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20B1543CD87D475CBC78AD1B /* CatalogueEditor.app */,
+				047AF412753DE64D1A1346F2 /* CatalogueEditorUITests.xctest */,
+				4430CA485A2948687D079B77 /* CatalogueEditorTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		711F335DDFF6CDD5644F0103 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				08C28C6DA10AE33F73F5B94C /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		742697A39C4A61E814C14BA4 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				8ADBF4A3306655F900B20F41 /* String+Separators.swift */,
+				9F8CC792C3B5AB840AEDE328 /* SpeciesUse.swift */,
+				A9340D6437D61FE276F0E07C /* Association.swift */,
+				CA7A10000000000000000001 /* CatalogueFile.swift */,
+				CA7A10000000000000000004 /* CatalogueLocator.swift */,
+				CA7A10000000000000000007 /* CautionLevel.swift */,
+				CA7A1000000000000000000A /* ForageGroup.swift */,
+				CA7A1000000000000000000D /* ForageMonth.swift */,
+				CA7A10000000000000000010 /* ForageSpecies.swift */,
+				CA7A10000000000000000013 /* Habitat.swift */,
+				CA7A10000000000000000019 /* PhotoAudit.swift */,
+				CA7A1000000000000000001C /* PhotoImporter.swift */,
+				CA7A1000000000000000001F /* Recipe.swift */,
+				CA7A10000000000000000022 /* SourcedText.swift */,
+				CA7A10000000000000000025 /* SpeciesIDGenerator.swift */,
+				CA7A10000000000000000028 /* SpeciesPhoto.swift */,
+				CA7A1000000000000000002B /* SpeciesValidation.swift */,
+				0BB2475DE463EBD1153DA24F /* CatalogueLayout.swift */,
+				DEE4769D17E5BB94A6FE2305 /* CatalogueSettings.swift */,
+				A5DBF7C9DF9BDD3DB07BBAEB /* CatalogueReferences.swift */,
+				9C341E69D409702EF174F3C8 /* PublicSources.swift */,
+				647B0F30C070373A493179CA /* AppTarget.swift */,
+				93052B5FD38988D832A52ACA /* AppExport.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		74F580B8BCAC7AE1BA708F7C = {
+			isa = PBXGroup;
+			children = (
+				742697A39C4A61E814C14BA4 /* Model */,
+				A6762F76BD7B3B49B0EDB6CF /* Shared */,
+				89A81489E415CD72F663CA81 /* CatalogueEditor */,
+				A1702A9F428559A610CBD60E /* CatalogueEditorTests */,
+				84BF8D98239583AA755112F6 /* CatalogueEditorUITests */,
+				EDAA54BA5FF98C3FFF333A66 /* Frameworks */,
+				1EAF7E4DE18E3DAE6C74AAC9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		84BF8D98239583AA755112F6 /* CatalogueEditorUITests */ = {
+			isa = PBXGroup;
+			children = (
+				5E12BAA997F082B29A294ACA /* EditorUITests.swift */,
+			);
+			path = CatalogueEditorUITests;
+			sourceTree = "<group>";
+		};
+		89A81489E415CD72F663CA81 /* CatalogueEditor */ = {
+			isa = PBXGroup;
+			children = (
+				791DF0D2BB9C0D5A58110687 /* CatalogueEditorApp.swift */,
+				C4A71E0B5D2F48A19B3C0771 /* CatalogueMerge.swift */,
+				A1001C8B591D460EC849D511 /* CatalogueStore.swift */,
+				F493CBE757E2E16D66F2DB00 /* EditorFields.swift */,
+				21B8BE3236AB36D01FBF5AF3 /* EditorLayout.swift */,
+				E230F2A934A37C1CF47C7C24 /* EditorRootView.swift */,
+				A01BA2E911FCB343C07DAD39 /* PhotoSectionView.swift */,
+				B9A08516B887C616C0C2D6B0 /* SpeciesEditorView.swift */,
+				D7E1A40C3B5642A981C0E115 /* StagedPhotos.swift */,
+				D7E1A40C3B5642A981C0E117 /* PhotoFetcher.swift */,
+				013C1ADCD378303A6297294B /* CatalogueLibrary.swift */,
+				2F50030490870E5DF340175D /* EditorSession.swift */,
+				A8186DA6996AAD668AC17090 /* CatalogueSheets.swift */,
+			);
+			path = CatalogueEditor;
+			sourceTree = "<group>";
+		};
+		A1702A9F428559A610CBD60E /* CatalogueEditorTests */ = {
+			isa = PBXGroup;
+			children = (
+				6B041368BA457787D2DE937A /* CatalogueStoreTests.swift */,
+				F57F72C4F396E43A99076FC2 /* EditorSessionTests.swift */,
+			);
+			path = CatalogueEditorTests;
+			sourceTree = "<group>";
+		};
+		A6762F76BD7B3B49B0EDB6CF /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				04B19F5173E05C2042951736 /* Colors.xcassets */,
+				6BDBC513CB04CB9AE280E8C9 /* CautionPalette.swift */,
+				A1C0DE0000000000CA7A1006 /* CatalogueArtwork.swift */,
+				A1C0DE0000000000CA7A1009 /* Catalogue.xcassets */,
+				D90B10EF78BEEEED358AB658 /* Layout.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		EDAA54BA5FF98C3FFF333A66 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				711F335DDFF6CDD5644F0103 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		59A6A517C248344E43789972 /* CatalogueEditor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70E77FAB5437F8D15DB804AA /* Build configuration list for PBXNativeTarget "CatalogueEditor" */;
+			buildPhases = (
+				3470D031916E85148313F362 /* Sources */,
+				59A07CD9D21AEFD694FBCCA2 /* Frameworks */,
+				5706423444FC78CF32466E6E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CatalogueEditor;
+			packageProductDependencies = (
+				AA10000000000000000003AA /* Dependencies */,
+				AA10000000000000000004AA /* SwiftUINavigation */,
+				A99949573DBF46AF74F6D6F3 /* DesignLibrary */,
+			);
+			productName = CatalogueEditor;
+			productReference = 20B1543CD87D475CBC78AD1B /* CatalogueEditor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		78262E2616EA6496F2A11A05 /* CatalogueEditorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A6D544791DD55F7F47046D5A /* Build configuration list for PBXNativeTarget "CatalogueEditorTests" */;
+			buildPhases = (
+				15EA9295A599C2D6B7CCD646 /* Sources */,
+				379A67A4DBE0673BE86F5BD5 /* Frameworks */,
+				FBAD43CA588B132AC288E66E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9C80D7806298FB436622B1B6 /* PBXTargetDependency */,
+			);
+			name = CatalogueEditorTests;
+			productName = CatalogueEditorTests;
+			productReference = 4430CA485A2948687D079B77 /* CatalogueEditorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BDB4B6D0E38E2FEB2917F750 /* CatalogueEditorUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 54B1194C63DA68FD324E24A4 /* Build configuration list for PBXNativeTarget "CatalogueEditorUITests" */;
+			buildPhases = (
+				B9DCD60C02FAA1D766CB761D /* Sources */,
+				A6986FDFCA9F157ECB23F5C3 /* Frameworks */,
+				01278F56014EF705D13C52BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F875C5AC2E620CEB3DC5C06B /* PBXTargetDependency */,
+			);
+			name = CatalogueEditorUITests;
+			productName = CatalogueEditorUITests;
+			productReference = 047AF412753DE64D1A1346F2 /* CatalogueEditorUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1D3393DFDFFF00F04CDA6DF3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2610;
+			};
+			buildConfigurationList = 9846665B244C4B9A61517302 /* Build configuration list for PBXProject "CatalogueEditor" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 74F580B8BCAC7AE1BA708F7C;
+			packageReferences = (
+				AA0000000000000000000001 /* XCRemoteSwiftPackageReference "swift-dependencies" */,
+				AA0000000000000000000002 /* XCRemoteSwiftPackageReference "swift-navigation" */,
+				657237127B68D0589BA6C34C /* XCRemoteSwiftPackageReference "Desing-Library-SPM" */,
+			);
+			productRefGroup = 1EAF7E4DE18E3DAE6C74AAC9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				59A6A517C248344E43789972 /* CatalogueEditor */,
+				BDB4B6D0E38E2FEB2917F750 /* CatalogueEditorUITests */,
+				78262E2616EA6496F2A11A05 /* CatalogueEditorTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		01278F56014EF705D13C52BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5706423444FC78CF32466E6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DCD0099345F124C7C49EED0 /* Colors.xcassets in Resources */,
+				A1C0DE0000000000CA7A100B /* Catalogue.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FBAD43CA588B132AC288E66E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		15EA9295A599C2D6B7CCD646 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5B2E727A8C90D23680110B5 /* CatalogueStoreTests.swift in Sources */,
+				7A1F43DD86F2ECC3331496DD /* EditorSessionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3470D031916E85148313F362 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				264ED09A988065B705F34E20 /* CatalogueEditorApp.swift in Sources */,
+				9259C8452BDD7F338B28B7A0 /* CatalogueStore.swift in Sources */,
+				C4A71E0C5D2F48A19B3C0772 /* CatalogueMerge.swift in Sources */,
+				B07C79F23F1BB365C0EEFFBE /* EditorRootView.swift in Sources */,
+				ADCE358E9BDD4BA324F73087 /* SpeciesEditorView.swift in Sources */,
+				16020BFCDA4491686721448A /* PhotoSectionView.swift in Sources */,
+				D7E1A40C3B5642A981C0E116 /* StagedPhotos.swift in Sources */,
+				D7E1A40C3B5642A981C0E118 /* PhotoFetcher.swift in Sources */,
+				AF7EF03860A44072C5F3F471 /* EditorFields.swift in Sources */,
+				CA7A10000000000000000003 /* CatalogueFile.swift in Sources */,
+				CA7A10000000000000000006 /* CatalogueLocator.swift in Sources */,
+				CA7A10000000000000000009 /* CautionLevel.swift in Sources */,
+				CA7A1000000000000000000C /* ForageGroup.swift in Sources */,
+				CA7A1000000000000000000F /* ForageMonth.swift in Sources */,
+				CA7A10000000000000000012 /* ForageSpecies.swift in Sources */,
+				8ADBF4A5306655F900B20F41 /* String+Separators.swift in Sources */,
+				CA7A10000000000000000015 /* Habitat.swift in Sources */,
+				CA7A1000000000000000001B /* PhotoAudit.swift in Sources */,
+				CA7A1000000000000000001E /* PhotoImporter.swift in Sources */,
+				CA7A10000000000000000021 /* Recipe.swift in Sources */,
+				CA7A10000000000000000024 /* SourcedText.swift in Sources */,
+				CA7A10000000000000000027 /* SpeciesIDGenerator.swift in Sources */,
+				CA7A1000000000000000002A /* SpeciesPhoto.swift in Sources */,
+				CA7A1000000000000000002D /* SpeciesValidation.swift in Sources */,
+				A1C0DE0000000000CA7A1008 /* CatalogueArtwork.swift in Sources */,
+				427F19E65882EA68C6C6B0B6 /* Layout.swift in Sources */,
+				E3C01D365E85295EE1DB4CBC /* CautionPalette.swift in Sources */,
+				9FBCD80401D74B2453FD524A /* EditorLayout.swift in Sources */,
+				483EFD56ED838ED53F89F00E /* Association.swift in Sources */,
+				9C237A6C650B0B4ABFB615D2 /* SpeciesUse.swift in Sources */,
+				82BBF6A8EFD9D3BF9E497267 /* CatalogueLayout.swift in Sources */,
+				D3824CA9A040531E1A09FE48 /* CatalogueSettings.swift in Sources */,
+				9D7B4EC5F12DB1751053CF17 /* CatalogueReferences.swift in Sources */,
+				DDAE2C3571322ABFC5F08057 /* PublicSources.swift in Sources */,
+				EFF3D23385887B8CCF2B7403 /* AppTarget.swift in Sources */,
+				CCE9767E404E8F844415CCC6 /* AppExport.swift in Sources */,
+				D0276861C97D8ECD5B7E2EB3 /* CatalogueLibrary.swift in Sources */,
+				7DF010F555D9BE2DE391B179 /* EditorSession.swift in Sources */,
+				8393616B3B3FF02255978BCA /* CatalogueSheets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9DCD60C02FAA1D766CB761D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07A7F205698F30A7C79C9D9B /* EditorUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9C80D7806298FB436622B1B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CatalogueEditor;
+			target = 59A6A517C248344E43789972 /* CatalogueEditor */;
+			targetProxy = B7CFF9DB2E01505EEB9828A6 /* PBXContainerItemProxy */;
+		};
+		F875C5AC2E620CEB3DC5C06B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CatalogueEditor;
+			target = 59A6A517C248344E43789972 /* CatalogueEditor */;
+			targetProxy = 0D483DA6766DF83939148112 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1F3373787418320EA4A022EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.CatalogueEditorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CatalogueEditor.app/Contents/MacOS/CatalogueEditor";
+			};
+			name = Debug;
+		};
+		32DE44C23D14D4BC82BAF21F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.CatalogueEditorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CatalogueEditor.app/Contents/MacOS/CatalogueEditor";
+			};
+			name = Release;
+		};
+		3340E7E52369AC6B3BE30F84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		700A9389B975D4F187041D41 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.CatalogueEditor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "";
+			};
+			name = Debug;
+		};
+		7D46B46FB4FF33E6741A5F1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.CatalogueEditorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "";
+				TEST_TARGET_NAME = CatalogueEditor;
+			};
+			name = Debug;
+		};
+		85BFC4E628BC358C20BD2F71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CE3F0ACF060C3A3CB4CC4576 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.CatalogueEditor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "";
+			};
+			name = Release;
+		};
+		D563EF4568E7161A158C7B57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.CatalogueEditorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "";
+				TEST_TARGET_NAME = CatalogueEditor;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		54B1194C63DA68FD324E24A4 /* Build configuration list for PBXNativeTarget "CatalogueEditorUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D563EF4568E7161A158C7B57 /* Release */,
+				7D46B46FB4FF33E6741A5F1B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		70E77FAB5437F8D15DB804AA /* Build configuration list for PBXNativeTarget "CatalogueEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE3F0ACF060C3A3CB4CC4576 /* Release */,
+				700A9389B975D4F187041D41 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9846665B244C4B9A61517302 /* Build configuration list for PBXProject "CatalogueEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				85BFC4E628BC358C20BD2F71 /* Debug */,
+				3340E7E52369AC6B3BE30F84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A6D544791DD55F7F47046D5A /* Build configuration list for PBXNativeTarget "CatalogueEditorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				32DE44C23D14D4BC82BAF21F /* Release */,
+				1F3373787418320EA4A022EF /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		657237127B68D0589BA6C34C /* XCRemoteSwiftPackageReference "Desing-Library-SPM" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/intiMRA/Desing-Library-SPM";
+			requirement = {
+				branch = "foraging-app";
+				kind = branch;
+			};
+		};
+		AA0000000000000000000001 /* XCRemoteSwiftPackageReference "swift-dependencies" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-dependencies";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.17.1;
+			};
+		};
+		AA0000000000000000000002 /* XCRemoteSwiftPackageReference "swift-navigation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-navigation";
+			requirement = {
+				kind = exactVersion;
+				version = 2.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A99949573DBF46AF74F6D6F3 /* DesignLibrary */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 657237127B68D0589BA6C34C /* XCRemoteSwiftPackageReference "Desing-Library-SPM" */;
+			productName = DesignLibrary;
+		};
+		AA10000000000000000003AA /* Dependencies */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000001 /* XCRemoteSwiftPackageReference "swift-dependencies" */;
+			productName = Dependencies;
+		};
+		AA10000000000000000004AA /* SwiftUINavigation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000002 /* XCRemoteSwiftPackageReference "swift-navigation" */;
+			productName = SwiftUINavigation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1D3393DFDFFF00F04CDA6DF3 /* Project object */;
+}

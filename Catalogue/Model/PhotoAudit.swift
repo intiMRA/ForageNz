@@ -106,6 +106,6 @@ public nonisolated enum PhotoAudit {
 
     /// The photo directory next to a catalogue file.
     public static func directory(forCatalogueAt url: URL) -> URL {
-        url.deletingLastPathComponent().appending(path: CataloguePhotos.directoryName)
+        CatalogueLayout(speciesFile: url).photos
     }
 }

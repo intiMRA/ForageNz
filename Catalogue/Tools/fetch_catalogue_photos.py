@@ -44,7 +44,7 @@ that looks the same wherever it grows, and only ever as a per-run judgement abou
 
     python3 Tools/fetch_catalogue_photos.py --only giant-timber-bamboo --worldwide
 
-Every overseas candidate is flagged `inNewZealand: false` in the manifest, so the reviewer
+Every overseas candidate is flagged `inRegion: false` in the manifest, so the reviewer
 decides knowing where the frame is from, and the entry's `sources` can say why it is there.
 """
 
@@ -345,10 +345,10 @@ class Candidate:
     observed_on: str
     agreeing: int
     url: str
-    #: Whether the observation was recorded in New Zealand. Carried to the manifest so a
+    #: Whether the observation was recorded in the catalogue's region. Carried to the manifest so a
     #: reviewer judging an overseas frame knows that is what it is — `place_guess` is free
     #: text, often just a locality, and "Amou, Landes" does not announce itself as French.
-    in_new_zealand: bool = True
+    in_region: bool = True
 
 
 def has_unrestricted_photo(observation: dict[str, Any]) -> bool:
@@ -418,18 +418,18 @@ def observations_for(
     return found
 
 
-def in_new_zealand(observation: dict[str, Any]) -> bool:
-    """Whether iNaturalist places the observation inside New Zealand.
+def in_region(observation: dict[str, Any], place_id: int = NEW_ZEALAND_PLACE_ID) -> bool:
+    """Whether iNaturalist places the observation inside the catalogue's region.
 
     Read from `place_ids`, which the API returns on every observation, rather than from the
     free-text `place_guess`. An unfiltered query returns both, and the manifest has to be able
-    to tell them apart — otherwise a worldwide run would mark NZ frames as overseas and send a
+    to tell them apart — otherwise a worldwide run would mark home frames as overseas and send a
     reviewer looking for a justification that does not need writing.
     """
     place_ids = observation.get("place_ids")
     if not isinstance(place_ids, list):
         return False
-    return NEW_ZEALAND_PLACE_ID in place_ids
+    return place_id in place_ids
 
 
 def select_candidates(
@@ -440,6 +440,7 @@ def select_candidates(
     skip_photo_ids: frozenset[int] = frozenset(),
     rng: random.Random | None = None,
     geography_known: bool = False,
+    region_place_id: int = NEW_ZEALAND_PLACE_ID,
 ) -> list[Candidate]:
     """Best-identified observations first, spread across as many of them as possible.
 
@@ -502,7 +503,7 @@ def select_candidates(
                     agreeing=agreeing_identifications(observation),
                     # `square.` is a thumbnail; `large.` is what survives the 1400px encode.
                     url=url.replace("square.", "large."),
-                    in_new_zealand=in_new_zealand(observation) if geography_known else True,
+                    in_region=in_region(observation, region_place_id) if geography_known else True,
                 )
             )
         if frames:
@@ -568,6 +569,7 @@ def stage(
     wanted: int,
     exclude_observations: frozenset[str] = frozenset(),
     worldwide: bool = False,
+    place_id: int = NEW_ZEALAND_PLACE_ID,
 ) -> Staged:
     species_id = str(entry["id"])
     result = Staged(species_id=species_id)
@@ -597,7 +599,9 @@ def stage(
             ) >= wanted
 
         try:
-            found = observations_for(name, wanted, taxon_id=taxon_id, enough=has_enough)
+            found = observations_for(
+                name, wanted, place_id=place_id, taxon_id=taxon_id, enough=has_enough
+            )
         except SourceError as error:
             result.note = f"query failed ({error})"
             return result
@@ -654,6 +658,7 @@ def stage(
                 wanted - len(candidates),
                 skip_photo_ids=seen_photo_ids | chosen,
                 geography_known=True,
+                region_place_id=place_id,
             )
 
         if candidates:
@@ -717,7 +722,7 @@ def stage(
                 "place": candidate.place,
                 "observedOn": candidate.observed_on,
                 "licence": candidate.licence,
-                "inNewZealand": candidate.in_new_zealand,
+                "inRegion": candidate.in_region,
             }
         )
         time.sleep(COURTESY_DELAY)
@@ -825,12 +830,23 @@ def main(argv: list[str] | None = None) -> int:
         "overseas one is flagged in the manifest",
     )
     parser.add_argument(
+        "--place-id",
+        type=int,
+        default=NEW_ZEALAND_PLACE_ID,
+        help="the iNaturalist place the catalogue's photos come from; New Zealand unless the "
+        "catalogue's settings name another region",
+    )
+    parser.add_argument(
         "--write",
         action="store_true",
         help="move survivors into Photos/ and attach them with BLANK captions, which block "
         "validation until a human writes them",
     )
     arguments = parser.parse_args(argv)
+
+    # The photos sit beside whichever catalogue was named, which need not be this repo's.
+    global PHOTO_DIRECTORY
+    PHOTO_DIRECTORY = arguments.catalogue.resolve().parent / "Photos"
 
     constants = PhotoConstants.load()
     entries: list[dict[str, Any]] = json.loads(arguments.catalogue.read_text())
@@ -848,7 +864,7 @@ def main(argv: list[str] | None = None) -> int:
     if arguments.limit:
         todo = todo[: arguments.limit]
 
-    shipped = catalogue_bytes()
+    shipped = catalogue_bytes(PHOTO_DIRECTORY)
     print(
         f"{len(todo)} entr{'y' if len(todo) == 1 else 'ies'} "
         f"{'below their photo target' if arguments.top_up else 'with no photos'} · "
@@ -868,6 +884,7 @@ def main(argv: list[str] | None = None) -> int:
             exclude_observations=frozenset(already_used_observations(entry))
             if arguments.top_up else frozenset(),
             worldwide=arguments.worldwide,
+            place_id=arguments.place_id,
         )
         if result.photos:
             staged.append(result)
@@ -892,16 +909,16 @@ def main(argv: list[str] | None = None) -> int:
         1
         for result in staged
         for photo in result.photos
-        if not photo.get("inNewZealand", True)
+        if not photo.get("inRegion", True)
     )
     if overseas:
         # The giant-timber-bamboo precedent: the breach of the NZ-only rule belongs in the
         # entry's own `sources`, where a reader of the catalogue can see it, not in a commit
         # message or a shell history nobody will read again.
         print(
-            f"\n{overseas} candidate(s) are from outside New Zealand. If you keep any, say so "
+            f"\n{overseas} candidate(s) are from outside the catalogue's region. If you keep any, say so "
             "in that entry's `sources` — why this species looks the same here as there, and "
-            "that these are the catalogue's non-NZ photographs."
+            "that these are the catalogue's out-of-region photographs."
         )
 
     if empty:
@@ -944,7 +961,7 @@ def main(argv: list[str] | None = None) -> int:
     write_catalogue(entries, arguments.catalogue)
     # Read from disk after the write, because `photo["bytes"]` is the STAGED size and the
     # write re-encodes.
-    total = catalogue_bytes()
+    total = catalogue_bytes(PHOTO_DIRECTORY)
     print(
         f"\nAttached photos to {len(by_id)} entries with blank captions.\n"
         f"Catalogue photos now {total / 1e6:.1f} MB."

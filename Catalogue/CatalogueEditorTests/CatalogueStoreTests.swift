@@ -33,7 +33,7 @@ struct CatalogueStoreTests {
         let file = directory.appending(path: "species.json")
         try CatalogueFile.save([puha, tutu], to: file)
 
-        let store = CatalogueStore(fileURL: file)
+        let store = CatalogueStore(layout: CatalogueLayout(speciesFile: file))
         store.load()
         return (store, directory)
     }
@@ -259,7 +259,7 @@ struct CatalogueStoreTests {
 
     @Test("a missing catalogue is reported, not silently edited as empty")
     func missingFileFails() {
-        let store = CatalogueStore(fileURL: nil)
+        let store = CatalogueStore(layout: nil)
         store.load()
         if case .failed = store.status {} else { Issue.record("expected .failed, got \(store.status)") }
         #expect(store.species.isEmpty)

@@ -10,11 +10,15 @@ struct SpeciesEditorView: View {
     let species: ForageSpecies
     /// The entry's validation issues, from the store's cache.
     let issues: [ValidationIssue]
+    /// Every id in the open catalogue, for the lookalike and partner page pickers.
+    let speciesIDs: [String]
     let photoDirectory: URL?
     /// Where the photo fetcher's candidates wait, when there are any.
     let stagingDirectory: URL?
     /// The catalogue on disk, which the photo fetcher reads when asked for more candidates.
     let catalogueURL: URL?
+    /// Where the catalogue's photos come from.
+    let region: CatalogueSettings.Region
     let onChange: (ForageSpecies) -> Void
     /// The file is not deleted here; the store deletes it when the catalogue is saved.
     let onRemovePhoto: (SpeciesPhoto) -> Void
@@ -130,7 +134,7 @@ struct SpeciesEditorView: View {
         }
 
         Section {
-            AssociationEditor(associations: species.associations, owner: species.typedID) {
+            AssociationEditor(associations: species.associations, owner: species.id, speciesIDs: speciesIDs) {
                 onChange(species.with(associations: $0))
             }
         } header: {
@@ -194,6 +198,7 @@ struct SpeciesEditorView: View {
                 photoDirectory: photoDirectory,
                 stagingDirectory: stagingDirectory,
                 catalogueURL: catalogueURL,
+                region: region,
                 onChange: onChange,
                 onRemovePhoto: onRemovePhoto
             )
@@ -207,7 +212,7 @@ struct SpeciesEditorView: View {
     @ViewBuilder
     private var safetyTab: some View {
         Section {
-            LookalikeEditor(lookalikes: species.lookalikes, owner: species.typedID) { onChange(species.with(lookalikes: $0)) }
+            LookalikeEditor(lookalikes: species.lookalikes, owner: species.id, speciesIDs: speciesIDs) { onChange(species.with(lookalikes: $0)) }
         } header: {
             Text("Lookalikes")
         } footer: {

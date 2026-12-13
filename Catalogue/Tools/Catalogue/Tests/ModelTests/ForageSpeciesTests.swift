@@ -99,9 +99,9 @@ struct ForageSpeciesTests {
     @Test("The highest lookalike risk wins")
     func highestRisk() {
         let species = makeSpecies(lookalikes: [
-            Lookalike(name: "Bland thing", risk: .unpalatable, howToTell: "Tastes bad.", entry: .catsear),
-            Lookalike(name: "Lethal thing", risk: .deadly, howToTell: "Has a volva.", entry: .deathCap),
-            Lookalike(name: "Nasty thing", risk: .toxic, howToTell: "Milky sap.", entry: .pettySpurge)
+            Lookalike(name: "Bland thing", risk: .unpalatable, howToTell: "Tastes bad.", entry: "catsear"),
+            Lookalike(name: "Lethal thing", risk: .deadly, howToTell: "Has a volva.", entry: "death-cap"),
+            Lookalike(name: "Nasty thing", risk: .toxic, howToTell: "Milky sap.", entry: "petty-spurge")
         ])
         #expect(species.highestLookalikeRisk == .deadly)
     }
