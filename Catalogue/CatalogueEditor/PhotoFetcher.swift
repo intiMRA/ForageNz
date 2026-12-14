@@ -4,7 +4,7 @@ import Foundation
 /// the tray dry can ask for more without leaving the editor.
 ///
 /// The editor shells out rather than reimplementing the fetch. Licence filtering, the
-/// NZ-only place filter, the spread-across-observations ranking and the HEIC encode all live
+/// place filter, the spread-across-observations ranking and the HEIC encode all live
 /// in that script and are covered by its tests; a second implementation here would be a
 /// second set of rules about what may ship.
 enum PhotoFetcher {
@@ -54,23 +54,26 @@ enum PhotoFetcher {
     ///
     /// Reads the catalogue **from disk**, so photos kept or removed but not yet saved are
     /// invisible to it — which only costs a duplicate offer, never a wrong one.
-    /// - Parameter worldwide: lets observations from outside New Zealand fill what New Zealand
-    ///   cannot. Off by default, and a per-entry judgement about one species rather than a
-    ///   setting: the NZ-only filter exists because habitat prose is NZ-specific, which is
-    ///   true of a fungus on a particular substrate and not of a bamboo culm.
+    /// - Parameters:
+    ///   - placeID: the iNaturalist place the catalogue's photos come from.
+    ///   - worldwide: lets observations from outside that place fill what it cannot. Off by
+    ///     default, and a per-entry judgement about one species rather than a setting: the
+    ///     place filter exists because habitat prose is written about the region, which is
+    ///     true of a fungus on a particular substrate and not of a bamboo culm.
     nonisolated static func topUp(
         speciesId: String,
         target: Int,
         catalogueURL: URL,
         stagingDirectory: URL,
+        placeID: Int,
         worldwide: Bool = false
-    ) async throws -> Outcome {
-        let root = repositoryRoot(for: catalogueURL)
+    ) async throws(Failure) -> Outcome {
+        let root = toolsRoot()
         let script = root.appending(path: relativeScriptPath)
         guard FileManager.default.fileExists(atPath: script.path) else {
-            throw Failure.scriptMissing(relativeScriptPath)
+            throw .scriptMissing(relativeScriptPath)
         }
-        guard let interpreter = interpreter(under: root) else { throw Failure.noInterpreter }
+        guard let interpreter = interpreter(under: root) else { throw .noInterpreter }
 
         let output = try run(
             interpreter: interpreter,
@@ -80,7 +83,8 @@ enum PhotoFetcher {
                 "--top-up",
                 "--per-species", String(target + reviewSlack),
                 "--catalogue", catalogueURL.path,
-                "--staging", stagingDirectory.path
+                "--staging", stagingDirectory.path,
+                "--place-id", String(placeID)
             ] + (worldwide ? ["--worldwide"] : []),
             workingDirectory: root
         )
@@ -93,7 +97,7 @@ enum PhotoFetcher {
         interpreter: URL,
         arguments: [String],
         workingDirectory: URL
-    ) throws -> String {
+    ) throws(Failure) -> String {
         let process = Process()
         process.executableURL = interpreter
         process.arguments = arguments
@@ -106,7 +110,7 @@ enum PhotoFetcher {
         do {
             try process.run()
         } catch {
-            throw Failure.failed("Couldn't start the fetcher — \(error.localizedDescription)")
+            throw .failed("Couldn't start the fetcher — \(error.localizedDescription)")
         }
 
         // Read before waiting: a full pipe buffer deadlocks a process that is still printing.
@@ -115,7 +119,7 @@ enum PhotoFetcher {
         let text = String(decoding: data, as: UTF8.self)
 
         guard process.terminationStatus == 0 else {
-            throw Failure.failed(lastMeaningfulLine(of: text) ?? "The fetcher exited \(process.terminationStatus).")
+            throw .failed(lastMeaningfulLine(of: text) ?? "The fetcher exited \(process.terminationStatus).")
         }
         return text
     }
@@ -143,12 +147,10 @@ enum PhotoFetcher {
 
     // MARK: - Locating
 
-    private static func repositoryRoot(for catalogueURL: URL) -> URL {
-        var root = catalogueURL
-        for _ in 0..<CatalogueLocator.relativePath.split(separator: "/").count {
-            root = root.deletingLastPathComponent()
-        }
-        return root
+    /// The folder holding `Tools/` and the virtualenv: the repo this editor was built from,
+    /// found from this source file. A catalogue elsewhere on disk has no tools of its own.
+    private static func toolsRoot(sourceAnchor: String = #filePath) -> URL {
+        URL(fileURLWithPath: sourceAnchor).deletingLastPathComponent().deletingLastPathComponent()
     }
 
     /// First candidate that exists and is new enough to run the script.

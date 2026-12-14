@@ -137,16 +137,16 @@ public nonisolated struct Lookalike: Codable, Sendable, Hashable {
     public let risk: LookalikeRisk
     /// The specific, field-checkable difference — not a general warning.
     public let howToTell: String
-    /// The catalogue page this card opens. Typed, so a lookalike can only name a species the
-    /// catalogue has: an unknown id fails to decode, and the build fails with it.
+    /// The id of the catalogue page this card opens. `CatalogueReferences` reports an id the
+    /// catalogue does not have.
     ///
     /// It is also where the card's photo comes from. A lookalike *is* a catalogue entry, so
     /// carrying a separate file name here could only ever duplicate or contradict that
     /// entry's own photos — and in practice it was never filled in, which is why every
     /// lookalike card rendered a placeholder.
-    public let entry: SpeciesID
+    public let entry: String
 
-    public init(name: String, scientificName: String? = nil, risk: LookalikeRisk, howToTell: String, entry: SpeciesID) {
+    public init(name: String, scientificName: String? = nil, risk: LookalikeRisk, howToTell: String, entry: String) {
         self.name = name
         self.scientificName = scientificName
         self.risk = risk

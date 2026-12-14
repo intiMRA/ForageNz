@@ -23,30 +23,51 @@ no distinguishing check, or a native species ships without harvesting guidance.
 ## Structure
 
 This folder is self-contained so it can become its own repository. The iOS app lives in
-`../App`; the only link is `Tools/export_to_app.py`.
+`../App`; the only link is the export (the editor's **Export**, or `catalogue-tool --export`).
 
 | Path | What's in it |
 |---|---|
 | `Data/species.json`, `Data/Photos/` | The master catalogue and its photographs. The app ships copies, refreshed by the export. |
-| `Model/` | The catalogue model (`ForageSpecies`, `ForageMonth`, `ForageGroup`/`ForageOrigin`, `Habitat`, `CautionLevel`, `Lookalike`, `Recipe`), `CatalogueFile` for load/save, `SpeciesValidation`, `PhotoImporter`, `PhotoAudit`, `SpeciesIDGenerator` and `CatalogueLocator`. Compiled into the editor and, through `Package.swift`, into `catalogue-tool`. `Model/Generated/SpeciesID.swift` is generated from the data. |
+| `catalogue.json` | The catalogue's settings: its name, the region its photos come from, and the app it exports to. |
+| `Model/` | The catalogue model (`ForageSpecies`, `ForageMonth`, `ForageGroup`/`ForageOrigin`, `Habitat`, `CautionLevel`, `Lookalike`, `Recipe`), `CatalogueFile` for load/save, `SpeciesValidation`, `PhotoImporter`, `PhotoAudit`, `CatalogueLayout`/`CatalogueSettings`, `CatalogueReferences`, `AppExport`/`AppTarget`/`PublicSources`, `SpeciesIDGenerator` and `CatalogueLocator`. Compiled into the editor and, through `Package.swift`, into `catalogue-tool`. |
 | `CatalogueEditor.xcodeproj`, `CatalogueEditor/` | The macOS editor app, with `CatalogueEditorTests/` and `CatalogueEditorUITests/`. |
 | `Shared/` | The editor's copies of the app's `Layout`, `CautionPalette`, `CatalogueArtwork`, `Colors.xcassets` and `Catalogue.xcassets`. Duplicated on purpose: the two projects share no files. |
-| `Package.swift`, `Tools/Catalogue/` | `catalogue-tool` (`--normalise`, `--check`) and the model tests (`swift test`, ~2 s, no simulator). |
-| `Tools/` | The content tools (sources, photos, report, uses, NRW, GloBI…) and their tests, plus `export_to_app.py`. |
+| `Package.swift`, `Tools/Catalogue/` | `catalogue-tool` (`--normalise`, `--check`, `--export`) and the model tests (`swift test`, ~2 s, no simulator). |
+| `Tools/` | The content tools (sources, photos, report, uses, NRW, GloBI…) and their tests. |
 | `docs/` | Catalogue plans and generated reports (`catalogue.html`, `useful-plants.md`, associations, habitat review). |
 
 ## Shipping content to the app
 
+In the editor: **Export** in the toolbar (⇧⌘E). It shows what would change in the app, or
+the blocking issues that stop it, before anything is written. **File > Choose Export App…**
+picks the app; the choice is kept in `catalogue.json`.
+
+From the command line:
+
 ```sh
-python3 Tools/export_to_app.py            # app checked out at ../App
-python3 Tools/export_to_app.py --dry-run  # what would change
-python3 Tools/export_to_app.py --app <path to the app checkout>
+swift run catalogue-tool --export ../App            # the app's folder
+swift run catalogue-tool --export ../App --dry-run  # what would change
 ```
 
-It runs `catalogue-tool --normalise` and `--check` first and exports nothing while any entry
-has a blocking issue — the app no longer carries the validation rules. Then it copies
-`species.json`, `SpeciesID.swift` and the photos (adding new ones, deleting ones the catalogue
-dropped). Commit the app copy in the app's repository.
+Nothing is exported while any entry, drafts included, has a blocking issue or a lookalike or
+partner names an entry the catalogue lacks — the app does not carry the validation rules. The
+export then writes the app's `species.json` (sources cut to citations, see `PublicSources`),
+generates `SpeciesID.swift` and mirrors the photos (adding new ones, deleting ones the
+catalogue dropped). Commit the app copy in the app's repository.
+
+The app is expected to have ForageNZ's shape: its folder holds one `<Name>.xcodeproj` and a
+`<Name>/Catalogue/` folder. A folder without them is refused.
+
+## More than one catalogue
+
+A catalogue is a folder holding `Data/species.json`, `Data/Photos/` and `catalogue.json`. The
+editor opens any such folder (**File > Open Catalogue…**, **Open Recent**) and makes new ones
+(**File > New Catalogue…**, which asks for a name and the region's iNaturalist place number).
+It reopens the last catalogue on launch. `catalogue-tool --catalogue <folder>` runs the
+command line against another catalogue.
+
+The region decides where the photo fetcher looks. The Māori name field, the field hints and
+the Python research tools are still written for New Zealand.
 
 ## The tooling
 
@@ -79,8 +100,9 @@ the repo root; `swift build` has no simulator to wait for.
 
 | Command | Does |
 |---|---|
-| `swift run catalogue-tool --normalise` | Rewrite `species.json` in canonical form and regenerate `SpeciesID`. **Run after every Python tool that writes** |
-| `swift run catalogue-tool --check` | List blocking validation issues; non-zero exit if any |
+| `swift run catalogue-tool --normalise` | Rewrite `species.json` in canonical form. **Run after every Python tool that writes** |
+| `swift run catalogue-tool --check` | List blocking validation issues and references to entries the catalogue lacks; non-zero exit if any |
+| `swift run catalogue-tool --export <app>` | Copy the catalogue into an app; `--dry-run` reports without writing |
 | `swift run catalogue-tool --photos` | Photo audit: byte budget, missing files, orphans, entries under their target |
 | `swift run catalogue-tool --attach <manifest.json>` | Attach staged photos that have a caption written; skip the rest |
 | `swift run catalogue-tool --index` | Vision feature-print index; reports within-species spread and unreadable files |
@@ -151,7 +173,7 @@ swift run catalogue-tool --photos               # photo size, missing files, orp
 .venv/bin/python Tools/check_target_membership.py
 
 # ship it to the app
-.venv/bin/python Tools/export_to_app.py
+swift run catalogue-tool --export ../App
 ```
 
 **In PyCharm:** open the repo root as the project, set the interpreter to `.venv/bin/python`
@@ -235,10 +257,10 @@ one name — it accepts **`Feijoa sellowiana`** where the catalogue says `Acca s
 
 `Data/species.json` is edited with the **CatalogueEditor** app in
 `CatalogueEditor.xcodeproj`. Open the project, ⌘R. It edits `Data/species.json` in place;
-`Tools/export_to_app.py` then copies the result into the app.
+**Export** then copies the result into the app.
 
-It finds the catalogue via a compile-time source anchor (`#filePath` at the call site),
-because an app bundle launched from Xcode has neither a working directory nor a bundle path
+On first launch it finds this repo's catalogue via a compile-time source anchor (`#filePath`
+at the call site), because an app bundle launched from Xcode has neither a working directory nor a bundle path
 inside the repo. That's fine for a developer tool and wrong for anything shipped — see
 `CatalogueLocator`.
 
@@ -358,7 +380,7 @@ guessed from chapter order and title, `careRequired`, the book citation, blank p
 checklist. Then:
 
 ```sh
-swift run catalogue-tool --normalise   # regenerates SpeciesID
+swift run catalogue-tool --normalise
 ```
 
 ### 5. Fill descriptions from licensed sources
@@ -745,11 +767,14 @@ a reasonable one; replacing the text is not.
 
 ## Species are compile-time values
 
-`SpeciesID` (`Model/Generated/SpeciesID.swift`) has
-one case per catalogue entry and is **generated, never edited** — `catalogue-tool --normalise`
-and the editor's save both regenerate it. Two tests keep it honest: `SpeciesIDGeneratorTests`
-fails unless the checked-in file is byte-identical to what the catalogue renders, and
-`CatalogueTests` fails unless the enum and the catalogue are exactly the same set.
+In the app, `SpeciesID` (`Model/Generated/SpeciesID.swift`) has one case per catalogue entry
+and is **generated, never edited** — the export writes it. The app's `CatalogueTests` fails
+unless the enum and the catalogue are exactly the same set.
+
+The catalogue itself holds ids as text, so the editor can open any catalogue and a new
+species can be picked as a lookalike's page at once. `CatalogueReferences` makes a lookalike
+or partner that names a missing entry a blocking issue, and the export refuses while one
+exists, so the app's copy always decodes.
 
 What that buys:
 
@@ -765,9 +790,8 @@ What that buys:
   `Destination` — and `Destination.species(SpeciesID)` is its only case, so the compiler names
   every place that has to handle a new kind of page. Nothing else pushes a species page.
 
-The cost is a workflow step in the editor: add a species → save (the enum is rewritten and the
-status bar says so) → **rebuild** → only then can the new species be chosen as a lookalike's
-page. That is what compile-time ids mean.
+The cost is on the app side only: a new species reaches the app's code when the catalogue is
+exported and the app rebuilt.
 
 ## Other uses — fibre, dye, craft, cosmetics
 

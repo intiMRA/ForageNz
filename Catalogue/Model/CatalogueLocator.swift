@@ -6,7 +6,7 @@ import Foundation
 /// looking for the file, which covers being launched from Xcode, from the package
 /// directory, or from anywhere inside the repo.
 public enum CatalogueLocator {
-    public static let relativePath = "Data/species.json"
+    public static let relativePath = "\(CatalogueLayout.dataDirectoryName)/\(CatalogueLayout.speciesFileName)"
 
     /// The catalogue to open, or `nil` when none could be found and none was given.
     /// `sourceAnchor` expands at the CALL SITE, so it is the caller's own source file —
@@ -23,7 +23,7 @@ public enum CatalogueLocator {
         sourceAnchor: String = #filePath
     ) -> URL? {
         if let flag = arguments.firstIndex(of: "--catalogue"), arguments.count > flag + 1 {
-            return URL(fileURLWithPath: arguments[flag + 1])
+            return speciesFile(forArgument: arguments[flag + 1], fileManager: fileManager)
         }
 
         let origins = [
@@ -37,6 +37,16 @@ public enum CatalogueLocator {
             if let found = search(from: origin, fileManager: fileManager) { return found }
         }
         return nil
+    }
+
+    /// `--catalogue` names either the species file or the catalogue's root folder.
+    static func speciesFile(forArgument argument: String, fileManager: FileManager) -> URL {
+        let url = URL(fileURLWithPath: argument)
+        var isDirectory: ObjCBool = false
+        guard fileManager.fileExists(atPath: url.path, isDirectory: &isDirectory), isDirectory.boolValue else {
+            return url
+        }
+        return CatalogueLayout(root: url).speciesFile
     }
 
     /// Walks up at most `levels` directories looking for the catalogue.

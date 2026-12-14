@@ -29,10 +29,10 @@ struct AssociationTests {
     func twoWayLinksPass() {
         let catalogue = [
             makeSpecies(id: "slippery-jack", associations: [
-                Association(kind: .mycorrhizalPartner, entry: .montereyPine, note: "Only under pine.")
+                Association(kind: .mycorrhizalPartner, entry: "monterey-pine", note: "Only under pine.")
             ]),
             makeSpecies(id: "monterey-pine", associations: [
-                Association(kind: .mycorrhizalPartner, entry: .slipperyJack, note: "Fruits under it.")
+                Association(kind: .mycorrhizalPartner, entry: "slippery-jack", note: "Fruits under it.")
             ])
         ]
         #expect(AssociationLink.oneWay(in: catalogue).isEmpty)
@@ -42,12 +42,12 @@ struct AssociationTests {
     func missingReverseIsReported() {
         let catalogue = [
             makeSpecies(id: "slippery-jack", associations: [
-                Association(kind: .mycorrhizalPartner, entry: .montereyPine, note: "Only under pine.")
+                Association(kind: .mycorrhizalPartner, entry: "monterey-pine", note: "Only under pine.")
             ]),
             makeSpecies(id: "monterey-pine")
         ]
         #expect(AssociationLink.oneWay(in: catalogue) == [
-            AssociationLink(from: .slipperyJack, kind: .mycorrhizalPartner, to: .montereyPine)
+            AssociationLink(from: "slippery-jack", kind: .mycorrhizalPartner, to: "monterey-pine")
         ])
     }
 
@@ -55,10 +55,10 @@ struct AssociationTests {
     func wrongReverseKindIsReported() {
         let catalogue = [
             makeSpecies(id: "slippery-jack", associations: [
-                Association(kind: .parasiteOf, entry: .montereyPine, note: "Lives off it.")
+                Association(kind: .parasiteOf, entry: "monterey-pine", note: "Lives off it.")
             ]),
             makeSpecies(id: "monterey-pine", associations: [
-                Association(kind: .parasiteOf, entry: .slipperyJack, note: "Lives off it.")
+                Association(kind: .parasiteOf, entry: "slippery-jack", note: "Lives off it.")
             ])
         ]
         #expect(AssociationLink.oneWay(in: catalogue).count == 2)
@@ -66,7 +66,7 @@ struct AssociationTests {
         let fixed = [
             catalogue[0],
             makeSpecies(id: "monterey-pine", associations: [
-                Association(kind: .hostOf, entry: .slipperyJack, note: "Its host.")
+                Association(kind: .hostOf, entry: "slippery-jack", note: "Its host.")
             ])
         ]
         #expect(AssociationLink.oneWay(in: fixed).isEmpty)
@@ -75,7 +75,7 @@ struct AssociationTests {
     @Test("An entry written before associations existed decodes with none")
     func absentKeyDecodesEmpty() throws {
         let species = makeSpecies(id: "death-cap", associations: [
-            Association(kind: .mycorrhizalPartner, entry: .englishOak, note: "Under oak.")
+            Association(kind: .mycorrhizalPartner, entry: "english-oak", note: "Under oak.")
         ])
         let encoded = try JSONEncoder().encode(species)
         var object = try #require(try JSONSerialization.jsonObject(with: encoded) as? [String: Any])
@@ -83,13 +83,5 @@ struct AssociationTests {
         let decoded = try JSONDecoder().decode(ForageSpecies.self, from: JSONSerialization.data(withJSONObject: object))
         #expect(decoded.associations.isEmpty)
         #expect(try JSONDecoder().decode(ForageSpecies.self, from: encoded) == species)
-    }
-
-    @Test("A link naming a species the catalogue lacks fails to decode")
-    func unknownEntryFailsToDecode() {
-        let json = Data(#"{"kind":"mycorrhizalPartner","entry":"no-such-tree","note":"Under it."}"#.utf8)
-        #expect(throws: DecodingError.self) {
-            try JSONDecoder().decode(Association.self, from: json)
-        }
     }
 }

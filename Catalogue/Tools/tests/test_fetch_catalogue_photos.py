@@ -16,7 +16,7 @@ from fetch_catalogue_photos import (
     agreeing_identifications,
     already_used_observations,
     catalogue_photo,
-    in_new_zealand,
+    in_region,
     is_requested_taxon,
     next_index,
     next_manifest,
@@ -455,7 +455,7 @@ def test_better_identified_observations_still_win_over_the_shuffle() -> None:
 def test_an_nz_filtered_query_needs_no_proof_that_its_results_are_nz() -> None:
     """The place filter did the work, so an observation carrying no `place_ids` is still NZ."""
     selected = select_candidates("x", [observation(1, 7, 3, 1)], wanted=1)
-    assert selected[0].in_new_zealand
+    assert selected[0].in_region
 
 
 def test_a_worldwide_query_marks_each_frame_by_where_it_was_recorded() -> None:
@@ -468,23 +468,23 @@ def test_a_worldwide_query_marks_each_frame_by_where_it_was_recorded() -> None:
         "x", [here, abroad], wanted=2, geography_known=True
     )
 
-    assert {c.observation_id: c.in_new_zealand for c in selected} == {1: True, 2: False}
+    assert {c.observation_id: c.in_region for c in selected} == {1: True, 2: False}
 
 
 def test_an_observation_with_no_places_is_not_claimed_as_nz() -> None:
     """Only on a worldwide run, where silence is not evidence of being here."""
     selected = select_candidates("x", [observation(1, 7, 3, 1)], wanted=1, geography_known=True)
-    assert not selected[0].in_new_zealand
-    assert not in_new_zealand({})
+    assert not selected[0].in_region
+    assert not in_region({})
 
 
 def test_where_a_frame_came_from_is_review_metadata_not_catalogue_content() -> None:
     """It steers the keep/discard call; what ships records the reason in `sources` instead."""
     photo = catalogue_photo({
         "fileName": "x-1.heic", "caption": "", "credit": "(c) botaflo",
-        "sourceURL": "https://example.test/1", "inNewZealand": False,
+        "sourceURL": "https://example.test/1", "inRegion": False,
     })
-    assert "inNewZealand" not in photo
+    assert "inRegion" not in photo
 
 
 def test_frames_already_chosen_are_not_offered_twice() -> None:
@@ -535,3 +535,16 @@ def test_a_rank_word_must_match_the_taxon_rank(monkeypatch) -> None:
     monkeypatch.setattr(fetch, "results_of", lambda source, params: taxa)
     assert fetch.taxon_id_for("Brassica oleracea var. capitata") is None
     assert fetch.taxon_id_for("Brassica oleracea subsp. capitata") == 1
+
+
+def test_a_catalogue_for_another_region_marks_frames_by_that_region() -> None:
+    home = observation(1, taxon_id=7, agreeing=5, photos=1)
+    home["place_ids"] = [6857]
+    abroad = observation(2, taxon_id=7, agreeing=5, photos=1)
+    abroad["place_ids"] = [NEW_ZEALAND_PLACE_ID]
+
+    selected = select_candidates(
+        "x", [home, abroad], wanted=2, geography_known=True, region_place_id=6857
+    )
+
+    assert {c.observation_id: c.in_region for c in selected} == {1: True, 2: False}

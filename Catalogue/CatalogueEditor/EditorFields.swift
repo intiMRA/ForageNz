@@ -168,7 +168,9 @@ struct LookalikeEditor: View {
     let lookalikes: [Lookalike]
     /// The species being edited. A new card starts by pointing at it, which validation flags
     /// as blocking — so an untouched card can never quietly ship pointing somewhere plausible.
-    let owner: SpeciesID?
+    let owner: String
+    /// Every id in the open catalogue: the pages a card can open.
+    let speciesIDs: [String]
     let onChange: ([Lookalike]) -> Void
 
     /// Pulled out of the row's `.background(_:in:)` because inlining the ternary made the row
@@ -235,7 +237,7 @@ struct LookalikeEditor: View {
                         get: { lookalike.entry },
                         set: { replace(index, lookalike, entry: $0) }
                     )) {
-                        ForEach(SpeciesID.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                        SpeciesPageOptions(speciesIDs: speciesIDs, selected: lookalike.entry)
                     }
                 }
                 .padding(.all, .small)
@@ -246,16 +248,12 @@ struct LookalikeEditor: View {
 
             Button("Add lookalike", systemImage: "plus.circle") {
                 onChange(lookalikes + [
-                    Lookalike(name: "", risk: .toxic, howToTell: "", entry: defaultEntry)
+                    Lookalike(name: "", risk: .toxic, howToTell: "", entry: owner)
                 ])
             }
             .buttonStyle(.borderless)
         }
         .padding(.vertical, .xxxSmall)
-    }
-
-    private var defaultEntry: SpeciesID {
-        owner ?? SpeciesID.allCases[0]
     }
 
     private func replace(
@@ -265,7 +263,7 @@ struct LookalikeEditor: View {
         scientificName: String?? = nil,
         risk: LookalikeRisk? = nil,
         howToTell: String? = nil,
-        entry: SpeciesID? = nil
+        entry: String? = nil
     ) {
         var next = lookalikes
         next[index] = Lookalike(
@@ -279,11 +277,27 @@ struct LookalikeEditor: View {
     }
 }
 
+/// The rows of a page picker. A selection the catalogue no longer has still gets a row, so the
+/// picker shows what is stored instead of going blank; validation flags it.
+private struct SpeciesPageOptions: View {
+    let speciesIDs: [String]
+    let selected: String
+
+    var body: some View {
+        if !speciesIDs.contains(selected) {
+            Text("\(selected) (missing)").tag(selected)
+        }
+        ForEach(speciesIDs, id: \.self) { Text($0).tag($0) }
+    }
+}
+
 struct AssociationEditor: View {
     let associations: [Association]
     /// The species being edited. A new link starts by pointing at it, which validation flags
     /// as blocking, for the same reason as a new lookalike card.
-    let owner: SpeciesID?
+    let owner: String
+    /// Every id in the open catalogue: the pages a link can open.
+    let speciesIDs: [String]
     let onChange: ([Association]) -> Void
 
     var body: some View {
@@ -319,7 +333,7 @@ struct AssociationEditor: View {
                         get: { association.entry },
                         set: { replace(index, association, entry: $0) }
                     )) {
-                        ForEach(SpeciesID.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                        SpeciesPageOptions(speciesIDs: speciesIDs, selected: association.entry)
                     }
 
                     TextField("Note for the card", text: Binding(
@@ -335,7 +349,7 @@ struct AssociationEditor: View {
 
             Button("Add partner", systemImage: "plus.circle") {
                 onChange(associations + [
-                    Association(kind: .mycorrhizalPartner, entry: owner ?? SpeciesID.allCases[0], note: "")
+                    Association(kind: .mycorrhizalPartner, entry: owner, note: "")
                 ])
             }
             .buttonStyle(.borderless)
@@ -347,7 +361,7 @@ struct AssociationEditor: View {
         _ index: Int,
         _ association: Association,
         kind: AssociationKind? = nil,
-        entry: SpeciesID? = nil,
+        entry: String? = nil,
         note: String? = nil
     ) {
         var next = associations

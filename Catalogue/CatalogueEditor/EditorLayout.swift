@@ -19,6 +19,9 @@ enum EditorLayout {
     static let windowMinimum = CGSize(width: 900, height: 600)
     static let sidebarMinimumWidth: CGFloat = 260
     static let addSheetWidth: CGFloat = 420
+    /// Wider than the add sheet: it lists file paths and blocking issues.
+    static let exportSheetWidth: CGFloat = 520
+    static let blockerListMaximumHeight: CGFloat = 240
     static let riskPickerWidth: CGFloat = 140
     static let monthButtonMinimumWidth: CGFloat = 26
     /// Wide enough for "Roadsides" and its symbol, so the habitat grid wraps evenly.

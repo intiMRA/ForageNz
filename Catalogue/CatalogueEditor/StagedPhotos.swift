@@ -18,11 +18,11 @@ struct StagedPhoto: Identifiable, Hashable {
     let agreeingIdentifications: Int
     let licence: String
     let bytes: Int
-    /// Whether iNaturalist records the observation inside New Zealand. Only a `--worldwide`
+    /// Whether iNaturalist records the observation inside the catalogue's region. Only a `--worldwide`
     /// run can produce `false`, and keeping such a frame is a decision that has to be written
     /// into the entry's `sources` — so the tray says so rather than leaving it to `place`,
     /// which is free text and often just a locality name.
-    let inNewZealand: Bool
+    let inRegion: Bool
 
     var id: URL { fileURL }
     var fileName: String { fileURL.lastPathComponent }
@@ -33,23 +33,6 @@ struct StagedPhoto: Identifiable, Hashable {
 /// Editor-only on purpose: staged photos are a step in making the catalogue, not part of it,
 /// so none of this belongs in `Model/` where the iOS app would compile it for nothing.
 enum StagedPhotos {
-    /// Matches the fetcher's `--staging` default, which is relative to the repo root.
-    static let directoryName = ".staged-photos"
-
-    /// Where the staging directory for a catalogue is, whether or not it exists yet.
-    ///
-    /// The catalogue sits at `CatalogueLocator.relativePath` inside the repo, so the root is
-    /// that many components up — derived rather than hardcoded to three, so moving the
-    /// catalogue moves this with it. Not checked for existence: the fetcher creates it, and
-    /// requiring it first meant clearing out the staging area disabled the only button that
-    /// refills it. Everything that reads it treats a missing directory as empty.
-    static func directory(forCatalogueAt url: URL) -> URL {
-        let depth = CatalogueLocator.relativePath.split(separator: "/").count
-        var root = url
-        for _ in 0..<depth { root = root.deletingLastPathComponent() }
-        return root.appending(path: directoryName)
-    }
-
     /// Candidates for one entry, best-ranked first.
     ///
     /// Driven by the files actually on disk, with the manifests supplying their metadata: a
@@ -82,8 +65,9 @@ enum StagedPhotos {
                     licence: entry?.licence ?? "",
                     bytes: entry?.bytes ?? fileSize(of: fileURL, fileManager: fileManager),
                     // Absent in every manifest written before the worldwide option existed,
-                    // and those runs were NZ-only by construction — so missing means NZ.
-                    inNewZealand: entry?.inNewZealand ?? true
+                    // and those runs kept to the region by construction. `inNewZealand` is
+                    // the same fact under the name manifests carried before regions.
+                    inRegion: entry?.inRegion ?? entry?.inNewZealand ?? true
                 )
             }
     }
@@ -107,6 +91,7 @@ enum StagedPhotos {
         let agreeingIdentifications: Int?
         let licence: String?
         let bytes: Int?
+        let inRegion: Bool?
         let inNewZealand: Bool?
     }
 

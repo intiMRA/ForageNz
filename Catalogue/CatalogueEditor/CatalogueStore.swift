@@ -10,14 +10,20 @@ final class CatalogueStore {
         case edited(count: Int)
         case saved(at: Date)
         case merged(at: Date, fromDisk: [String], collisions: [String])
+        /// The export's own summary of what it wrote.
+        case exported(String)
         case failed(String)
     }
 
     private(set) var species: [ForageSpecies] = []
     private(set) var status: Status = .clean
-    /// `nil` when no catalogue could be located — the editor says so rather than
-    /// silently editing nothing.
-    let fileURL: URL?
+    /// `nil` when no catalogue is open — the editor says so rather than silently editing
+    /// nothing.
+    let layout: CatalogueLayout?
+    /// What the catalogue records about itself; the defaults until `load()` has read them.
+    private(set) var settings = CatalogueSettings()
+
+    var fileURL: URL? { layout?.speciesFile }
 
     /// Ids whose entry differs from what was loaded, so the sidebar can mark them.
     private(set) var editedIds: Set<String> = []
@@ -27,9 +33,6 @@ final class CatalogueStore {
     /// Photo files dropped from an entry since the last save. Deleted on save, not on
     /// removal: an unsaved catalogue must never point at a file that is already gone.
     private(set) var pendingPhotoDeletions: [SpeciesPhoto] = []
-    /// Set when a save rewrote `SpeciesID.swift`: the editor must be rebuilt before the new or
-    /// renamed species can be chosen as a lookalike's page.
-    private(set) var needsRebuildForSpeciesIDs = false
     /// Set when a save was refused because the file changed underneath us. The UI asks what to
     /// do; nothing is written until it answers.
     private(set) var diskChangedUnderneathUs = false
@@ -54,32 +57,31 @@ final class CatalogueStore {
         return try? Data(contentsOf: fileURL)
     }
 
-    init(fileURL: URL?) {
-        self.fileURL = fileURL
+    init(layout: CatalogueLayout?) {
+        self.layout = layout
     }
 
     var displayPath: String {
-        fileURL?.path(percentEncoded: false) ?? "No catalogue found"
+        layout?.root.path(percentEncoded: false) ?? "No catalogue open"
+    }
+
+    /// The catalogue's own name, or its folder's when it has not been given one.
+    var displayName: String {
+        layout.map(settings.displayName(for:)) ?? "No catalogue"
     }
 
     /// Where photos live, alongside the catalogue file.
-    var photoDirectory: URL? {
-        fileURL.map(PhotoAudit.directory(forCatalogueAt:))
-    }
+    var photoDirectory: URL? { layout?.photos }
 
     /// Where the photo fetcher leaves candidates, which may not exist until it first runs.
-    var stagingDirectory: URL? {
-        fileURL.map(StagedPhotos.directory(forCatalogueAt:))
-    }
+    var stagingDirectory: URL? { layout?.staging }
 
     func load() {
-        guard let fileURL else {
-            status = .failed(
-                "Couldn't find \(CatalogueLocator.relativePath). Open the CatalogueEditor scheme "
-                + "from inside the repo, or pass --catalogue <path> in the scheme's arguments."
-            )
+        guard let layout else {
+            status = .failed("No catalogue is open. Use File > Open Catalogue… or New Catalogue….")
             return
         }
+        let fileURL = layout.speciesFile
         do {
             let loadedSpecies = try CatalogueFile.load(from: fileURL)
             species = loadedSpecies
@@ -92,6 +94,12 @@ final class CatalogueStore {
             status = .clean
         } catch {
             status = .failed(message(for: error, file: fileURL.lastPathComponent))
+            return
+        }
+        do {
+            settings = try CatalogueSettings.load(from: layout.settingsFile)
+        } catch {
+            status = .failed("\(CatalogueLayout.settingsFileName) could not be read, so the defaults are in use — \(error)")
         }
     }
 
@@ -165,15 +173,6 @@ final class CatalogueStore {
         editedIds = []
         loadedContents = contentsOnDisk()
 
-        do {
-            if try SpeciesIDGenerator.regenerate(for: species, catalogueURL: fileURL) == .rewritten {
-                needsRebuildForSpeciesIDs = true
-            }
-        } catch {
-            status = .failed(message(for: error, file: SpeciesIDGenerator.relativePath))
-            return
-        }
-
         // The catalogue on disk no longer references these, so now they can go. A failure
         // here is reported, not swallowed: an orphan on disk fails the photo audit.
         //
@@ -193,6 +192,102 @@ final class CatalogueStore {
         }
         pendingPhotoDeletions = []
         status = failures.isEmpty ? .saved(at: .now) : .failed(failures.joined(separator: "\n"))
+    }
+
+    // MARK: - Export
+
+    enum ExportFailure: Error, Equatable {
+        case noCatalogue
+        case unsavedChanges
+        /// The catalogue has not been told which app it exports to.
+        case noApp
+        case app(AppTarget.Failure)
+        case blocked([AppExport.Blocker])
+        case failed(String)
+
+        var message: String {
+            switch self {
+            case .noCatalogue: "No catalogue is open."
+            case .unsavedChanges: "Save the catalogue first: the export reads what is on disk."
+            case .noApp: "Choose the app this catalogue exports to."
+            case .app(let failure): failure.message
+            case .blocked(let blockers): "\(blockers.count) blocking issue(s): nothing exported."
+            case .failed(let detail): detail
+            }
+        }
+    }
+
+    /// The app folder the catalogue's settings name, whether or not it is still an app.
+    var exportAppFolder: URL? {
+        layout.flatMap(settings.exportAppURL(for:))
+    }
+
+    /// Records `folder` as the app this catalogue exports to. Refused unless it has an app's
+    /// shape, so a wrong folder is caught when it is chosen and not at the next export.
+    func setExportApp(_ folder: URL) throws(ExportFailure) {
+        guard let layout else { throw .noCatalogue }
+        do {
+            _ = try AppTarget(folder: folder)
+        } catch {
+            throw .app(error)
+        }
+        var updated = settings
+        updated.exportApp = CatalogueSettings.storedPath(forApp: folder, in: layout)
+        do {
+            try updated.save(to: layout.settingsFile)
+        } catch {
+            throw .failed("Couldn't write \(CatalogueLayout.settingsFileName) — \(error)")
+        }
+        settings = updated
+    }
+
+    /// What an export would change. Compares every photo by content, so it runs off the main
+    /// actor.
+    func exportPlan() async throws(ExportFailure) -> AppExport.Plan {
+        guard let layout else { throw .noCatalogue }
+        guard !hasUnsavedChanges else { throw .unsavedChanges }
+        guard let folder = exportAppFolder else { throw .noApp }
+        let target: AppTarget
+        do {
+            target = try AppTarget(folder: folder)
+        } catch {
+            throw .app(error)
+        }
+
+        let species = species
+        let planned = await Task.detached { () -> Result<AppExport.Plan, AppExport.Failure> in
+            do throws(AppExport.Failure) {
+                return .success(try AppExport.plan(species: species, layout: layout, target: target))
+            } catch {
+                return .failure(error)
+            }
+        }.value
+        return try unwrap(planned)
+    }
+
+    /// Writes `plan` into its app and reports what it did in `status`.
+    func export(_ plan: AppExport.Plan) async throws(ExportFailure) {
+        guard let layout else { throw .noCatalogue }
+        let written = await Task.detached { () -> Result<Void, AppExport.Failure> in
+            do throws(AppExport.Failure) {
+                return .success(try AppExport.apply(plan, layout: layout))
+            } catch {
+                return .failure(error)
+            }
+        }.value
+        try unwrap(written)
+        status = .exported(plan.summary(dryRun: false))
+    }
+
+    /// The detached work hands back a `Result` because a task's own error is untyped; this
+    /// turns it back into the typed failure the callers throw.
+    private func unwrap<Value>(_ result: Result<Value, AppExport.Failure>) throws(ExportFailure) -> Value {
+        switch result {
+        case .success(let value): return value
+        case .failure(.blocked(let blockers)): throw .blocked(blockers)
+        case .failure(.unreadable(let detail)): throw .failed("Couldn't read the catalogue for export — \(detail)")
+        case .failure(.unwritable(let detail)): throw .failed("Couldn't write into the app — \(detail)")
+        }
     }
 
     enum AddFailure: Error, Equatable {
@@ -228,7 +323,7 @@ final class CatalogueStore {
         )
         species.append(new)
         species.sort(by: ForageSpecies.displayOrder)
-        issuesById[id] = new.validationIssues
+        revalidateAll()
         editedIds.insert(id)
         status = .edited(count: editedIds.count)
         return id
@@ -238,7 +333,7 @@ final class CatalogueStore {
         guard let removed = species.first(where: { $0.id == id }) else { return }
         pendingPhotoDeletions.append(contentsOf: removed.photos)
         species.removeAll { $0.id == id }
-        issuesById[id] = nil
+        revalidateAll()
         editedIds.insert(id)
         status = .edited(count: editedIds.count)
     }
@@ -261,14 +356,21 @@ final class CatalogueStore {
         !issues(for: id).contains { $0.severity == .blocking }
     }
 
+    /// Also the only way a reference to a deleted entry gets flagged, so adding and deleting
+    /// call it too.
     private func revalidateAll() {
-        issuesById = Dictionary(uniqueKeysWithValues: species.map { ($0.id, $0.validationIssues) })
+        let knownIDs = Set(species.map(\.id))
+        issuesById = Dictionary(uniqueKeysWithValues: species.map { ($0.id, issues(of: $0, knownIDs: knownIDs)) })
+    }
+
+    private func issues(of entry: ForageSpecies, knownIDs: Set<String>) -> [ValidationIssue] {
+        entry.validationIssues + CatalogueReferences.issues(for: entry, knownIDs: knownIDs)
     }
 
     func update(_ updated: ForageSpecies) {
         guard let index = species.firstIndex(where: { $0.id == updated.id }) else { return }
         species[index] = updated
-        issuesById[updated.id] = updated.validationIssues
+        issuesById[updated.id] = issues(of: updated, knownIDs: Set(species.map(\.id)))
 
         if loaded[updated.id] == updated {
             editedIds.remove(updated.id)
