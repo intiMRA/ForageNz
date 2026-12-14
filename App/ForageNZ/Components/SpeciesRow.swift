@@ -64,7 +64,9 @@ struct SpeciesRow<BelowPhoto: View>: View {
                     seasonAndHabitat(.singleRow)
                     VStack(alignment: .leading, spacing: .xSmall) {
                         seasonView
+                        // Trailing, where the row's habitats sit when they fit beside the season.
                         habitatView(.singleRow)
+                            .frame(maxWidth: .infinity, alignment: .trailing)
                     }
                     seasonAndHabitat(.grid)
                 }
