@@ -62,12 +62,12 @@ struct SpeciesRow<BelowPhoto: View>: View {
                 // Extra icon rows would make the card cover more of the map.
                 ViewThatFits(in: .horizontal) {
                     seasonAndHabitat(.singleRow)
-                    VStack(alignment: .leading, spacing: .xSmall) {
+                    // Trailing, with the badge and where the habitats sit beside the season.
+                    VStack(alignment: .trailing, spacing: .xSmall) {
                         seasonView
-                        // Trailing, where the row's habitats sit when they fit beside the season.
                         habitatView(.singleRow)
-                            .frame(maxWidth: .infinity, alignment: .trailing)
                     }
+                    .frame(maxWidth: .infinity, alignment: .trailing)
                     seasonAndHabitat(.grid)
                 }
             }
