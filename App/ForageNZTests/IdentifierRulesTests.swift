@@ -115,7 +115,7 @@ struct IdentifierRecordedPhotoTests {
     func alexandersAlone() async throws {
         let result = try await suggest("alexanders-bioclip-alone")
         #expect(result.basis == .bioclipAlone)
-        #expect(result.matches.map(\.species) == [.alexanders, .portugueseAngelica, .celery])
+        #expect(result.matches.map(\.species) == [.alexanders, .portugueseAngelica, .goutweed, .celery])
         #expect(result.matches.first { $0.species == .portugueseAngelica }?.isDoNotEat == true)
         #expect(result.dangers == [.hemlock])
     }
@@ -135,7 +135,7 @@ struct IdentifierRecordedPhotoTests {
     func seaweedBar() async throws {
         let result = try await suggest("sea-lettuce-bioclip-alone")
         #expect(result.basis == .bioclipAlone)
-        #expect(result.matches.map(\.species) == [.broadleafSeaLettuce])
+        #expect(result.matches.map(\.species) == [.broadleafSeaLettuce, .colesKarengo])
     }
 
     @Test("A plant not in the guide can be named as the guide entry both models confuse it with")

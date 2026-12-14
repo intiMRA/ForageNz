@@ -17,9 +17,16 @@ import DesignLibrary
 /// other sections. Keeping the title here meant the detail page could not draw one for an
 /// entry with no classified habitats, since this view renders nothing at all in that case.
 struct HabitatView: View {
+    /// A three-column grid, or every icon on one row.
+    enum Arrangement {
+        case grid
+        case singleRow
+    }
+
     let habitats: [Habitat]
     let layoutDirection: LayoutDirection
     var includeName: Bool = false
+    var arrangement: Arrangement = .grid
 
     private var names: String {
         habitats.map { String(localized: $0.displayName) }.joined(separator: ", ")
@@ -28,23 +35,14 @@ struct HabitatView: View {
     var body: some View {
         if !habitats.isEmpty {
             VStack(alignment: .leading, spacing: .xxxSmall) {
-                LazyVGrid(columns: [
-                    .init(.fixed(IconSize.standard.value())),
-                    .init(.fixed(IconSize.standard.value())),
-                    .init(.fixed(IconSize.standard.value()))], alignment: .trailing) {
-                        ForEach(habitats) { habitat in
-                            habitat.image
-                                .icon(size: .standard, color: .primary)
-                        }
-                    }
+                arrangedIcons
                     .environment(\.layoutDirection, layoutDirection)
-                    .fixedSize()
                     // The drawings carry the meaning, so VoiceOver reads their names — once, as
                     // a list — unless the names are written out below anyway.
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel(Text(names))
                     .accessibilityHidden(includeName)
-                
+
                 if includeName {
                     Text(names)
                         .font(.caption2)
@@ -52,6 +50,36 @@ struct HabitatView: View {
                         .fixedSize(horizontal: false, vertical: true)
                 }
             }
+        }
+    }
+
+    @ViewBuilder
+    private var arrangedIcons: some View {
+        switch arrangement {
+        case .grid:
+            grid
+        case .singleRow:
+            HStack {
+                icons
+            }
+            .fixedSize()
+        }
+    }
+
+    private var grid: some View {
+        LazyVGrid(columns: [
+            .init(.fixed(IconSize.standard.value())),
+            .init(.fixed(IconSize.standard.value())),
+            .init(.fixed(IconSize.standard.value()))], alignment: .trailing) {
+                icons
+            }
+            .fixedSize()
+    }
+
+    private var icons: some View {
+        ForEach(habitats) { habitat in
+            habitat.image
+                .icon(size: .standard, color: .primary)
         }
     }
 }
