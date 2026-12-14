@@ -4,7 +4,14 @@ import SwiftUI
 /// `belowPhoto` is for cards that carry a little more than the listing — the map's find card
 /// puts its date there. Lists leave it empty.
 struct SpeciesRow<BelowPhoto: View>: View {
+    /// The find card sits over the map with a delete button in its top trailing corner.
+    enum Placement {
+        case list
+        case findCard
+    }
+
     let model: ListingRowModel
+    var placement: Placement = .list
     @ViewBuilder var belowPhoto: BelowPhoto
 
     var body: some View {
@@ -42,15 +49,34 @@ struct SpeciesRow<BelowPhoto: View>: View {
                         UnverifiedBadge()
                     }
                 }
+                // The find card's delete button is framed at `Layout.minimumTapHeight`.
+                .padding(.top, placement == .findCard ? Layout.minimumTapHeight : .zero)
             }
             
             Spacer()
             
-            HStack(alignment: .top) {
-                seasonView
-                Spacer()
-                habitatView
+            switch placement {
+            case .list:
+                seasonAndHabitat(.grid)
+            case .findCard:
+                // Extra icon rows would make the card cover more of the map.
+                ViewThatFits(in: .horizontal) {
+                    seasonAndHabitat(.singleRow)
+                    VStack(alignment: .leading, spacing: .xSmall) {
+                        seasonView
+                        habitatView(.singleRow)
+                    }
+                    seasonAndHabitat(.grid)
+                }
             }
+        }
+    }
+
+    private func seasonAndHabitat(_ arrangement: HabitatView.Arrangement) -> some View {
+        HStack(alignment: .top) {
+            seasonView
+            Spacer()
+            habitatView(arrangement)
         }
     }
     
@@ -69,13 +95,17 @@ struct SpeciesRow<BelowPhoto: View>: View {
     /// Nothing at all for an unclassified entry — an empty space where a line belongs reads
     /// as a missing value, so the label goes with the icons.
     @ViewBuilder
-    var habitatView: some View {
+    func habitatView(_ arrangement: HabitatView.Arrangement) -> some View {
         if !model.habitats.isEmpty {
             VStack(alignment: .leading, spacing: .xxxSmall) {
                 Text("Habitat:")
                     .bold()
                     .font(.footnote)
-                HabitatView(habitats: model.habitats, layoutDirection: .rightToLeft)
+                HabitatView(
+                    habitats: model.habitats,
+                    layoutDirection: .rightToLeft,
+                    arrangement: arrangement
+                )
             }
         }
     }

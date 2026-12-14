@@ -16,7 +16,7 @@ struct FindCard: View {
             if let id = pin.speciesID, let model = models.createListingRowModel(id: id) {
                 // The row's `Spacer`s take every point they are offered, and a safe-area inset
                 // offers the whole screen; pinning to the ideal height makes it the list's card.
-                SpeciesRow(model: model) {
+                SpeciesRow(model: model, placement: .findCard) {
                     foundDate
                 }
                 .fixedSize(horizontal: false, vertical: true)
