@@ -55,21 +55,16 @@ struct SpeciesRow<BelowPhoto: View>: View {
             
             Spacer()
             
-            switch placement {
-            case .list:
-                seasonAndHabitat(.grid)
-            case .findCard:
-                // Extra icon rows would make the card cover more of the map.
-                ViewThatFits(in: .horizontal) {
-                    seasonAndHabitat(.singleRow)
-                    // Trailing, with the badge and where the habitats sit beside the season.
-                    VStack(alignment: .trailing, spacing: .xSmall) {
-                        seasonView
-                        habitatView(.singleRow)
-                    }
-                    .frame(maxWidth: .infinity, alignment: .trailing)
-                    seasonAndHabitat(.grid)
+            // Habitats on one row — beside the season, else under it with the season moved to
+            // the trailing edge — so many habitats don't stack the icons into extra rows.
+            ViewThatFits(in: .horizontal) {
+                seasonAndHabitat(.singleRow)
+                VStack(alignment: .trailing, spacing: .xSmall) {
+                    seasonView
+                    habitatView(.singleRow)
                 }
+                .frame(maxWidth: .infinity, alignment: .trailing)
+                seasonAndHabitat(.grid)
             }
         }
     }
