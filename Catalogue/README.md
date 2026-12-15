@@ -128,6 +128,7 @@ the authority; check it before you run something.
 | `expand_flora.py` | Spell out Flora of NZ shorthand (♂, fls, Lvs, us., <) in copied text, adding the change to its credit | `--write` | — |
 | `classify_habitats.py` | Derive `habitats` labels from each entry's own habitat prose; `--review` writes the evidence sheet | `--write` | — |
 | `find_sources.py` | Fetch candidate pages, require each to name the species, then cite it | `--write` | NZPCN, NZOR |
+| `link_species.py` | Link the species a warning names to their pages (`[hemlock](forage-species:hemlock)`), first mention per entry; `--skip` leaves out pairs that only look like a name | `--write` | — |
 | `audit_names.py` | Check every scientific name against NZOR: real, current, recorded here | never | NZOR |
 | `fetch_eval_photos.py` | Download openly licensed photos into a gitignored matcher evaluation set | on a plain run | iNaturalist |
 | `check_target_membership.py` | Fail if a model source is not compiled by both app targets | never | — |

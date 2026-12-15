@@ -221,6 +221,20 @@ struct SpeciesEditorView: View {
                 .foregroundStyle(.secondary)
         }
 
+        Section {
+            FieldCheckEditor(
+                checks: species.checks,
+                lookalikes: species.lookalikes,
+                defaultSources: species.identification.sources
+            ) { onChange(species.with(checks: $0)) }
+        } header: {
+            Text("Before you eat")
+        } footer: {
+            Text("One feature per check, restated from a sourced sentence on this page with its credit. Every deadly lookalike needs a check that rules it out.")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+        }
+
         Section("Warnings") {
             StringListEditor(
                 values: species.warnings,
@@ -329,7 +343,7 @@ enum EditorTab: String, CaseIterable, Identifiable {
             .entry
         case .photos:
             .photos
-        case .lookalikes, .warnings, .harvestEthics:
+        case .lookalikes, .checks, .warnings, .harvestEthics:
             .safety
         case .sources, .sourcingNote, .recipes:
             .provenance

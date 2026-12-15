@@ -18,6 +18,7 @@ public enum ValidationField: String, Sendable, Hashable, CaseIterable {
     case caution
     case months
     case lookalikes
+    case checks
     case associations
     case warnings
     case harvestEthics
@@ -111,6 +112,13 @@ public extension ForageSpecies {
 
         if highestLookalikeRisk == .deadly && caution == .straightforward {
             blocking(.caution, "Has a deadly lookalike, so it can't be marked straightforward.")
+        }
+
+        for (index, message) in checkIssues {
+            blocking(.checks, at: index, message)
+        }
+        if hasDeadlyLookalikeAsEdible && checks.isEmpty {
+            advisory(.checks, "Has a deadly lookalike and no Before you eat checklist yet.")
         }
 
         switch caution {
@@ -422,4 +430,44 @@ public extension ForageSpecies {
 
 private extension String {
     var trimmed: String { trimmingCharacters(in: .whitespacesAndNewlines) }
+}
+
+extension ForageSpecies {
+    /// The checklist's blocking problems, each with the index of the check it is about, or
+    /// `nil` for a problem with the list as a whole.
+    private var checkIssues: [(Int?, String)] {
+        guard !checks.isEmpty else { return [] }
+        var issues: [(Int?, String)] = []
+        let lookalikeIDs = Set(lookalikes.map(\.entry))
+
+        for (index, check) in checks.enumerated() {
+            if check.text.isBlank {
+                issues.append((index, "Needs the thing to check."))
+            } else if check.text.sources.isEmpty {
+                issues.append((index, "Restates a sourced sentence, so it needs that sentence's credit."))
+            }
+            switch (check.kind, check.lookalike) {
+            case (.lookalike, nil):
+                issues.append((index, "Pick the lookalike this check rules out."))
+            case (.lookalike, let entry?) where !lookalikeIDs.contains(entry):
+                issues.append((index, "Rules out '\(entry)', which is not one of this entry's lookalike cards."))
+            case (.identify, _?), (.safety, _?):
+                issues.append((index, "Only a lookalike check names a lookalike."))
+            default:
+                break
+            }
+        }
+
+        if !caution.isHarvestable {
+            issues.append((nil, "A checklist is for something eaten, and this entry is not food."))
+        }
+        if !checks.contains(where: { $0.kind == .identify }) {
+            issues.append((nil, "Needs at least one check that identifies the species itself."))
+        }
+        let ruledOut = Set(checks.compactMap(\.lookalike))
+        for lookalike in lookalikes where lookalike.risk == .deadly && !ruledOut.contains(lookalike.entry) {
+            issues.append((nil, "Needs a check that rules out \(lookalike.name), a deadly lookalike."))
+        }
+        return issues
+    }
 }

@@ -10,6 +10,7 @@ struct SpeciesDetailView: View {
     private var species: ForageSpecies { model.species }
     
     @State private var sheet: Sheet?
+    @Environment(\.router) private var router
     
     var body: some View {
         ScrollView {
@@ -19,6 +20,8 @@ struct SpeciesDetailView: View {
                 if arrivedFromPhoto {
                     photoGuessBanner
                 }
+
+                beforeYouEat
 
                 description
                 
@@ -61,6 +64,8 @@ struct SpeciesDetailView: View {
                     RecipeView(recipies: recipes)
                 case .partners:
                     AssociationListView(speciesName: species.commonName, cards: model.associationCards)
+                case .checklist(let checklist):
+                    ChecklistView(model: checklist)
                 }
             }
         }
@@ -187,7 +192,7 @@ struct SpeciesDetailView: View {
                             Text(String.bullet)
                                 .accessibilityHidden(true)
 
-                            Text(warning)
+                            Text(AttributedString(linkingSpeciesIn: warning))
                         }
                         .font(.footnote)
                         .italic()
@@ -195,6 +200,12 @@ struct SpeciesDetailView: View {
                     }
                 }
                 .padding(.bottom, .xxSmall)
+                .environment(\.openURL, OpenURLAction { url in
+                    guard url.scheme == SpeciesLink.scheme else { return .systemAction }
+                    guard let id = SpeciesLink.speciesID(from: url) else { return .discarded }
+                    router.push(.species(id), dropStack: true)
+                    return .handled
+                })
                 
                 if species.caution == .doNotEat {
                     doNotEatBanner
@@ -295,6 +306,29 @@ struct SpeciesDetailView: View {
         .scrollTargetBehavior(.viewAligned)
     }
     
+    @ViewBuilder
+    private var beforeYouEat: some View {
+        if let checklist = model.checklist {
+            Button {
+                sheet = .checklist(checklist)
+            } label: {
+                HStack(spacing: .xxSmall) {
+                    Image(systemName: "checklist")
+                        .icon(size: .small, color: .accent)
+                        .accessibilityHidden(true)
+                    Text("Before you eat: ^[\(checklist.itemCount) check](inflect: true)")
+                    Spacer()
+                    Image(.chevronRight)
+                        .icon(size: .small, color: .accent)
+                        .accessibilityHidden(true)
+                }
+                .frame(minHeight: Layout.minimumTapHeight)
+                .contentShape(.rect)
+            }
+            .accessibilityIdentifier("speciesDetail.checklist")
+        }
+    }
+
     @ViewBuilder
     private var recipes: some View {
         if !species.recipes.isEmpty {
@@ -533,12 +567,15 @@ private enum Sheet: Identifiable {
     case useRecipes(index: Int, recipes: [Recipe])
     /// Every species this one grows with.
     case partners
+    /// The "Before you eat" checklist.
+    case checklist(ChecklistModel)
 
     var id: String {
         switch self {
         case .recipes: "recipes"
         case .useRecipes(let index, _): "useRecipes.\(index)"
         case .partners: "partners"
+        case .checklist: "checklist"
         }
     }
 }

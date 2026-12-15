@@ -38,4 +38,23 @@ struct CatalogueReferencesTests {
         """.utf8)
         #expect(try CatalogueFile.decoder().decode(Lookalike.self, from: json).entry == "not-a-species")
     }
+
+    @Test("A species link in a warning must open an entry the catalogue has")
+    func warningLinksResolve() {
+        let warned = ForageSpecies(
+            id: "alpha", commonName: "Alpha", scientificName: "Testus alpha", group: .greens, origin: .native,
+            caution: .careRequired, summary: "A test.", habitat: "Nowhere.", identification: "Unmistakable.",
+            edibleParts: "Leaves.", preparation: "Boil.",
+            warnings: ["Fine.", "Unlike [beta](forage-species:beta) and [ghost](forage-species:ghost), it is hairy."]
+        )
+        let dangling = CatalogueReferences.dangling(in: [warned, entry("beta")])
+        #expect(dangling["alpha"]?.map(\.label) == ["warnings[1]"])
+        #expect(dangling["alpha"]?.first?.message.contains("ghost") == true)
+    }
+
+    @Test("Species links are read out of prose, and web links are not")
+    func speciesLinkParsing() {
+        let text = "Unlike [hemlock](forage-species:hemlock), not [a web link](https://example.org), or [Wild carrot](forage-species:wild-carrot)."
+        #expect(SpeciesLink.ids(in: text) == ["hemlock", "wild-carrot"])
+    }
 }

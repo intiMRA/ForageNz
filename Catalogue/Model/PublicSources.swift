@@ -61,6 +61,9 @@ public nonisolated struct PublicSources {
                 found += fieldSources(use[name])
             }
         }
+        for check in entry["checks"] as? [[String: Any]] ?? [] {
+            found += fieldSources(check["text"])
+        }
         return citations(from: found)
     }
 
@@ -69,6 +72,9 @@ public nonisolated struct PublicSources {
         var result = entry.mapValues(cleaned)
         if let uses = entry["uses"] as? [[String: Any]] {
             result["uses"] = uses.map { $0.mapValues(cleaned) }
+        }
+        if let checks = entry["checks"] as? [[String: Any]] {
+            result["checks"] = checks.map { $0.mapValues(cleaned) }
         }
         result["sources"] = sources(for: entry)
         if let note = entry["sourcingNote"] as? String, !note.isEmpty {

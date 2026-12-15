@@ -19,6 +19,7 @@ struct SpeciesValidationTests {
         edibleParts: SourcedText = "Leaves.",
         preparation: SourcedText = "Boil.",
         lookalikes: [Lookalike] = [],
+        checks: [FieldCheck] = [],
         associations: [Association] = [],
         warnings: [String] = [],
         harvestEthics: SourcedText? = nil,
@@ -34,7 +35,7 @@ struct SpeciesValidationTests {
             group: .greens, origin: origin, caution: caution, months: months,
             summary: summary, habitat: habitat, habitats: habitats, identification: identification,
             edibleParts: edibleParts, preparation: preparation,
-            lookalikes: lookalikes, associations: associations, warnings: warnings, harvestEthics: harvestEthics,
+            lookalikes: lookalikes, checks: checks, associations: associations, warnings: warnings, harvestEthics: harvestEthics,
             sources: sources, recipes: recipes, photos: photos
         )
     }
@@ -303,5 +304,84 @@ struct SpeciesValidationTests {
         #expect(ForageSpecies.makeIdentifier(from: "  Wild Fennel  ") == "wild-fennel")
         #expect(ForageSpecies.makeIdentifier(from: "Saffron Milk Cap") == "saffron-milk-cap")
         #expect(ForageSpecies.makeIdentifier(from: "!!!") == "")
+    }
+
+    // MARK: - Before you eat checklist
+
+    private let hemlock = Lookalike(name: "Hemlock", risk: .deadly, howToTell: "Purple-blotched stem.", entry: "hemlock")
+    private let fennel = Lookalike(name: "Fennel", risk: .edible, howToTell: "Smells of aniseed.", entry: "fennel")
+
+    private func check(_ kind: FieldCheckKind, lookalike: String? = nil, sources: [String] = ["A Book, p. 1"]) -> FieldCheck {
+        FieldCheck(kind: kind, text: SourcedText("Check this.", sources: sources), lookalike: lookalike)
+    }
+
+    @Test("A checklist that identifies the plant and rules out its deadly lookalike passes")
+    func completeChecklistPasses() {
+        let species = makeSpecies(
+            caution: .careRequired,
+            lookalikes: [hemlock],
+            checks: [check(.identify), check(.lookalike, lookalike: "hemlock"), check(.safety)]
+        )
+        #expect(species.isPublishable)
+        #expect(!fields(species, severity: .advisory).contains(.checks))
+    }
+
+    @Test("A check without text or credit is blocking")
+    func checkNeedsTextAndCredit() {
+        let species = makeSpecies(checks: [
+            check(.identify),
+            FieldCheck(kind: .identify, text: SourcedText(" ", sources: ["A Book"])),
+            check(.safety, sources: [])
+        ])
+        let blocking = labels(species, severity: .blocking)
+        #expect(blocking.isSuperset(of: ["checks[1]", "checks[2]"]))
+        #expect(!blocking.contains("checks[0]"))
+    }
+
+    @Test("A lookalike check must name one of the entry's own lookalike cards")
+    func lookalikeCheckNamesACard() {
+        let species = makeSpecies(
+            lookalikes: [fennel],
+            checks: [check(.identify), check(.lookalike), check(.lookalike, lookalike: "hemlock"), check(.lookalike, lookalike: "fennel")]
+        )
+        let blocking = labels(species, severity: .blocking)
+        #expect(blocking.isSuperset(of: ["checks[1]", "checks[2]"]))
+        #expect(!blocking.contains("checks[3]"))
+    }
+
+    @Test("Only a lookalike check names a lookalike")
+    func otherKindsNameNoLookalike() {
+        let species = makeSpecies(lookalikes: [fennel], checks: [check(.identify, lookalike: "fennel")])
+        #expect(labels(species, severity: .blocking).contains("checks[0]"))
+    }
+
+    @Test("Every deadly lookalike needs a check that rules it out")
+    func deadlyLookalikeNeedsACheck() {
+        let species = makeSpecies(caution: .careRequired, lookalikes: [hemlock, fennel], checks: [check(.identify)])
+        let messages = species.blockingIssues.filter { $0.field == .checks }.map(\.message)
+        #expect(messages.contains { $0.contains("Hemlock") })
+        #expect(!messages.contains { $0.contains("Fennel") })
+    }
+
+    @Test("A checklist needs an identification check")
+    func checklistNeedsIdentification() {
+        let species = makeSpecies(checks: [check(.safety)])
+        #expect(labels(species, severity: .blocking).contains("checks"))
+    }
+
+    @Test("An entry that is not eaten has no checklist")
+    func notFoodHasNoChecklist() {
+        let species = makeSpecies(
+            caution: .doNotEat, edibleParts: "None.", checks: [check(.identify)], warnings: ["Poisonous."]
+        )
+        #expect(labels(species, severity: .blocking).contains("checks"))
+    }
+
+    @Test("An edible with a deadly lookalike and no checklist is owed one")
+    func deadlyLookalikeWithoutChecklistIsAdvisory() {
+        let owed = makeSpecies(caution: .careRequired, lookalikes: [hemlock])
+        #expect(fields(owed, severity: .advisory).contains(.checks))
+        #expect(!fields(owed, severity: .blocking).contains(.checks))
+        #expect(!fields(makeSpecies(), severity: .advisory).contains(.checks))
     }
 }

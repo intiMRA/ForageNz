@@ -91,6 +91,8 @@ nonisolated struct InfoPageModel: Equatable {
     var hasMoreAssociations: Bool {
         associationCards.count > Self.associationStripLimit
     }
+
+    var checklist: ChecklistModel? { ChecklistModel(species: species) }
 }
 
 /// One find on the map. The pin draws the species' group; the card under the map opens its page.
