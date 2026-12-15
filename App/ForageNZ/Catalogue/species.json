@@ -62155,7 +62155,12 @@
     ],
     "maoriName" : "Rīwai, taewa, parareka, hīwai",
     "months" : [
-
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
     ],
     "moreImagesURL" : "https://inaturalist.nz/taxa/53858",
     "origin" : "introduced",
@@ -62258,7 +62263,6 @@
       "Ministry for Primary Industries, 'Natural toxins in vegetables and beans', https://www.mpi.govt.nz/food-safety-home/safe-eat/natural-toxins-in-vegetables-and-beans, retrieved 10/12/2026 — restated",
       "Plants For A Future, 'Solanum tuberosum' (the page is its Andigena entry; PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Solanum+tuberosum, retrieved 10/12/2026"
     ],
-    "sourcingNote" : "Text is owed; the note is in the catalogue.",
     "summary" : {
       "sources" : [
         "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Solanum tuberosum L.', https://floraseries.landcareresearch.co.nz/taxa/2f23a401-07ee-4953-b734-269a9f7c43cb, retrieved 10/12/2026 — abbreviations spelled out, restated",
