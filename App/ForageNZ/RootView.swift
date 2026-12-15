@@ -1,4 +1,6 @@
 import DesignLibrary
+import Dependencies
+import os
 import SwiftUI
 
 struct RootView: View {
@@ -16,6 +18,11 @@ struct RootView: View {
     @State private var safetyRouter = Router()
     /// Set once the loading screen has been up for `minimumLoadingTime`.
     @State private var hasShownLoading = false
+    @State private var selectedTab = AppTab.inSeason
+
+    @Dependency(\.inSeasonSnapshotStore) private var inSeasonSnapshot
+
+    private static let logger = Logger(subsystem: Logging.subsystem, category: "widget")
 
     /// The launch screen's basket (`UILaunchScreen` in Info.plist) at the same size, place and
     /// colour, with the spinner and its line below. The launch screen is a still image and
@@ -72,6 +79,14 @@ struct RootView: View {
         .task {
             await store.loadIfNeeded()
         }
+        .task(id: store.loadState) {
+            guard store.loadState == .loaded else { return }
+            do {
+                try await inSeasonSnapshot.update(from: store.species)
+            } catch {
+                Self.logger.error("In-season widget snapshot not written: \(String(describing: error), privacy: .public)")
+            }
+        }
         .task {
             await lists.loadIfNeeded()
         }
@@ -88,42 +103,60 @@ struct RootView: View {
     }
 
     private var tabs: some View {
-        TabView {
-            Tab("In season", systemImage: "calendar") {
+        TabView(selection: $selectedTab) {
+            Tab("In season", systemImage: "calendar", value: AppTab.inSeason) {
                 NavigationStack(path: $inSeasonRouter.path) {
                     InSeasonView().speciesDestination()
                 }
                 .environment(\.router, inSeasonRouter)
             }
 
-            Tab("Field guide", systemImage: "book") {
+            Tab("Field guide", systemImage: "book", value: AppTab.fieldGuide) {
                 NavigationStack(path: $fieldGuideRouter.path) {
                     BrowseView().speciesDestination()
                 }
                 .environment(\.router, fieldGuideRouter)
             }
 
-            Tab("Lists", image: "list-add") {
+            Tab("Lists", image: "list-add", value: AppTab.lists) {
                 NavigationStack(path: $listsRouter.path) {
                     ListsView().speciesDestination()
                 }
                 .environment(\.router, listsRouter)
             }
 
-            Tab("Map", systemImage: "map") {
+            Tab("Map", systemImage: "map", value: AppTab.map) {
                 NavigationStack(path: $mapRouter.path) {
                     FindsMapView().speciesDestination()
                 }
                 .environment(\.router, mapRouter)
             }
 
-            Tab("Safety", systemImage: "exclamationmark.shield") {
+            Tab("Safety", systemImage: "exclamationmark.shield", value: AppTab.safety) {
                 NavigationStack(path: $safetyRouter.path) {
                     SafetyView().speciesDestination()
                 }
                 .environment(\.router, safetyRouter)
             }
         }
+        .onOpenURL { url in
+            guard let link = WidgetLink(url: url) else { return }
+            selectedTab = .inSeason
+            switch link {
+            case .inSeason:
+                inSeasonRouter.popToRoot()
+            case .species(let id):
+                inSeasonRouter.push(.species(id), dropStack: true)
+            }
+        }
     }
+}
+
+private enum AppTab: Hashable {
+    case inSeason
+    case fieldGuide
+    case lists
+    case map
+    case safety
 }
 

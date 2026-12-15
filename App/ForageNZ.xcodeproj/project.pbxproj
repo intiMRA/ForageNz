@@ -17,6 +17,13 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>00D00DC98572F2EE8FCB4A55</key>
+		<dict>
+			<key>fileRef</key>
+			<string>ECF4D81B8F6ACAD9AB17AE0C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>026DC10C00C3BE7102AB9858</key>
 		<dict>
 			<key>fileRef</key>
@@ -39,6 +46,19 @@
 			<string>sourcecode.swift</string>
 			<key>path</key>
 			<string>FindsMapViewModelTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>04A22A9E83C337B1B2EB1702</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>InSeasonSnapshotWriter.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
@@ -78,6 +98,39 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>0882B549CEEA1E0D493BB132</key>
+		<dict>
+			<key>fileRef</key>
+			<string>D90B10EF78BEEEED358AB658</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>08BFA6386890EE7A9DDF7E5E</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.xml</string>
+			<key>path</key>
+			<string>Info.plist</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>08CA093F4DCABF86384C3196</key>
+		<dict>
+			<key>explicitFileType</key>
+			<string>wrapper.app-extension</string>
+			<key>includeInIndex</key>
+			<string>0</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>ForageNZWidget.appex</string>
+			<key>sourceTree</key>
+			<string>BUILT_PRODUCTS_DIR</string>
+		</dict>
 		<key>09A9E85DA08B2A7D3ED5C7C9</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -112,6 +165,42 @@
 			<string>IdentifierRulesTests.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0B381D10131D44AFD52AED48</key>
+		<dict>
+			<key>buildConfigurationList</key>
+			<string>D6A8C818CB5124EDB1394A7F</string>
+			<key>buildPhases</key>
+			<array>
+				<string>65294C6E08A46533D6B553CF</string>
+				<string>C536172FFBA0E93F3906DB04</string>
+				<string>5FAC38959ABB70D8C99D3A24</string>
+			</array>
+			<key>buildRules</key>
+			<array/>
+			<key>dependencies</key>
+			<array/>
+			<key>isa</key>
+			<string>PBXNativeTarget</string>
+			<key>name</key>
+			<string>ForageNZWidget</string>
+			<key>packageProductDependencies</key>
+			<array>
+				<string>E009D8D65DBD3CF010DC67D8</string>
+			</array>
+			<key>productName</key>
+			<string>ForageNZWidget</string>
+			<key>productReference</key>
+			<string>08CA093F4DCABF86384C3196</string>
+			<key>productType</key>
+			<string>com.apple.product-type.app-extension</string>
+		</dict>
+		<key>0B5AAFE4DF3F45F6A1C21212</key>
+		<dict>
+			<key>fileRef</key>
+			<string>62416C31619247D694C2EADB</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
 		</dict>
 		<key>0BABD59101CC31A8A411D293</key>
 		<dict>
@@ -203,6 +292,17 @@
 			<key>runOnlyForDeploymentPostprocessing</key>
 			<string>0</string>
 		</dict>
+		<key>13977F54CA1E6AF3BA161768</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXTargetDependency</string>
+			<key>name</key>
+			<string>ForageNZWidget</string>
+			<key>target</key>
+			<string>0B381D10131D44AFD52AED48</string>
+			<key>targetProxy</key>
+			<string>84A5A204A084BE1E63049C38</string>
+		</dict>
 		<key>139B551A825086CE5C77B8AD</key>
 		<dict>
 			<key>buildActionMask</key>
@@ -222,6 +322,13 @@
 			<string>331AC5CF89024501BDAB59D0</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
+		</dict>
+		<key>15710280CD151FE2F13C1D58</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>productRef</key>
+			<string>E009D8D65DBD3CF010DC67D8</string>
 		</dict>
 		<key>15886EDB209E6B1080D7691F</key>
 		<dict>
@@ -301,6 +408,19 @@
 			<key>runOnlyForDeploymentPostprocessing</key>
 			<string>0</string>
 		</dict>
+		<key>1A7252381F96DF69D3BBBDBE</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>WidgetLink.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
 		<key>1A816794765D2F03C5DA254E</key>
 		<dict>
 			<key>containerPortal</key>
@@ -366,6 +486,7 @@
 				<string>A30D369B280A270DB734DD97</string>
 				<string>772F8AACA5208A949F28343E</string>
 				<string>D52EE6FB1A38DE7E7509CA65</string>
+				<string>0B381D10131D44AFD52AED48</string>
 			</array>
 		</dict>
 		<key>1D7D4E62F42270D71D4BA248</key>
@@ -388,6 +509,7 @@
 				<string>D271FA601484668BEA2A2E9C</string>
 				<string>8B5CFF23B8C79B576A8D1B65</string>
 				<string>B23CB3FA9353E11476EEC70C</string>
+				<string>08CA093F4DCABF86384C3196</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -514,6 +636,20 @@
 			<string>F09E54A6E3CA58B5AFD2B132</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
+		</dict>
+		<key>24FB1E061EBE2DC285A7C2F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>08CA093F4DCABF86384C3196</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>settings</key>
+			<dict>
+				<key>ATTRIBUTES</key>
+				<array>
+					<string>RemoveHeadersOnCopy</string>
+				</array>
+			</dict>
 		</dict>
 		<key>26A21BD7B7E3E1BCD02A1F09</key>
 		<dict>
@@ -711,6 +847,13 @@
 		<dict>
 			<key>fileRef</key>
 			<string>D1D0A98837224B32BAF67570</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>327B8A8A31A05AE701F53E8F</key>
+		<dict>
+			<key>fileRef</key>
+			<string>1A7252381F96DF69D3BBBDBE</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
@@ -949,12 +1092,37 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>3E23DFF729CA308C6ADF43FA</key>
+		<dict>
+			<key>fileRef</key>
+			<string>CA7A10000000000000000007</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>3FD848FD5B3AB6AE2B5D6E3A</key>
 		<dict>
 			<key>fileRef</key>
 			<string>651810F1C2528EAEC505E1C3</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
+		</dict>
+		<key>41F0E502872928835A0CC0CC</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>8DD6573C6114DE965BF4B19F</string>
+				<string>ECF4D81B8F6ACAD9AB17AE0C</string>
+				<string>08BFA6386890EE7A9DDF7E5E</string>
+				<string>D15C82AA1E4D5BDBBD95E5E5</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>name</key>
+			<string>ForageNZWidget</string>
+			<key>path</key>
+			<string>ForageNZWidget</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
 		</dict>
 		<key>42BC722A0552DA4BEBBE5C9F</key>
 		<dict>
@@ -1002,6 +1170,7 @@
 				<string>2C233AD939D1FBE80D835739</string>
 				<string>6E70556EF8221158C191FC52</string>
 				<string>DF58C45010C42D55C3A4B9B2</string>
+				<string>F659B49E3605D64807620A58</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -1104,6 +1273,13 @@
 		<dict>
 			<key>fileRef</key>
 			<string>4C12E65A6FA84B238A2811B5</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>4A94B6C71C5811F9BE058078</key>
+		<dict>
+			<key>fileRef</key>
+			<string>8E871D0A6030917C6C30A272</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
@@ -1379,6 +1555,19 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>5FAC38959ABB70D8C99D3A24</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>91BAFC797E93AF785E90641E</string>
+			</array>
+			<key>isa</key>
+			<string>PBXResourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
 		<key>608458EB03321EF87757C761</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -1402,6 +1591,17 @@
 			<string>sourcecode.swift</string>
 			<key>path</key>
 			<string>SpeciesSearchTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>62416C31619247D694C2EADB</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>InSeasonWidgetTests.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
@@ -1473,6 +1673,27 @@
 			<string>Components/AttributedString+WebLinks.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
+		</dict>
+		<key>65294C6E08A46533D6B553CF</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>B1F757F1F30354B84D231585</string>
+				<string>00D00DC98572F2EE8FCB4A55</string>
+				<string>8F3306CABDC232B033167CF3</string>
+				<string>3E23DFF729CA308C6ADF43FA</string>
+				<string>B17D000BD6C56280BDB23B3A</string>
+				<string>8AC8D555009A1F7C183BDF94</string>
+				<string>0882B549CEEA1E0D493BB132</string>
+				<string>4A94B6C71C5811F9BE058078</string>
+				<string>327B8A8A31A05AE701F53E8F</string>
+			</array>
+			<key>isa</key>
+			<string>PBXSourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
 		</dict>
 		<key>657237127B68D0589BA6C34C</key>
 		<dict>
@@ -1750,6 +1971,7 @@
 				<string>CE52BB10A395B7F229EC8BA2</string>
 				<string>EDAA54BA5FF98C3FFF333A66</string>
 				<string>1EAF7E4DE18E3DAE6C74AAC9</string>
+				<string>41F0E502872928835A0CC0CC</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -1861,6 +2083,25 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>7C63B81C397D3F399FC0EB17</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>dstPath</key>
+			<string></string>
+			<key>dstSubfolderSpec</key>
+			<string>13</string>
+			<key>files</key>
+			<array>
+				<string>24FB1E061EBE2DC285A7C2F9</string>
+			</array>
+			<key>isa</key>
+			<string>PBXCopyFilesBuildPhase</string>
+			<key>name</key>
+			<string>Embed Foundation Extensions</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
 		<key>7C6FDBCF73B576FD590EA10E</key>
 		<dict>
 			<key>fileRef</key>
@@ -1894,6 +2135,54 @@
 			<string>F573C56EF5AD966B4BEF92DE</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
+		</dict>
+		<key>7F753196E6AAA144DE0BB3DA</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>CLANG_ENABLE_OBJC_WEAK</key>
+				<string>NO</string>
+				<key>CODE_SIGN_ENTITLEMENTS</key>
+				<string>ForageNZWidget/ForageNZWidget.entitlements</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>1</string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>6K524MKAFK</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_FILE</key>
+				<string>ForageNZWidget/Info.plist</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>ForageNZ</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>26.0</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+					<string>@executable_path/../../Frameworks</string>
+				</array>
+				<key>MARKETING_VERSION</key>
+				<string>1.0</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>nz.co.intialbuquerque.ForageNZ.ForageNZWidget</string>
+				<key>SDKROOT</key>
+				<string>iphoneos</string>
+				<key>SKIP_INSTALL</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>6.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+				<key>VALIDATE_PRODUCT</key>
+				<string>YES</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Release</string>
 		</dict>
 		<key>7F83D47960CFE20BF784F76C</key>
 		<dict>
@@ -1943,6 +2232,19 @@
 			<string>657237127B68D0589BA6C34C</string>
 			<key>productName</key>
 			<string>DesignLibrary</string>
+		</dict>
+		<key>84A5A204A084BE1E63049C38</key>
+		<dict>
+			<key>containerPortal</key>
+			<string>1D3393DFDFFF00F04CDA6DF3</string>
+			<key>isa</key>
+			<string>PBXContainerItemProxy</string>
+			<key>proxyType</key>
+			<string>1</string>
+			<key>remoteGlobalIDString</key>
+			<string>0B381D10131D44AFD52AED48</string>
+			<key>remoteInfo</key>
+			<string>ForageNZWidget</string>
 		</dict>
 		<key>85BFC4E628BC358C20BD2F71</key>
 		<dict>
@@ -2128,6 +2430,13 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>8A6E5F41431E49DD8D370917</key>
+		<dict>
+			<key>fileRef</key>
+			<string>8E871D0A6030917C6C30A272</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>8AAD98CD750F96CCB1E26CB7</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -2158,6 +2467,13 @@
 		<dict>
 			<key>fileRef</key>
 			<string>8AC1EA9730C7832E0069DAA5</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>8AC8D555009A1F7C183BDF94</key>
+		<dict>
+			<key>fileRef</key>
+			<string>6BDBC513CB04CB9AE280E8C9</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
@@ -2314,6 +2630,7 @@
 				<string>4AD6425619AB4DD601A9145D</string>
 				<string>F6313DEDC9948912EE4870BF</string>
 				<string>572291DC8D8F4F4589F2D1DF</string>
+				<string>62416C31619247D694C2EADB</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -2349,6 +2666,19 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>8DD6573C6114DE965BF4B19F</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ForageNZWidgetBundle.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
 		<key>8E0408E8A6865DA99E0341C7</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -2364,10 +2694,37 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>8E871D0A6030917C6C30A272</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>InSeasonSnapshot.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>8F3306CABDC232B033167CF3</key>
+		<dict>
+			<key>fileRef</key>
+			<string>CA7A1000000000000000000D</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>919B154A996B13CF6C4002AC</key>
 		<dict>
 			<key>fileRef</key>
 			<string>9536886EBCDFB8F20BD0B10E</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>91BAFC797E93AF785E90641E</key>
+		<dict>
+			<key>fileRef</key>
+			<string>04B19F5173E05C2042951736</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
@@ -2741,11 +3098,14 @@
 				<string>A94532B906114B6FF60B49F2</string>
 				<string>189A5C135A9A1A017F676036</string>
 				<string>1F001CE153BE5577F84010A9</string>
+				<string>7C63B81C397D3F399FC0EB17</string>
 			</array>
 			<key>buildRules</key>
 			<array/>
 			<key>dependencies</key>
-			<array/>
+			<array>
+				<string>13977F54CA1E6AF3BA161768</string>
+			</array>
 			<key>isa</key>
 			<string>PBXNativeTarget</string>
 			<key>name</key>
@@ -3050,6 +3410,9 @@
 				<string>55A28311402748229E2C89D7</string>
 				<string>30EC1A35AC764929A74D9947</string>
 				<string>149293F5FCD2440EB3F278B3</string>
+				<string>8A6E5F41431E49DD8D370917</string>
+				<string>E560E5926833FD6F7673C7A0</string>
+				<string>D5CAD68887A3FBFE972496F7</string>
 			</array>
 			<key>isa</key>
 			<string>PBXSourcesBuildPhase</string>
@@ -3210,6 +3573,20 @@
 			<string>SpeciesPickerView.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
+		</dict>
+		<key>B17D000BD6C56280BDB23B3A</key>
+		<dict>
+			<key>fileRef</key>
+			<string>CA7A1000000000000000002E</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>B1F757F1F30354B84D231585</key>
+		<dict>
+			<key>fileRef</key>
+			<string>8DD6573C6114DE965BF4B19F</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
 		</dict>
 		<key>B23CB3FA9353E11476EEC70C</key>
 		<dict>
@@ -3511,6 +3888,19 @@
 			<string>XCBuildConfiguration</string>
 			<key>name</key>
 			<string>Debug</string>
+		</dict>
+		<key>C536172FFBA0E93F3906DB04</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>15710280CD151FE2F13C1D58</string>
+			</array>
+			<key>isa</key>
+			<string>PBXFrameworksBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
 		</dict>
 		<key>C787D4AC868D6805370FC280</key>
 		<dict>
@@ -3911,6 +4301,7 @@
 				<string>4B5F405D44F09FC19531172D</string>
 				<string>C4ABC89EB557623E11F85A8C</string>
 				<string>ECD72EA80DC14B41801C98A0</string>
+				<string>0B5AAFE4DF3F45F6A1C21212</string>
 			</array>
 			<key>isa</key>
 			<string>PBXSourcesBuildPhase</string>
@@ -3929,6 +4320,17 @@
 			<string>PBXGroup</string>
 			<key>path</key>
 			<string>ForageNZUITests</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>CE88818562D5BA71FCA1D854</key>
+		<dict>
+			<key>children</key>
+			<array/>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>name</key>
+			<string>iOS</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
@@ -3978,6 +4380,19 @@
 			<string>351E9F949B037175BE70508F</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
+		</dict>
+		<key>D15C82AA1E4D5BDBBD95E5E5</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.entitlements</string>
+			<key>path</key>
+			<string>ForageNZWidget.entitlements</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
 		</dict>
 		<key>D1D0A98837224B32BAF67570</key>
 		<dict>
@@ -4047,12 +4462,33 @@
 			<key>productType</key>
 			<string>com.apple.product-type.bundle.ui-testing</string>
 		</dict>
+		<key>D5CAD68887A3FBFE972496F7</key>
+		<dict>
+			<key>fileRef</key>
+			<string>04A22A9E83C337B1B2EB1702</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>D6A620EAE6DA739BB9BD8F00</key>
 		<dict>
 			<key>fileRef</key>
 			<string>A280176C09840D8DD171A282</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
+		</dict>
+		<key>D6A8C818CB5124EDB1394A7F</key>
+		<dict>
+			<key>buildConfigurations</key>
+			<array>
+				<string>7F753196E6AAA144DE0BB3DA</string>
+				<string>DCB621A0F5A0A2D81428BE90</string>
+			</array>
+			<key>defaultConfigurationIsVisible</key>
+			<string>0</string>
+			<key>defaultConfigurationName</key>
+			<string>Release</string>
+			<key>isa</key>
+			<string>XCConfigurationList</string>
 		</dict>
 		<key>D6ECE46F98F836C2B53E8AA5</key>
 		<dict>
@@ -4169,6 +4605,52 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>DCB621A0F5A0A2D81428BE90</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>CLANG_ENABLE_OBJC_WEAK</key>
+				<string>NO</string>
+				<key>CODE_SIGN_ENTITLEMENTS</key>
+				<string>ForageNZWidget/ForageNZWidget.entitlements</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>1</string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>6K524MKAFK</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_FILE</key>
+				<string>ForageNZWidget/Info.plist</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>ForageNZ</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>26.0</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+					<string>@executable_path/../../Frameworks</string>
+				</array>
+				<key>MARKETING_VERSION</key>
+				<string>1.0</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>nz.co.intialbuquerque.ForageNZ.ForageNZWidget</string>
+				<key>SDKROOT</key>
+				<string>iphoneos</string>
+				<key>SKIP_INSTALL</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>6.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Debug</string>
+		</dict>
 		<key>DF58C45010C42D55C3A4B9B2</key>
 		<dict>
 			<key>children</key>
@@ -4217,6 +4699,15 @@
 			<string>Components/SpeciesRowButton.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
+		</dict>
+		<key>E009D8D65DBD3CF010DC67D8</key>
+		<dict>
+			<key>isa</key>
+			<string>XCSwiftPackageProductDependency</string>
+			<key>package</key>
+			<string>657237127B68D0589BA6C34C</string>
+			<key>productName</key>
+			<string>DesignLibrary</string>
 		</dict>
 		<key>E0E56E639A59BBA011C3905E</key>
 		<dict>
@@ -4346,6 +4837,13 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>E560E5926833FD6F7673C7A0</key>
+		<dict>
+			<key>fileRef</key>
+			<string>1A7252381F96DF69D3BBBDBE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
 		<key>E6A0F80DC0C68D936C884962</key>
 		<dict>
 			<key>fileRef</key>
@@ -4440,10 +4938,25 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
+		<key>ECF4D81B8F6ACAD9AB17AE0C</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>InSeasonWidget.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
 		<key>EDAA54BA5FF98C3FFF333A66</key>
 		<dict>
 			<key>children</key>
-			<array/>
+			<array>
+				<string>CE88818562D5BA71FCA1D854</string>
+			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
 			<key>name</key>
@@ -4611,6 +5124,23 @@
 			<string>sourcecode.swift</string>
 			<key>path</key>
 			<string>BrowseViewModelTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>F659B49E3605D64807620A58</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>8E871D0A6030917C6C30A272</string>
+				<string>1A7252381F96DF69D3BBBDBE</string>
+				<string>04A22A9E83C337B1B2EB1702</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>name</key>
+			<string>Widget</string>
+			<key>path</key>
+			<string>Widget</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>

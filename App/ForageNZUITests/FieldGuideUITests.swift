@@ -297,6 +297,16 @@ final class FieldGuideUITests: XCTestCase {
         XCTAssertFalse(complete.waitForExistence(timeout: 1), "Unticking a check left the list finished")
     }
 
+    /// A tap on a species in the in-season widget opens that species' page.
+    func testWidgetLinkOpensTheSpecies() throws {
+        XCTAssertTrue(app.tabBars.buttons["In season"].waitForExistence(timeout: Self.existenceTimeout))
+        app.open(try XCTUnwrap(URL(string: "forage://species/hemlock")))
+
+        let scientificName = app.staticTexts["speciesDetail.scientificName"]
+        XCTAssertTrue(scientificName.waitForExistence(timeout: Self.existenceTimeout), "The widget link opened no species page")
+        XCTAssertEqual(scientificName.label, "Conium maculatum")
+    }
+
     /// A species named in a warning is a link to its page.
     func testWarningLinkOpensTheNamedSpecies() {
         let fennel = fieldGuideRow("wild-fennel", searchingFor: "fennel")
