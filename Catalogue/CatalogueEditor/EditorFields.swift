@@ -374,6 +374,107 @@ struct AssociationEditor: View {
     }
 }
 
+/// The "Before you eat" checklist. Each check restates a sentence the entry already sources,
+/// so its credits are kept when its wording changes, unlike a prose field's.
+struct FieldCheckEditor: View {
+    let checks: [FieldCheck]
+    /// The entry's lookalike cards: the only pages a rule-out check can name.
+    let lookalikes: [Lookalike]
+    /// Credits a new check starts with: the identification's, since most checks restate it.
+    let defaultSources: [String]
+    let onChange: ([FieldCheck]) -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: .small) {
+            if checks.isEmpty {
+                Text("None yet.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+
+            ForEach(Array(checks.enumerated()), id: \.offset) { index, check in
+                VStack(alignment: .leading, spacing: .xSmall) {
+                    HStack(spacing: .xSmall) {
+                        Picker("Kind", selection: Binding(
+                            get: { check.kind },
+                            set: { kind in
+                                guard let changed = Self.check(of: kind, text: check.text, lookalike: lookalikes.first?.entry) else { return }
+                                replace(index, with: changed)
+                            }
+                        )) {
+                            ForEach(FieldCheckKind.allCases, id: \.self) { kind in
+                                Text(kind.displayName)
+                                    .tag(kind)
+                                    // A rule-out names one of the entry's cards, so it needs one to name.
+                                    .selectionDisabled(kind == .lookalike && lookalikes.isEmpty)
+                            }
+                        }
+
+                        Button {
+                            var next = checks
+                            next.remove(at: index)
+                            onChange(next)
+                        } label: {
+                            Image(systemName: "minus.circle.fill")
+                        }
+                        .buttonStyle(.borderless)
+                        .help("Remove check")
+                    }
+
+                    if case .ruleOut(let lookalike, let text) = check {
+                        Picker("Rules out", selection: Binding(
+                            get: { lookalike },
+                            set: { replace(index, with: .ruleOut(lookalike: $0, text)) }
+                        )) {
+                            if !lookalikes.contains(where: { $0.entry == lookalike }) {
+                                Text("Choose a lookalike").tag(lookalike)
+                            }
+                            ForEach(lookalikes, id: \.entry) { Text($0.name).tag($0.entry) }
+                        }
+                    }
+
+                    TextField("What to check, plant in hand", text: Binding(
+                        get: { check.text.text },
+                        set: { replace(index, with: check.with(text: SourcedText($0, sources: check.text.sources))) }
+                    ), axis: .vertical)
+                    .lineLimit(1...4)
+                    .textFieldStyle(.roundedBorder)
+
+                    StringListEditor(
+                        values: check.text.sources,
+                        addLabel: "Add credit",
+                        placeholder: "Flora of New Zealand vol. IV, 'Conium maculatum'",
+                        lines: 1...2
+                    ) { replace(index, with: check.with(text: SourcedText(check.text.text, sources: $0))) }
+                }
+                .padding(.all, .small)
+                .background(Color.secondary.opacity(Layout.bannerBackgroundOpacity), in: EditorLayout.insetShape)
+            }
+
+            Button("Add check", systemImage: "plus.circle") {
+                onChange(checks + [.identify(SourcedText("", sources: defaultSources))])
+            }
+            .buttonStyle(.borderless)
+        }
+        .padding(.vertical, .xxxSmall)
+    }
+
+    private func replace(_ index: Int, with check: FieldCheck) {
+        var next = checks
+        next[index] = check
+        onChange(next)
+    }
+
+    /// `nil` for a rule-out when the entry has no lookalike card to name.
+    private static func check(of kind: FieldCheckKind, text: SourcedText, lookalike: String?) -> FieldCheck? {
+        switch kind {
+        case .identify: .identify(text)
+        case .lookalike: lookalike.map { .ruleOut(lookalike: $0, text) }
+        case .safety: .safety(text)
+        }
+    }
+}
+
 /// The structured companion to the habitat text field. Toggles rather than a single
 /// selection, because a species that grows on roadsides and riverbanks grows in both.
 struct HabitatPicker: View {

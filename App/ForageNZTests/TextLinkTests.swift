@@ -57,4 +57,28 @@ struct TextLinkTests {
         #expect(linked == PoisonsCentre.displayNumber)
         #expect(url == PoisonsCentre.callURL)
     }
+
+    @Test("A species link shows its label, linked to the page it opens, and keeps the words around it")
+    func linksSpecies() throws {
+        let warning = "Young [foxglove](forage-species:foxglove) rosettes look similar; unlike *it*, check the [hemlock](forage-species:hemlock) card."
+        let text = AttributedString(linkingSpeciesIn: warning)
+        let links = Self.links(in: text)
+
+        #expect(String(text.characters) == "Young foxglove rosettes look similar; unlike *it*, check the hemlock card.")
+        #expect(links.map(\.0) == ["foxglove", "hemlock"])
+        #expect(links.map { SpeciesLink.speciesID(from: $0.1) } == [.foxglove, .hemlock])
+    }
+
+    @Test("Text with no species link is unchanged and unlinked")
+    func plainTextStaysPlain() {
+        let text = AttributedString(linkingSpeciesIn: "Cook it. See [notes](https://example.org).")
+        #expect(String(text.characters) == "Cook it. See [notes](https://example.org).")
+        #expect(Self.links(in: text).isEmpty)
+    }
+
+    @Test("Only the app's own scheme opens a species page")
+    func otherSchemesOpenNothing() throws {
+        #expect(SpeciesLink.speciesID(from: try #require(URL(string: "https://example.org/hemlock"))) == nil)
+        #expect(SpeciesLink.speciesID(from: try #require(URL(string: "forage-species:not-a-species"))) == nil)
+    }
 }

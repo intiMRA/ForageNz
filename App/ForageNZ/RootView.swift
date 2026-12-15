@@ -16,6 +16,9 @@ struct RootView: View {
     @State private var safetyRouter = Router()
     /// Set once the loading screen has been up for `minimumLoadingTime`.
     @State private var hasShownLoading = false
+    /// A widget link that arrived before the tabs were on screen, or is waiting to be opened.
+    @State private var pendingLink: WidgetLink?
+    @State private var photoSuggestions: PhotoSuggestionRequest?
 
     /// The launch screen's basket (`UILaunchScreen` in Info.plist) at the same size, place and
     /// colour, with the spinner and its line below. The launch screen is a still image and
@@ -68,6 +71,9 @@ struct RootView: View {
             case .loaded:
                 tabs
             }
+        }
+        .onOpenURL { url in
+            pendingLink = WidgetLink(url: url)
         }
         .task {
             await store.loadIfNeeded()
@@ -123,6 +129,22 @@ struct RootView: View {
                 }
                 .environment(\.router, safetyRouter)
             }
+        }
+        // `initial`, so a link that launched the app is opened once the tabs first appear.
+        .onChange(of: pendingLink, initial: true) {
+            guard let link = pendingLink else { return }
+            pendingLink = nil
+            open(link)
+        }
+        .fullScreenCover(item: $photoSuggestions) { request in
+            PhotoSuggestionFlow(catalogue: request.catalogue, ordering: .inSeasonFirst(store.currentMonth))
+        }
+    }
+
+    private func open(_ link: WidgetLink) {
+        switch link {
+        case .photoSuggestions:
+            photoSuggestions = PhotoSuggestionRequest(catalogue: IdentifierCatalogue(species: store.species))
         }
     }
 }

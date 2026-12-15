@@ -2,13 +2,14 @@ import XCTest
 
 /// The photo suggestion screens with the models stubbed (`-PhotoIdentifierStub`): wild carrot and
 /// cow parsley as matches, hemlock as a low-scoring danger.
+@MainActor
 final class PhotoSuggestionUITests: XCTestCase {
     private static let existenceTimeout: TimeInterval = 5
 
     private var app: XCUIApplication!
 
-    override func setUp() {
-        super.setUp()
+    override func setUp() async throws {
+        try await super.setUp()
         continueAfterFailure = false
         app = XCUIApplication()
         app.launchArguments += ["-UserDataInMemory", "-PhotoIdentifierStub"]

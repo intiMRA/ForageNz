@@ -45,7 +45,7 @@ private actor RecordingLocations: LocationProvider {
     private(set) var wasAsked = false
 
     func currentCoordinate() async throws(LocationError) -> Coordinate {
-        await record()
+        record()
         throw .unavailable
     }
 

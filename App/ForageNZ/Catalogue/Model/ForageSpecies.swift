@@ -22,6 +22,8 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
     public let edibleParts: SourcedText
     public let preparation: SourcedText
     public let lookalikes: [Lookalike]
+    /// The "Before you eat" checklist. Empty means the page shows none.
+    public let checks: [FieldCheck]
     /// Living partners this species needs — root partners, hosts, parasites. Each one is
     /// carried back on the partner's entry; `AssociationLink.oneWay` finds any that is not.
     public let associations: [Association]
@@ -68,6 +70,7 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         edibleParts: SourcedText,
         preparation: SourcedText,
         lookalikes: [Lookalike] = [],
+        checks: [FieldCheck] = [],
         associations: [Association] = [],
         warnings: [String] = [],
         harvestEthics: SourcedText? = nil,
@@ -95,6 +98,7 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         self.edibleParts = edibleParts
         self.preparation = preparation
         self.lookalikes = lookalikes
+        self.checks = checks
         self.associations = associations
         self.warnings = warnings
         self.harvestEthics = harvestEthics
@@ -127,6 +131,7 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         edibleParts = try container.decode(SourcedText.self, forKey: .edibleParts)
         preparation = try container.decode(SourcedText.self, forKey: .preparation)
         lookalikes = try container.decode([Lookalike].self, forKey: .lookalikes)
+        checks = try container.decodeIfPresent([FieldCheck].self, forKey: .checks) ?? []
         // Absent means none recorded, so entries written before the field existed still decode.
         associations = try container.decodeIfPresent([Association].self, forKey: .associations) ?? []
         warnings = try container.decode([String].self, forKey: .warnings)
@@ -212,6 +217,7 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
         edibleParts: SourcedText? = nil,
         preparation: SourcedText? = nil,
         lookalikes: [Lookalike]? = nil,
+        checks: [FieldCheck]? = nil,
         associations: [Association]? = nil,
         warnings: [String]? = nil,
         harvestEthics: SourcedText?? = nil,
@@ -240,6 +246,7 @@ public nonisolated struct ForageSpecies: Codable, Sendable, Hashable, Identifiab
             edibleParts: edibleParts ?? self.edibleParts,
             preparation: preparation ?? self.preparation,
             lookalikes: lookalikes ?? self.lookalikes,
+            checks: checks ?? self.checks,
             associations: associations ?? self.associations,
             warnings: warnings ?? self.warnings,
             harvestEthics: harvestEthics ?? self.harvestEthics,

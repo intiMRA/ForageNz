@@ -1,8 +1,11 @@
 import XCTest
 import FoundationModels
 
+@MainActor
 final class FieldGuideUITests: XCTestCase {
     private static let existenceTimeout: TimeInterval = 5
+    /// A link that launches the app waits out the loading screen before it can open anything.
+    private static let coldStartTimeout: TimeInterval = 15
 
     /// Swipe ceilings are a backstop against an infinite loop, not a measurement of how far
     /// anything sits down the screen. Both scrolling helpers stop as soon as the view stops
@@ -15,8 +18,8 @@ final class FieldGuideUITests: XCTestCase {
 
     private var app: XCUIApplication!
 
-    override func setUp() {
-        super.setUp()
+    override func setUp() async throws {
+        try await super.setUp()
         continueAfterFailure = false
         app = XCUIApplication()
         app.launchArguments.append("-UserDataInMemory")
@@ -261,6 +264,66 @@ final class FieldGuideUITests: XCTestCase {
         let scientificName = app.staticTexts["speciesDetail.scientificName"]
         XCTAssertTrue(scientificName.waitForExistence(timeout: Self.existenceTimeout))
         XCTAssertEqual(scientificName.label, "Conium maculatum", "Tapping the card did not open hemlock's own page")
+    }
+
+    /// The checklist says it is finished only once every check is ticked, and unticking one undoes it.
+    func testBeforeYouEatChecklistFinishesOnlyWhenEveryCheckIsTicked() {
+        let fennel = fieldGuideRow("wild-fennel", searchingFor: "fennel")
+        XCTAssertTrue(fennel.waitForExistence(timeout: Self.existenceTimeout), "Wild fennel row not found")
+        fennel.tap()
+
+        let open = app.buttons["speciesDetail.checklist"]
+        XCTAssertTrue(open.waitForExistence(timeout: Self.existenceTimeout), "Wild fennel has no Before you eat button")
+        open.tap()
+
+        // Ids are the checks' positions, and the progress line says how many there are: the
+        // list is lazy, so rows below the fold are not in the hierarchy until scrolled to.
+        let progress = app.staticTexts["checklist.progress"]
+        XCTAssertTrue(progress.waitForExistence(timeout: Self.existenceTimeout), "The checklist shows no progress")
+        let count = Int(progress.label.split(separator: " ").last { Int($0) != nil } ?? "") ?? 0
+        XCTAssertGreaterThan(count, 1, "Wild fennel's checklist has too few checks to test")
+        let complete = app.descendants(matching: .any)["checklist.complete"]
+
+        for index in 0..<count {
+            XCTAssertFalse(complete.exists, "The checklist finished before every check was ticked")
+            let item = app.buttons["checklist.item.\(index)"]
+            XCTAssertTrue(scrollDownUntil({ item.exists && item.isHittable }), "Could not scroll check \(index) into view")
+            item.tap()
+            let selected = XCTNSPredicateExpectation(predicate: NSPredicate(format: "isSelected == true"), object: item)
+            XCTAssertEqual(XCTWaiter.wait(for: [selected], timeout: Self.existenceTimeout), .completed, "Tapping check \(index) did not tick it")
+        }
+        XCTAssertTrue(scrollDownUntil({ complete.exists }), "Ticking every check did not finish the list")
+
+        let last = app.buttons["checklist.item.\(count - 1)"]
+        XCTAssertTrue(scrollDownUntil({ last.exists && last.isHittable }))
+        last.tap()
+        XCTAssertFalse(complete.waitForExistence(timeout: 1), "Unticking a check left the list finished")
+    }
+
+    /// The photo-suggestion widget and control open the camera flow, warning first, even when
+    /// the link is what launches the app.
+    func testPhotoLinkOpensSuggestionsFromAColdStart() throws {
+        app.terminate()
+        app.open(try XCTUnwrap(URL(string: "forage://photo")))
+
+        let warning = app.descendants(matching: .any)["photoSuggestion.warningTitle"]
+        XCTAssertTrue(warning.waitForExistence(timeout: Self.coldStartTimeout), "The photo link did not open the suggestions")
+    }
+
+    /// A species named in a warning is a link to its page.
+    func testWarningLinkOpensTheNamedSpecies() {
+        let fennel = fieldGuideRow("wild-fennel", searchingFor: "fennel")
+        XCTAssertTrue(fennel.waitForExistence(timeout: Self.existenceTimeout), "Wild fennel row not found")
+        fennel.tap()
+
+        let hemlockLink = app.links["hemlock"].firstMatch
+        XCTAssertTrue(hemlockLink.waitForExistence(timeout: Self.existenceTimeout), "Wild fennel's warnings have no hemlock link")
+        XCTAssertTrue(scrollDownUntil({ hemlockLink.isHittable }), "Could not scroll the hemlock link into view")
+        hemlockLink.tap()
+
+        let scientificName = app.staticTexts["speciesDetail.scientificName"]
+        XCTAssertTrue(scientificName.waitForExistence(timeout: Self.existenceTimeout))
+        XCTAssertEqual(scientificName.label, "Conium maculatum", "Tapping the link did not open hemlock's page")
     }
 
     /// A partner card opens the partner's own page: from a fungus to the tree it grows under.

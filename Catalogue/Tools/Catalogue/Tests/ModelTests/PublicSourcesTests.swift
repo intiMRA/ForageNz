@@ -49,6 +49,18 @@ struct PublicSourcesTests {
         #expect(cleaner.sources(for: entry) == ["A", "B", "C"])
     }
 
+    @Test("Checklist credits are cleaned and listed after the page's text fields")
+    func checkCitations() {
+        let entry: [String: Any] = [
+            "summary": ["sources": ["A"], "text": ""],
+            "checks": [["kind": "identify", "text": ["sources": ["D (owner's PDF)", "A"], "text": "Leaves."]]]
+        ]
+        #expect(cleaner.sources(for: entry) == ["A", "D"])
+        let checks = cleaner.publicEntry(entry)["checks"] as? [[String: Any]]
+        let text = checks?.first?["text"] as? [String: Any]
+        #expect(text?["sources"] as? [String] == ["D", "A"])
+    }
+
     @Test("The note to the editor ships as a marker only")
     func sourcingNoteBecomesMarker() {
         let noted = cleaner.publicEntry(["id": "a", "sourcingNote": "Owed a card, which is the owner's to write."])

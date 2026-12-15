@@ -163,6 +163,17 @@ struct CatalogueTests {
         }
     }
 
+    /// The checklist row names the card it rules out, read from the page's own lookalikes.
+    @Test("Every checklist rule-out names a lookalike card on its page")
+    func checklistRuleOutsNameAPageCard() async throws {
+        for entry in try await loadCatalogue() {
+            let cards = Set(entry.lookalikes.map(\.entry))
+            for case .ruleOut(let named, _) in entry.checks {
+                #expect(cards.contains(named), "\(entry.id)'s checklist rules out \(named.rawValue), which has no card on its page")
+            }
+        }
+    }
+
     /// A partnership is a fact about two species, so both pages carry it: the tree lists the
     /// fungus and the fungus lists the tree, with each other's kind (a parasite's host says
     /// `hostOf`). One page carrying it alone means someone forgot the other.
