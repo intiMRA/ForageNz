@@ -28,14 +28,11 @@ nonisolated struct ChecklistModel: Equatable {
     init?(species: ForageSpecies) {
         guard species.caution.isHarvestable, !species.checks.isEmpty else { return nil }
         let items = species.checks.enumerated().map { index, check in
-            (
-                kind: check.kind,
-                item: Item(
-                    id: index,
-                    text: check.text.text,
-                    lookalike: species.lookalikes.first { $0.entry == check.lookalike }
-                )
-            )
+            var lookalike: Lookalike?
+            if case .ruleOut(let entry, _) = check {
+                lookalike = species.lookalikes.first { $0.entry == entry }
+            }
+            return (kind: check.kind, item: Item(id: index, text: check.text.text, lookalike: lookalike))
         }
         speciesName = species.commonName
         sections = FieldCheckKind.allCases.compactMap { kind in

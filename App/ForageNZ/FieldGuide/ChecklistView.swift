@@ -12,29 +12,31 @@ struct ChecklistView: View {
     }
 
     var body: some View {
-        List {
-            Section {
-                Text("Tick a point only once you have checked it on the plant in front of you.")
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
-            } footer: {
-                Text("\(viewModel.checked.count) of \(viewModel.model.itemCount) checked")
-                    .accessibilityIdentifier("checklist.progress")
-            }
-
-            ForEach(viewModel.model.sections) { section in
-                Section {
-                    ForEach(section.items) { item in
-                        row(item)
+        ScrollView {
+            VStack(alignment: .leading) {
+                    Text("Tick a point only once you have checked it on the plant in front of you.")
+                    .padding(.bottom, .xxxSmall)
+                
+                    Text("\(viewModel.checked.count) of \(viewModel.model.itemCount) checked")
+                    .font(.footnote)
+                        .accessibilityIdentifier("checklist.progress")
+                        .padding(.bottom, .xSmall)
+                
+                ForEach(viewModel.model.sections) { section in
+                    VStack(alignment: .leading){
+                        SectionHeader(image: section.kind.image, title: section.kind.displayName)
+                        ForEach(section.items) { item in
+                            row(item)
+                        }
+                        Divider()
                     }
-                } header: {
-                    Text(section.kind.displayName)
+                }
+                
+                if viewModel.isComplete {
+                    completion
                 }
             }
-
-            if viewModel.isComplete {
-                completion
-            }
+            .padding(.horizontal, .medium)
         }
         .navigationTitle("Before you eat")
         .navigationBarTitleDisplayMode(.inline)
@@ -51,24 +53,24 @@ struct ChecklistView: View {
             viewModel.toggle(item.id)
         } label: {
             HStack(alignment: .top, spacing: .small) {
-                Image(systemName: isChecked ? "checkmark.circle.fill" : "circle")
+                Image(.check)
                     .icon(size: .standard, color: isChecked ? .accent : .secondary)
-                    .accessibilityHidden(true)
+                        .accessibilityHidden(true)
+                
 
                 VStack(alignment: .leading, spacing: .xxSmall) {
                     if let lookalike = item.lookalike {
-                        Badge(
-                            image: lookalike.risk.badgeIcon,
-                            title: "Not \(lookalike.name)",
-                            size: .small,
-                            color: lookalike.risk.tintColor,
-                            forgroundColor: lookalike.risk.badgeForeground,
-                            fontWeight: .regular
-                        )
+                        HStack {
+                            lookalike.risk.badgeIcon.image
+                                .icon(size: .standard, color: isChecked ? .accent : .primary)
+                            Text("Not \(lookalike.name)")
+                                .foregroundStyle(isChecked ? .accent : .secondary)
+                            
+                        }
                     }
                     Text(item.text)
                         .font(.callout)
-                        .foregroundStyle(.primary)
+                        .foregroundStyle(isChecked ? .accent : .secondary)
                 }
             }
             .frame(minHeight: Layout.minimumTapHeight, alignment: .leading)
@@ -80,7 +82,6 @@ struct ChecklistView: View {
     }
 
     private var completion: some View {
-        Section {
             VStack(alignment: .leading, spacing: .xSmall) {
                 Text("You've checked everything this guide lists. If any check was uncertain, don't eat it.")
                     .font(.callout)
@@ -89,8 +90,7 @@ struct ChecklistView: View {
                     Link("If you suspect poisoning, call the National Poisons Centre on \(PoisonsCentre.displayNumber).", destination: callURL)
                         .font(.footnote)
                 }
-            }
-            .accessibilityIdentifier("checklist.complete")
         }
+            .accessibilityIdentifier("checklist.complete")
     }
 }

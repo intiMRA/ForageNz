@@ -446,15 +446,8 @@ extension ForageSpecies {
             } else if check.text.sources.isEmpty {
                 issues.append((index, "Restates a sourced sentence, so it needs that sentence's credit."))
             }
-            switch (check.kind, check.lookalike) {
-            case (.lookalike, nil):
-                issues.append((index, "Pick the lookalike this check rules out."))
-            case (.lookalike, let entry?) where !lookalikeIDs.contains(entry):
+            if case .ruleOut(let entry, _) = check, !lookalikeIDs.contains(entry) {
                 issues.append((index, "Rules out '\(entry)', which is not one of this entry's lookalike cards."))
-            case (.identify, _?), (.safety, _?):
-                issues.append((index, "Only a lookalike check names a lookalike."))
-            default:
-                break
             }
         }
 
@@ -464,7 +457,10 @@ extension ForageSpecies {
         if !checks.contains(where: { $0.kind == .identify }) {
             issues.append((nil, "Needs at least one check that identifies the species itself."))
         }
-        let ruledOut = Set(checks.compactMap(\.lookalike))
+        let ruledOut = Set(checks.compactMap { check -> String? in
+            guard case .ruleOut(let entry, _) = check else { return nil }
+            return entry
+        })
         for lookalike in lookalikes where lookalike.risk == .deadly && !ruledOut.contains(lookalike.entry) {
             issues.append((nil, "Needs a check that rules out \(lookalike.name), a deadly lookalike."))
         }

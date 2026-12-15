@@ -15,10 +15,10 @@ private func makeSpecies(caution: CautionLevel = .careRequired, checks: [FieldCh
     )
 }
 
-private let fennelChecks = [
-    FieldCheck(kind: .safety, text: "Not from a sprayed verge."),
-    FieldCheck(kind: .lookalike, text: "Smells of aniseed when crushed.", lookalike: .hemlock),
-    FieldCheck(kind: .identify, text: "Thread-like leaves.")
+private let fennelChecks: [FieldCheck] = [
+    .safety("Not from a sprayed verge."),
+    .ruleOut(lookalike: .hemlock, "Smells of aniseed when crushed."),
+    .identify("Thread-like leaves.")
 ]
 
 @Suite("Before you eat checklist")

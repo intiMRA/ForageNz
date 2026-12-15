@@ -48,19 +48,10 @@ extension DependencyValues {
         set { self[IdentifierModelStoreKey.self] = newValue }
     }
 
-    var inSeasonSnapshotStore: any InSeasonSnapshotStore {
-        get { self[InSeasonSnapshotStoreKey.self] }
-        set { self[InSeasonSnapshotStoreKey.self] = newValue }
-    }
-
     var photoIdentifierLoader: any PhotoIdentifierLoader {
         get { self[PhotoIdentifierLoaderKey.self] }
         set { self[PhotoIdentifierLoaderKey.self] = newValue }
     }
-}
-
-private enum InSeasonSnapshotStoreKey: DependencyKey {
-    static let liveValue: any InSeasonSnapshotStore = InSeasonSnapshotWriter.live
 }
 
 private enum SpeciesRepositoryKey: DependencyKey {

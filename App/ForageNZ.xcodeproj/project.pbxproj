@@ -17,13 +17,6 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
-		<key>00D00DC98572F2EE8FCB4A55</key>
-		<dict>
-			<key>fileRef</key>
-			<string>ECF4D81B8F6ACAD9AB17AE0C</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
 		<key>026DC10C00C3BE7102AB9858</key>
 		<dict>
 			<key>fileRef</key>
@@ -46,19 +39,6 @@
 			<string>sourcecode.swift</string>
 			<key>path</key>
 			<string>FindsMapViewModelTests.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>04A22A9E83C337B1B2EB1702</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>InSeasonSnapshotWriter.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
@@ -98,12 +78,18 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
-		<key>0882B549CEEA1E0D493BB132</key>
+		<key>08147A9A600B4B9C9E758366</key>
 		<dict>
-			<key>fileRef</key>
-			<string>D90B10EF78BEEEED358AB658</string>
+			<key>includeInIndex</key>
+			<string>1</string>
 			<key>isa</key>
-			<string>PBXBuildFile</string>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>PhotoSuggestionWidget.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
 		</dict>
 		<key>08BFA6386890EE7A9DDF7E5E</key>
 		<dict>
@@ -1092,13 +1078,6 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
-		<key>3E23DFF729CA308C6ADF43FA</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A10000000000000000007</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
 		<key>3FD848FD5B3AB6AE2B5D6E3A</key>
 		<dict>
 			<key>fileRef</key>
@@ -1111,9 +1090,8 @@
 			<key>children</key>
 			<array>
 				<string>8DD6573C6114DE965BF4B19F</string>
-				<string>ECF4D81B8F6ACAD9AB17AE0C</string>
 				<string>08BFA6386890EE7A9DDF7E5E</string>
-				<string>D15C82AA1E4D5BDBBD95E5E5</string>
+				<string>08147A9A600B4B9C9E758366</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -1226,6 +1204,19 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
+		<key>489C93B03EA546DA954E4CB6</key>
+		<dict>
+			<key>includeInIndex</key>
+			<string>1</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>OpenPhotoSuggestionsIntent.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
 		<key>48A71DB612732E71D43F3184</key>
 		<dict>
 			<key>buildSettings</key>
@@ -1273,13 +1264,6 @@
 		<dict>
 			<key>fileRef</key>
 			<string>4C12E65A6FA84B238A2811B5</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>4A94B6C71C5811F9BE058078</key>
-		<dict>
-			<key>fileRef</key>
-			<string>8E871D0A6030917C6C30A272</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
@@ -1356,6 +1340,13 @@
 			<string>PBXResourcesBuildPhase</string>
 			<key>runOnlyForDeploymentPostprocessing</key>
 			<string>0</string>
+		</dict>
+		<key>4F9F8E1CC5EE49F68963D540</key>
+		<dict>
+			<key>fileRef</key>
+			<string>08147A9A600B4B9C9E758366</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
 		</dict>
 		<key>50980C635719E922E377B47C</key>
 		<dict>
@@ -1560,9 +1551,7 @@
 			<key>buildActionMask</key>
 			<string>2147483647</string>
 			<key>files</key>
-			<array>
-				<string>91BAFC797E93AF785E90641E</string>
-			</array>
+			<array/>
 			<key>isa</key>
 			<string>PBXResourcesBuildPhase</string>
 			<key>runOnlyForDeploymentPostprocessing</key>
@@ -1601,7 +1590,7 @@
 			<key>lastKnownFileType</key>
 			<string>sourcecode.swift</string>
 			<key>path</key>
-			<string>InSeasonWidgetTests.swift</string>
+			<string>WidgetLinkTests.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
@@ -1681,14 +1670,9 @@
 			<key>files</key>
 			<array>
 				<string>B1F757F1F30354B84D231585</string>
-				<string>00D00DC98572F2EE8FCB4A55</string>
-				<string>8F3306CABDC232B033167CF3</string>
-				<string>3E23DFF729CA308C6ADF43FA</string>
-				<string>B17D000BD6C56280BDB23B3A</string>
-				<string>8AC8D555009A1F7C183BDF94</string>
-				<string>0882B549CEEA1E0D493BB132</string>
-				<string>4A94B6C71C5811F9BE058078</string>
 				<string>327B8A8A31A05AE701F53E8F</string>
+				<string>C319F17E359B4A9899BBB09F</string>
+				<string>4F9F8E1CC5EE49F68963D540</string>
 			</array>
 			<key>isa</key>
 			<string>PBXSourcesBuildPhase</string>
@@ -2142,8 +2126,6 @@
 			<dict>
 				<key>CLANG_ENABLE_OBJC_WEAK</key>
 				<string>NO</string>
-				<key>CODE_SIGN_ENTITLEMENTS</key>
-				<string>ForageNZWidget/ForageNZWidget.entitlements</string>
 				<key>CODE_SIGN_STYLE</key>
 				<string>Automatic</string>
 				<key>CURRENT_PROJECT_VERSION</key>
@@ -2430,13 +2412,6 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
-		<key>8A6E5F41431E49DD8D370917</key>
-		<dict>
-			<key>fileRef</key>
-			<string>8E871D0A6030917C6C30A272</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
 		<key>8AAD98CD750F96CCB1E26CB7</key>
 		<dict>
 			<key>includeInIndex</key>
@@ -2467,13 +2442,6 @@
 		<dict>
 			<key>fileRef</key>
 			<string>8AC1EA9730C7832E0069DAA5</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>8AC8D555009A1F7C183BDF94</key>
-		<dict>
-			<key>fileRef</key>
-			<string>6BDBC513CB04CB9AE280E8C9</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
@@ -2694,37 +2662,10 @@
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 		</dict>
-		<key>8E871D0A6030917C6C30A272</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>InSeasonSnapshot.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
-		<key>8F3306CABDC232B033167CF3</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000000D</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
 		<key>919B154A996B13CF6C4002AC</key>
 		<dict>
 			<key>fileRef</key>
 			<string>9536886EBCDFB8F20BD0B10E</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-		</dict>
-		<key>91BAFC797E93AF785E90641E</key>
-		<dict>
-			<key>fileRef</key>
-			<string>04B19F5173E05C2042951736</string>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
@@ -3410,9 +3351,8 @@
 				<string>55A28311402748229E2C89D7</string>
 				<string>30EC1A35AC764929A74D9947</string>
 				<string>149293F5FCD2440EB3F278B3</string>
-				<string>8A6E5F41431E49DD8D370917</string>
 				<string>E560E5926833FD6F7673C7A0</string>
-				<string>D5CAD68887A3FBFE972496F7</string>
+				<string>F9AA0DC776B4449FAB802EF8</string>
 			</array>
 			<key>isa</key>
 			<string>PBXSourcesBuildPhase</string>
@@ -3573,13 +3513,6 @@
 			<string>SpeciesPickerView.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
-		</dict>
-		<key>B17D000BD6C56280BDB23B3A</key>
-		<dict>
-			<key>fileRef</key>
-			<string>CA7A1000000000000000002E</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
 		</dict>
 		<key>B1F757F1F30354B84D231585</key>
 		<dict>
@@ -3790,6 +3723,13 @@
 			<string>UnavailableUserDataRepository.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
+		</dict>
+		<key>C319F17E359B4A9899BBB09F</key>
+		<dict>
+			<key>fileRef</key>
+			<string>489C93B03EA546DA954E4CB6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
 		</dict>
 		<key>C3469FB9258BAE32C11992A3</key>
 		<dict>
@@ -4381,19 +4321,6 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
-		<key>D15C82AA1E4D5BDBBD95E5E5</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>text.plist.entitlements</string>
-			<key>path</key>
-			<string>ForageNZWidget.entitlements</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
 		<key>D1D0A98837224B32BAF67570</key>
 		<dict>
 			<key>isa</key>
@@ -4461,13 +4388,6 @@
 			<string>B23CB3FA9353E11476EEC70C</string>
 			<key>productType</key>
 			<string>com.apple.product-type.bundle.ui-testing</string>
-		</dict>
-		<key>D5CAD68887A3FBFE972496F7</key>
-		<dict>
-			<key>fileRef</key>
-			<string>04A22A9E83C337B1B2EB1702</string>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
 		</dict>
 		<key>D6A620EAE6DA739BB9BD8F00</key>
 		<dict>
@@ -4611,8 +4531,6 @@
 			<dict>
 				<key>CLANG_ENABLE_OBJC_WEAK</key>
 				<string>NO</string>
-				<key>CODE_SIGN_ENTITLEMENTS</key>
-				<string>ForageNZWidget/ForageNZWidget.entitlements</string>
 				<key>CODE_SIGN_STYLE</key>
 				<string>Automatic</string>
 				<key>CURRENT_PROJECT_VERSION</key>
@@ -4938,19 +4856,6 @@
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 		</dict>
-		<key>ECF4D81B8F6ACAD9AB17AE0C</key>
-		<dict>
-			<key>includeInIndex</key>
-			<string>1</string>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-			<key>path</key>
-			<string>InSeasonWidget.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-		</dict>
 		<key>EDAA54BA5FF98C3FFF333A66</key>
 		<dict>
 			<key>children</key>
@@ -5131,9 +5036,8 @@
 		<dict>
 			<key>children</key>
 			<array>
-				<string>8E871D0A6030917C6C30A272</string>
 				<string>1A7252381F96DF69D3BBBDBE</string>
-				<string>04A22A9E83C337B1B2EB1702</string>
+				<string>489C93B03EA546DA954E4CB6</string>
 			</array>
 			<key>isa</key>
 			<string>PBXGroup</string>
@@ -5191,6 +5095,13 @@
 			<string>A30D369B280A270DB734DD97</string>
 			<key>remoteInfo</key>
 			<string>ForageNZ</string>
+		</dict>
+		<key>F9AA0DC776B4449FAB802EF8</key>
+		<dict>
+			<key>fileRef</key>
+			<string>489C93B03EA546DA954E4CB6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
 		</dict>
 		<key>FB252221E135784791053AC1</key>
 		<dict>

@@ -311,8 +311,13 @@ struct SpeciesValidationTests {
     private let hemlock = Lookalike(name: "Hemlock", risk: .deadly, howToTell: "Purple-blotched stem.", entry: "hemlock")
     private let fennel = Lookalike(name: "Fennel", risk: .edible, howToTell: "Smells of aniseed.", entry: "fennel")
 
-    private func check(_ kind: FieldCheckKind, lookalike: String? = nil, sources: [String] = ["A Book, p. 1"]) -> FieldCheck {
-        FieldCheck(kind: kind, text: SourcedText("Check this.", sources: sources), lookalike: lookalike)
+    private func check(_ kind: FieldCheckKind, lookalike: String = "", sources: [String] = ["A Book, p. 1"]) -> FieldCheck {
+        let text = SourcedText("Check this.", sources: sources)
+        switch kind {
+        case .identify: return .identify(text)
+        case .lookalike: return .ruleOut(lookalike: lookalike, text)
+        case .safety: return .safety(text)
+        }
     }
 
     @Test("A checklist that identifies the plant and rules out its deadly lookalike passes")
@@ -330,7 +335,7 @@ struct SpeciesValidationTests {
     func checkNeedsTextAndCredit() {
         let species = makeSpecies(checks: [
             check(.identify),
-            FieldCheck(kind: .identify, text: SourcedText(" ", sources: ["A Book"])),
+            .identify(SourcedText(" ", sources: ["A Book"])),
             check(.safety, sources: [])
         ])
         let blocking = labels(species, severity: .blocking)
@@ -347,12 +352,6 @@ struct SpeciesValidationTests {
         let blocking = labels(species, severity: .blocking)
         #expect(blocking.isSuperset(of: ["checks[1]", "checks[2]"]))
         #expect(!blocking.contains("checks[3]"))
-    }
-
-    @Test("Only a lookalike check names a lookalike")
-    func otherKindsNameNoLookalike() {
-        let species = makeSpecies(lookalikes: [fennel], checks: [check(.identify, lookalike: "fennel")])
-        #expect(labels(species, severity: .blocking).contains("checks[0]"))
     }
 
     @Test("Every deadly lookalike needs a check that rules it out")
@@ -383,5 +382,22 @@ struct SpeciesValidationTests {
         #expect(fields(owed, severity: .advisory).contains(.checks))
         #expect(!fields(owed, severity: .blocking).contains(.checks))
         #expect(!fields(makeSpecies(), severity: .advisory).contains(.checks))
+    }
+
+    @Test("A check is stored flat, with a lookalike only on a rule-out, and a rule-out without one does not decode")
+    func checkCoding() throws {
+        let encoder = JSONEncoder()
+        encoder.outputFormatting = .sortedKeys
+        let ruleOut = FieldCheck.ruleOut(lookalike: "hemlock", SourcedText("Hairy stem.", sources: ["Flora"]))
+        let json = try #require(String(data: try encoder.encode(ruleOut), encoding: .utf8))
+        #expect(json == #"{"kind":"lookalike","lookalike":"hemlock","text":{"sources":["Flora"],"text":"Hairy stem."}}"#)
+        #expect(try JSONDecoder().decode(FieldCheck.self, from: Data(json.utf8)) == ruleOut)
+
+        let identify = try #require(String(data: try encoder.encode(FieldCheck.identify("Feathery.")), encoding: .utf8))
+        #expect(!identify.contains("lookalike"))
+
+        #expect(throws: DecodingError.self) {
+            try JSONDecoder().decode(FieldCheck.self, from: Data(#"{"kind":"lookalike","text":{"text":"x"}}"#.utf8))
+        }
     }
 }

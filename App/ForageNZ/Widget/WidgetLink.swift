@@ -1,38 +1,25 @@
 import Foundation
 
+/// Where a tap on the photo-suggestion widget or control opens the app.
 nonisolated enum WidgetLink: Equatable {
-    case inSeason
-    case species(SpeciesID)
+    case photoSuggestions
 
     static let scheme = "forage"
-    private static let inSeasonHost = "in-season"
-    private static let speciesHost = "species"
+    private static let photoSuggestionsHost = "photo"
 
-    /// `forage://in-season` or `forage://species/<id>`. Optional because `URLComponents` is;
-    /// every case builds a valid URL.
+    /// `forage://photo`. Optional because `URLComponents` is; it always builds.
     var url: URL? {
         var components = URLComponents()
         components.scheme = Self.scheme
         switch self {
-        case .inSeason:
-            components.host = Self.inSeasonHost
-        case .species(let id):
-            components.host = Self.speciesHost
-            components.path = "/\(id.rawValue)"
+        case .photoSuggestions:
+            components.host = Self.photoSuggestionsHost
         }
         return components.url
     }
 
     init?(url: URL) {
-        guard url.scheme == Self.scheme else { return nil }
-        switch url.host() {
-        case Self.inSeasonHost:
-            self = .inSeason
-        case Self.speciesHost:
-            guard let id = SpeciesID(rawValue: url.lastPathComponent) else { return nil }
-            self = .species(id)
-        default:
-            return nil
-        }
+        guard url.scheme == Self.scheme, url.host() == Self.photoSuggestionsHost else { return nil }
+        self = .photoSuggestions
     }
 }

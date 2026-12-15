@@ -4,6 +4,7 @@ import WidgetKit
 @main
 struct ForageNZWidgetBundle: WidgetBundle {
     var body: some Widget {
-        InSeasonWidget()
+        PhotoSuggestionWidget()
+        PhotoSuggestionControl()
     }
 }

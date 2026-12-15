@@ -1,12 +1,13 @@
 import XCTest
 
+@MainActor
 final class ListsAndFindsUITests: XCTestCase {
     private static let existenceTimeout: TimeInterval = 5
 
     private var app: XCUIApplication!
 
-    override func setUp() {
-        super.setUp()
+    override func setUp() async throws {
+        try await super.setUp()
         continueAfterFailure = false
         app = XCUIApplication()
         // In memory, so a run neither reads nor leaves the user's real lists and finds.

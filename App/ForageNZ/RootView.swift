@@ -1,6 +1,4 @@
 import DesignLibrary
-import Dependencies
-import os
 import SwiftUI
 
 struct RootView: View {
@@ -18,11 +16,9 @@ struct RootView: View {
     @State private var safetyRouter = Router()
     /// Set once the loading screen has been up for `minimumLoadingTime`.
     @State private var hasShownLoading = false
-    @State private var selectedTab = AppTab.inSeason
-
-    @Dependency(\.inSeasonSnapshotStore) private var inSeasonSnapshot
-
-    private static let logger = Logger(subsystem: Logging.subsystem, category: "widget")
+    /// A widget link that arrived before the tabs were on screen, or is waiting to be opened.
+    @State private var pendingLink: WidgetLink?
+    @State private var photoSuggestions: PhotoSuggestionRequest?
 
     /// The launch screen's basket (`UILaunchScreen` in Info.plist) at the same size, place and
     /// colour, with the spinner and its line below. The launch screen is a still image and
@@ -76,16 +72,11 @@ struct RootView: View {
                 tabs
             }
         }
+        .onOpenURL { url in
+            pendingLink = WidgetLink(url: url)
+        }
         .task {
             await store.loadIfNeeded()
-        }
-        .task(id: store.loadState) {
-            guard store.loadState == .loaded else { return }
-            do {
-                try await inSeasonSnapshot.update(from: store.species)
-            } catch {
-                Self.logger.error("In-season widget snapshot not written: \(String(describing: error), privacy: .public)")
-            }
         }
         .task {
             await lists.loadIfNeeded()
@@ -103,60 +94,58 @@ struct RootView: View {
     }
 
     private var tabs: some View {
-        TabView(selection: $selectedTab) {
-            Tab("In season", systemImage: "calendar", value: AppTab.inSeason) {
+        TabView {
+            Tab("In season", systemImage: "calendar") {
                 NavigationStack(path: $inSeasonRouter.path) {
                     InSeasonView().speciesDestination()
                 }
                 .environment(\.router, inSeasonRouter)
             }
 
-            Tab("Field guide", systemImage: "book", value: AppTab.fieldGuide) {
+            Tab("Field guide", systemImage: "book") {
                 NavigationStack(path: $fieldGuideRouter.path) {
                     BrowseView().speciesDestination()
                 }
                 .environment(\.router, fieldGuideRouter)
             }
 
-            Tab("Lists", image: "list-add", value: AppTab.lists) {
+            Tab("Lists", image: "list-add") {
                 NavigationStack(path: $listsRouter.path) {
                     ListsView().speciesDestination()
                 }
                 .environment(\.router, listsRouter)
             }
 
-            Tab("Map", systemImage: "map", value: AppTab.map) {
+            Tab("Map", systemImage: "map") {
                 NavigationStack(path: $mapRouter.path) {
                     FindsMapView().speciesDestination()
                 }
                 .environment(\.router, mapRouter)
             }
 
-            Tab("Safety", systemImage: "exclamationmark.shield", value: AppTab.safety) {
+            Tab("Safety", systemImage: "exclamationmark.shield") {
                 NavigationStack(path: $safetyRouter.path) {
                     SafetyView().speciesDestination()
                 }
                 .environment(\.router, safetyRouter)
             }
         }
-        .onOpenURL { url in
-            guard let link = WidgetLink(url: url) else { return }
-            selectedTab = .inSeason
-            switch link {
-            case .inSeason:
-                inSeasonRouter.popToRoot()
-            case .species(let id):
-                inSeasonRouter.push(.species(id), dropStack: true)
-            }
+        // `initial`, so a link that launched the app is opened once the tabs first appear.
+        .onChange(of: pendingLink, initial: true) {
+            guard let link = pendingLink else { return }
+            pendingLink = nil
+            open(link)
+        }
+        .fullScreenCover(item: $photoSuggestions) { request in
+            PhotoSuggestionFlow(catalogue: request.catalogue, ordering: .inSeasonFirst(store.currentMonth))
         }
     }
-}
 
-private enum AppTab: Hashable {
-    case inSeason
-    case fieldGuide
-    case lists
-    case map
-    case safety
+    private func open(_ link: WidgetLink) {
+        switch link {
+        case .photoSuggestions:
+            photoSuggestions = PhotoSuggestionRequest(catalogue: IdentifierCatalogue(species: store.species))
+        }
+    }
 }
 

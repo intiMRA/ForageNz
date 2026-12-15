@@ -7,11 +7,11 @@ struct PhotoSuggestionButton: View {
     @Environment(SpeciesStore.self) private var store
     /// Built when the button is tapped rather than in the cover's content, which SwiftUI
     /// re-evaluates on every redraw of the screen behind it.
-    @State private var presented: PresentedCatalogue?
+    @State private var presented: PhotoSuggestionRequest?
 
     var body: some View {
         Button {
-            presented = PresentedCatalogue(catalogue: IdentifierCatalogue(species: store.species))
+            presented = PhotoSuggestionRequest(catalogue: IdentifierCatalogue(species: store.species))
         } label: {
             Image(systemName: "camera.viewfinder")
                 .icon(size: .standard, color: .primary)
@@ -25,7 +25,7 @@ struct PhotoSuggestionButton: View {
 }
 
 /// One opening of the photo suggestions; a fresh id each tap gives each run a fresh store.
-private struct PresentedCatalogue: Identifiable {
+struct PhotoSuggestionRequest: Identifiable {
     let id = UUID()
     let catalogue: IdentifierCatalogue
 }

@@ -168,8 +168,7 @@ struct CatalogueTests {
     func checklistRuleOutsNameAPageCard() async throws {
         for entry in try await loadCatalogue() {
             let cards = Set(entry.lookalikes.map(\.entry))
-            for check in entry.checks where check.kind == .lookalike {
-                let named = try #require(check.lookalike, "\(entry.id) has a rule-out check naming no lookalike")
+            for case .ruleOut(let named, _) in entry.checks {
                 #expect(cards.contains(named), "\(entry.id)'s checklist rules out \(named.rawValue), which has no card on its page")
             }
         }

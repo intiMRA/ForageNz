@@ -313,7 +313,7 @@ struct SpeciesDetailView: View {
                 sheet = .checklist(checklist)
             } label: {
                 HStack(spacing: .xxSmall) {
-                    Image(systemName: "checklist")
+                    Image(.clipboardListOutline)
                         .icon(size: .small, color: .accent)
                         .accessibilityHidden(true)
                     Text("Before you eat: ^[\(checklist.itemCount) check](inflect: true)")
@@ -322,7 +322,8 @@ struct SpeciesDetailView: View {
                         .icon(size: .small, color: .accent)
                         .accessibilityHidden(true)
                 }
-                .frame(minHeight: Layout.minimumTapHeight)
+                // No minimum tap height here, unlike the links further down: between the season
+                // and the description it would open a gap twice the page's section spacing.
                 .contentShape(.rect)
             }
             .accessibilityIdentifier("speciesDetail.checklist")

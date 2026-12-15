@@ -1,8 +1,11 @@
 import XCTest
 import FoundationModels
 
+@MainActor
 final class FieldGuideUITests: XCTestCase {
     private static let existenceTimeout: TimeInterval = 5
+    /// A link that launches the app waits out the loading screen before it can open anything.
+    private static let coldStartTimeout: TimeInterval = 15
 
     /// Swipe ceilings are a backstop against an infinite loop, not a measurement of how far
     /// anything sits down the screen. Both scrolling helpers stop as soon as the view stops
@@ -15,8 +18,8 @@ final class FieldGuideUITests: XCTestCase {
 
     private var app: XCUIApplication!
 
-    override func setUp() {
-        super.setUp()
+    override func setUp() async throws {
+        try await super.setUp()
         continueAfterFailure = false
         app = XCUIApplication()
         app.launchArguments.append("-UserDataInMemory")
@@ -297,14 +300,14 @@ final class FieldGuideUITests: XCTestCase {
         XCTAssertFalse(complete.waitForExistence(timeout: 1), "Unticking a check left the list finished")
     }
 
-    /// A tap on a species in the in-season widget opens that species' page.
-    func testWidgetLinkOpensTheSpecies() throws {
-        XCTAssertTrue(app.tabBars.buttons["In season"].waitForExistence(timeout: Self.existenceTimeout))
-        app.open(try XCTUnwrap(URL(string: "forage://species/hemlock")))
+    /// The photo-suggestion widget and control open the camera flow, warning first, even when
+    /// the link is what launches the app.
+    func testPhotoLinkOpensSuggestionsFromAColdStart() throws {
+        app.terminate()
+        app.open(try XCTUnwrap(URL(string: "forage://photo")))
 
-        let scientificName = app.staticTexts["speciesDetail.scientificName"]
-        XCTAssertTrue(scientificName.waitForExistence(timeout: Self.existenceTimeout), "The widget link opened no species page")
-        XCTAssertEqual(scientificName.label, "Conium maculatum")
+        let warning = app.descendants(matching: .any)["photoSuggestion.warningTitle"]
+        XCTAssertTrue(warning.waitForExistence(timeout: Self.coldStartTimeout), "The photo link did not open the suggestions")
     }
 
     /// A species named in a warning is a link to its page.

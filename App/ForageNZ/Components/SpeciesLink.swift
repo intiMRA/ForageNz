@@ -20,6 +20,8 @@ extension AttributedString {
     nonisolated init(linkingSpeciesIn text: String) {
         self.init()
         var rest = Substring(text)
+        // Matches the next `[label](forage-species:id)`: group 1 is the label (anything up to the
+        // closing `]`), group 2 the id (anything up to the closing `)` or a space).
         while let match = rest.firstMatch(of: #/\[([^\]]*)\]\(forage-species:([^)\s]*)\)/#) {
             append(AttributedString(rest[..<match.range.lowerBound]))
             var label = AttributedString(match.output.1)

@@ -378,7 +378,7 @@ struct AssociationEditor: View {
 /// so its credits are kept when its wording changes, unlike a prose field's.
 struct FieldCheckEditor: View {
     let checks: [FieldCheck]
-    /// The entry's lookalike cards: the only pages a lookalike check can rule out.
+    /// The entry's lookalike cards: the only pages a rule-out check can name.
     let lookalikes: [Lookalike]
     /// Credits a new check starts with: the identification's, since most checks restate it.
     let defaultSources: [String]
@@ -397,9 +397,17 @@ struct FieldCheckEditor: View {
                     HStack(spacing: .xSmall) {
                         Picker("Kind", selection: Binding(
                             get: { check.kind },
-                            set: { replace(index, kind: $0, lookalike: $0 == .lookalike ? lookalikes.first?.entry : nil) }
+                            set: { kind in
+                                guard let changed = Self.check(of: kind, text: check.text, lookalike: lookalikes.first?.entry) else { return }
+                                replace(index, with: changed)
+                            }
                         )) {
-                            ForEach(FieldCheckKind.allCases, id: \.self) { Text($0.displayName).tag($0) }
+                            ForEach(FieldCheckKind.allCases, id: \.self) { kind in
+                                Text(kind.displayName)
+                                    .tag(kind)
+                                    // A rule-out names one of the entry's cards, so it needs one to name.
+                                    .selectionDisabled(kind == .lookalike && lookalikes.isEmpty)
+                            }
                         }
 
                         Button {
@@ -413,13 +421,13 @@ struct FieldCheckEditor: View {
                         .help("Remove check")
                     }
 
-                    if check.kind == .lookalike {
+                    if case .ruleOut(let lookalike, let text) = check {
                         Picker("Rules out", selection: Binding(
-                            get: { check.lookalike ?? "" },
-                            set: { replace(index, lookalike: $0) }
+                            get: { lookalike },
+                            set: { replace(index, with: .ruleOut(lookalike: $0, text)) }
                         )) {
-                            if check.lookalike == nil {
-                                Text("Choose a lookalike").tag("")
+                            if !lookalikes.contains(where: { $0.entry == lookalike }) {
+                                Text("Choose a lookalike").tag(lookalike)
                             }
                             ForEach(lookalikes, id: \.entry) { Text($0.name).tag($0.entry) }
                         }
@@ -427,7 +435,7 @@ struct FieldCheckEditor: View {
 
                     TextField("What to check, plant in hand", text: Binding(
                         get: { check.text.text },
-                        set: { replace(index, text: SourcedText($0, sources: check.text.sources)) }
+                        set: { replace(index, with: check.with(text: SourcedText($0, sources: check.text.sources))) }
                     ), axis: .vertical)
                     .lineLimit(1...4)
                     .textFieldStyle(.roundedBorder)
@@ -437,30 +445,33 @@ struct FieldCheckEditor: View {
                         addLabel: "Add credit",
                         placeholder: "Flora of New Zealand vol. IV, 'Conium maculatum'",
                         lines: 1...2
-                    ) { replace(index, text: SourcedText(check.text.text, sources: $0)) }
+                    ) { replace(index, with: check.with(text: SourcedText(check.text.text, sources: $0))) }
                 }
                 .padding(.all, .small)
                 .background(Color.secondary.opacity(Layout.bannerBackgroundOpacity), in: EditorLayout.insetShape)
             }
 
             Button("Add check", systemImage: "plus.circle") {
-                onChange(checks + [FieldCheck(kind: .identify, text: SourcedText("", sources: defaultSources))])
+                onChange(checks + [.identify(SourcedText("", sources: defaultSources))])
             }
             .buttonStyle(.borderless)
         }
         .padding(.vertical, .xxxSmall)
     }
 
-    /// `lookalike` is replaced only when passed; `.some(nil)` clears it.
-    private func replace(_ index: Int, kind: FieldCheckKind? = nil, text: SourcedText? = nil, lookalike: String?? = nil) {
-        let check = checks[index]
+    private func replace(_ index: Int, with check: FieldCheck) {
         var next = checks
-        next[index] = FieldCheck(
-            kind: kind ?? check.kind,
-            text: text ?? check.text,
-            lookalike: lookalike ?? check.lookalike
-        )
+        next[index] = check
         onChange(next)
+    }
+
+    /// `nil` for a rule-out when the entry has no lookalike card to name.
+    private static func check(of kind: FieldCheckKind, text: SourcedText, lookalike: String?) -> FieldCheck? {
+        switch kind {
+        case .identify: .identify(text)
+        case .lookalike: lookalike.map { .ruleOut(lookalike: $0, text) }
+        case .safety: .safety(text)
+        }
     }
 }
 

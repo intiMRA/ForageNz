@@ -80,6 +80,18 @@ extension ForageOrigin {
     }
 }
 
+/// The same drawings as the species page sections each kind restates: How to find it,
+/// Lookalikes and Safety.
+extension FieldCheckKind {
+    var image: Image {
+        switch self {
+        case .identify: Image(.search)
+        case .lookalike: Image(.outlineQuestion)
+        case .safety: Image(.outlineExclamation)
+        }
+    }
+}
+
 /// How a badge draws its image.
 ///
 /// Every icon in this app is a silhouette taking the badge's foreground colour — except one.
