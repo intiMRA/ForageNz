@@ -33095,7 +33095,7 @@
       },
       {
         "entry" : "primrose",
-        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: on a foxglove they turn upwards and run almost parallel with the main stem, while on a primrose they run out to the edge of the leaf. The foxglove leaf is a little more pointed and has a matt finish, while the primrose leaf is a little glossier. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower, foxglove has a spike up to about 60 cm long with many nodding flowers, while primrose has single flowers on short stalks at ground level. Primrose is edible and foxglove is deadly.",
+        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: a foxglove's side veins slope and are very prominent, while a primrose's are straight and divide near the edge of the leaf. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower, foxglove has a spike up to about 60 cm long with many nodding flowers, while primrose has single flowers on short stalks at ground level. Primrose is edible and foxglove is deadly.",
         "name" : "Primrose",
         "risk" : "edible",
         "scientificName" : "Primula vulgaris"
@@ -33179,7 +33179,8 @@
       "Uses sweep 03/12/2026 (owner 03/12/2026: 'add all you can', to the one-source sweep leads): dye written from one page, An Impartation of Color ('Foxglove (Digitalis purpurea) - blossoms': caps and stamens removed, boiling water overnight, 1 Tbs alum in the bath, fibres simmered 45 minutes to an hour; 600 g blossoms to a 4 oz skein, pea-pod green; cotton celery green; unheated grey). Left out: its copper-mordant skein. The page's own handling advice (rubber gloves, thorough hand-washing) is the warning, with the entry's poison status.",
       "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'add all you can'). Written use: dye (An Impartation of Color (blog)).",
       "Reverse lookalike card 11/12/2026: card to greater burdock (`burdock`) added when that entry shipped; the test is the one on its own card to this species, with the sources given there.",
-      "Lookalikes 13/12/2026: card to Primrose (Primula vulgaris), the reverse of the card on the new primrose entry; sources in that entry's Lookalikes line."
+      "Lookalikes 13/12/2026: card to Primrose (Primula vulgaris), the reverse of the card on the new primrose entry; sources in that entry's Lookalikes line.",
+      "Foxglove card 15/12/2026 (owner 15/12/2026, on the vein test dropped 11/11/2026: 'was probably unsources. add again if its sourced'): the vein test is now sourced from Grieve, M. (1931), A Modern Herbal, 'Foxglove' (public domain, restated), https://botanical.com/botanical/mgmh/f/foxglo30.html, retrieved 15/12/2026 ('may be readily distinguished by the straight, lateral veins, which divide near the margins of the leaves' for primrose; 'sloping lateral veins, which are a very prominent feature' for foxglove), so it is restated from Grieve in place of the bushcraft wording. Cut, still resting only on the bushcraft sites (Jack Raven Bushcraft, Totally Wild UK): 'a little more pointed' and matt against glossy. Grieve compares foxglove only with primrose, comfrey, mullein and two Inula species, so the dock and burdock cards stay without a vein test."
     ],
     "summary" : {
       "sources" : [
@@ -126775,7 +126776,62 @@
     ],
     "caution" : "careRequired",
     "checks" : [
-
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Wikipedia, 'Primula vulgaris - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Primula_vulgaris, retrieved 13/12/2026",
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide -' (29/04/2020, all rights reserved, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/, retrieved 13/12/2026",
+            "Charnwood Foraging, 'Primrose (Primula vulgaris) | Charnwood Foraging' (all rights reserved, restated), https://charnwoodforaging.co.uk/primrose/, retrieved 13/12/2026",
+            "Wild Food UK, 'Primrose - Wild Food UK' (all rights reserved, restated), https://www.wildfooduk.com/edible-plants/primrose/, retrieved 13/12/2026"
+          ],
+          "text" : "The leaves are 5–25 cm long and 2–6 cm wide, often heavily wrinkled."
+        }
+      },
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Wikipedia, 'Primula vulgaris - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Primula_vulgaris, retrieved 13/12/2026",
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide -' (29/04/2020, all rights reserved, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/, retrieved 13/12/2026",
+            "Charnwood Foraging, 'Primrose (Primula vulgaris) | Charnwood Foraging' (all rights reserved, restated), https://charnwoodforaging.co.uk/primrose/, retrieved 13/12/2026",
+            "Wild Food UK, 'Primrose - Wild Food UK' (all rights reserved, restated), https://www.wildfooduk.com/edible-plants/primrose/, retrieved 13/12/2026"
+          ],
+          "text" : "The flowers are pale yellow or white (sometimes pink) with a deeper yellow centre."
+        }
+      },
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Wikipedia, 'Primula vulgaris - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Primula_vulgaris, retrieved 13/12/2026",
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide -' (29/04/2020, all rights reserved, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/, retrieved 13/12/2026",
+            "Charnwood Foraging, 'Primrose (Primula vulgaris) | Charnwood Foraging' (all rights reserved, restated), https://charnwoodforaging.co.uk/primrose/, retrieved 13/12/2026",
+            "Wild Food UK, 'Primrose - Wild Food UK' (all rights reserved, restated), https://www.wildfooduk.com/edible-plants/primrose/, retrieved 13/12/2026"
+          ],
+          "text" : "Each flower sits singly on its own short, slender, hairy stalk from the middle of the rosette."
+        }
+      },
+      {
+        "kind" : "lookalike",
+        "lookalike" : "foxglove",
+        "text" : {
+          "sources" : [
+            "Grieve, M. (1931), A Modern Herbal, 'Foxglove' (public domain, restated), https://botanical.com/botanical/mgmh/f/foxglo30.html, retrieved 15/12/2026",
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Digitalis purpurea' (Manaaki Whenua – Landcare Research, CC BY-NC-SA), https://floraseries.landcareresearch.co.nz/taxa/dcb5f81e-43fd-46e2-bdf2-0dc9b73920f6"
+          ],
+          "text" : "The side veins are straight and divide near the leaf edge, not sloping and prominent, and the leaf is not grey-felted beneath."
+        }
+      },
+      {
+        "kind" : "safety",
+        "text" : {
+          "sources" : [
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide' (29/04/2020, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/"
+          ],
+          "text" : "The plant is in flower; before flowering it can be confused with foxglove."
+        }
+      }
     ],
     "commonName" : "Primrose",
     "draft" : false,
@@ -126823,7 +126879,7 @@
     "lookalikes" : [
       {
         "entry" : "foxglove",
-        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: on a primrose they run out to the edge of the leaf, while on a foxglove they turn upwards and run almost parallel with the main stem. The foxglove leaf is a little more pointed and has a matt finish, while the primrose leaf is a little glossier. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower they are quite different: primrose flowers sit singly on short stalks at ground level, foxglove has a spike up to about 60 cm long with many nodding flowers. Foxglove is deadly, so pick primrose only when it is in flower.",
+        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: a primrose's side veins are straight and divide near the edge of the leaf, while a foxglove's side veins slope and are very prominent. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower they are quite different: primrose flowers sit singly on short stalks at ground level, foxglove has a spike up to about 60 cm long with many nodding flowers. Foxglove is deadly, so pick primrose only when it is in flower.",
         "name" : "Foxglove",
         "risk" : "deadly",
         "scientificName" : "Digitalis purpurea"
@@ -126897,7 +126953,9 @@
       "NZ presence cross-check 13/12/2026 (the sources the shipped entries cite): Checklist of the New Zealand Flora – Seed Plants, May 2026 (Allan Herbarium, Manaaki Whenua – Landcare Research DataStore, https://datastore.landcareresearch.co.nz/dataset/checklist-of-the-new-zealand-flora-seed-plants-2026) occurrence 'Wild'; Biota of New Zealand, 'Primula vulgaris', https://biotanz.landcareresearch.co.nz/scientific-names/01c55db6-0644-466a-a5b2-374d9165d5ac — 'Exotic Wild', 3 New Zealand herbarium records; NZOR 'Primula vulgaris' biostatus Exotic/Present/Wild (https://data.nzor.org.nz/names/search?query=Primula%20vulgaris); NZPCN 'https://www.nzpcn.org.nz/flora/species/primula-vulgaris/' biostatus Exotic, year naturalised 1988; Flora of New Zealand Series: not treated; Flora of New Zealand Online factsheet (https://www.nzflora.info/factsheet/Taxon/Primula-vulgaris.html): biostatus Exotic, no description; GBIF 4 New Zealand preserved specimens; iNaturalist NZ 47 research-grade not-captive observations (wild vs planted counted in the presence line above). Origin and presence agree with these.",
       "Photos 13/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 3, 6. Rejected: 1, 2, 4, 5, 7, 8 (hands in frame, date stamps, garden forms, or close to those kept).",
       "Lookalikes 13/12/2026: the rough comfrey card was cut — its confusion is named only for comfrey at genus level, not for rough comfrey (lookalike claims must be substantiated for both species).",
-      "Shipped 13/12/2026 on the owner's word in the held-draft review (asked: ship, drop or keep as draft?): 'Ship'."
+      "Shipped 13/12/2026 on the owner's word in the held-draft review (asked: ship, drop or keep as draft?): 'Ship'.",
+      "Foxglove card 15/12/2026 (owner 15/12/2026, on the vein test dropped 11/11/2026: 'was probably unsources. add again if its sourced'): the vein test is now sourced from Grieve, M. (1931), A Modern Herbal, 'Foxglove' (public domain, restated), https://botanical.com/botanical/mgmh/f/foxglo30.html, retrieved 15/12/2026 ('may be readily distinguished by the straight, lateral veins, which divide near the margins of the leaves' for primrose; 'sloping lateral veins, which are a very prominent feature' for foxglove), so it is restated from Grieve in place of the bushcraft wording. Cut, still resting only on the bushcraft sites (Jack Raven Bushcraft, Totally Wild UK): 'a little more pointed' and matt against glossy. Grieve compares foxglove only with primrose, comfrey, mullein and two Inula species, so the dock and burdock cards stay without a vein test.",
+      "Before you eat checklist 15/12/2026 (owner 15/12/2026: 'build them sart with 1 (the most work)'; held until the vein test was settled): 5 checks restating the identification, the foxglove card (now sourced from Grieve and the Flora) and the pick-in-flower warning, each with that sentence's credit; no new claims."
     ],
     "summary" : {
       "sources" : [

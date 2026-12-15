@@ -31420,7 +31420,7 @@
       },
       {
         "entry" : "primrose",
-        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: on a foxglove they turn upwards and run almost parallel with the main stem, while on a primrose they run out to the edge of the leaf. The foxglove leaf is a little more pointed and has a matt finish, while the primrose leaf is a little glossier. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower, foxglove has a spike up to about 60 cm long with many nodding flowers, while primrose has single flowers on short stalks at ground level. Primrose is edible and foxglove is deadly.",
+        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: a foxglove's side veins slope and are very prominent, while a primrose's are straight and divide near the edge of the leaf. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower, foxglove has a spike up to about 60 cm long with many nodding flowers, while primrose has single flowers on short stalks at ground level. Primrose is edible and foxglove is deadly.",
         "name" : "Primrose",
         "risk" : "edible",
         "scientificName" : "Primula vulgaris"
@@ -119517,7 +119517,62 @@
     ],
     "caution" : "careRequired",
     "checks" : [
-
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Wikipedia, 'Primula vulgaris - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Primula_vulgaris, retrieved 13/12/2026",
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide -' (29/04/2020, all rights reserved, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/, retrieved 13/12/2026",
+            "Charnwood Foraging, 'Primrose (Primula vulgaris) | Charnwood Foraging' (all rights reserved, restated), https://charnwoodforaging.co.uk/primrose/, retrieved 13/12/2026",
+            "Wild Food UK, 'Primrose - Wild Food UK' (all rights reserved, restated), https://www.wildfooduk.com/edible-plants/primrose/, retrieved 13/12/2026"
+          ],
+          "text" : "The leaves are 5–25 cm long and 2–6 cm wide, often heavily wrinkled."
+        }
+      },
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Wikipedia, 'Primula vulgaris - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Primula_vulgaris, retrieved 13/12/2026",
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide -' (29/04/2020, all rights reserved, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/, retrieved 13/12/2026",
+            "Charnwood Foraging, 'Primrose (Primula vulgaris) | Charnwood Foraging' (all rights reserved, restated), https://charnwoodforaging.co.uk/primrose/, retrieved 13/12/2026",
+            "Wild Food UK, 'Primrose - Wild Food UK' (all rights reserved, restated), https://www.wildfooduk.com/edible-plants/primrose/, retrieved 13/12/2026"
+          ],
+          "text" : "The flowers are pale yellow or white (sometimes pink) with a deeper yellow centre."
+        }
+      },
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Wikipedia, 'Primula vulgaris - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Primula_vulgaris, retrieved 13/12/2026",
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide -' (29/04/2020, all rights reserved, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/, retrieved 13/12/2026",
+            "Charnwood Foraging, 'Primrose (Primula vulgaris) | Charnwood Foraging' (all rights reserved, restated), https://charnwoodforaging.co.uk/primrose/, retrieved 13/12/2026",
+            "Wild Food UK, 'Primrose - Wild Food UK' (all rights reserved, restated), https://www.wildfooduk.com/edible-plants/primrose/, retrieved 13/12/2026"
+          ],
+          "text" : "Each flower sits singly on its own short, slender, hairy stalk from the middle of the rosette."
+        }
+      },
+      {
+        "kind" : "lookalike",
+        "lookalike" : "foxglove",
+        "text" : {
+          "sources" : [
+            "Grieve, M. (1931), A Modern Herbal, 'Foxglove' (public domain, restated), https://botanical.com/botanical/mgmh/f/foxglo30.html, retrieved 15/12/2026",
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Digitalis purpurea' (Manaaki Whenua – Landcare Research, CC BY-NC-SA), https://floraseries.landcareresearch.co.nz/taxa/dcb5f81e-43fd-46e2-bdf2-0dc9b73920f6"
+          ],
+          "text" : "The side veins are straight and divide near the leaf edge, not sloping and prominent, and the leaf is not grey-felted beneath."
+        }
+      },
+      {
+        "kind" : "safety",
+        "text" : {
+          "sources" : [
+            "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide' (29/04/2020, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/"
+          ],
+          "text" : "The plant is in flower; before flowering it can be confused with foxglove."
+        }
+      }
     ],
     "commonName" : "Primrose",
     "draft" : false,
@@ -119565,7 +119620,7 @@
     "lookalikes" : [
       {
         "entry" : "foxglove",
-        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: on a primrose they run out to the edge of the leaf, while on a foxglove they turn upwards and run almost parallel with the main stem. The foxglove leaf is a little more pointed and has a matt finish, while the primrose leaf is a little glossier. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower they are quite different: primrose flowers sit singly on short stalks at ground level, foxglove has a spike up to about 60 cm long with many nodding flowers. Foxglove is deadly, so pick primrose only when it is in flower.",
+        "howToTell" : "Before flowering, a foxglove rosette can look like primrose. Look at the leaf veins: a primrose's side veins are straight and divide near the edge of the leaf, while a foxglove's side veins slope and are very prominent. A foxglove leaf blade is 10 to 25 cm long and 3.5 to 12 cm wide and grey-felted beneath; a primrose leaf is 5 to 25 cm long and 2 to 6 cm wide and heavily wrinkled. In flower they are quite different: primrose flowers sit singly on short stalks at ground level, foxglove has a spike up to about 60 cm long with many nodding flowers. Foxglove is deadly, so pick primrose only when it is in flower.",
         "name" : "Foxglove",
         "risk" : "deadly",
         "scientificName" : "Digitalis purpurea"
@@ -119633,7 +119688,10 @@
       "Wikipedia, 'Primula vulgaris - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Primula_vulgaris, retrieved 13/12/2026",
       "Plants For A Future / Useful Temperate Plants, 'Primula vulgaris - Useful Temperate Plants' (PFAF = UTP, one source; all rights reserved, facts restated), https://temperate.theferns.info/plant/Primula+vulgaris, retrieved 13/12/2026",
       "The Grizzly Forager, 'Primrose - The Grizzly Forager: The Definitive Guide to Foraging with Kids' (all rights reserved, restated), https://www.thegrizzlyforager.co.uk/primrose/, retrieved 13/12/2026",
-      "Jack Raven Bushcraft, 'How to tell apart foxgloves, primroses, burdock and dock' (27/03/2014, all rights reserved, restated), https://www.jackravenbushcraft.co.uk/foxgloves-primroses-burdock-dock/, retrieved 13/12/2026"
+      "Jack Raven Bushcraft, 'How to tell apart foxgloves, primroses, burdock and dock' (27/03/2014, all rights reserved, restated), https://www.jackravenbushcraft.co.uk/foxgloves-primroses-burdock-dock/, retrieved 13/12/2026",
+      "Grieve, M. (1931), A Modern Herbal, 'Foxglove' (public domain, restated), https://botanical.com/botanical/mgmh/f/foxglo30.html, retrieved 15/12/2026",
+      "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Digitalis purpurea' (Manaaki Whenua – Landcare Research, CC BY-NC-SA), https://floraseries.landcareresearch.co.nz/taxa/dcb5f81e-43fd-46e2-bdf2-0dc9b73920f6",
+      "Totally Wild UK, 'Primrose (Primula vulgaris) Identification Guide' (29/04/2020, restated), https://totallywilduk.co.uk/2020/04/29/identify-primrose/"
     ],
     "summary" : {
       "sources" : [
