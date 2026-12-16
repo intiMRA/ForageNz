@@ -110,6 +110,38 @@ final class ListsAndFindsUITests: XCTestCase {
         )
     }
 
+    func testSwipingASpeciesOnAListsPageRemovesIt() {
+        app.tabBars.buttons["Lists"].tap()
+        app.buttons["newList"].tap()
+        let name = app.textFields["listName"]
+        XCTAssertTrue(name.waitForExistence(timeout: Self.existenceTimeout), "The new-list editor did not open")
+        name.tap()
+        name.typeText("Trim")
+        app.buttons["saveList"].tap()
+
+        let list = app.buttons["list.Trim"]
+        XCTAssertTrue(list.waitForExistence(timeout: Self.existenceTimeout), "The new list is not in the Lists tab")
+        list.tap()
+        app.buttons["addSpeciesToList"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout), "The species picker has no search field")
+        search.tap()
+        search.typeText("dandelion")
+        let dandelion = app.buttons["pickSpecies.dandelion"]
+        XCTAssertTrue(dandelion.waitForExistence(timeout: Self.existenceTimeout), "Dandelion is not in the picker")
+        dandelion.tap()
+
+        // The row's button, not its name label: a swipe from the short label does not open the actions.
+        let row = app.buttons["speciesRow.dandelion"]
+        XCTAssertTrue(row.waitForExistence(timeout: Self.existenceTimeout), "Dandelion is not on the list's page")
+        row.swipeLeft()
+        let remove = app.buttons["removeFromList"]
+        XCTAssertTrue(remove.waitForExistence(timeout: Self.existenceTimeout), "Swiping a species does not offer Remove")
+        remove.tap()
+
+        XCTAssertTrue(row.waitForNonExistence(timeout: Self.existenceTimeout), "Dandelion was not removed from the list")
+    }
+
     func testSwipingAListOffersDelete() {
         app.tabBars.buttons["Lists"].tap()
         app.buttons["newList"].tap()
@@ -206,6 +238,32 @@ final class ListsAndFindsUITests: XCTestCase {
         }
     }
 
+    func testAddingAFindFromASpeciesPagePutsItOnTheMap() {
+        app.tabBars.buttons["Field guide"].tap()
+        let placeholder = app.buttons["fieldGuide.search.placeholder"]
+        XCTAssertTrue(placeholder.waitForExistence(timeout: Self.existenceTimeout), "Field guide has no search field")
+        placeholder.tap()
+        let search = app.textFields["fieldGuide.search"]
+        XCTAssertTrue(search.waitForExistence(timeout: Self.existenceTimeout))
+        search.typeText("dandelion")
+        let row = app.staticTexts["speciesRow.dandelion"]
+        XCTAssertTrue(row.waitForExistence(timeout: Self.existenceTimeout), "Dandelion is not in the field guide")
+        row.tap()
+
+        let addToMap = app.buttons["addToMap.dandelion"]
+        XCTAssertTrue(addToMap.waitForExistence(timeout: Self.existenceTimeout), "The species page has no Add to map button")
+        addToMap.tap()
+
+        let saveHere = app.buttons["saveFindHere"]
+        XCTAssertTrue(saveHere.waitForExistence(timeout: Self.existenceTimeout), "Add to map did not put the cross up for the species")
+        saveHere.tap()
+
+        app.buttons["toggleFindsList"].tap()
+        let find = app.buttons["findRow"].firstMatch
+        XCTAssertTrue(find.waitForExistence(timeout: Self.existenceTimeout), "The find is not in the list")
+        XCTAssertTrue(find.staticTexts["Dandelion"].exists, "The saved find is not the species the page was for")
+    }
+
     func testDeletingAFindFromTheListAsksFirst() {
         app.tabBars.buttons["Map"].tap()
         app.buttons["addFind"].tap()
@@ -219,10 +277,14 @@ final class ListsAndFindsUITests: XCTestCase {
         dandelion.tap()
 
         app.buttons["toggleFindsList"].tap()
-        let row = app.buttons.containing(.staticText, identifier: "Dandelion").firstMatch
+        let row = app.buttons["findRow"].firstMatch
         XCTAssertTrue(row.waitForExistence(timeout: Self.existenceTimeout), "The find is not in the list")
+        XCTAssertTrue(row.staticTexts["Dandelion"].exists, "The list card does not name the find")
+        let delete = app.buttons["deleteFindSwipe"]
+        XCTAssertFalse(delete.exists, "A Delete button shows before the swipe")
         row.swipeLeft()
-        app.buttons["Delete"].firstMatch.tap()
+        XCTAssertTrue(delete.waitForExistence(timeout: Self.existenceTimeout), "Swiping a find does not offer Delete")
+        delete.tap()
         let confirm = app.alerts.buttons["Delete"].firstMatch
         XCTAssertTrue(confirm.waitForExistence(timeout: Self.existenceTimeout), "Deleting a find from the list does not ask first")
         confirm.tap()

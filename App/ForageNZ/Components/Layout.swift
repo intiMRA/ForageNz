@@ -15,6 +15,14 @@ enum Layout {
     /// height of the system search field, which the app's own search bar matches.
     static let minimumTapHeight: CGFloat = 44
 
+    /// A card row in a `List`: the screen's side margin, and a small gap between cards.
+    static let cardListRowInsets = EdgeInsets(
+        top: CommonPadding.xxSmall.rawValue,
+        leading: CommonPadding.medium.rawValue,
+        bottom: CommonPadding.xxSmall.rawValue,
+        trailing: CommonPadding.medium.rawValue
+    )
+
     /// The basket on the launch screen and the loading screen after it: the width
     /// `LaunchScreen.storyboard` gives it, so the two draw it the same size.
     static let launchLogoWidth: CGFloat = 200

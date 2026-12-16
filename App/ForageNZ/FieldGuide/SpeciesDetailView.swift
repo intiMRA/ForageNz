@@ -71,7 +71,10 @@ struct SpeciesDetailView: View {
         }
         .toolbar {
             if let id = model.species.typedID {
-                AddToListMenu(speciesID: id, hasCircleBackground: false)
+                HStack(spacing: .xxxSmall) {
+                    AddToMapButton(speciesID: id)
+                    AddToListMenu(speciesID: id, hasCircleBackground: false)
+                }
             }
         }
     }

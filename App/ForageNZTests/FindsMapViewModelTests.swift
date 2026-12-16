@@ -62,4 +62,65 @@ struct FindsMapViewModelTests {
         #expect(!viewModel.isPlacing)
         #expect(viewModel.selectedFindID == find.id)
     }
+
+    @Test("Placing a species chosen on its page remembers it until the placement ends")
+    func placingAChosenSpecies() {
+        let viewModel = FindsMapViewModel()
+
+        viewModel.startPlacing(.dandelion)
+        #expect(viewModel.isPlacing)
+        #expect(viewModel.placingSpecies == .dandelion)
+
+        viewModel.cancelPlacing()
+        #expect(viewModel.placingSpecies == nil)
+
+        viewModel.startPlacing(.dandelion)
+        viewModel.save(find: FindSnapshot(id: UUID(), speciesIDRaw: "dandelion", coordinate: wellington, foundAt: .now))
+        #expect(viewModel.placingSpecies == nil)
+    }
+
+    @Test("The search and filters narrow the finds; a find whose species is gone shows only unfiltered")
+    func filtersFinds() {
+        let viewModel = FindsMapViewModel()
+        let species = [
+            ForageSpecies(
+                id: "wild-fennel", commonName: "Wild fennel", scientificName: "Foeniculum vulgare",
+                group: .herbs, origin: .pest, caution: .careRequired,
+                summary: "Aniseed.", habitat: "Verges.", identification: "Feathery.",
+                edibleParts: "Fronds.", preparation: "Raw."
+            ),
+            ForageSpecies(
+                id: "dandelion", commonName: "Dandelion", scientificName: "Taraxacum officinale",
+                group: .greens, origin: .introduced, caution: .straightforward,
+                summary: "Weed.", habitat: "Lawns.", identification: "Toothed.",
+                edibleParts: "Leaves.", preparation: "Raw."
+            )
+        ]
+        let fennel = pin(.wildFennel)
+        let dandelion = pin(.dandelion)
+        let gone = pin(nil)
+        let pins = [fennel, dandelion, gone]
+        func visible() -> [FindPinModel.ID] {
+            viewModel.visiblePins(pins, species: species, index: .empty, currentMonth: .january).map(\.id)
+        }
+
+        #expect(visible() == pins.map(\.id))
+
+        viewModel.filter.query = "fennel"
+        #expect(visible() == [fennel.id])
+
+        viewModel.filter.query = ""
+        viewModel.filter.group = .greens
+        #expect(visible() == [dandelion.id])
+
+        viewModel.startPlacing()
+        #expect(visible() == pins.map(\.id), "Placing hides the search bar, so it shows every find")
+    }
+
+    private func pin(_ species: SpeciesID?) -> FindPinModel {
+        FindPinModel(
+            id: UUID(), coordinate: wellington, foundAt: .now, speciesID: species,
+            commonName: nil, photoFileName: nil, group: nil, caution: nil
+        )
+    }
 }

@@ -103,6 +103,8 @@ nonisolated struct FindPinModel: Equatable, Identifiable {
     /// `nil` once the species has left the guide: the pin still shows, and opens nothing.
     let speciesID: SpeciesID?
     let commonName: String?
+    /// The species' first photo, for the list card; `nil` with the species gone or unphotographed.
+    let photoFileName: String?
     let group: ForageGroup?
     /// Colours the pin as the species' card is coloured; `nil` with the species gone.
     let caution: CautionLevel?
@@ -188,6 +190,7 @@ struct CatalogueSpeciesModelFactory: SpeciesModelFactory {
             foundAt: find.foundAt,
             speciesID: species == nil ? nil : find.speciesID,
             commonName: species?.commonName,
+            photoFileName: species?.photos.first?.fileName,
             group: species?.group,
             caution: species?.caution
         )
@@ -208,7 +211,7 @@ struct UnconfiguredSpeciesModelFactory: SpeciesModelFactory {
     }
     func createAssociationCardModel(_ association: Association) -> AssociationCardModel? { nil }
     func createFindPinModel(_ find: FindSnapshot) -> FindPinModel {
-        FindPinModel(id: find.id, coordinate: find.coordinate, foundAt: find.foundAt, speciesID: nil, commonName: nil, group: nil, caution: nil)
+        FindPinModel(id: find.id, coordinate: find.coordinate, foundAt: find.foundAt, speciesID: nil, commonName: nil, photoFileName: nil, group: nil, caution: nil)
     }
     func createPhotoSuggestionsModel(_ suggestions: PhotoSuggestions) -> PhotoSuggestionsModel { .empty }
 }

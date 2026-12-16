@@ -5,12 +5,21 @@ import SwiftUI
 /// The user's finds on a map. "+" puts a cross in the middle of the map; the user moves the map
 /// until the cross is where they found something, then picks the species.
 struct FindsMapView: View {
+    /// A species page's "Add to map": the cross goes up for it, and this goes back to `nil`.
+    @Binding var requestedPlacement: SpeciesID?
+
     @Environment(FindsStore.self) private var finds
+    @Environment(SpeciesStore.self) private var store
     @Environment(\.speciesModels) private var models
     @State private var viewModel = FindsMapViewModel()
 
     var body: some View {
-        let pins = finds.finds.map(models.createFindPinModel)
+        let pins = viewModel.visiblePins(
+            finds.finds.map(models.createFindPinModel),
+            species: store.species,
+            index: store.searchIndex,
+            currentMonth: store.currentMonth
+        )
         Group {
             if case .failed(let message) = finds.loadState {
                 ContentUnavailableView {
@@ -23,16 +32,36 @@ struct FindsMapView: View {
                     }
                 }
             } else if viewModel.showsList {
-                FindsListView(pins: pins) { id in
+                FindsListView(pins: pins, isFiltering: viewModel.isFiltering, query: viewModel.filter.query) { id in
                     Task { await finds.deleteFind(id) }
+                } onSelect: { pin in
+                    viewModel.hasSelected(coordinate: pin.coordinate)
                 }
             } else {
                 map(pins)
             }
         }
+        .safeAreaInset(edge: .top, spacing: .zero) {
+            if !viewModel.isPlacing {
+                SearchBar(
+                    text: $viewModel.filter.query,
+                    prompt: "Search your finds",
+                    accessibilityIdentifier: "map.search"
+                ) {
+                    PhotoSuggestionButton(ordering: .bestMatchFirst)
+                }
+                .padding(.horizontal, .medium)
+                .padding(.bottom, .xSmall)
+            }
+        }
         .navigationTitle("Map")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar { toolbar }
+        .onChange(of: requestedPlacement, initial: true) {
+            guard let species = requestedPlacement else { return }
+            requestedPlacement = nil
+            viewModel.startPlacing(species)
+        }
         .sheet(isPresented: $viewModel.showsSpeciesPicker) {
             SpeciesPickerView { species in
                 Task { await save(species) }
@@ -106,7 +135,7 @@ struct FindsMapView: View {
                 Task { await finds.deleteFind(pin.id) }
             }
         } else if pins.isEmpty, finds.loadState == .loaded {
-            Text("Tap + to save where you found a species.")
+            Text(viewModel.isFiltering ? LocalizedStringKey("No finds match the search or filters.") : LocalizedStringKey("Tap + to save where you found a species."))
                 .font(.subheadline)
                 .padding(.all, .medium)
                 .conditionalGlass(in: Layout.cardShape)
@@ -116,7 +145,7 @@ struct FindsMapView: View {
 
     private var placementPanel: some View {
         VStack(spacing: .small) {
-            Text("Move the map until the cross is where you found it.")
+            Text(placementPrompt)
                 .font(.subheadline)
                 .multilineTextAlignment(.center)
             ViewThatFits(in: .horizontal) {
@@ -145,19 +174,38 @@ struct FindsMapView: View {
             }
             .disabled(finds.isLocating)
             Spacer()
-            Button("Choose species") {
-                viewModel.showsSpeciesPicker = true
+            if let species = viewModel.placingSpecies {
+                Button("Save here") {
+                    Task { await save(species) }
+                }
+                .buttonStyle(.borderedProminent)
+                .accessibilityIdentifier("saveFindHere")
+            } else {
+                Button("Choose species") {
+                    viewModel.showsSpeciesPicker = true
+                }
+                .buttonStyle(.borderedProminent)
+                .accessibilityIdentifier("chooseFindSpecies")
             }
-            .buttonStyle(.borderedProminent)
-            .accessibilityIdentifier("chooseFindSpecies")
         }
         .lineLimit(1)
+    }
+
+    private var placementPrompt: String {
+        if let name = viewModel.placingSpecies.flatMap(store.species(for:))?.commonName {
+            String(localized: "Move the map until the cross is where you found \(name).")
+        } else {
+            String(localized: "Move the map until the cross is where you found it.")
+        }
     }
 
     @ToolbarContentBuilder
     private var toolbar: some ToolbarContent {
         ToolbarItem(placement: .topBarLeading) {
             SyncSettingsButton()
+        }
+        ToolbarItem(placement: .topBarTrailing) {
+            SpeciesFilterMenu(filter: $viewModel.filter)
         }
         ToolbarItem(placement: .topBarTrailing) {
             Button {

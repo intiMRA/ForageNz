@@ -206,6 +206,12 @@ struct SpeciesModelFactoryTests {
         #expect(pin.speciesID == .wildFennel)
         #expect(pin.commonName == "Wild fennel")
         #expect(pin.group == .herbs)
+        #expect(pin.photoFileName == nil, "Fennel has no photo in this fixture")
+        let hemlockFind = FindSnapshot(
+            id: UUID(), speciesIDRaw: "hemlock",
+            coordinate: Coordinate(latitude: -41, longitude: 174), foundAt: .now
+        )
+        #expect(factory.createFindPinModel(hemlockFind).photoFileName == "hemlock-1.heic")
     }
 
     @Test("A find whose species the guide lacks keeps its pin but opens nothing", arguments: ["gone-plant", "kawakawa"])
@@ -222,5 +228,6 @@ struct SpeciesModelFactoryTests {
         #expect(pin.speciesID == nil)
         #expect(pin.commonName == nil)
         #expect(pin.group == nil)
+        #expect(pin.photoFileName == nil)
     }
 }

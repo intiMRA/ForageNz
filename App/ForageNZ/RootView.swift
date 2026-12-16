@@ -19,6 +19,9 @@ struct RootView: View {
     /// A widget link that arrived before the tabs were on screen, or is waiting to be opened.
     @State private var pendingLink: WidgetLink?
     @State private var photoSuggestions: PhotoSuggestionRequest?
+    @State private var selectedTab = RootTab.inSeason
+    /// A species page's "Add to map", waiting for the Map tab to put the cross up.
+    @State private var mapPlacement: SpeciesID?
 
     /// The launch screen's basket (`UILaunchScreen` in Info.plist) at the same size, place and
     /// colour, with the spinner and its line below. The launch screen is a still image and
@@ -94,36 +97,36 @@ struct RootView: View {
     }
 
     private var tabs: some View {
-        TabView {
-            Tab("In season", systemImage: "calendar") {
+        TabView(selection: $selectedTab) {
+            Tab("In season", systemImage: "calendar", value: RootTab.inSeason) {
                 NavigationStack(path: $inSeasonRouter.path) {
                     InSeasonView().speciesDestination()
                 }
                 .environment(\.router, inSeasonRouter)
             }
 
-            Tab("Field guide", systemImage: "book") {
+            Tab("Field guide", systemImage: "book", value: RootTab.fieldGuide) {
                 NavigationStack(path: $fieldGuideRouter.path) {
                     BrowseView().speciesDestination()
                 }
                 .environment(\.router, fieldGuideRouter)
             }
 
-            Tab("Lists", image: "list-add") {
+            Tab("Lists", image: "list-add", value: RootTab.lists) {
                 NavigationStack(path: $listsRouter.path) {
                     ListsView().speciesDestination()
                 }
                 .environment(\.router, listsRouter)
             }
 
-            Tab("Map", systemImage: "map") {
+            Tab("Map", systemImage: "map", value: RootTab.map) {
                 NavigationStack(path: $mapRouter.path) {
-                    FindsMapView().speciesDestination()
+                    FindsMapView(requestedPlacement: $mapPlacement).speciesDestination()
                 }
                 .environment(\.router, mapRouter)
             }
 
-            Tab("Safety", systemImage: "exclamationmark.shield") {
+            Tab("Safety", systemImage: "exclamationmark.shield", value: RootTab.safety) {
                 NavigationStack(path: $safetyRouter.path) {
                     SafetyView().speciesDestination()
                 }
@@ -139,6 +142,16 @@ struct RootView: View {
         .fullScreenCover(item: $photoSuggestions) { request in
             PhotoSuggestionFlow(catalogue: request.catalogue, ordering: .inSeasonFirst(store.currentMonth))
         }
+        // After the cover, so the photo suggestions a widget opens can add to the map too.
+        .environment(\.addToMap, AddToMapAction { species in
+            mapRouter.popToRoot()
+            mapPlacement = species
+            selectedTab = .map
+        })
+    }
+
+    private enum RootTab: Hashable {
+        case inSeason, fieldGuide, lists, map, safety
     }
 
     private func open(_ link: WidgetLink) {

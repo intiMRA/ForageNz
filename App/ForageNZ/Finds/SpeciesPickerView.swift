@@ -7,42 +7,38 @@ struct SpeciesPickerView: View {
     /// Species not offered, such as those already in the list being added to.
     var excluding: Set<SpeciesID> = []
     let onPick: (SpeciesID) -> Void
-
+    
     @Environment(SpeciesStore.self) private var store
     @Environment(\.speciesModels) private var models
     @Environment(\.dismiss) private var dismiss
-
+    
     @State private var query = ""
-
+    
     private var results: [ForageSpecies] {
         SpeciesFilter(query: query)
             .apply(to: store.species, currentMonth: store.currentMonth, index: store.searchIndex)
             .filter { species in species.typedID.map { !excluding.contains($0) } ?? true }
     }
-
+    
     var body: some View {
         NavigationStack {
-            List(results) { species in
-                if let id = species.typedID, let model = models.createListingRowModel(id: id) {
-                    Button {
-                        onPick(id)
-                        dismiss()
-                    } label: {
-                        HStack(spacing: .small) {
-                            model.group.image.icon(size: .standard, color: .primary)
-                            VStack(alignment: .leading) {
-                                Text(model.commonName)
-                                    .foregroundStyle(.primary)
-                                Text(model.scientificName)
-                                    .font(.caption)
-                                    .italic()
-                                    .foregroundStyle(.secondary)
+            ScrollView {
+                LazyVStack(spacing: .xSmall) {
+                    ForEach(results) { species in
+                        if let id = species.typedID {
+                            Button {
+                                onPick(id)
+                                dismiss()
+                            } label: {
+                                card(species)
                             }
+                            .buttonStyle(.plain)
+                            .accessibilityElement(children: .combine)
+                            .accessibilityIdentifier("pickSpecies.\(id.rawValue)")
                         }
                     }
-                    .accessibilityElement(children: .combine)
-                    .accessibilityIdentifier("pickSpecies.\(id.rawValue)")
                 }
+                .padding(.horizontal, .medium)
             }
             .overlay {
                 if results.isEmpty {
@@ -60,6 +56,33 @@ struct SpeciesPickerView: View {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Cancel") { dismiss() }
                 }
+            }
+        }
+    }
+    
+    private func card(_ species: ForageSpecies) -> some View {
+        SpeciesCard(background: species.caution.rowBackground) {
+            SpeciesThumbnail(fileName: species.photos.first?.fileName)
+            VStack(alignment: .leading, spacing: .empty) {
+                Text(species.commonName)
+                    .font(.headline)
+                Text(species.scientificName)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+            .padding(.bottom, .xxSmall)
+            
+            Spacer()
+            
+            if !species.caution.isHarvestable {
+                Badge(
+                    image: species.caution.badgeIcon,
+                    title: species.caution.displayName,
+                    size: .small,
+                    color: species.caution.tintColor,
+                    forgroundColor: species.caution.badgeForeground,
+                    fontWeight: .regular
+                )
             }
         }
     }
