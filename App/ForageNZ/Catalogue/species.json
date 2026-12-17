@@ -6816,6 +6816,11 @@
         "entry" : "olive-oyster",
         "kind" : "deadWoodHostOf",
         "note" : "Olive oyster fruits on fallen black beech trunks and limbs."
+      },
+      {
+        "entry" : "psilocybe-makarorae",
+        "kind" : "deadWoodHostOf",
+        "note" : "Psilocybe makarorae has been recorded on its rotting wood."
       }
     ],
     "caution" : "doNotEat",
@@ -18609,6 +18614,11 @@
             "method" : "Completely dry chickweed; oil of your choice; 250 ml of the strained infused oil; 4 level tablespoons (about 28 g) of beeswax pastilles; 1 tablespoon of shea butter (optional). Fill a clean jar about two-thirds full with the dried chickweed, lightly packed, pour over enough oil to cover it, put on a lid and leave it in a cool dark place for at least 10 days, or up to several weeks. Strain it through cheesecloth. Have your tins or small jars ready. Put the oil and beeswax (and shea butter, if using) in the top of a double boiler over medium-low heat, uncovered, and stir until the wax has just melted, then take it off the heat straight away and pour it into the containers. Let it cool and set before putting on the lids, and keep it in a cool dark place. Throw it out if mould appears.",
             "sourceURL" : "https://homesteadandchill.com/chickweed-salve-recipe/",
             "title" : "Chickweed salve (dried chickweed)"
+          },
+          {
+            "method" : "Chickweed oil, made as for the salves above; beeswax. One recipe uses about 85 g of oil to 15 g of beeswax for a reasonably firm balm. Another uses 3 tablespoons of oil to 15 g of beeswax, with up to 6 drops of vitamin E oil if you like, which fills about 10 small lip balm tubes or compacts. Put the oil and beeswax in a heatproof glass bowl over a saucepan of boiling water, coming no more than halfway up the bowl, and keep it on a low heat, stirring, until the wax has melted and the mixture is clear. Test the firmness by letting a little cool on the back of a spoon: if it is too runny, add a few more grams of beeswax; if it sets too hard, add a few grams of oil. Pour it into clean tubes or pots and let it cool before putting on the lids.",
+            "sourceURL" : "https://www.melbourneforagingcollective.com/post/winner-winner-chickweed-dinner",
+            "title" : "Chickweed lip balm"
           }
         ],
         "warnings" : [
@@ -36878,6 +36888,13 @@
         "name" : "Primrose",
         "risk" : "edible",
         "scientificName" : "Primula vulgaris"
+      },
+      {
+        "entry" : "common-comfrey",
+        "howToTell" : "Foxglove's leaves are hairy (sometimes almost hairless) above and grey-felted beneath with crisped hairs, the base narrowing into a winged stalk; common comfrey's are densely bristly-hairy above and below but not harshly rough, and its upper leaves are stalkless with their base running down the stem as a broad wing. The thick leaves of comfrey and foxglove are very difficult to tell apart in spring, so the leaves alone do not separate them. The flowers do: foxglove's hang in a raceme to about 60 cm long, the corolla mostly 3.5–5 cm long, usually pinkish purple with dark white-ringed spots, sometimes pure white; common comfrey's are in drooping clusters (cymes), 12–16 mm long, usually pale pink, sometimes creamy white.",
+        "name" : "Common comfrey",
+        "risk" : "toxic",
+        "scientificName" : "Symphytum officinale"
       }
     ],
     "months" : [
@@ -62919,6 +62936,16 @@
         "entry" : "fly-agaric",
         "kind" : "mycorrhizalPartner",
         "note" : "Poisonous. Fly agaric grows under radiata pine, especially in plantations."
+      },
+      {
+        "entry" : "bovine-bolete",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Bovine bolete grows under radiata pine."
+      },
+      {
+        "entry" : "monterey-pine-bolete",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Monterey pine bolete grows in troops under radiata pine."
       }
     ],
     "caution" : "careRequired",
@@ -78548,7 +78575,11 @@
   },
   {
     "associations" : [
-
+      {
+        "entry" : "black-beech",
+        "kind" : "growsOnDeadWoodOf",
+        "note" : "Recorded on the rotting wood of black beech."
+      }
     ],
     "caution" : "psychoactive",
     "checks" : [
@@ -131945,7 +131976,11 @@
   },
   {
     "associations" : [
-
+      {
+        "entry" : "monterey-pine",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Monterey pine bolete fruits in troops on the ground under radiata pine."
+      }
     ],
     "caution" : "careRequired",
     "checks" : [
@@ -135032,7 +135067,11 @@
   },
   {
     "associations" : [
-
+      {
+        "entry" : "monterey-pine",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Bovine bolete grows on the ground under radiata pine."
+      }
     ],
     "caution" : "careRequired",
     "checks" : [
@@ -145370,6 +145409,294 @@
     "warnings" : [
       "All parts of the plant are poisonous, especially the berries.",
       "The shining scarlet berries can tempt children. If you think a child has eaten any part of it, call the National Poisons Centre on 0800 764 766 straight away."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "checks" : [
+
+    ],
+    "commonName" : "Common comfrey",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "No food use is written: comfrey is a prohibited plant under the Food Standards Code and contains liver-damaging pyrrolizidine alkaloids (warnings). PFAF's food uses are not used (17/12/2026)."
+      ],
+      "text" : "None."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026"
+      ],
+      "text" : "Roadsides near settlements."
+    },
+    "habitats" : [
+      "disturbed",
+      "urban"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026"
+      ],
+      "text" : "Do not harvest it for food. This entry exists so you can recognise it, and for its dye."
+    },
+    "id" : "common-comfrey",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026",
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum uplandicum Nyman - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d66b7ac2-a663-4bf4-8923-31905c60dd26, retrieved 17/12/2026"
+      ],
+      "text" : "A perennial herb up to about 100 cm tall, strongly bristly-hairy, with very thick roots. The basal leaves are very large, oval to lance-shaped, densely bristly-hairy above and below but never harshly rough; the stem leaves are smaller, and the upper ones are stalkless, with their base running down the stem as a broad wing all the way to the leaf below. The flowers are bells 12–16 mm long in drooping, densely bristly clusters, usually pale pink, sometimes creamy white, turning purplish as they dry. Russian comfrey has harshly rough leaves with many bulb-based hairs, a narrow stem wing usually under 2 mm wide, and pink to light purple flowers."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "foxglove",
+        "howToTell" : "Common comfrey's leaves are densely bristly-hairy above and below but not harshly rough, and its upper leaves are stalkless with their base running down the stem as a broad wing to the leaf below; foxglove's leaves are hairy (sometimes almost hairless) above and grey-felted beneath with crisped hairs, the base narrowing into a winged stalk. The thick leaves of comfrey and foxglove are very difficult to tell apart in spring, so the leaves alone do not separate them. The flowers do: common comfrey's are in drooping clusters (cymes), 12–16 mm long, usually pale pink, sometimes creamy white; foxglove's hang in a raceme to about 60 cm long, the corolla mostly 3.5–5 cm long, usually pinkish purple with dark white-ringed spots, sometimes pure white.",
+        "name" : "Foxglove",
+        "risk" : "deadly",
+        "scientificName" : "Digitalis purpurea"
+      }
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/55724",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Pale pink bell flowers in drooping clusters",
+        "credit" : "(c) derek_onley, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/331633725"
+      },
+      {
+        "caption" : "Flowering stem with narrow leaves",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/35518843"
+      },
+      {
+        "caption" : "Rosette of large, hairy leaves",
+        "credit" : "(c) Jenny Saito, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/45452514"
+      },
+      {
+        "caption" : "Tall plant among grass",
+        "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/146937266"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Symphytum officinale",
+    "sources" : [
+      "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026",
+      "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum uplandicum Nyman - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d66b7ac2-a663-4bf4-8923-31905c60dd26, retrieved 17/12/2026",
+      "New Zealand Plant Conservation Network, 'Symphytum officinale • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/symphytum-officinale/, retrieved 17/12/2026",
+      "Food Standards Code Schedule 23 Prohibited Plants and Fungi (as on rough comfrey): '_Symphytum officinale_ Common comfrey', https://gazette.govt.nz/notice/id/2015-gs1949, and the compilation https://www.legislation.gov.au/F2015L00435/2017-04-13/2017-04-13/text/original/pdf, retrieved 17/12/2026",
+      "No food use is written: comfrey is a prohibited plant under the Food Standards Code and contains liver-damaging pyrrolizidine alkaloids (warnings). PFAF's food uses are not used (17/12/2026).",
+      "Elka Textiles, 'NATURAL DYEING WITH COMFREY (Symphytum officinale) - Elka' (© Elka Textiles; facts restated), https://www.elkatextiles.co.uk/blogs/all-blog-posts/natural-dyeing-with-comfrey-symphytum-officinale, retrieved 17/12/2026",
+      "Knox, A Forager's Treasury (2013), p. 61 (comfreys, including rough comfrey) and pp. 292–297 (dyeing with foraged plants: comfrey leaves named as a good dye plant; mordants; preparing and dyeing) (searched 27/11/2026) — restated"
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026",
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum uplandicum Nyman - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d66b7ac2-a663-4bf4-8923-31905c60dd26, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Symphytum officinale • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/symphytum-officinale/, retrieved 17/12/2026",
+        "Food Standards Code Schedule 23 Prohibited Plants and Fungi (as on rough comfrey): '_Symphytum officinale_ Common comfrey', https://gazette.govt.nz/notice/id/2015-gs1949, and the compilation https://www.legislation.gov.au/F2015L00435/2017-04-13/2017-04-13/text/original/pdf, retrieved 17/12/2026"
+      ],
+      "text" : "Common comfrey is a bristly perennial herb of the borage family, naturalised in New Zealand since 1922. It is a rare garden escape here, recorded around Auckland, Christchurch, Timaru and Hokitika, and nutlets have not been seen on New Zealand plants. Russian comfrey, its hybrid with rough comfrey, is now commoner than either parent, and it is usually hard to find plants that are clearly common comfrey. Comfrey is a prohibited plant under the Australia New Zealand Food Standards Code. Its leaves make a dye."
+    },
+    "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Knox, A Forager's Treasury (2013), p. 61 (comfreys, including rough comfrey) and pp. 292–297 (dyeing with foraged plants: comfrey leaves named as a good dye plant; mordants; preparing and dyeing) (searched 27/11/2026) — restated",
+            "Elka Textiles, 'NATURAL DYEING WITH COMFREY (Symphytum officinale) - Elka' (© Elka Textiles; facts restated), https://www.elkatextiles.co.uk/blogs/all-blog-posts/natural-dyeing-with-comfrey-symphytum-officinale, retrieved 17/12/2026"
+          ],
+          "text" : "About 2 litres of leaves (a bit more is better) are used per 100 g of fibre. The leaves are broken up a little and soaked in water overnight, or up to three days. For a mordant, about 20 ml (4 teaspoons) of alum and 5 ml (1 teaspoon) of cream of tartar per 100 g of fibre are dissolved in enough water to cover the fibre, and the fibre is soaked in it overnight. The leaves and their soaking water go into a large dye pot with the fibre (in a net bag if there are many leaf bits), and the pot is brought very slowly to a simmer and kept at or just below a gentle simmer for 20 minutes to 1 hour without stirring. The heat is turned off, everything is left to cool, and the fibre is rinsed in cool or warm water until the water runs clear. Animal fibres such as wool and silk take plant dyes best. With an iron modifier, common comfrey leaves gave browns on plant fibres and a soft sage green on wool."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Elka Textiles, 'NATURAL DYEING WITH COMFREY (Symphytum officinale) - Elka' (© Elka Textiles; facts restated), https://www.elkatextiles.co.uk/blogs/all-blog-posts/natural-dyeing-with-comfrey-symphytum-officinale, retrieved 17/12/2026"
+          ],
+          "text" : "Leaves."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Comfrey leaves contain pyrrolizidine alkaloids, so keep them, the dye bath and the tools away from food and drink.",
+          "Keep the dye pot and spoon for dyeing only and never cook food in them again."
+        ]
+      }
+    ],
+    "warnings" : [
+      "Comfrey, including common comfrey, is a prohibited plant under the Australia New Zealand Food Standards Code, so it cannot be sold as food.",
+      "Comfreys contain chemicals that are toxic to the liver (pyrrolizidine alkaloids) and should not be taken internally; comfrey has been linked to hepatic veno-occlusive disease and, in some cases, deaths.",
+      "Comfrey leaves have been mistaken for [foxglove](forage-species:foxglove) leaves, and foxglove is deadly: people who brewed foxglove leaves as comfrey tea were poisoned, one of them fatally, and in spring the thick leaves of the two are very difficult to tell apart."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "notFood",
+    "checks" : [
+
+    ],
+    "commonName" : "Feverfew",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "No food use is written for Tanacetum parthenium: PFAF's dried-flower flavouring and tea are one database only, and fresh leaves can cause mouth sores and swelling (17/12/2026)."
+      ],
+      "text" : "None."
+    },
+    "group" : "useful",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Tanacetum parthenium • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/tanacetum-parthenium/, retrieved 17/12/2026"
+      ],
+      "text" : "Waste places, especially roadsides, plantation margins, riverbeds and grassland, on dry soils."
+    },
+    "habitats" : [
+      "disturbed",
+      "grassland"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Tanacetum parthenium • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/tanacetum-parthenium/, retrieved 17/12/2026"
+      ],
+      "text" : "Be mindful when foraging. Take only what you need. It is an introduced herb of waste places, so picking its flowers does no harm."
+    },
+    "id" : "feverfew",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026"
+      ],
+      "text" : "A strongly aromatic perennial herb with upright, ribbed stems 20–60 cm tall, a little hairy, especially above. The leaves are divided once into 3–5 (up to 8) pairs of leaflets that lie in one plane, each leaflet cut again into oval to oblong, toothed segments; the basal leaves are stalked, 3–15 cm long, and the upper ones smaller and less divided. The flower heads are 15–30 mm across, in loose, flat-topped clusters of about 8–40, with 12 or more white ray florets around a yellow centre (double forms have few yellow centre florets). Tansy, its relative, has yellow button heads with no white rays, in dense clusters."
+    },
+    "lookalikes" : [
+
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/54520",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "White-rayed flower heads and divided leaves",
+        "credit" : "(c) John Barkla, some rights reserved (CC BY)",
+        "fileName" : "feverfew-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/281976823"
+      },
+      {
+        "caption" : "Divided, toothed leaves",
+        "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
+        "fileName" : "feverfew-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/14431172"
+      },
+      {
+        "caption" : "Loose clusters of flower heads",
+        "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
+        "fileName" : "feverfew-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/77800653"
+      },
+      {
+        "caption" : "Plants on a dry bank",
+        "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
+        "fileName" : "feverfew-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/21277779"
+      }
+    ],
+    "plannedUses" : [
+      "craft"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Tanacetum parthenium",
+    "sources" : [
+      "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026",
+      "New Zealand Plant Conservation Network, 'Tanacetum parthenium • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/tanacetum-parthenium/, retrieved 17/12/2026",
+      "Plants For A Future, 'Tanacetum parthenium Feverfew, Matricaria PFAF Plant Database' (© PFAF; facts restated; the spray cited there to Riotte, Companion Planting for Successful Gardening [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium, retrieved 17/12/2026",
+      "No food use is written for Tanacetum parthenium: PFAF's dried-flower flavouring and tea are one database only, and fresh leaves can cause mouth sores and swelling (17/12/2026)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Tanacetum parthenium • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/tanacetum-parthenium/, retrieved 17/12/2026",
+        "Plants For A Future, 'Tanacetum parthenium Feverfew, Matricaria PFAF Plant Database' (© PFAF; facts restated; the spray cited there to Riotte, Companion Planting for Successful Gardening [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium, retrieved 17/12/2026"
+      ],
+      "text" : "A strongly aromatic daisy from the Balkan Peninsula, brought in as a herb and garden plant and naturalised in New Zealand since 1875. It grows wild locally around Auckland and Wellington, and in Nelson, at Cobb Dam and in eastern parts of the South Island south to Otago. Both single and double forms are naturalised. Its dried flowers are used for a garden insect spray, said to work like pyrethrum."
+    },
+    "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Plants For A Future, 'Tanacetum parthenium Feverfew, Matricaria PFAF Plant Database' (© PFAF; facts restated; the spray cited there to Riotte, Companion Planting for Successful Gardening [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium, retrieved 17/12/2026"
+          ],
+          "text" : "Garden insect spray: steep a cupful of the dried flowers in a litre of hot, soapy water for an hour. Strain it and let it cool a little before use. The dried buds are said to act like pyrethrum, which comes from a related daisy."
+        },
+        "months" : [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Tanacetum parthenium Feverfew, Matricaria PFAF Plant Database' (© PFAF; facts restated; the spray cited there to Riotte, Companion Planting for Successful Gardening [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium, retrieved 17/12/2026"
+          ],
+          "text" : "Flower buds, dried."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Wear gloves: touching the fresh leaves can cause an allergic skin reaction (contact dermatitis). If you are allergic to other daisies, such as chamomile, ragweed, tansy or yarrow, avoid handling it."
+        ]
+      }
+    ],
+    "warnings" : [
+
     ]
   }
 ]

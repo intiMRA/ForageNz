@@ -463,5 +463,24 @@ Each linked entry gets a dated line: `Associations round <date>: <partner> — '
 
 ## Still open
 
-- Which wood-rotting fungi in the catalogue need one particular tree — to be checked fungus by
-  fungus during the round, not assumed from habitat wording.
+- (Closed 17/12/2026.) Which wood-rotting fungi in the catalogue need one particular tree: checked
+  against the refreshed GloBI leads and Biota of New Zealand host records. Psilocybe makarorae is
+  tied to beech wood (Biota: black, red and silver beech and kānuka) and is linked to black beech,
+  its GloBI lead; wood ear has about 30 New Zealand hosts in Biota and stays unlinked as a generalist.
+
+## GloBI refresh (17/12/2026)
+
+Owner 17/12/2026: 'chech 2, 3, and 4 drop any that you cannot find sources for'. Tools/globi_symbioses.py
+re-run (the committed leads were from 05/12/2026); 11 open pairs and 9 open host rows, each settled
+against Biota of New Zealand host records:
+- Linked: bovine bolete ↔ Monterey pine and Monterey pine bolete ↔ Monterey pine (root partners,
+  Biota PDD records on Pinus radiata in New Zealand); Psilocybe makarorae ↔ black beech (dead wood,
+  Biota PDD record on Fuscospora solandri).
+- Declined (reasons in `DECLINED` / `DECLINED_HOSTS` in Tools/catalogue_report.py): rufous milkcap with
+  silver beech and Douglas fir (Biota's New Zealand hosts are pines, kānuka and pin oak); wood ear with
+  loquat and māhoe (generalist; māhoe left out 11/12/2026); black sheet lichen with tōtara and
+  pōhutukawa, hound's tongue fern with nīkau, tank lily with rimu and large-leaved muehlenbeckia with
+  barberry (bark lichen, epiphytes and a climber: no honest kind); fairy ring champignon, field mushroom,
+  giant puffball and horse mushroom with the pasture grasses Agrostis capillaris and Lolium perenne
+  (grassland decomposers, as shaggy inkcap's Lolium row).
+The report's Link next section is empty again.

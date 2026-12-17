@@ -7278,6 +7278,11 @@
         "entry" : "olive-oyster",
         "kind" : "deadWoodHostOf",
         "note" : "Olive oyster fruits on fallen black beech trunks and limbs."
+      },
+      {
+        "entry" : "psilocybe-makarorae",
+        "kind" : "deadWoodHostOf",
+        "note" : "Psilocybe makarorae has been recorded on its rotting wood."
       }
     ],
     "caution" : "doNotEat",
@@ -7389,7 +7394,8 @@
       "Photos 24/11/2026: the owner replaced black-beech-2 and -3 with black-beech-6 (Colin Meurk, iNaturalist 256685035) and black-beech-7 (Chris Ecroyd, iNaturalist 204240042); kept as chosen and captioned by eye.",
       "Other uses 27/11/2026: no use written. Ngā Rauropi Whakaoranga 'Nothofagus solandri var solandri. Tawhairauriki. Black beech.' (https://rauropiwhakaoranga.landcareresearch.co.nz/names/bc3d5f66-8834-4f1f-83aa-3f0c72cab857 — the search result for that record listed Dyes, Domestic, Construction and Fishing and hunting sections) and NZ Farm Forestry Association 'Black beech' re-read 27/11/2026; the NRW record text gave nothing in scope (tanning, barracouta bait, firewood and timber only, as the entry's lead lists them). Not used: bark for tanning (out of scope); chip as barracouta bait (out of scope); firewood (fuel is not a listed kind); timber, fencing, hedging and shelter, honeydew (out of scope).",
       "Owner link round 30/11/2026 (two links, no instruction; owner: no other beech sources found). USED: Airborne Honey, 'Honeydew Honey', https://www.airborne.co.nz/pages/honey-dew, retrieved 30/11/2026 — names black beech (Nothofagus solandri) and red beech (N. fusca) as the trees of the South Island honeydew crop, made by the sooty beech scales Ultracoelostoma assimile (upper branches and twigs) and U. brittini (trunks and larger branches); the black of the trunks is sooty mould on surplus honeydew (as already written); beech honeydew honey exported to Europe, specifically Germany, since the early 1970s (sentence added to the summary). NOT used: its honey chemistry, antioxidant and antibacterial text (about the honey, not the tree). Be Local NZ, 'The Dark Horse of New Zealand Honey: Why Beechwood Honeydew is Unlike Anything You've Tasted' (18/11/2025), https://belocal.co.nz/blogs/news/the-dark-horse-of-new-zealand-honey-why-beechwood-honeydew-is-unlike-anything-youve-tasted, retrieved 30/11/2026 — a honey seller's page naming only Ultracoelostoma assimile on 'Nothofagus' with no species; its health claims, honey uses and 'endemic' insect note not used. Neither page gives a food, fibre, dye, craft or cosmetic use of the tree itself; bees make the honey, so it is not a forage food here.",
-      "Other uses reviewed 30/11/2026: planned craft cleared. It came only from the bark's tannin and 'Used for tanning' (Ngā Rauropi Whakaoranga), with no method in any source, and black beech is Regionally Threatened – Regionally Critical in Auckland (NZPCN 2025), so no non-food use of any kind goes on it (owner rule 'it could harm the plant'). Shipped before (8dc05aa), so it ships again with no use, as sea celery and kiokio did."
+      "Other uses reviewed 30/11/2026: planned craft cleared. It came only from the bark's tannin and 'Used for tanning' (Ngā Rauropi Whakaoranga), with no method in any source, and black beech is Regionally Threatened – Regionally Critical in Auckland (NZPCN 2025), so no non-food use of any kind goes on it (owner rule 'it could harm the plant'). Shipped before (8dc05aa), so it ships again with no use, as sea celery and kiokio did.",
+      "Associations round 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4'; plan's open question on wood-rotting fungi that need one particular tree): Psilocybe makarorae ↔ Black beech (Fuscospora solandri), growsOnDeadWoodOf — GloBI lead ('lives on', 1 record); Biota of New Zealand, Landcare Research PDD host records read through Tools/globi_symbioses.py, 17/12/2026: Psilocybe makarorae 'has host' Fuscospora solandri (PDD, Records from New Zealand) and Nothofagus solandri var. solandri (McKenzie, Buchanan & Johnston 2000); its other New Zealand hosts are red beech, silver beech and kānuka, so it is tied to beech wood rather than any dead wood."
     ],
     "summary" : {
       "sources" : [
@@ -19599,7 +19605,9 @@
       "Owner decision 11/12/2026 (asked phrase by phrase): 'Keep as written' — preparation 'wilted briefly' is exempt from sourcing. Do not flag again.",
       "Lookalikes 13/12/2026: card to Lesser stitchwort (Stellaria graminea), the reverse of the card on the new lesser-stitchwort entry; sources in that entry's Lookalikes line.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand); habitat: (Flora of New Zealand).",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 8 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 8 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Chickweed lip balm 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4 drop any that you cannot find sources for'; held one-source lead, second source found): Alternative Knitting, 'Alternative Knitting' (blog post labelled 05.06.12; names Stellaria media), https://alternativeknitting.wordpress.com/, retrieved 17/12/2026 — 'We’ve been using our chickweed ointment as lip balm', 'a ratio of 85g oil to 15g beeswax for a reasonably firm ointment', the bain-marie with water 'not more than half way up the glass bowl', 'When the mixture is clear, you can test how firm the ointment is going to be by cooling the mixture on the back of a spoon. If it’s too runny add a few more grammes beeswax. If it is setting too hard add a few grammes of infused oil', 'let cool before putting the lids on'; restated. Melbourne Foraging Collective, 'Winner Winner, Chickweed Dinner' (30/09/2026), https://www.melbourneforagingcollective.com/post/winner-winner-chickweed-dinner, retrieved 17/12/2026 — '3 Tbsp Chickweed infused oil', '15 g beeswax', '6 drops vitamin E oil (optional', '10 small lip balm tubes or compacts'; restated. The oil step points to the entry's existing infused-oil recipes; Alternative Knitting's 140 °C oven infusion is not used.",
+      "Reviewer fix 17/12/2026 (chickweed lip balm): the two recipes are kept apart (Alternative Knitting's 85 g to 15 g, 'reasonably firm'; Melbourne Foraging Collective's 3 tablespoons, 15 g, vitamin E and '10 small lip balm tubes or compacts'), 'firmer' dropped, and the recipe link points at the Melbourne post, since Alternative Knitting's post is only on its front page."
     ],
     "summary" : {
       "sources" : [
@@ -19647,6 +19655,11 @@
             "method" : "Completely dry chickweed; oil of your choice; 250 ml of the strained infused oil; 4 level tablespoons (about 28 g) of beeswax pastilles; 1 tablespoon of shea butter (optional). Fill a clean jar about two-thirds full with the dried chickweed, lightly packed, pour over enough oil to cover it, put on a lid and leave it in a cool dark place for at least 10 days, or up to several weeks. Strain it through cheesecloth. Have your tins or small jars ready. Put the oil and beeswax (and shea butter, if using) in the top of a double boiler over medium-low heat, uncovered, and stir until the wax has just melted, then take it off the heat straight away and pour it into the containers. Let it cool and set before putting on the lids, and keep it in a cool dark place. Throw it out if mould appears.",
             "sourceURL" : "https://homesteadandchill.com/chickweed-salve-recipe/",
             "title" : "Chickweed salve (dried chickweed)"
+          },
+          {
+            "method" : "Chickweed oil, made as for the salves above; beeswax. One recipe uses about 85 g of oil to 15 g of beeswax for a reasonably firm balm. Another uses 3 tablespoons of oil to 15 g of beeswax, with up to 6 drops of vitamin E oil if you like, which fills about 10 small lip balm tubes or compacts. Put the oil and beeswax in a heatproof glass bowl over a saucepan of boiling water, coming no more than halfway up the bowl, and keep it on a low heat, stirring, until the wax has melted and the mixture is clear. Test the firmness by letting a little cool on the back of a spoon: if it is too runny, add a few more grams of beeswax; if it sets too hard, add a few grams of oil. Pour it into clean tubes or pots and let it cool before putting on the lids.",
+            "sourceURL" : "https://www.melbourneforagingcollective.com/post/winner-winner-chickweed-dinner",
+            "title" : "Chickweed lip balm"
           }
         ],
         "warnings" : [
@@ -38713,6 +38726,13 @@
         "name" : "Primrose",
         "risk" : "edible",
         "scientificName" : "Primula vulgaris"
+      },
+      {
+        "entry" : "common-comfrey",
+        "howToTell" : "Foxglove's leaves are hairy (sometimes almost hairless) above and grey-felted beneath with crisped hairs, the base narrowing into a winged stalk; common comfrey's are densely bristly-hairy above and below but not harshly rough, and its upper leaves are stalkless with their base running down the stem as a broad wing. The thick leaves of comfrey and foxglove are very difficult to tell apart in spring, so the leaves alone do not separate them. The flowers do: foxglove's hang in a raceme to about 60 cm long, the corolla mostly 3.5–5 cm long, usually pinkish purple with dark white-ringed spots, sometimes pure white; common comfrey's are in drooping clusters (cymes), 12–16 mm long, usually pale pink, sometimes creamy white.",
+        "name" : "Common comfrey",
+        "risk" : "toxic",
+        "scientificName" : "Symphytum officinale"
       }
     ],
     "months" : [
@@ -38795,7 +38815,8 @@
       "Reverse lookalike card 11/12/2026: card to greater burdock (`burdock`) added when that entry shipped; the test is the one on its own card to this species, with the sources given there.",
       "Lookalikes 13/12/2026: card to Primrose (Primula vulgaris), the reverse of the card on the new primrose entry; sources in that entry's Lookalikes line.",
       "Foxglove card 15/12/2026 (owner 15/12/2026, on the vein test dropped 11/11/2026: 'was probably unsources. add again if its sourced'): the vein test is now sourced from Grieve, M. (1931), A Modern Herbal, 'Foxglove' (public domain, restated), https://botanical.com/botanical/mgmh/f/foxglo30.html, retrieved 15/12/2026 ('may be readily distinguished by the straight, lateral veins, which divide near the margins of the leaves' for primrose; 'sloping lateral veins, which are a very prominent feature' for foxglove), so it is restated from Grieve in place of the bushcraft wording. Cut, still resting only on the bushcraft sites (Jack Raven Bushcraft, Totally Wild UK): 'a little more pointed' and matt against glossy. Grieve compares foxglove only with primrose, comfrey, mullein and two Inula species, so the dock and burdock cards stay without a vein test.",
-      "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand, restated); habitat: (Flora of New Zealand); identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.]."
+      "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand, restated); habitat: (Flora of New Zealand); identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
+      "Card to common comfrey 17/12/2026 (new entry): the same comfrey–foxglove confusion as rough comfrey's card (BMJ Case Reports 2016, PMC5174758; Memorial Sloan Kettering Cancer Center, About Herbs, 'Comfrey | Memorial Sloan Kettering Cancer Center' (© MSKCC; facts restated), https://www.mskcc.org/cancer-care/integrative-medicine/herbs/comfrey, retrieved 17/12/2026 — 'Comfrey has been confused with foxglove, a poisonous plant with similar leaves'); comfrey side from Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026. Risk 'toxic' (comfrey is prohibited as food)."
     ],
     "summary" : {
       "sources" : [
@@ -65878,6 +65899,16 @@
         "entry" : "fly-agaric",
         "kind" : "mycorrhizalPartner",
         "note" : "Poisonous. Fly agaric grows under radiata pine, especially in plantations."
+      },
+      {
+        "entry" : "bovine-bolete",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Bovine bolete grows under radiata pine."
+      },
+      {
+        "entry" : "monterey-pine-bolete",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Monterey pine bolete grows in troops under radiata pine."
       }
     ],
     "caution" : "careRequired",
@@ -66151,7 +66182,9 @@
       "Existing-uses round 03/12/2026 (owner 03/12/2026: 'add and then next batch'): fibre corrected with two New Zealand weavers — Anne Daniel ('not the common radiata pine which are too thin and short to be of use') and Carol Fagan ('pinus radiata ... these needles are quite short'; ponderosa excellent): the needle-basket line now says radiata needles are too short and thin for coiled baskets. Editing an existing use, so the entry stays shipped.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 7 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Checklist honesty audit 17/12/2026 (batch 5 and catalogue-wide condition sweep): 'You are not sensitive to pine wood, sawdust or resin' removed: the dermatitis warning is about handling wood, not a condition of eating."
+      "Checklist honesty audit 17/12/2026 (batch 5 and catalogue-wide condition sweep): 'You are not sensitive to pine wood, sawdust or resin' removed: the dermatitis warning is about handling wood, not a condition of eating.",
+      "Associations round 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4'): Bovine bolete (Suillus bovinus) ↔ Monterey pine (Pinus radiata), mycorrhizalPartner — GloBI lead ('lives on', 1 record); Biota of New Zealand, Landcare Research PDD host records read through Tools/globi_symbioses.py, 17/12/2026: Suillus bovinus 'has host' Pinus radiata D.Don (PDD, Records from New Zealand, three records).",
+      "Associations round 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4'): Monterey pine bolete (Suillus pungens) ↔ Monterey pine (Pinus radiata), mycorrhizalPartner — GloBI lead ('root partner', 2 records); Biota of New Zealand, Landcare Research PDD host records read through Tools/globi_symbioses.py, 17/12/2026: Suillus pungens 'has host' Pinus radiata D.Don (PDD, Records from New Zealand, several records; also as Suillus subacerbus)."
     ],
     "summary" : {
       "sources" : [
@@ -82394,7 +82427,11 @@
   },
   {
     "associations" : [
-
+      {
+        "entry" : "black-beech",
+        "kind" : "growsOnDeadWoodOf",
+        "note" : "Recorded on the rotting wood of black beech."
+      }
     ],
     "caution" : "psychoactive",
     "checks" : [
@@ -82524,7 +82561,8 @@
       "Knox, J., A Forager's Treasury (owner's PDF) searched 19/11/2026 (Gilled mushrooms (Agaricales) fill round 19/11/2026 (owner /goal \"search the web and fill Gilled mushrooms (Agaricales) Fungi what you can. stick to the rules\")) for mushroom, puffball, inkcap, ink cap, oyster, parasol, champignon, Agaricus, Pleurotus, Coprinus, Calvatia, blewit, honey fungus, Armillaria, Flammulina, enoki, tawaka, death cap, Amanita, psilocyb, magic mush, Stropharia, wine cap, Galerina, Panaeolus, Marasmius, fairy ring, toadstool, fungi and fungus: no entry covers this species (the book has no mushroom entries; the hits are shiitake in dashi, a fungicide reference, a plant leaf described as 'parasol-like' and a book recommendation).",
       "Preparation 'None.' (Agaricales standards check 23/11/2026): the field was empty, so the app showed no Preparation section; set to 'None.' to match the owner's do-not-eat pattern (edible parts and preparation both 'None.', hioi/speedwells/field woundwort 04/11) used by the other do-not-eat entries. No preparation is given for a mushroom this entry says not to eat.",
       "Agaricales NZ-source check 23/11/2026 (owner /goal 'check Gilled mushrooms (Agaricales) Fungi is up to standards'; 21/11 rule: replace Wikipedia text where an NZ source covers it): identification and habitat now credit the New Zealand description they restate: Johnston & Buchanan 1995 on Virtual Mycota https://virtualmycota.landcareresearch.co.nz/webforms/vM_Species_Details.aspx?pk=8801 (retrieved 23/11/2026; cap 15–55 mm, gills adnexed, basidia 25–31 × 7–8.5 µm, cheilocystidia 18–26 × 6–9 µm; 'Fallen, rotting wood'). Cut from the summary as Wikipedia-only points not needed on a do-not-eat page: Stamets's 'probably moderately potent' (a potency estimate for a psychoactive mushroom), 'Like all Psilocybe species it is saprobic' (the habitat field covers it) and the relationship to P. weraroa and P. subaeruginosa.",
-      "Sourcing note cleared 08/12/2026: the warnings now state the cultivation offence. Misuse of Drugs Act 1975 (legislation.govt.nz, https://www.legislation.govt.nz/act/public/1975/0116/latest/whole.html, read 08/12/2026): s 2 'prohibited plant means— … (e) any fungus of the genera Conocybe, Panaeolus, or Psilocybe from which a controlled drug can be produced or which contains a controlled drug'; s 9(1) 'no person shall cultivate any prohibited plant'; s 9(2) 'liable on conviction to imprisonment for a term not exceeding 7 years'."
+      "Sourcing note cleared 08/12/2026: the warnings now state the cultivation offence. Misuse of Drugs Act 1975 (legislation.govt.nz, https://www.legislation.govt.nz/act/public/1975/0116/latest/whole.html, read 08/12/2026): s 2 'prohibited plant means— … (e) any fungus of the genera Conocybe, Panaeolus, or Psilocybe from which a controlled drug can be produced or which contains a controlled drug'; s 9(1) 'no person shall cultivate any prohibited plant'; s 9(2) 'liable on conviction to imprisonment for a term not exceeding 7 years'.",
+      "Associations round 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4'; plan's open question on wood-rotting fungi that need one particular tree): Psilocybe makarorae ↔ Black beech (Fuscospora solandri), growsOnDeadWoodOf — GloBI lead ('lives on', 1 record); Biota of New Zealand, Landcare Research PDD host records read through Tools/globi_symbioses.py, 17/12/2026: Psilocybe makarorae 'has host' Fuscospora solandri (PDD, Records from New Zealand) and Nothofagus solandri var. solandri (McKenzie, Buchanan & Johnston 2000); its other New Zealand hosts are red beech, silver beech and kānuka, so it is tied to beech wood rather than any dead wood."
     ],
     "summary" : {
       "sources" : [
@@ -139297,7 +139335,11 @@
   },
   {
     "associations" : [
-
+      {
+        "entry" : "monterey-pine",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Monterey pine bolete fruits in troops on the ground under radiata pine."
+      }
     ],
     "caution" : "careRequired",
     "checks" : [
@@ -139446,7 +139488,8 @@
       "Photos 11/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 4, 1, 9 and 2. Rejected: 5 and 10 (orange caps unlike the described colours), 3, 6, 7 and 8 (unclear or close to those kept).",
       "Shipped 11/12/2026 (owner's goal 11/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): New Zealand description, habitat and presence from Fungimap NL41, the Landcare Fungal Guide and Biota; edibility from MykoWeb and Wikipedia, as on other shipped boletes; slippery jack card; photos; months from iNaturalist; no recipe found; 0 blockers.",
       "Recipe search 11/12/2026 (fungi, species by species): none for Suillus pungens or S. subacerbus. Closest: an anecdote of buttons peeled and fried in butter (no amounts) and a soup written for Suillus lakei. No card.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fungi group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fungi group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Associations round 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4'): Monterey pine bolete (Suillus pungens) ↔ Monterey pine (Pinus radiata), mycorrhizalPartner — GloBI lead ('root partner', 2 records); Biota of New Zealand, Landcare Research PDD host records read through Tools/globi_symbioses.py, 17/12/2026: Suillus pungens 'has host' Pinus radiata D.Don (PDD, Records from New Zealand, several records; also as Suillus subacerbus)."
     ],
     "summary" : {
       "sources" : [
@@ -142506,7 +142549,11 @@
   },
   {
     "associations" : [
-
+      {
+        "entry" : "monterey-pine",
+        "kind" : "mycorrhizalPartner",
+        "note" : "Bovine bolete grows on the ground under radiata pine."
+      }
     ],
     "caution" : "careRequired",
     "checks" : [
@@ -142685,7 +142732,8 @@
       "Lookalikes 11/12/2026: cards to larch bolete and slippery jack and their reverses. Wild Food UK: 'The Larch Bolete ( Suillus grevillei ) looks similar but has a ring zone on the stem.' and 'Possible Confusion Other Suillus but as none are toxic this should not prove a problem.' The tests set this entry's description beside the catalogue's own sourced descriptions of the two (ring present or absent, cap and pore colour, host tree). Slippery jack shares its pine hosts, so they overlap.",
       "Shipped 11/12/2026 on the owner's word ('Research it, build if sourced'): present per Biota of New Zealand (updated 2025; the 2010 Fungimap key is out of date), 161 wild research-grade iNaturalist records, two sources naming the species as eaten cooked, four New Zealand photos, cards both ways with larch bolete and slippery jack; no recipe (none found in English with amounts); 0 blockers.",
       "Recipe 11/12/2026 (fungi recipe search): 'Bovine bolete cream sauce', translated from the Polish 'Sos z maślaków sitarzy' (PrzyslijPrzepis.pl; 'maślak sitarz' is the Polish name of Suillus bovinus, as the Srebrna Patelnia page titled 'Maślak sitarz. Suillus bovinus.' shows); amounts as on the page ('700g kapeluszy sitarzy (średnich), 1 mała cebula, 200g kwaśnej śmietany 18%, 1 łyżka margaryny'). Not used: a pickle (no weight of mushrooms) and pancakes that mix it with ceps. No English, German or Russian recipe with amounts was found.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fungi group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fungi group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Associations round 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4'): Bovine bolete (Suillus bovinus) ↔ Monterey pine (Pinus radiata), mycorrhizalPartner — GloBI lead ('lives on', 1 record); Biota of New Zealand, Landcare Research PDD host records read through Tools/globi_symbioses.py, 17/12/2026: Suillus bovinus 'has host' Pinus radiata D.Don (PDD, Records from New Zealand, three records)."
     ],
     "summary" : {
       "sources" : [
@@ -153343,6 +153391,305 @@
     "warnings" : [
       "All parts of the plant are poisonous, especially the berries.",
       "The shining scarlet berries can tempt children. If you think a child has eaten any part of it, call the National Poisons Centre on 0800 764 766 straight away."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "checks" : [
+
+    ],
+    "commonName" : "Common comfrey",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "No food use is written: comfrey is a prohibited plant under the Food Standards Code and contains liver-damaging pyrrolizidine alkaloids (warnings). PFAF's food uses are not used (17/12/2026)."
+      ],
+      "text" : "None."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026"
+      ],
+      "text" : "Roadsides near settlements."
+    },
+    "habitats" : [
+      "disturbed",
+      "urban"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026"
+      ],
+      "text" : "Do not harvest it for food. This entry exists so you can recognise it, and for its dye."
+    },
+    "id" : "common-comfrey",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026",
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum uplandicum Nyman - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d66b7ac2-a663-4bf4-8923-31905c60dd26, retrieved 17/12/2026",
+        "Knox, Johanna, A Forager's Treasury (Allen & Unwin, 2013), p. 61 ('Comfreys': common, rough and Russian comfrey) and pp. 292–297 (dyeing with foraged plants), owner's PDF copy, searched 17/12/2026 — restated"
+      ],
+      "text" : "A perennial herb up to about 100 cm tall, strongly bristly-hairy, with very thick roots. The basal leaves are very large, oval to lance-shaped, densely bristly-hairy above and below but never harshly rough; the stem leaves are smaller, and the upper ones are stalkless, with their base running down the stem as a broad wing all the way to the leaf below. The flowers are bells 12–16 mm long in drooping, densely bristly clusters, usually pale pink, sometimes creamy white, turning purplish as they dry. Russian comfrey has harshly rough leaves with many bulb-based hairs, a narrow stem wing usually under 2 mm wide, and pink to light purple flowers."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "foxglove",
+        "howToTell" : "Common comfrey's leaves are densely bristly-hairy above and below but not harshly rough, and its upper leaves are stalkless with their base running down the stem as a broad wing to the leaf below; foxglove's leaves are hairy (sometimes almost hairless) above and grey-felted beneath with crisped hairs, the base narrowing into a winged stalk. The thick leaves of comfrey and foxglove are very difficult to tell apart in spring, so the leaves alone do not separate them. The flowers do: common comfrey's are in drooping clusters (cymes), 12–16 mm long, usually pale pink, sometimes creamy white; foxglove's hang in a raceme to about 60 cm long, the corolla mostly 3.5–5 cm long, usually pinkish purple with dark white-ringed spots, sometimes pure white.",
+        "name" : "Foxglove",
+        "risk" : "deadly",
+        "scientificName" : "Digitalis purpurea"
+      }
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/55724",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Pale pink bell flowers in drooping clusters",
+        "credit" : "(c) derek_onley, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/331633725"
+      },
+      {
+        "caption" : "Flowering stem with narrow leaves",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/35518843"
+      },
+      {
+        "caption" : "Rosette of large, hairy leaves",
+        "credit" : "(c) Jenny Saito, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/45452514"
+      },
+      {
+        "caption" : "Tall plant among grass",
+        "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
+        "fileName" : "common-comfrey-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/146937266"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Symphytum officinale",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4 drop any that you cannot find sources for' — the useful-plants CSV-round lead 'Common Comfrey'). Research pages saved and every written fact machine-checked against a verbatim quote.",
+      "NZ presence and origin 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 55724: 120 (the Flora warns that plants clearly of this species are hard to find); Flora of New Zealand vol. IV 'A rare garden escape, mainly on roadsides near settlements', 'N.: Auckland; S.: Christchurch, near Timaru and near Hokitika', 'Nutlets have not been seen on N.Z. plants'; NZPCN Exotic, naturalised 1922; Biota of NZ 'Symphytum officinale L.', Exotic, Wild, https://biotanz.landcareresearch.co.nz/scientific-names/c541f49e-4b9d-4a04-9814-7d161e5e2657. Russian comfrey: Flora 'Russian comfrey in N.Z. is now commoner than either of its parents' and 'it is usually difficult to find plants which can be attributed with confidence to either parent, particularly to S. officinale'. Origin 'introduced'.",
+      "Identification 17/12/2026: Flora of New Zealand vol. IV 'Symphytum officinale' (height, hairs, thick roots, basal and stem leaves decurrent with a broad wing, cymes, corolla 12–16 mm pale pink or creamy white, purplish when dry, 'S. officinale is never harshly scabrid') and 'Symphytum uplandicum' (harsh bulbous-based hairs, wing 'usually < 2 mm wide'); Knox 2013 p. 61 ('bell-like flowers in drooping clusters'; common comfrey 'creamy white or pale pink, although when they dry they become more purple'). Habitat from the Flora.",
+      "Dye 17/12/2026: Knox's comfrey method, as written on rough comfrey (p. 61 names common comfrey; pp. 292–297 the method), with the iron result from Elka Textiles, which names Symphytum officinale: 'giving browns on the plant fibres and a soft sage green on the wool' (200 g of leaves for 100 g of fibre). Reviewer fix 17/12/2026: the alum colours from Wool Tribulations ('Comfrey on alum mordant gave the most herbal green', an earlier 'beige that faded') and Art, beauty and well-ordered chaos ('a nice pale yellow') were cut — those pages say only 'comfrey', and Russian comfrey is the commoner garden comfrey. Dye warnings as on rough comfrey.",
+      "Warnings and caution doNotEat 17/12/2026, as on rough comfrey: Food Standards Code Schedule 23 lists '_Symphytum officinale_ Common comfrey'; TGA 2023 notice (hepatotoxicity, hepatic veno-occlusive disease); Memorial Sloan Kettering 'pyrrolizidine alkaloids that are hepatotoxic' and 'Comfrey has been confused with foxglove, a poisonous plant with similar leaves', with accidental poisonings from what was thought to be comfrey tea 'resulting in poisoning and death in one case'; the 'very difficult to distinguish between the thick leaves of comfrey and foxglove' line from BMJ Case Reports 2016 (PMC5174758), already read for rough comfrey. PFAF's food uses (one database) are not used against the prohibition.",
+      "Card to foxglove 17/12/2026: the confusion is named for comfrey (Symphytum officinale) by Memorial Sloan Kettering and BMJ Case Reports 2016; the foxglove side restates foxglove's own identification (Flora of New Zealand Online), the comfrey side the Flora description above. Risk 'deadly', as rough comfrey's card.",
+      "Harvest 17/12/2026: the rough-comfrey pattern, with the dye named. Months [] — the dye needs leaves at any time; no season given.",
+      "Lookalikes not carded 17/12/2026: rough comfrey and Russian comfrey are told apart in identification (neither confusion matters for food: all comfreys are prohibited).",
+      "Shipped 17/12/2026: owner 17/12/2026 asked for the leads with sources to be done; the use rests on four sources and the entry meets the shipped standard.",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 7, 8, 1, 6. Rejected: 2 and 3 (flowers not clear), 4 (purplish flowers, more like Russian comfrey), 5 (leaves only, close to 1).",
+      "Reviewer fixes 17/12/2026: summary 'does not set seed' restated as the Flora's 'Nutlets have not been seen on N.Z. plants'; habitat cut to where it grows."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum officinale L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/8df91ed1-52eb-4ce6-b43b-c87cb9ab6762, retrieved 17/12/2026",
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Symphytum uplandicum Nyman - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d66b7ac2-a663-4bf4-8923-31905c60dd26, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Symphytum officinale • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/symphytum-officinale/, retrieved 17/12/2026",
+        "Food Standards Code Schedule 23 Prohibited Plants and Fungi (as on rough comfrey): '_Symphytum officinale_ Common comfrey', https://gazette.govt.nz/notice/id/2015-gs1949, and the compilation https://www.legislation.gov.au/F2015L00435/2017-04-13/2017-04-13/text/original/pdf, retrieved 17/12/2026"
+      ],
+      "text" : "Common comfrey is a bristly perennial herb of the borage family, naturalised in New Zealand since 1922. It is a rare garden escape here, recorded around Auckland, Christchurch, Timaru and Hokitika, and nutlets have not been seen on New Zealand plants. Russian comfrey, its hybrid with rough comfrey, is now commoner than either parent, and it is usually hard to find plants that are clearly common comfrey. Comfrey is a prohibited plant under the Australia New Zealand Food Standards Code. Its leaves make a dye."
+    },
+    "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Knox, A Forager's Treasury (2013), p. 61 (comfreys, including rough comfrey) and pp. 292–297 (dyeing with foraged plants: comfrey leaves named as a good dye plant; mordants; preparing and dyeing) (owner's PDF copy, searched 27/11/2026) — restated",
+            "Elka Textiles, 'NATURAL DYEING WITH COMFREY (Symphytum officinale) - Elka' (© Elka Textiles; facts restated), https://www.elkatextiles.co.uk/blogs/all-blog-posts/natural-dyeing-with-comfrey-symphytum-officinale, retrieved 17/12/2026"
+          ],
+          "text" : "About 2 litres of leaves (a bit more is better) are used per 100 g of fibre. The leaves are broken up a little and soaked in water overnight, or up to three days. For a mordant, about 20 ml (4 teaspoons) of alum and 5 ml (1 teaspoon) of cream of tartar per 100 g of fibre are dissolved in enough water to cover the fibre, and the fibre is soaked in it overnight. The leaves and their soaking water go into a large dye pot with the fibre (in a net bag if there are many leaf bits), and the pot is brought very slowly to a simmer and kept at or just below a gentle simmer for 20 minutes to 1 hour without stirring. The heat is turned off, everything is left to cool, and the fibre is rinsed in cool or warm water until the water runs clear. Animal fibres such as wool and silk take plant dyes best. With an iron modifier, common comfrey leaves gave browns on plant fibres and a soft sage green on wool."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Knox, Johanna, A Forager's Treasury (Allen & Unwin, 2013), p. 61 ('Comfreys': common, rough and Russian comfrey) and pp. 292–297 (dyeing with foraged plants), owner's PDF copy, searched 17/12/2026 — restated",
+            "Elka Textiles, 'NATURAL DYEING WITH COMFREY (Symphytum officinale) - Elka' (© Elka Textiles; facts restated), https://www.elkatextiles.co.uk/blogs/all-blog-posts/natural-dyeing-with-comfrey-symphytum-officinale, retrieved 17/12/2026"
+          ],
+          "text" : "Leaves."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Comfrey leaves contain pyrrolizidine alkaloids, so keep them, the dye bath and the tools away from food and drink.",
+          "Keep the dye pot and spoon for dyeing only and never cook food in them again."
+        ]
+      }
+    ],
+    "warnings" : [
+      "Comfrey, including common comfrey, is a prohibited plant under the Australia New Zealand Food Standards Code, so it cannot be sold as food.",
+      "Comfreys contain chemicals that are toxic to the liver (pyrrolizidine alkaloids) and should not be taken internally; comfrey has been linked to hepatic veno-occlusive disease and, in some cases, deaths.",
+      "Comfrey leaves have been mistaken for [foxglove](forage-species:foxglove) leaves, and foxglove is deadly: people who brewed foxglove leaves as comfrey tea were poisoned, one of them fatally, and in spring the thick leaves of the two are very difficult to tell apart."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "notFood",
+    "checks" : [
+
+    ],
+    "commonName" : "Feverfew",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "No food use is written for Tanacetum parthenium: PFAF's dried-flower flavouring and tea are one database only, and fresh leaves can cause mouth sores and swelling (17/12/2026)."
+      ],
+      "text" : "None."
+    },
+    "group" : "useful",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Tanacetum parthenium • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/tanacetum-parthenium/, retrieved 17/12/2026"
+      ],
+      "text" : "Waste places, especially roadsides, plantation margins, riverbeds and grassland, on dry soils."
+    },
+    "habitats" : [
+      "disturbed",
+      "grassland"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Tanacetum parthenium • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/tanacetum-parthenium/, retrieved 17/12/2026"
+      ],
+      "text" : "Be mindful when foraging. Take only what you need. It is an introduced herb of waste places, so picking its flowers does no harm."
+    },
+    "id" : "feverfew",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026"
+      ],
+      "text" : "A strongly aromatic perennial herb with upright, ribbed stems 20–60 cm tall, a little hairy, especially above. The leaves are divided once into 3–5 (up to 8) pairs of leaflets that lie in one plane, each leaflet cut again into oval to oblong, toothed segments; the basal leaves are stalked, 3–15 cm long, and the upper ones smaller and less divided. The flower heads are 15–30 mm across, in loose, flat-topped clusters of about 8–40, with 12 or more white ray florets around a yellow centre (double forms have few yellow centre florets). Tansy, its relative, has yellow button heads with no white rays, in dense clusters."
+    },
+    "lookalikes" : [
+
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/54520",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "White-rayed flower heads and divided leaves",
+        "credit" : "(c) John Barkla, some rights reserved (CC BY)",
+        "fileName" : "feverfew-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/281976823"
+      },
+      {
+        "caption" : "Divided, toothed leaves",
+        "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
+        "fileName" : "feverfew-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/14431172"
+      },
+      {
+        "caption" : "Loose clusters of flower heads",
+        "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
+        "fileName" : "feverfew-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/77800653"
+      },
+      {
+        "caption" : "Plants on a dry bank",
+        "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
+        "fileName" : "feverfew-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/21277779"
+      }
+    ],
+    "plannedUses" : [
+      "craft"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Tanacetum parthenium",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4 drop any that you cannot find sources for' — the useful-plants CSV-round lead 'Feverfew'). Research pages saved and every written fact machine-checked against a verbatim quote.",
+      "NZ presence and origin 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 54520: 198; Flora of New Zealand vol. IV 'Balkan Peninsula 1875', distribution, 'both single and double forms are naturalised'; NZPCN Exotic, 1875, introduced as 'Herbal remedy, ornamental'; Biota of NZ 'Tanacetum parthenium (L.) Sch.Bip.', Exotic, Wild, https://biotanz.landcareresearch.co.nz/scientific-names/794D93D3-E434-40CF-B50B-8D4BB541F8CA. Not on any pest list found. Origin 'introduced'.",
+      "Use 17/12/2026: Plants For A Future, Other Uses — 'The dried flower buds are a source of an insecticide. They are said to have the same properties as pyrethrum (obtained mainly from T. cinerariifolia)' and 'Steep 1 cupful of the dried flowers in one litre of hot soapy water for an hour. Strain, then allow to cool slightly before use' (Riotte [201]). PFAF and Useful Temperate Plants are one source. Use months November to June: the Flora's flowering 'FL Nov-Jun.', the buds being the part collected. Not used: the perfume oil (no method) and every medicinal use.",
+      "Handling warning 17/12/2026: Molecules 2024 review (PMC11505096) 'Direct contact with fresh feverfew leaves may result in allergic contact dermatitis' and 'Feverfew should not be used in individuals who have allergies to other plants in the Asteraceae family, including aster, chamomile, chrysanthemum, ragweed, sunflower, tansy, and yarrow'; NCCIH 'Using feverfew topically may cause dermatitis'.",
+      "Identification and habitat 17/12/2026: Flora of New Zealand vol. IV description (aromatic, stems 20–60 cm, leaves and leaflets, capitula 15–30 mm in loose corymbs of 8–40, white ligules, yellow disc), the genus key against tansy ('Outer florets ligulate, white; corymb loosely packed' against 'Outer florets not or very shortly ligulate, yellow; corymb densely packed'); NZPCN 'Dry soils, waste places, road sides'.",
+      "Lookalikes 17/12/2026: no source names a confusion with the catalogue's mayweeds and chamomiles, so no cards; the tansy difference is in identification.",
+      "Shipped 17/12/2026: owner 17/12/2026 asked for the leads with sources to be done.",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 6, 3, 7, 5. Rejected: 1 (flower heads without white rays), 2 (seedling), 4 (garden bed), 8 (close to 3).",
+      "Reviewer fixes 17/12/2026: the summary keeps PFAF's hedge ('said to have the same properties as pyrethrum'); the allergy line restates the review's 'should not be used in individuals who have allergies to other plants in the Asteraceae family'."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Tanacetum parthenium (L.) Sch.Bip. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6df1dde8-aefb-4764-8cb1-5c0e120d5f4b, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Tanacetum parthenium • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/tanacetum-parthenium/, retrieved 17/12/2026",
+        "Plants For A Future, 'Tanacetum parthenium Feverfew, Matricaria PFAF Plant Database' (© PFAF; facts restated; the spray cited there to Riotte, Companion Planting for Successful Gardening [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium, retrieved 17/12/2026"
+      ],
+      "text" : "A strongly aromatic daisy from the Balkan Peninsula, brought in as a herb and garden plant and naturalised in New Zealand since 1875. It grows wild locally around Auckland and Wellington, and in Nelson, at Cobb Dam and in eastern parts of the South Island south to Otago. Both single and double forms are naturalised. Its dried flowers are used for a garden insect spray, said to work like pyrethrum."
+    },
+    "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Plants For A Future, 'Tanacetum parthenium Feverfew, Matricaria PFAF Plant Database' (© PFAF; facts restated; the spray cited there to Riotte, Companion Planting for Successful Gardening [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium, retrieved 17/12/2026"
+          ],
+          "text" : "Garden insect spray: steep a cupful of the dried flowers in a litre of hot, soapy water for an hour. Strain it and let it cool a little before use. The dried buds are said to act like pyrethrum, which comes from a related daisy."
+        },
+        "months" : [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Tanacetum parthenium Feverfew, Matricaria PFAF Plant Database' (© PFAF; facts restated; the spray cited there to Riotte, Companion Planting for Successful Gardening [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium, retrieved 17/12/2026"
+          ],
+          "text" : "Flower buds, dried."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Wear gloves: touching the fresh leaves can cause an allergic skin reaction (contact dermatitis). If you are allergic to other daisies, such as chamomile, ragweed, tansy or yarrow, avoid handling it."
+        ]
+      }
+    ],
+    "warnings" : [
+
     ]
   }
 ]
