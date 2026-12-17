@@ -8423,6 +8423,18 @@
           ],
           "text" : "You are not eating a large, meal-sized amount."
         }
+      },
+      {
+        "kind" : "lookalike",
+        "lookalike" : "bittersweet-nightshade",
+        "text" : {
+          "sources" : [
+            "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Solanum nigrum L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/e76bee02-c64c-47f1-854f-ea5d62e8dded, retrieved 17/12/2026",
+            "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Solanum dulcamara L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/9225a518-1bfe-42a5-a28e-6f9447d364c6, retrieved 17/12/2026",
+            "Wild Food UK, 'Woody Nightshade' (© Wild Food UK; facts restated), https://www.wildfooduk.com/wild-plants/woody-nightshade/, retrieved 17/12/2026"
+          ],
+          "text" : "The plant is an upright herb, not a scrambling vine, and its flowers are usually white, not purple."
+        }
       }
     ],
     "commonName" : "Black nightshade",
@@ -8493,6 +8505,13 @@
         "name" : "Velvety nightshade",
         "risk" : "unknown",
         "scientificName" : "Solanum chenopodioides"
+      },
+      {
+        "entry" : "bittersweet-nightshade",
+        "howToTell" : "Look at how it grows, the flowers and the berries. Black nightshade is an upright herb up to about 75 cm; its flowers are usually white, sometimes pale mauve, 10–13 mm across, in small clusters of a few; and its berries are round, 7–10 mm, usually dull black, sometimes green, yellowish green or pale yellow. Its leaves are entire, wavy or coarsely toothed. Bittersweet nightshade is a scrambling or sprawling vine with stems 2.5–4 m long, woody towards the base; its flowers are usually purple, rarely almost white, 10–15 mm across, in clusters of usually 10–25; its berries ripen from green to shining scarlet, 0.8–1.5 cm long; and its leaves often have one or two lobes or small leaflets at the base. Bittersweet nightshade is poisonous in all its parts, especially the berries.",
+        "name" : "Bittersweet nightshade",
+        "risk" : "toxic",
+        "scientificName" : "Solanum dulcamara"
       }
     ],
     "months" : [
@@ -8584,7 +8603,9 @@
       "Review fixes 17/12/2026: summary's 'too easily confused with poroporo and fat hen to treat as food' → 'easily confused with poroporo and fat hen, so identify it with care before eating any part' to match the careRequired page. Months stay empty as a deliberate placeholder: no New Zealand source dates the ripe berries, so the page does not claim a season (owner to confirm).",
       "Months 17/12/2026 (owner 17/12/2026: 'Months yes use rough guide'): October–May, a rough guide from the Flora of New Zealand's flowering months, 'FL Oct-May-(Sep)' (Flora of New Zealand vol. IV via https://www.nzflora.info/factsheet/Taxon/Solanum-nigrum.html, line above), for the leaves and berries. No New Zealand source dates the ripe berries themselves; replaces the placeholder line above.",
       "Honesty audit 17/12/2026: the boiling check now keeps the warning's point that boiling and changing the water are not a promise of safety (the alkaloids are heat stable).",
-      "Checklist honesty audit 17/12/2026 (batch 1): identify check no longer says the berries 'hang'; the page says only 'in clusters'."
+      "Checklist honesty audit 17/12/2026 (batch 1): identify check no longer says the berries 'hang'; the page says only 'in clusters'.",
+      "Card to bittersweet nightshade 17/12/2026 (new lookalike entry, owner 17/12/2026 'then ship them'): Wild Food UK, 'Woody Nightshade' (© Wild Food UK; facts restated), https://www.wildfooduk.com/wild-plants/woody-nightshade/, retrieved 17/12/2026 — 'Possible Confusion: Black Nightshade, pictured, looks similar but has white flowers'; Forager Chef (Alan Bergo), 'Black Nightshade Berries and Greens: an Edible Plant Eaten Around the World' (© Forager Chef; facts restated), https://foragerchef.com/black-nightshade-berries/, retrieved 17/12/2026 — bittersweet 'is the most common black nightshade look alike'; Flora descriptions of both (Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Solanum nigrum L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/e76bee02-c64c-47f1-854f-ea5d62e8dded, retrieved 17/12/2026; Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Solanum dulcamara L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/9225a518-1bfe-42a5-a28e-6f9447d364c6, retrieved 17/12/2026); poison lines RNZIH, reproducing the Ministry of Health list (Nga kupu Oranga Healthy Messages, 1998), 'RNZIH - Horticulture Pages - Poisonous Plants' (facts restated), https://www.rnzih.org.nz/pages/poison.html, retrieved 17/12/2026 ('All parts, especially the berries'). No New Zealand source names the pair. Risk 'toxic'.",
+      "Before you eat checklist 17/12/2026: one lookalike check added for bittersweet nightshade (restates the new card, credited to the Flora descriptions and Wild Food UK); 6 checks now."
     ],
     "summary" : {
       "sources" : [
@@ -116894,6 +116915,18 @@
           ],
           "text" : "Roots are cooked while young, before they turn woody."
         }
+      },
+      {
+        "kind" : "lookalike",
+        "lookalike" : "corky-fruited-water-dropwort",
+        "text" : {
+          "sources" : [
+            "AgPest (AgResearch), 'AgPest » Wild carrot and parsley dropwort' (© AgResearch; read through the Internet Archive copy, the live site being offline; facts restated), https://web.archive.org/web/2023/https://agpest.co.nz/?pesttypes=wild-carrot-and-parsley-dropwort, retrieved 17/12/2026",
+            "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Daucus carota L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/ae140fa4-0a25-4237-8644-6053fb05a504, retrieved 17/12/2026",
+            "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Oenanthe pimpinelloides L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/93a06365-eebb-4a96-a6a7-ef0b54478a2f, retrieved 17/12/2026"
+          ],
+          "text" : "The root is a single slender white taproot that smells of carrot, not fibrous roots with small black tubers."
+        }
       }
     ],
     "commonName" : "Wild carrot",
@@ -116955,6 +116988,13 @@
         "name" : "Giant hogweed",
         "risk" : "toxic",
         "scientificName" : "Heracleum mantegazzianum"
+      },
+      {
+        "entry" : "corky-fruited-water-dropwort",
+        "howToTell" : "Look at the roots, the leaves and the umbels. Wild carrot has a single slender white taproot that smells strongly of carrot; finer leaves divided three times, which smell of carrot when crushed; bristly-hairy stems; umbels 2–12 cm across with flowers up to 7 mm, sometimes a red or purple flower in the centre, and a ring of divided green bracts underneath; and spiny fruit in an umbel that closes up after flowering. Corky-fruited water-dropwort has fibrous roots with small black tubers towards their ends; basal leaves divided only twice, into ovate, toothed segments 5–15 mm long; umbels 2–6 cm across with white flowers up to 4 mm and none to ten narrow bracts; and, after flowering, thickened rays and cylindrical fruit with spongy side ribs. Both grow in pasture, lawns and roadsides, though corky-fruited water-dropwort prefers damper ground. Corky-fruited water-dropwort is suspected to be poisonous.",
+        "name" : "Corky-fruited water-dropwort",
+        "risk" : "toxic",
+        "scientificName" : "Oenanthe pimpinelloides"
       }
     ],
     "months" : [
@@ -117042,7 +117082,9 @@
       "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026: 'get everything that was previousely shipped ready to ship and if they are all upto standard ship them', after the shipped-entries source round). Shipped before the uses feature, so it ships again with these written uses: dye (Fran, Wool – Tribulations of Hand Spinning and Herbal Dyeing; Kar Ling Wong, Makergardener; Gage Hill Crafts; Local Color Dyes; Alison, Marshfield School of Weaving; cards: Yellow on alum tops, lifted with soda ash, Pale yellow on alum wool, Greenish yellows, skein by skein).",
       "Before you eat checklist 15/12/2026 (owner 15/12/2026: 'build them sart with 1 (the most work)'): 6 checks, each restating a sentence already on this page (identification, lookalike cards, warnings or preparation) with that sentence's credit; no new claims.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
-      "Checklist honesty audit 17/12/2026 (batch 10): umbel identify check removed: it relies on the fruiting stage, and young roots are eaten. handling check removed: it dropped 'especially', and a handling warning is not a condition of eating."
+      "Checklist honesty audit 17/12/2026 (batch 10): umbel identify check removed: it relies on the fruiting stage, and young roots are eaten. handling check removed: it dropped 'especially', and a handling warning is not a condition of eating.",
+      "Card to corky-fruited water-dropwort 17/12/2026 (new lookalike entry, owner 17/12/2026 'then ship them'): AgPest (AgResearch), 'AgPest » Wild carrot and parsley dropwort' (© AgResearch; read through the Internet Archive copy, the live site being offline; facts restated), https://web.archive.org/web/2023/https://agpest.co.nz/?pesttypes=wild-carrot-and-parsley-dropwort, retrieved 17/12/2026 — 'Both species are sometimes known locally as ‘carrot weed’', leaves divided 'three times rather than just twice', the carroty smell, flowers up to 7 mm against 4 mm, umbels up to 12 cm against 2–6 cm, the ring of green pinnate bracts, 'Daucus carota has a slender white taproot smelling strongly carrot: Oenanthe pimpinelloides has fibrous roots with conspicuous black tubers', the umbel closing up, spiny fruit, 'parsley dropwort grows in a damper environment than wild carrot', 'Parsley dropwort is considered poisonous in South Australia'; Massey University, New Zealand Weeds Database, 'Parsley dropwort - Massey University' (© Massey University; facts restated), https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/our-research/themes-and-research-strengths/plant-science-research/new-zealand-weeds-database/parsley-dropwort/, retrieved 17/12/2026 — 'The two weeds that parsley dropwort are most likely to be confused with are hemlock and wild carrot'; PGG Wrightson, 'Pasture Weed Watch: wild carrot and parsley dropwort' (2019; © PGG Wrightson; facts restated), https://www.pggwrightson.co.nz/sites/default/files/2021-11/2019_01_Pasture%20Weed%20Watch_WildCarrot_ParsleyDropwort.pdf, retrieved 17/12/2026 — 'Parsley dropwort – possibly toxic'; Flora descriptions of both (Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Oenanthe pimpinelloides L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/93a06365-eebb-4a96-a6a7-ef0b54478a2f, retrieved 17/12/2026; Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Daucus carota L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/ae140fa4-0a25-4237-8644-6053fb05a504, retrieved 17/12/2026). Risk 'toxic' (suspected).",
+      "Before you eat checklist 17/12/2026: one lookalike check added for corky-fruited water-dropwort (restates the new card, credited to AgPest and the Flora descriptions); 7 checks now."
     ],
     "summary" : {
       "sources" : [
@@ -152424,6 +152466,869 @@
     ],
     "warnings" : [
       "No record of Gingidia decipiens as food was found, so it is not given as food here."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "careRequired",
+    "checks" : [
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Dipogon lignosus (L.) Verdc. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6a1a93e2-7909-4fa8-9a0e-01cb296fc8d4, retrieved 17/12/2026",
+            "Weedbusters New Zealand, 'Mile-a-minute • Weedbusters' (© Weedbusters; facts restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/mile-a-minute/, retrieved 17/12/2026"
+          ],
+          "text" : "Each leaf has three triangular to heart-shaped leaflets, 25–55 mm long."
+        }
+      },
+      {
+        "kind" : "identify",
+        "text" : {
+          "sources" : [
+            "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Dipogon lignosus (L.) Verdc. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6a1a93e2-7909-4fa8-9a0e-01cb296fc8d4, retrieved 17/12/2026"
+          ],
+          "text" : "It is a climbing vine whose stems are moderately hairy, especially near the tips, and hairless and woody towards the base."
+        }
+      },
+      {
+        "kind" : "safety",
+        "text" : {
+          "sources" : [
+            "Ken Fern, Useful Temperate Plants, 'Dipogon lignosus - Useful Temperate Plants' (CC BY-NC-SA database; facts restated; same author as PFAF), https://temperate.theferns.info/plant/Dipogon+lignosus, retrieved 17/12/2026",
+            "South African National Biodiversity Institute, PlantZAfrica, 'Dipogon lignosus | PlantZAfrica' (© SANBI; read through the Internet Archive copy; facts restated), https://web.archive.org/web/2024/https://pza.sanbi.org/dipogon-lignosus, retrieved 17/12/2026"
+          ],
+          "text" : "You pick the pods while they are young."
+        }
+      },
+      {
+        "kind" : "safety",
+        "text" : {
+          "sources" : [
+            "Ken Fern, Useful Temperate Plants, 'Dipogon lignosus - Useful Temperate Plants' (CC BY-NC-SA database; facts restated; same author as PFAF), https://temperate.theferns.info/plant/Dipogon+lignosus, retrieved 17/12/2026"
+          ],
+          "text" : "You cook the pods."
+        }
+      }
+    ],
+    "commonName" : "Mile-a-minute",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "Ken Fern, Useful Temperate Plants, 'Dipogon lignosus - Useful Temperate Plants' (CC BY-NC-SA database; facts restated; same author as PFAF), https://temperate.theferns.info/plant/Dipogon+lignosus, retrieved 17/12/2026",
+        "South African National Biodiversity Institute, PlantZAfrica, 'Dipogon lignosus | PlantZAfrica' (© SANBI; read through the Internet Archive copy; facts restated), https://web.archive.org/web/2024/https://pza.sanbi.org/dipogon-lignosus, retrieved 17/12/2026",
+        "Stellenbosch University Botanical Garden, 'Dipogon lignosus - Bosklimop, Rankertjie, Wilde-ertjie, Cape sweet pea, Mile-a-minute vine, Dolichos pea | Stellenbosch University Botanical Garden, South Africa' (© Stellenbosch University; facts restated), https://sun.gardenexplorer.org/taxon-3001.aspx, retrieved 17/12/2026"
+      ],
+      "text" : "Young, immature pods, cooked."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Dipogon lignosus (L.) Verdc. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6a1a93e2-7909-4fa8-9a0e-01cb296fc8d4, retrieved 17/12/2026",
+        "Weedbusters New Zealand, 'Mile-a-minute • Weedbusters' (© Weedbusters; facts restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/mile-a-minute/, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Dipogon lignosus • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/dipogon-lignosus/, retrieved 17/12/2026"
+      ],
+      "text" : "Forest margins, shrublands, coastline, cliffs and limestone country, and track and road sides in open sun, where it scrambles over scrub and waste land."
+    },
+    "habitats" : [
+      "forest",
+      "shrubland",
+      "coastal",
+      "disturbed"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Dipogon lignosus • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/dipogon-lignosus/, retrieved 17/12/2026",
+        "Tiaki Tāmaki Makaurau Conservation Auckland / Auckland Council, 'Mile-a-minute (pest search)' (© Auckland Council; facts restated), https://tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/diplig/, retrieved 17/12/2026"
+      ],
+      "text" : "This is a pest plant. Take as much as you like, roots and all, but never move seed, tubers or cuttings to a new place, and bag what you do not eat for the rubbish."
+    },
+    "id" : "mile-a-minute",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Dipogon lignosus (L.) Verdc. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6a1a93e2-7909-4fa8-9a0e-01cb296fc8d4, retrieved 17/12/2026",
+        "Weedbusters New Zealand, 'Mile-a-minute • Weedbusters' (© Weedbusters; facts restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/mile-a-minute/, retrieved 17/12/2026",
+        "Tiaki Tāmaki Makaurau Conservation Auckland / Auckland Council, 'Mile-a-minute (pest search)' (© Auckland Council; facts restated), https://tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/diplig/, retrieved 17/12/2026"
+      ],
+      "text" : "An evergreen climbing vine that scrambles over scrub and waste land. The stems are moderately hairy, especially near the tips, and hairless and woody towards the base. Each leaf has three triangular to heart-shaped leaflets, 25–55 mm long, pointed and smooth-edged, usually not held flat in one plane. Pea flowers 10–15 mm long, white, lavender and white, or pink to reddish purple, in clusters of about 5–20. The pods are hairless, boat-shaped and slightly curved, 30–40 mm long, with three to five brown seeds about 4 mm long; ripe pods burst open and shoot out their seeds. It is the only vine with pea flowers and leaves of three leaflets."
+    },
+    "lookalikes" : [
+
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/181739",
+    "origin" : "pest",
+    "photos" : [
+      {
+        "caption" : "Leaf of three pointed leaflets",
+        "credit" : "(c) Joe Dillon, some rights reserved (CC BY)",
+        "fileName" : "mile-a-minute-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/41409859"
+      },
+      {
+        "caption" : "Pink pea flowers among the leaves",
+        "credit" : "no rights reserved",
+        "fileName" : "mile-a-minute-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/330064080"
+      },
+      {
+        "caption" : "Dense cover of heart-shaped leaflets",
+        "credit" : "(c) Kate McAlpine, some rights reserved (CC BY)",
+        "fileName" : "mile-a-minute-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/68467148"
+      },
+      {
+        "caption" : "Flowering vine smothering a wall",
+        "credit" : "(c) Stephen Thorpe, some rights reserved (CC BY)",
+        "fileName" : "mile-a-minute-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/185843020"
+      }
+    ],
+    "plannedUses" : [
+
+    ],
+    "preparation" : {
+      "sources" : [
+        "Ken Fern, Useful Temperate Plants, 'Dipogon lignosus - Useful Temperate Plants' (CC BY-NC-SA database; facts restated; same author as PFAF), https://temperate.theferns.info/plant/Dipogon+lignosus, retrieved 17/12/2026",
+        "South African National Biodiversity Institute, PlantZAfrica, 'Dipogon lignosus | PlantZAfrica' (© SANBI; read through the Internet Archive copy; facts restated), https://web.archive.org/web/2024/https://pza.sanbi.org/dipogon-lignosus, retrieved 17/12/2026",
+        "Stellenbosch University Botanical Garden, 'Dipogon lignosus - Bosklimop, Rankertjie, Wilde-ertjie, Cape sweet pea, Mile-a-minute vine, Dolichos pea | Stellenbosch University Botanical Garden, South Africa' (© Stellenbosch University; facts restated), https://sun.gardenexplorer.org/taxon-3001.aspx, retrieved 17/12/2026"
+      ],
+      "text" : "Pick the pods while they are young and cook them as a vegetable, like snap beans. Only the young pods are eaten."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Dipogon lignosus",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026, on the candidates CSV: 'Mile-a-minute Vine' — the agent's verdict 'ADD'; owner 'do the strickt treatment ... make sure they are to the standard of strong shipped species in the catalogue then ship them'). Research pages saved and every written fact machine-checked against a verbatim quote from them.",
+      "NZ presence and origin 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 181739: 394; Flora of New Zealand vol. IV 'South Africa 1871' and 'A vigorous climber scrambling over scrub and waste land'; Biota of NZ 'Dipogon lignosus (L.) Verdc.', Exotic, Wild, https://biotanz.landcareresearch.co.nz/scientific-names/669c1a91-c8a2-41b4-bfe3-1d77292f741d; NZPCN Exotic, naturalised 1871, introduced as an ornamental, 'This plant is listed in the 2020 National Pest Plant Accord', and on DOC's 2024 list of 386 environmental weeds. Auckland Council: National Pest Plant Accord species, whole region sustained control. Origin 'pest'. Name as iNaturalist writes it ('Mile-a-minute'), which is also the Flora and NZPCN name.",
+      "Food 17/12/2026: two sources name the species. Useful Temperate Plants (Edible Uses) 'Immature seedpods - cooked' (The New RHS Dictionary of Gardening, 1992) and 'Rather like snap beans (Phaseolus vulgaris)' (Allen & Allen 1981, The Leguminosae); Known Hazards 'None known'. SANBI PlantZAfrica 'Young pods can be eaten as a vegetable.', repeated by Stellenbosch University Botanical Garden. No source gives a raw use or names the seeds, ripe pods or leaves as food, so only cooked young pods are written. PFAF check 17/12/2026: https://pfaf.org/user/Plant.aspx?LatinName=Dipogon+lignosus is an empty record; the PFAF data is the Useful Temperate Plants record above (PFAF = UTP, one source). Ngā Rauropi Whakaoranga: no record.",
+      "Caution careRequired 17/12/2026: a little-known legume whose only food record is cooked young pods; the checklist holds the eater to that.",
+      "Months 17/12/2026: left empty — no New Zealand source dates the young pods (the Flora's 'FL Jul-Jan.' dates the flowers; SANBI says the pods 'form shortly after flowering'). An August-to-February rough guide was drafted and held back until the owner confirms it (reviewer, 17/12/2026).",
+      "Harvest and warnings 17/12/2026: the owner's pest-plant sentence (National Pest Plant Accord). Weedbusters: 'most is spread in dumped vegetation or soil and also by sea or fresh water'; 'Stumps resprout very quickly, cut stems root at nodes'; 'Ensure all plant material is removed from site to prevent regrowth and dispose of to a refuse transfer station'. Auckland Council: 'You must not breed, distribute, release or sell mile-a-minute'; 'Seeds are shot from the pods during summer rain as the pods explode open'; 'Human-mediated dispersal through dumping of garden waste'.",
+      "Identification 17/12/2026: Flora of New Zealand vol. IV description (stems, leaflets 25–55 mm, inflorescence 5–20-flowered, corolla 10–15 mm and its colours, pod glabrous, boat-shaped, 3–5-seeded, seeds c. 4 mm); Weedbusters (leaflets 'not usually arranged in a flat plane', pods 30–40 mm that 'ripen and split', 'Only vine with pea-like flowers and trifoliate leaves.'). Habitat: Weedbusters 'Forest margins, coastline, cliffs, shrublands, and limestone areas.', NZPCN 'Forest edge, shrublands, track or road sides in open sun'. Range in the summary from the Flora.",
+      "Lookalikes 17/12/2026: no source names a confusion with another plant, so no cards.",
+      "Before you eat checklist 17/12/2026: 4 checks — two identification checks from the leaf and stem description (not the flowers, which may be over when the pods are picked) and two from the edible parts and preparation; cooking is compulsory because no source gives a raw use.",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 7, 3, 4, 8. Rejected: 1 (similar to the kept frames), 2 (hand), 5 (close to 4), 6 (mostly a fern).",
+      "Reviewer fix 17/12/2026: the stem check now restates the whole identification sentence (moderately hairy near the tips, hairless and woody towards the base)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Dipogon lignosus (L.) Verdc. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/6a1a93e2-7909-4fa8-9a0e-01cb296fc8d4, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Dipogon lignosus • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/dipogon-lignosus/, retrieved 17/12/2026",
+        "Weedbusters New Zealand, 'Mile-a-minute • Weedbusters' (© Weedbusters; facts restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/mile-a-minute/, retrieved 17/12/2026",
+        "South African National Biodiversity Institute, PlantZAfrica, 'Dipogon lignosus | PlantZAfrica' (© SANBI; read through the Internet Archive copy; facts restated), https://web.archive.org/web/2024/https://pza.sanbi.org/dipogon-lignosus, retrieved 17/12/2026"
+      ],
+      "text" : "A South African climbing pea, brought in as a garden ornamental and naturalised in New Zealand since 1871. It grows in scattered places in the North Island: around Auckland and northwards, Gisborne, Bulls, Palmerston North, Wellington and the south-west Wellington coast. It quickly smothers low shrubs and regenerating native forest, and is a National Pest Plant Accord plant. Its young pods are eaten cooked, as a vegetable."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "It is a National Pest Plant Accord plant. You must not breed, distribute, release or sell it anywhere in New Zealand.",
+      "Most of its seed is spread in dumped vegetation, garden waste or soil, and by sea or fresh water; ripe pods also burst and shoot their seeds out.",
+      "Cut stems root at the nodes and stumps resprout very quickly, so take every piece of the plant away and dispose of it at a refuse transfer station."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "notFood",
+    "checks" : [
+
+    ],
+    "commonName" : "Common pampas grass",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "No food use is written for Cortaderia selloana: this entry records a non-food use only (17/12/2026); PFAF Edible Uses: none known."
+      ],
+      "text" : "None."
+    },
+    "group" : "useful",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Edgar, E.; Connor, H.E. 2000: Flora of New Zealand vol. V, 'Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d1cf41d7-7352-4c5a-b0f2-d3cea2aef24e, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Cortaderia selloana • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/cortaderia-selloana/, retrieved 17/12/2026",
+        "Hawke's Bay Regional Council, 'Pampas grass | Pest Hub | Hawke's Bay Regional Council' (© Hawke's Bay Regional Council; facts restated), https://www.hbrc.govt.nz/environment/pest-control/pest-hub/pests/pest/118?programme=3, retrieved 17/12/2026"
+      ],
+      "text" : "Roadsides, waste places, quarries, scrub and shrubland, dunes, cliffs, coastlines, riverbanks, wetlands, grassland, forest margins and plantation pine forests. It establishes most easily on wet, sandy or bare soil and tolerates drought once established."
+    },
+    "habitats" : [
+      "disturbed",
+      "coastal",
+      "shrubland",
+      "grassland",
+      "forest",
+      "wetland"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Cortaderia selloana • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/cortaderia-selloana/, retrieved 17/12/2026",
+        "Tiaki Tāmaki Makaurau Conservation Auckland / Auckland Council, 'Pampas grass (pest search)' (© Auckland Council; facts restated), https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/corjub/, retrieved 17/12/2026"
+      ],
+      "text" : "This is a pest plant. Take as much as you like, roots and all, but never move seed, tubers or cuttings to a new place, and bag what you do not eat for the rubbish."
+    },
+    "id" : "common-pampas-grass",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Edgar, E.; Connor, H.E. 2000: Flora of New Zealand vol. V, 'Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d1cf41d7-7352-4c5a-b0f2-d3cea2aef24e, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Cortaderia selloana • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/cortaderia-selloana/, retrieved 17/12/2026",
+        "Weedbusters New Zealand, 'Pampas • Weedbusters' (© Weedbusters; facts restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/pampas/, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Austroderia toetoe • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/austroderia-toetoe/, retrieved 17/12/2026",
+        "Tiaki Tāmaki Makaurau Conservation Auckland / Auckland Council, 'Pampas grass (pest search)' (© Auckland Council; facts restated), https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/corjub/, retrieved 17/12/2026"
+      ],
+      "text" : "A very tall, stout tussock forming large clumps, with flowering stems up to 4–6 m. The leaves are up to 2 m long and 2 cm wide, bluish green above and dark green below, with a single prominent midrib that does not run into the leaf base and no side veins between the midrib and the edge; the edges are very rough with close rows of tiny prickles. A leaf folded and tugged snaps across easily. The leaf bases are smooth or sparsely hairy and not waxy, and dead leaf bases curl up like wood shavings. The flower heads are up to 1 m long, upright, dense and fluffy, white to pale pink, fading to dirty white, and appear in autumn (March to May). Native toetoe has leaves with several ribs that cannot be torn across, white waxy leaf sheaths, dead leaves that do not curl, and drooping, golden flower heads in spring or summer."
+    },
+    "lookalikes" : [
+
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/64240",
+    "origin" : "pest",
+    "photos" : [
+      {
+        "caption" : "Upright, fluffy flower plumes",
+        "credit" : "(c) Arnim Littek, some rights reserved (CC BY)",
+        "fileName" : "common-pampas-grass-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/202027817"
+      },
+      {
+        "caption" : "Tussocks with pale plumes",
+        "credit" : "no rights reserved",
+        "fileName" : "common-pampas-grass-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/29224333"
+      },
+      {
+        "caption" : "Tangle of long, rough leaves",
+        "credit" : "no rights reserved",
+        "fileName" : "common-pampas-grass-3.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/6003565"
+      },
+      {
+        "caption" : "Leaf bases in a clump",
+        "credit" : "(c) Arnim Littek, some rights reserved (CC BY)",
+        "fileName" : "common-pampas-grass-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/112246826"
+      }
+    ],
+    "plannedUses" : [
+      "fibre"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Cortaderia selloana",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026, on the candidates CSV: 'Pampas grass write'; the CSV's 'Pampas Grass' row; owner 'make sure they are to the standard of strong shipped species in the catalogue then ship them'). Research pages saved and every written fact machine-checked against a verbatim quote from them.",
+      "NZ presence and origin 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 64240: 2424; Flora of New Zealand vol. V 'Naturalised from central South America.', 'widespread on roadsides, waste places, scrubland, and of more recent times in plantation pine forests; sea level to 800 m', 'Once widely planted as shelter and to a lesser extent as animal fodder.'; Biota of NZ 'Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn.', Exotic, Wild, https://biotanz.landcareresearch.co.nz/scientific-names/ab4339c6-610e-49fb-a5db-7e3f86e936ba; NZPCN Exotic, naturalised 1925, 'This plant is listed in the 2020 National Pest Plant Accord', on DOC's 2024 environmental weeds list; Auckland Council: National Pest Plant Accord species, whole region sustained control; Bay of Plenty: advisory. Origin 'pest'. Name as iNaturalist writes it ('Common Pampas Grass'). The other naturalised pampas, purple pampas (Cortaderia jubata), has no entry.",
+      "Use 17/12/2026 (owner 'Pampas grass write'): Plants For A Future, Other Uses: 'A fibre obtained from the leaves is used for making paper' and 'The leaves are harvested in the autumn, they are cut into usable pieces and soaked for 24 hours in clear water. They are then cooked for 2 hours with lye and then beaten in a blender. The fibre makes a yellow paper' (Bell, Plant Fibres for Papermaking, 1988 [189]); the gloves from PFAF's 'The leaves have saw-toothed edges, it is best to wear gloves when working with the plant' (RHS Dictionary). No source gives the amount or strength of the lye; it is not invented. Hand Papermaking ('Fiber and Community Upliftment in South Africa'): 'easy to process, but breaks down quickly and yields a small amount of fiber'. The other agent's quote ('ball mill … light tan paper') is not on the PFAF page and is not used. Lye warning: the catalogue's lye text from chickweed, from the Clark Products safety data sheet, without the soap words. Use months left empty: PFAF's 'harvested in the autumn' is not a New Zealand source; the text keeps 'harvested in autumn'. A March-to-May rough guide was held back until the owner confirms it (reviewer, 17/12/2026). Reviewer 17/12/2026: 'beaten in a blender' restated without 'to a pulp', and the method says the source gives no amount of lye.",
+      "Warnings 17/12/2026: Auckland Council 'You must not breed, distribute, release or sell pampas grass', 'sharp silica hairs on the pampas leaves can cut skin', 'Some people are allergic to the seed heads if they touch their skin', 'The flowers on pampas are erect and stand upright while the flowers on toetoe tend to droop downwards'; Weedbusters 'To contain spread, remove and dispose of flowerheads before they set seed', 'Seeds are also spread by soil movement, dumped vegetation, contaminated forestry machinery, clothing, and on animal pelts'; Hawke's Bay Regional Council 'Burn or bury any flowerheads'.",
+      "Identification 17/12/2026: Flora of New Zealand vol. V (tussock, leaves to 2 m × 2 cm and two-coloured, edges 'very scabrid from close-set rows of prickles', culm to 6 m, inflorescence to 1 m); NZPCN (leaf base, single midrib not continuing into the leaf base, no secondary veins, bluish green above and dark green below, snaps when folded and tugged, dead leaf bases 'spiral like wood shavings', flower head erect and white-pinkish, flowering March–May). Toetoe difference from Weedbusters ('Toetoe leaves don't snap readily, midrib continues into leaf base, have distinct secondary veins between midrib and edge, and white waxy leaf sheaths. Dead leaves don't spiral. Drooping, light golden-yellow flowerheads') and NZPCN 'Austroderia toetoe' ('spring or summer flowering, waxy leaf sheaths', 'Austroderia leaves have multiple ribs and cannot be torn across easily'). Habitat: Flora, NZPCN and Hawke's Bay Regional Council ('It will establish most easily in wet, sandy or bare soil and is tolerant of drought once established').",
+      "Lookalikes 17/12/2026: toetoe is named everywhere as the plant to tell it from, but has no entry (dropped on the owner's word, 11/12/2026), so the difference is written in identification and warnings, not as a card.",
+      "PFAF check 17/12/2026: done (use above); Edible Uses 'None known', Known Hazards 'None known'. Ngā Rauropi Whakaoranga: introduced plant, no record.",
+      "Shipped 17/12/2026: the owner asked for this use to be written and the entry shipped ('Pampas grass write'; 'then ship them').",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 1, 2, 5, 4. Rejected: 3 (distant, by a driveway), 7 (distant), 8 (no pampas visible)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Edgar, E.; Connor, H.E. 2000: Flora of New Zealand vol. V, 'Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/d1cf41d7-7352-4c5a-b0f2-d3cea2aef24e, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Cortaderia selloana • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/cortaderia-selloana/, retrieved 17/12/2026",
+        "Weedbusters New Zealand, 'Pampas • Weedbusters' (© Weedbusters; facts restated), https://www.weedbusters.org.nz/all-about-weeds/weed-list/pampas/, retrieved 17/12/2026"
+      ],
+      "text" : "Pampas grass is a huge South American tussock, once widely planted in New Zealand for shelter and a little for fodder, and naturalised since 1925; it is now widespread in both islands, from sea level to 800 m. It is a National Pest Plant Accord plant: each flower head can shed about 100,000 very light seeds, carried by wind up to 50 km. Its leaf fibre makes paper. Make sure you have not got native toetoe, which looks similar."
+    },
+    "uses" : [
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Plants For A Future, 'Cortaderia selloana Pampas Grass PFAF Plant Database' (© PFAF (PFAF = Fern, same author as UTP); facts restated; papermaking cited there to Bell, L.A., Plant Fibres for Papermaking, Liliaceae Press 1988 [189]), https://pfaf.org/user/Plant.aspx?LatinName=Cortaderia+selloana, retrieved 17/12/2026",
+            "Hand Papermaking, 'Fiber and Community Upliftment in South Africa' (© Hand Papermaking; facts restated), https://www.handpapermaking.org/magazine-articles/fiber-and-community-upliftment-in-south-africa, retrieved 17/12/2026"
+          ],
+          "text" : "Wearing gloves, cut the leaves into usable pieces and soak them in clean water for 24 hours. Cook them for 2 hours with lye, then beat them in a blender. The source gives no amount of lye. The fibre makes a yellow paper. It is easy to process but breaks down quickly and gives only a small amount of fibre."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Cortaderia selloana Pampas Grass PFAF Plant Database' (© PFAF (PFAF = Fern, same author as UTP); facts restated; papermaking cited there to Bell, L.A., Plant Fibres for Papermaking, Liliaceae Press 1988 [189]), https://pfaf.org/user/Plant.aspx?LatinName=Cortaderia+selloana, retrieved 17/12/2026"
+          ],
+          "text" : "Leaves, harvested in autumn."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Lye (sodium hydroxide, caustic soda) causes severe skin burns and eye damage, is harmful if swallowed or on the skin, eats into some metals and reacts violently with acids. Wear gloves and eye or face protection, don't breathe its dust or fumes, and keep it away from children and pets. Add it to cold liquid, never hot: it boils up and spits. If it gets on your skin, take off any soaked clothing and rinse the skin with running water. If it gets in your eyes, hold the eyelids open, rinse with plenty of water for 15 minutes and get urgent help. If swallowed, rinse the mouth, do not make the person vomit, and call the National Poisons Centre (0800 764 766) or a doctor."
+        ]
+      }
+    ],
+    "warnings" : [
+      "It is a National Pest Plant Accord plant. You must not breed, distribute, release or sell it anywhere in New Zealand.",
+      "The leaf edges have sharp silica hairs that cut skin: wear gloves when working with it. Some people are allergic to the seed heads touching their skin.",
+      "Cut off the flower heads before they set seed, and burn or bury them. The seed is carried long distances by wind, and also in soil, dumped vegetation, forestry machinery, clothing and animal fur.",
+      "Make sure it is not native toetoe before you cut it: pampas flower heads stand upright in autumn, while toetoe's droop and flower in spring or summer."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "notFood",
+    "checks" : [
+
+    ],
+    "commonName" : "Basket willow",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "No food use is written for Salix viminalis: this entry records a non-food use only (17/12/2026). PFAF's 'Young shoots - cooked. Not very palatable' is one database only and is not used."
+      ],
+      "text" : "None."
+    },
+    "group" : "useful",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Salix viminalis L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/de5f38a7-ab62-41e6-9ce7-5c93466247f8, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Salix viminalis • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/salix-viminalis/, retrieved 17/12/2026",
+        "Environment Canterbury, 'Basket willow (pest search)' (© Environment Canterbury; facts restated), https://www.ecan.govt.nz/pest-search/basket-willow, retrieved 17/12/2026"
+      ],
+      "text" : "Wet places, especially riverbanks and lakesides, drains and street gutters; also wetlands, swamps and wet ground behind coastal dunes. It forms dense stands in rivers and drains."
+    },
+    "habitats" : [
+      "wetland",
+      "coastal",
+      "urban"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "Environment Canterbury, 'Basket willow (pest search)' (© Environment Canterbury; facts restated), https://www.ecan.govt.nz/pest-search/basket-willow, retrieved 17/12/2026",
+        "Tiaki Tāmaki Makaurau Conservation Auckland / Auckland Council, 'Willows (pest search)' (© Auckland Council; facts restated), https://tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/salspp/, retrieved 17/12/2026"
+      ],
+      "text" : "Be mindful when foraging. Take only what you need. It is an introduced willow that crowds out native plants and can block waterways, and it regrows from cut pieces, so never plant or scatter the rods."
+    },
+    "id" : "basket-willow",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Salix viminalis L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/de5f38a7-ab62-41e6-9ce7-5c93466247f8, retrieved 17/12/2026"
+      ],
+      "text" : "A small tree with a fairly smooth trunk, or an upright shrub up to about 8 m, often suckering widely, with few branches. The shoots are long, straight and flexible, green or yellowish green, densely hairy at first and later hairless, with no ridges under the bark. The buds are covered in white wool. The leaves are almost stalkless, narrow, 5–18 cm long and 0.5–2 cm wide, with smooth, often slightly rolled-under edges and a long-pointed tip; dark shining green above, silvery or greenish white and silky-hairy beneath, and not bitter to taste. The catkins stand upright and appear before or as the leaves come out, in September and October: male catkins 1.5–4.5 cm long, female 2–5 cm. The much rarer Salix elaeagnos has bitter leaves, woolly beneath, and dark shoots."
+    },
+    "lookalikes" : [
+
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/55822",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Catkins and narrow leaves",
+        "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
+        "fileName" : "basket-willow-1.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/1095858"
+      },
+      {
+        "caption" : "Long, narrow leaves",
+        "credit" : "(c) Andy McKay, some rights reserved (CC BY)",
+        "fileName" : "basket-willow-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/147353671"
+      },
+      {
+        "caption" : "Clump of long, straight shoots",
+        "credit" : "(c) Murray NZ, some rights reserved (CC BY)",
+        "fileName" : "basket-willow-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/11980361"
+      },
+      {
+        "caption" : "Thicket of willow shoots",
+        "credit" : "(c) Joe Potter Butler, some rights reserved (CC BY)",
+        "fileName" : "basket-willow-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/155430196"
+      }
+    ],
+    "plannedUses" : [
+      "fibre"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Salix viminalis",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026, on the candidates CSV: 'Osier write'; the CSV's 'Osier / Basket Willow' row; owner 'make sure they are to the standard of strong shipped species in the catalogue then ship them'). Research pages saved and every written fact machine-checked against a verbatim quote from them.",
+      "NZ presence and origin 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 55822: 29 (few, but the Flora gives a wide range and says it sets seed freely); Flora of New Zealand vol. IV 'Temperate Eurasia 1940', 'mainly Manawatu and Wellington areas; S.: Nelson, E. regions, especially Canterbury', 'planted on lakesides and riverbanks from Hawke's Bay southwards', 'It is sometimes used for basket making here as well as in Europe', 'one of the few willows which freely set seed in N.Z.'; Biota of NZ 'Salix viminalis L.', Exotic, Wild, https://biotanz.landcareresearch.co.nz/scientific-names/680917c3-7670-4792-a140-d4c5b74cde91; NZPCN Exotic, naturalised 1940. Not on the National Pest Plant Accord (RNZIH copy of the 2020 list names only grey and crack willow); Environment Canterbury 'Community led' (not legally declared); Auckland Council: willows other than crack and grey willow are 'Not a legally declared pest'. Origin 'introduced'. Name as iNaturalist writes it ('basket willow'); the Flora and NZPCN call it osier.",
+      "Use 17/12/2026 (owner 'Osier write', knowing the soaking steps are written for willows in general): species-level — PFAF 'The stems are very flexible and are used in basket making', 'though it is possible to coppice it every two years if thick poles are required as uprights', 'It should be cut back almost to ground level each year when being grown for basket making since this encourages the production of long flexible shoots' (Bean 1981); Useful Temperate Plants 'One of the most important of the basket-making willows' (Mansfeld) and 'the stems are highly valued for hoops and for basketry' (Komarov); Basketry & Beyond names Salix viminalis among the most important UK basket willows and 'S.viminalis that was traditionally used to make crabpots'. Willow in general (Basketry & Beyond): cut 'during the dormant season when the sap is down and once the leaves have fallen'; secateurs or loppers; 'a clean downwards sloping cut of about 45 degrees'; 'clung' semi-green rods need no soaking; sort into bundles of similar length and store dry; 'Dry willow must be soaked'; 'Brown willow: Allow a day per foot as a general guide' (average times given for the Black Maul variety); cold water 'twice or three times as long'; the wrap-round-the-hand test; mellowing in a damp, wrung-out towel 'for at least an hour and overnight if possible'; brown willow 'up to a week before going off, but brown should not be re-soaked as the bark will flake'. Woven Communities: 'left the willow to half shrink for about 6-8 weeks after cutting'; cut 'until the leaf buds burst again in spring'. A foot is restated as 30 cm.",
+      "Use months 17/12/2026: left empty — no New Zealand source dates the cut. Basketry & Beyond's dormant season 'usually between November and March' is for Britain; the text says to cut after leaf fall and before the buds burst. A May-to-August rough guide was held back until the owner confirms it (reviewer, 17/12/2026).",
+      "Warnings and harvest 17/12/2026: Environment Canterbury 'Vegetative spread from stem fragments and suckers, dispersed by water', 'Cut material must be removed or it will regrow', 'It displaces native species and can block and flood waterways'; Auckland Council 'Some willows can regrow from roots that have been cut or from branches that have broken off and washed downstream'. Not threatened and not native, so the standard opening sentence plus the spread advice.",
+      "Identification 17/12/2026: Flora of New Zealand vol. IV description (habit, shoots, buds, leaves 5–18 × 0.5–2 cm, catkins, FL Sep–Oct) and its comparison with Salix elaeagnos ('distinguished by the bitter-tasting lvs, tomentose on the lower surface, the dark shoots'). Habitat: Flora 'Wet places, especially riverbanks, also street gutters.'; NZPCN 'A plant that grows on riverbanks, lakesides, drainage canals and wet places', 'A plant that forms dense stands in rivers and drains'; Environment Canterbury 'wetlands, water bodies, water body margins, swamps, and wet areas behind coastal dunes'.",
+      "Lookalikes 17/12/2026: the Flora names Salix elaeagnos (no entry) and the S. × calodendron hybrids (no entry); written in identification, no cards. PFAF check 17/12/2026: done (use above); Known Hazards 'None known'. Ngā Rauropi Whakaoranga: introduced plant, no record.",
+      "Shipped 17/12/2026: the owner asked for this use to be written and the entry shipped ('Osier write'; 'then ship them').",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 3, 8, 2, 4. Rejected: 1 and 7 (distant thickets, one with a person), 5 (broad leaves that do not match the description), 6 (close to 2).",
+      "Reviewer fix 17/12/2026: 'still' dropped from 'sometimes used for basket making here' (Flora 1988)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Salix viminalis L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/de5f38a7-ab62-41e6-9ce7-5c93466247f8, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Salix viminalis • New Zealand Plant Conservation Network' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/salix-viminalis/, retrieved 17/12/2026",
+        "Environment Canterbury, 'Basket willow (pest search)' (© Environment Canterbury; facts restated), https://www.ecan.govt.nz/pest-search/basket-willow, retrieved 17/12/2026"
+      ],
+      "text" : "Osier, Europe's classic basket willow, was planted on New Zealand lakesides and riverbanks from Hawke's Bay southwards in the 19th century and has been naturalised since 1940, mainly around Manawatū and Wellington, in Nelson and in the eastern South Island, especially Canterbury. It is one of the few willows here that sets seed freely. It forms dense stands that crowd out native plants and can block waterways. It is sometimes used for basket making here, as in Europe."
+    },
+    "uses" : [
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Plants For A Future, 'Salix viminalis Osier. Basket Willow PFAF Plant Database' (© PFAF (PFAF = Fern, same author as UTP); facts restated; basketry cited there to Bean 1981, Wright 1977 and Uphof 1959), https://pfaf.org/user/Plant.aspx?LatinName=Salix+viminalis, retrieved 17/12/2026",
+            "Ken Fern, Useful Temperate Plants, 'Salix viminalis - Useful Temperate Plants' (CC BY-NC-SA database; facts restated; same author as PFAF), https://temperate.theferns.info/plant/Salix+viminalis, retrieved 17/12/2026",
+            "Basketry & Beyond, 'WILLOW FOR BASKETMAKING AND STRUCTURES - Basketry & Beyond' (© Basketry & Beyond; facts restated; it names Salix viminalis among the main UK basket willows, and its cutting, soaking and mellowing steps are for willow rods in general (soaking times given for the Black Maul variety)), https://www.basketryandbeyond.org.uk/willow-basketmaking-structures/, retrieved 17/12/2026",
+            "Woven Communities (University of St Andrews), 'Willow for baskets | Woven Communities' (© Woven Communities; facts restated; written for basket willows in general), https://wovencommunities.org/collection/willow-for-baskets/, retrieved 17/12/2026"
+          ],
+          "text" : "Basket willow is cut back almost to ground level each year, which makes it grow long, flexible shoots; it can be cut every second year instead for thicker rods to use as uprights. Cut with secateurs or loppers in a clean, downward-sloping cut of about 45°. Freshly cut rods can be left for several weeks, about 6–8, until they are half dry but still pliable, and woven without soaking. Otherwise sort the rods into bundles of similar length and store them dry. Dry rods must be soaked before weaving: for rods with the bark on, allow about a day for every 30 cm of length, and two or three times as long in very cold water. They are ready when the butt end wraps round your hand without cracking and has no dry core. Then wrap them in a damp, well-wrung towel for at least an hour, overnight if you can, to mellow before weaving. Rods with the bark on keep for up to a week once soaked; do not soak them a second time, as the bark will flake. The rods make baskets and hoops, and were traditionally used for crab pots."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Salix viminalis Osier. Basket Willow PFAF Plant Database' (© PFAF (PFAF = Fern, same author as UTP); facts restated; basketry cited there to Bean 1981, Wright 1977 and Uphof 1959), https://pfaf.org/user/Plant.aspx?LatinName=Salix+viminalis, retrieved 17/12/2026",
+            "Basketry & Beyond, 'WILLOW FOR BASKETMAKING AND STRUCTURES - Basketry & Beyond' (© Basketry & Beyond; facts restated; it names Salix viminalis among the main UK basket willows, and its cutting, soaking and mellowing steps are for willow rods in general (soaking times given for the Black Maul variety)), https://www.basketryandbeyond.org.uk/willow-basketmaking-structures/, retrieved 17/12/2026",
+            "Woven Communities (University of St Andrews), 'Willow for baskets | Woven Communities' (© Woven Communities; facts restated; written for basket willows in general), https://wovencommunities.org/collection/willow-for-baskets/, retrieved 17/12/2026"
+          ],
+          "text" : "Long, straight, one-year rods (withies), cut in the dormant season, after the leaves have fallen and before the buds burst in spring."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
+    ],
+    "warnings" : [
+      "Willows grow back from cut stems, suckers and broken branches carried downstream: take away everything you cut, and never plant the rods or leave them near water."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "notFood",
+    "checks" : [
+
+    ],
+    "commonName" : "Black sheet lichen",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+        "No food use is written for Parmotrema reticulatum: this entry records a non-food use only (17/12/2026)."
+      ],
+      "text" : "None."
+    },
+    "group" : "useful",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Galloway, D.J. 1985: Flora of New Zealand Lichens, 'Parmotrema reticulatum (Taylor) M.Choisy - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/a599c3cb-d13b-4034-a2d2-7e773f42f6ad, retrieved 17/12/2026"
+      ],
+      "text" : "Rock and wood in coastal and inland places. It is a common early coloniser of fence posts and exotic trees, especially fruit trees in parks and gardens, and is found more often in disturbed places than on native vegetation."
+    },
+    "habitats" : [
+      "urban",
+      "coastal",
+      "disturbed"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Parmotrema reticulatum' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/parmotrema-reticulatum/, retrieved 17/12/2026",
+        "Shukla, P.; Upreti, D.K.; Nayaka, S.; Tiwari, P. 2014, 'Natural dyes from Himalayan lichens', Indian Journal of Traditional Knowledge 13(1): 195–201 (NIScPR; all rights reserved; facts restated, Table 1 colours read from the page image), https://nopr.niscpr.res.in/handle/123456789/26018, retrieved 17/12/2026"
+      ],
+      "text" : "Be mindful when foraging. Take only what you need. Lichens grow extremely slowly: use only lichen that has fallen naturally, and never strip a whole lichen from its bark or rock."
+    },
+    "id" : "black-sheet-lichen",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Galloway, D.J. 1985: Flora of New Zealand Lichens, 'Parmotrema reticulatum (Taylor) M.Choisy - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/a599c3cb-d13b-4034-a2d2-7e773f42f6ad, retrieved 17/12/2026",
+        "Flora of New Zealand Series, Galloway, D.J. 1985: Flora of New Zealand Lichens, 'Parmotrema perlatum (Huds.) M.Choisy - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/7f1358d9-3af8-44ef-a2ea-a3450b83c5dc, retrieved 17/12/2026"
+      ],
+      "text" : "A leafy lichen forming loosely attached rosettes up to 12 cm across on bark, wood or rock. The lobes are rounded, up to 8 mm wide and crowded, with fine hair-like cilia and powdery soredia along their edges, which make the lobe tips curl back and often form little hoods. The upper surface is dull, bluish green to pale greenish grey, marked all over with a network of fine cracks and with pale spots at the lobe tips (use a ×10 lens). The underside is dark brown to black, with a shiny bare edge and black root-like rhizines in the centre. The white inside often turns rusty red when wet, and turns yellow then red with potassium hydroxide (K). The most common New Zealand Parmotrema, Parmotrema perlatum, is the one most often confused with it: it is not consistently cracked in a network, its soredia are set back from the edge, and its inside stays yellow with K."
+    },
+    "lookalikes" : [
+
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/117892",
+    "origin" : "native",
+    "photos" : [
+      {
+        "caption" : "Upper surface with a network of fine cracks",
+        "credit" : "no rights reserved",
+        "fileName" : "black-sheet-lichen-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/36124992"
+      },
+      {
+        "caption" : "Lobes with powdery edges and black underside",
+        "credit" : "no rights reserved",
+        "fileName" : "black-sheet-lichen-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/27607410"
+      },
+      {
+        "caption" : "Lobes fringed with black cilia",
+        "credit" : "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+        "fileName" : "black-sheet-lichen-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/106588460"
+      },
+      {
+        "caption" : "Rosettes on a wooden board",
+        "credit" : "no rights reserved",
+        "fileName" : "black-sheet-lichen-4.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/3739505"
+      }
+    ],
+    "plannedUses" : [
+      "dye"
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Parmotrema reticulatum",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026, on the candidates CSV: the CSV's 'Rimmed Shield Lichen' row, verdict 'ADD'; owner 'do the strickt treatment ... then ship them'). Research pages saved and every written fact machine-checked against a verbatim quote from them.",
+      "NZ presence and status 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 117892: 82, listed native; NZPCN 'Parmotrema reticulatum', Native, 2018 Not Threatened (qualifier SO), common name 'Cracked sheet lichen', on bark, rock and decorticated wood; NZTCS biostatus Non-endemic, Not Threatened 2010 and 2018; Flora of New Zealand Lichens (Galloway 1985) 'North Auckland (including Three Kings Is to Wellington)', 'Nelson to Southland', 'Cosmopolitan'. Origin 'native'; harvest opens with the Not Threatened sentence. Name as iNaturalist writes it ('Black Sheet Lichen'); the CSV called it rimmed shield lichen.",
+      "Dye 17/12/2026: Shukla et al. 2014 (Garhwal Himalaya material) — sample 'cleaned of substratum, thoroughly washed under tap water and dried', 'crushed to powdered form with the help of mortar and pestle', 'Equal weights of dry lichen and fibres were used'; boiling-water method 'heated till boiling. The mixture was maintained at simmer for 1 hr. The content was filtered into a clean flask. The filtrate was again maintained at simmer for at least 2 hrs until some colour was obtained. Pre-soaked fibres were then immersed in dye bath and were slowly heated at maximum 90˚C for 2 hrs. The dye bath was cooled after dyeing; the threads were rinsed in cold water, dried'; no mordant ('did not require any mordant'); results 'Parmotrema reticulatum and Xanthoparmelia solmonalis contained salazinic acid' and gave 'orange dye through BWM'; Table 1 row 'Parmotrema reticulata (Taylor) Choisy', boiling water: silk 'Sayal brown', tussar silk 'Mikado brown', cotton 'Cinnamon' (Ridgway names; the table's own colours are written rather than the text's 'orange'); fastness 'Most of the colours remain stable after washing with detergent' and the table's 'BWM colours slightly fading' in sunlight; 'imparts musky odour to the fibres'. Not used: the ammonia fermentation method (a month in ammonium hydroxide; no sourced handling warning in the catalogue) and the DMSO method (laboratory solvent). Dye-pot sentence: the catalogue's standing dye warning.",
+      "Harvest 17/12/2026: Shukla et al. 'only naturally detached or found lichen should be used for dyeing and whole thallus must not be harvested' and lichens are 'extremely slow growing organisms'. Months [] — no season is given and fallen lichen can be gathered at any time.",
+      "Identification 17/12/2026: Flora of New Zealand Lichens description (thallus to 12 cm, lobes to 8 mm, sorediate and ciliate margins, maculate tips, 'patterned cracking continuing throughout thallus', medulla 'often rusty-red when wet', lower surface and rhizines, 'medulla K+ yellow → red'); lookalike from the Flora's Parmotrema perlatum page ('It is most commonly confused with P. reticulatum', 'consistently strongly maculate or reticulate-cracked' said of P. reticulatum, perlatum 'submarginally sorediate', 'medulla K+ persistent yellow', 'probably the most common species of Parmotrema in New Zealand'). P. perlatum has no entry, so no card.",
+      "Shipped 17/12/2026: the owner asked for these entries to be shipped once to the strong-entry standard ('then ship them'); a lichen harvest use had been left to his call on 11/12/2026, and his add verdict and this instruction settle it.",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 2, 1, 6, 5. Rejected: 3 and 4 (mixed with other lichens), 7 and 8 (green lichens that do not match the description).",
+      "Reviewer fix 17/12/2026: 'the colours stood up to washing' narrowed to Shukla's general 'Most of the colours remain stable after washing with detergent'."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Galloway, D.J. 1985: Flora of New Zealand Lichens, 'Parmotrema reticulatum (Taylor) M.Choisy - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/a599c3cb-d13b-4034-a2d2-7e773f42f6ad, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Parmotrema reticulatum' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/parmotrema-reticulatum/, retrieved 17/12/2026",
+        "Shukla, P.; Upreti, D.K.; Nayaka, S.; Tiwari, P. 2014, 'Natural dyes from Himalayan lichens', Indian Journal of Traditional Knowledge 13(1): 195–201 (NIScPR; all rights reserved; facts restated, Table 1 colours read from the page image), https://nopr.niscpr.res.in/handle/123456789/26018, retrieved 17/12/2026"
+      ],
+      "text" : "A leafy grey-green lichen found worldwide and native to New Zealand, where it is widespread: in the North Island from the Three Kings Islands to Wellington, and in the South Island from Nelson to Southland. It is Not Threatened. It contains salazinic acid, which gives brown to cinnamon shades in a boiling-water dye bath, with no mordant."
+    },
+    "uses" : [
+      {
+        "kind" : "dye",
+        "method" : {
+          "sources" : [
+            "Shukla, P.; Upreti, D.K.; Nayaka, S.; Tiwari, P. 2014, 'Natural dyes from Himalayan lichens', Indian Journal of Traditional Knowledge 13(1): 195–201 (NIScPR; all rights reserved; facts restated, Table 1 colours read from the page image), https://nopr.niscpr.res.in/handle/123456789/26018, retrieved 17/12/2026"
+          ],
+          "text" : "Clean the lichen of bark or rock, wash it well under the tap and dry it, then crush it to a powder with a mortar and pestle. Use the same dry weight of lichen as of fibre. Bring the powdered lichen to the boil in water, simmer it for an hour and strain. Simmer the strained liquid for at least another 2 hours, until it has some colour. Put in the fibre, soaked beforehand in water, heat it slowly to no more than 90 °C and keep it there for 2 hours. Let the bath cool, then rinse the fibre in cold water and dry it. No mordant is needed. Tested on silk it gave sayal brown and on cotton cinnamon; in the study most of the colours stayed stable after washing, but the colours from this method faded slightly in sunlight, and lichen dyes leave a musky smell on the fibre."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Shukla, P.; Upreti, D.K.; Nayaka, S.; Tiwari, P. 2014, 'Natural dyes from Himalayan lichens', Indian Journal of Traditional Knowledge 13(1): 195–201 (NIScPR; all rights reserved; facts restated, Table 1 colours read from the page image), https://nopr.niscpr.res.in/handle/123456789/26018, retrieved 17/12/2026"
+          ],
+          "text" : "The whole lichen, taken only from pieces that have fallen naturally."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Keep the dye pot for dyeing only and never cook food in it again."
+        ]
+      }
+    ],
+    "warnings" : [
+
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "checks" : [
+
+    ],
+    "commonName" : "Corky-fruited water-dropwort",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "group" : "greens",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Oenanthe pimpinelloides L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/93a06365-eebb-4a96-a6a7-ef0b54478a2f, retrieved 17/12/2026",
+        "AgPest (AgResearch), 'AgPest » Wild carrot and parsley dropwort' (© AgResearch; read through the Internet Archive copy, the live site being offline; facts restated), https://web.archive.org/web/2023/https://agpest.co.nz/?pesttypes=wild-carrot-and-parsley-dropwort, retrieved 17/12/2026",
+        "Massey University, New Zealand Weeds Database, 'Parsley dropwort - Massey University' (© Massey University; facts restated), https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/our-research/themes-and-research-strengths/plant-science-research/new-zealand-weeds-database/parsley-dropwort/, retrieved 17/12/2026"
+      ],
+      "text" : "Pasture, lawns, playing fields, parks, gardens, cultivated and waste land, roadsides and damp ground. It grows in damper places than wild carrot."
+    },
+    "habitats" : [
+      "grassland",
+      "disturbed",
+      "urban",
+      "wetland"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Oenanthe pimpinelloides' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/oenanthe-pimpinelloides/, retrieved 17/12/2026"
+      ],
+      "text" : "There is no reason to pick this plant for food. You can observe and photograph it without disturbing it."
+    },
+    "id" : "corky-fruited-water-dropwort",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Oenanthe pimpinelloides L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/93a06365-eebb-4a96-a6a7-ef0b54478a2f, retrieved 17/12/2026",
+        "AgPest (AgResearch), 'AgPest » Wild carrot and parsley dropwort' (© AgResearch; read through the Internet Archive copy, the live site being offline; facts restated), https://web.archive.org/web/2023/https://agpest.co.nz/?pesttypes=wild-carrot-and-parsley-dropwort, retrieved 17/12/2026"
+      ],
+      "text" : "An upright perennial 30–90 cm tall, whose fibrous roots carry egg-shaped black tubers towards their ends. The stems are solid or hollow, finely ridged and grooved, often purple-tinged towards the base, and do not root at the nodes. The basal leaves are stalked and divided twice (2-pinnate) into ovate, toothed segments 5–15(–20) mm long, lobed or not; young plants have leaves about 10 cm long divided into opposite leaflets. The stem leaves are divided once or twice into narrow, lance-shaped to linear segments, or are simple. The umbels sit at the stem tips on long stalks, 2–6 cm across, with 6–12 rays and none to ten narrow bracts; the flowers are white, 3–4 mm across. After flowering the rays and flower stalks thicken markedly. The fruit is cylindrical, about 3 mm long, with prominent ribs, the side ribs larger and spongy (corky). It spreads by seed and by its tubers."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "wild-carrot",
+        "howToTell" : "Look at the roots, the leaves and the umbels. Corky-fruited water-dropwort has fibrous roots with small black tubers towards their ends; its basal leaves are divided only twice, into ovate, toothed segments 5–15 mm long; its umbels are 2–6 cm across with white flowers up to 4 mm and none to ten narrow bracts; and after flowering the rays thicken and the fruit is cylindrical with spongy side ribs. Wild carrot has a single slender white taproot that smells strongly of carrot; finer leaves divided three times, which smell of carrot when crushed; bristly-hairy stems; larger umbels, 2–12 cm across, with flowers up to 7 mm, sometimes a red or purple flower in the centre, and a ring of divided green bracts underneath; and spiny fruit in an umbel that closes up after flowering. Both grow in pasture, lawns and roadsides, so place does not separate them, though corky-fruited water-dropwort prefers damper ground. Corky-fruited water-dropwort is suspected to be poisonous.",
+        "name" : "Wild carrot",
+        "risk" : "edible",
+        "scientificName" : "Daucus carota"
+      }
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/85063",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Flat white umbels",
+        "credit" : "(c) Jay Pruett, some rights reserved (CC BY)",
+        "fileName" : "corky-fruited-water-dropwort-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/154919897"
+      },
+      {
+        "caption" : "Umbel from the side",
+        "credit" : "(c) Angus Campbell, some rights reserved (CC BY)",
+        "fileName" : "corky-fruited-water-dropwort-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/352576524"
+      },
+      {
+        "caption" : "Fruit with long styles and thick stalks",
+        "credit" : "(c) Joe Dillon, some rights reserved (CC BY)",
+        "fileName" : "corky-fruited-water-dropwort-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/203201926"
+      },
+      {
+        "caption" : "Umbels in pasture",
+        "credit" : "no rights reserved",
+        "fileName" : "corky-fruited-water-dropwort-4.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/325438853"
+      },
+      {
+        "caption" : "Plant with narrow upper leaves",
+        "credit" : "no rights reserved",
+        "fileName" : "corky-fruited-water-dropwort-5.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/165684243"
+      }
+    ],
+    "plannedUses" : [
+
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Oenanthe pimpinelloides",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026, on the candidates CSV: 'Parsley Dropwort' row, verdict 'ADD'; owner 'do the strickt treatment ... then ship them'). A lookalike entry: three New Zealand sources name its confusion with wild carrot (catalogue entry wild-carrot). Research pages saved and every written fact machine-checked against a verbatim quote from them.",
+      "NZ presence and origin 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 85063: 269; Flora of New Zealand vol. IV 'Europe, Asia Minor 1940', 'common from Coromandel and Auckland City northwards, abundant in some areas'; Biota of NZ 'Oenanthe pimpinelloides L.', Exotic, Wild, https://biotanz.landcareresearch.co.nz/scientific-names/f1dbbe91-b49b-463a-9f9a-f5437bb1bbe5; NZPCN Exotic, naturalised 1940. No National Pest Plant Accord, regional pest plan or DOC 2024 environmental weed listing found. Origin 'introduced'. Name as iNaturalist writes it ('Corky-fruited Water-dropwort'); New Zealand sources call it parsley dropwort.",
+      "Confusion with wild carrot 17/12/2026: AgPest 'Both species are sometimes known locally as ‘carrot weed’', with the key differences (leaves of wild carrot 'are divided three times rather than just twice', carroty smell when crushed, flowers up to 7 mm against 4 mm, umbel up to 12 cm against 2–6 cm, the ring of green pinnate bracts, 'Daucus carota has a slender white taproot smelling strongly carrot: Oenanthe pimpinelloides has fibrous roots with conspicuous black tubers', the umbel closing after flowering, spiny fruit, 'parsley dropwort grows in a damper environment than wild carrot'); Massey University 'The two weeds that parsley dropwort are most likely to be confused with are hemlock and wild carrot'; PGG Wrightson 'can be hard to tell apart', 'Wild carrot – edible … Parsley dropwort – possibly toxic'. The card adds the Flora descriptions of both (wild carrot 'with a slender white taproot', 'Stems hispid', umbels '2-12 cm diam.', bracts '1-pinnate', a few central flowers 'red or purple', 'secondary ribs spinous'). Massey also names hemlock, but the two are not compared on any saved page, so no card to hemlock.",
+      "Caution doNotEat 17/12/2026: AgPest 'Parsley dropwort is considered poisonous in South Australia, and it has several close relatives which are poisonous to livestock'; PGG Wrightson 'Parsley dropwort is suspected to be toxic; it belongs to a plant family that includes some highly toxic members'; PFAF 'Many species in this genus are very poisonous, one report has been found so far saying that this species is also poisonous' (Known Hazards); Massey 'it is not readily eaten by animals due to chemicals present within the leaves'. The Flora gives no toxicity line and no human poisoning is recorded; the warning says 'suspected'. PFAF's root as food ('much esteemed in some areas', with its own caution) is one database only against two New Zealand toxicity statements and a very poisonous genus, as on water parsley; not used.",
+      "Identification and habitat 17/12/2026: Flora of New Zealand vol. IV description (tubers, stems, basal and stem leaves, umbels, flowers, fruit with spongy lateral ribs, 'It reproduces through seed and tubers', 'Pasture, waste land, palustral, cultivated land, lawns, gardens.', 'FL Oct-Apr.'); AgPest (young leaves about 10 cm 'divided into opposite leaflets'; 'grazed pasture, on disturbed ground, playing fields, parks, lawns and gardens'; spreading in Waikato, Coromandel and the East Coast); Massey ('waste areas and road-sides, and even in lawns'). 'Corky' restates the Flora's 'larger and spongy' side ribs, as in the iNaturalist name.",
+      "Harvest 17/12/2026: introduced, not on a pest list, not eaten: the standard do-not-harvest sentence. Months [] — nothing is harvested.",
+      "Shipped 17/12/2026: new lookalike entries that meet the shipped standard ship on the owner's standing word (water parsley, 13/12/2026), and he asked for these entries to be shipped.",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 4, 6, 7, 2, 3. Rejected: 1 (grey-leaved foliage that does not match the description), 5 and 8 (umbels too small to see).",
+      "Reviewer fix 17/12/2026: summary 'stock will not eat it' softened to 'stock do not readily eat' (Massey 'not readily eaten by animals'; AgPest 'not palatable to livestock')."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Oenanthe pimpinelloides L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/93a06365-eebb-4a96-a6a7-ef0b54478a2f, retrieved 17/12/2026",
+        "AgPest (AgResearch), 'AgPest » Wild carrot and parsley dropwort' (© AgResearch; read through the Internet Archive copy, the live site being offline; facts restated), https://web.archive.org/web/2023/https://agpest.co.nz/?pesttypes=wild-carrot-and-parsley-dropwort, retrieved 17/12/2026",
+        "Massey University, New Zealand Weeds Database, 'Parsley dropwort - Massey University' (© Massey University; facts restated), https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/our-research/themes-and-research-strengths/plant-science-research/new-zealand-weeds-database/parsley-dropwort/, retrieved 17/12/2026",
+        "PGG Wrightson, 'Pasture Weed Watch: wild carrot and parsley dropwort' (2019; © PGG Wrightson; facts restated), https://www.pggwrightson.co.nz/sites/default/files/2021-11/2019_01_Pasture%20Weed%20Watch_WildCarrot_ParsleyDropwort.pdf, retrieved 17/12/2026"
+      ],
+      "text" : "A European umbellifer naturalised in New Zealand since 1940 and now common from Coromandel and Auckland northwards, abundant in parts of Northland and spreading in Waikato, Coromandel and the East Coast. It is known locally as parsley dropwort or \"carrot weed\" and is hard to tell from wild carrot. It is an aggressive pasture weed that stock do not readily eat, and it is suspected to be poisonous."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "It is suspected to be poisonous: it is considered poisonous in South Australia, and it belongs to a genus with many very poisonous species. Do not eat any part of it.",
+      "It is easily mistaken for wild carrot, which is eaten. Check the roots: wild carrot has a single white taproot that smells of carrot, while this plant has fibrous roots with small black tubers."
+    ]
+  },
+  {
+    "associations" : [
+
+    ],
+    "caution" : "doNotEat",
+    "checks" : [
+
+    ],
+    "commonName" : "Bittersweet nightshade",
+    "draft" : false,
+    "edibleParts" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "group" : "fruit",
+    "habitat" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Solanum dulcamara L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/9225a518-1bfe-42a5-a28e-6f9447d364c6, retrieved 17/12/2026"
+      ],
+      "text" : "Rather shaded or damp places in scrub and on forest margins, by rivers, irrigation channels and pools, and very commonly in modified places around gardens and plantations."
+    },
+    "habitats" : [
+      "forest",
+      "shrubland",
+      "wetland",
+      "urban",
+      "disturbed"
+    ],
+    "harvestEthics" : {
+      "sources" : [
+        "New Zealand Plant Conservation Network, 'Solanum dulcamara' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/solanum-dulcamara/, retrieved 17/12/2026"
+      ],
+      "text" : "There is no reason to pick this plant for food. You can observe and photograph it without disturbing it."
+    },
+    "id" : "bittersweet-nightshade",
+    "identification" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Solanum dulcamara L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/9225a518-1bfe-42a5-a28e-6f9447d364c6, retrieved 17/12/2026",
+        "Wild Food UK, 'Woody Nightshade' (© Wild Food UK; facts restated), https://www.wildfooduk.com/wild-plants/woody-nightshade/, retrieved 17/12/2026"
+      ],
+      "text" : "A scrambling or sprawling perennial vine without prickles, with stems 2.5–4 m long that are somewhat woody towards the base and have prominent raised pores (lenticels); hairless or with simple hairs. The leaves are on stalks up to about 7 cm, 4–12 cm long and 2–8 cm wide, ovate, entire or with one or two (up to four) lobes or small leaflets at the base, usually hairy, with a pointed tip. The flowers are in loose clusters of usually 10–25, 10–15 mm across, usually purple, rarely almost white, with narrow lobes that bend back and a bright yellow centre of anthers 4–5 mm long. The berries are 0.8–1.5 cm, egg-shaped to almost round, green at first and ripening to shining scarlet, on stalks that bend back as the fruit ripens. It flowers from November to March."
+    },
+    "lookalikes" : [
+      {
+        "entry" : "black-nightshade",
+        "howToTell" : "Look at how it grows, the flowers and the berries. Bittersweet nightshade is a scrambling or sprawling vine with stems 2.5–4 m long, woody towards the base; its flowers are usually purple, rarely almost white, 10–15 mm across, in clusters of usually 10–25; and its berries ripen from green to shining scarlet, 0.8–1.5 cm long. Its leaves often have one or two lobes or small leaflets at the base. Black nightshade is an upright herb up to about 75 cm; its flowers are usually white, sometimes pale mauve, 10–13 mm across, in small clusters of a few; and its berries are round, 7–10 mm, usually dull black, sometimes green, yellowish green or pale yellow. Its leaves are entire, wavy or coarsely toothed. Bittersweet nightshade is poisonous in all its parts, especially the berries.",
+        "name" : "Black nightshade",
+        "risk" : "toxic",
+        "scientificName" : "Solanum nigrum"
+      }
+    ],
+    "maoriName" : "",
+    "months" : [
+
+    ],
+    "moreImagesURL" : "https://inaturalist.nz/taxa/55620",
+    "origin" : "introduced",
+    "photos" : [
+      {
+        "caption" : "Shining scarlet and green berries",
+        "credit" : "(c) John Barkla, some rights reserved (CC BY)",
+        "fileName" : "bittersweet-nightshade-1.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/39633828"
+      },
+      {
+        "caption" : "Purple flowers with yellow anthers",
+        "credit" : "(c) Aalbert Rebergen, some rights reserved (CC BY)",
+        "fileName" : "bittersweet-nightshade-2.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/153763616"
+      },
+      {
+        "caption" : "Leaves, some with small basal lobes",
+        "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
+        "fileName" : "bittersweet-nightshade-3.heic",
+        "sourceURL" : "https://www.inaturalist.org/observations/213310621"
+      },
+      {
+        "caption" : "Stem with flowers and leaves",
+        "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
+        "fileName" : "bittersweet-nightshade-4.heic",
+        "sourceURL" : "http://naturewatch.org.nz/observations/2103070"
+      }
+    ],
+    "plannedUses" : [
+
+    ],
+    "preparation" : {
+      "sources" : [
+
+      ],
+      "text" : "None."
+    },
+    "recipes" : [
+
+    ],
+    "scientificName" : "Solanum dulcamara",
+    "sources" : [
+      "New entry 17/12/2026 (owner 17/12/2026, on the candidates CSV: 'Bittersweet Nightshade' row, verdict 'ADD'; owner 'do the strickt treatment ... then ship them'). A lookalike entry for black nightshade, now care required. Research pages saved and every written fact machine-checked against a verbatim quote from them.",
+      "NZ presence and origin 17/12/2026: iNaturalist New Zealand research-grade, not-captive observations of taxon 55620: 975; Flora of New Zealand vol. IV 'Eurasia, N. Africa 1924', 'naturalised extensively in many areas from Taranaki, the Volcanic Plateau and Hawke's Bay southwards; S.: Buller and Canterbury'; Biota of NZ 'Solanum dulcamara L.', Exotic, Wild, https://biotanz.landcareresearch.co.nz/scientific-names/4f5ddb2c-5863-4d50-9ad3-1a65db890a3b; NZPCN Exotic, naturalised 1924 (ornamental), 'Environmental Weed (2024)' (DOC's list). No National Pest Plant Accord or regional plan listing confirmed. Origin 'introduced'. Name as iNaturalist writes it ('bittersweet nightshade').",
+      "Caution doNotEat 17/12/2026: Flora of New Zealand 'Poisonous (Connor 1977).'; NZPCN 'The scarlet coloured berries of this plant are poisonous when eaten'; RNZIH, reproducing the Ministry of Health list, poisonous parts 'All parts, especially the berries'; National Poisons Centre / Landcare Research leaflet 'The small purple flowers and shining scarlet berries are poisonous' and its emergency line '0800-764766'. Wild Food UK 'The bright red berries can be attractive to children'. PFAF check 17/12/2026: Known Hazards 'All parts of the plant, including the fruit, are poisonous … though only mildly so'; medicinal uses not used.",
+      "Confusion with black nightshade 17/12/2026: Wild Food UK, 'Possible Confusion: Black Nightshade, pictured, looks similar but has white flowers'; Forager Chef '[S. dulcamara] is the most common black nightshade look alike'. No New Zealand source names the pair, so the card rests on these two and on the Flora descriptions of both species (bittersweet: scrambling to 2.5–4 m, corolla 10–15 mm 'usually purple', 'fls usually 10-25', berry 'scarlet, shining'; black nightshade: herb 'to c. 75 cm', corolla 10–13 mm 'usually white, sometimes pale mauve', cymes 'usually few-flowered', berry '7-10 mm diam., globose, usually black and rather dull, sometimes green, yellowish green or pale yellow', lamina 'entire, sinuate to coarsely dentate').",
+      "Identification and habitat 17/12/2026: Flora of New Zealand vol. IV description (stems, lenticels, petioles, lamina and basal lobes, 10–25 flowers, corolla, anthers 4–5 mm, berry, pedicels 'becoming recurved at fruiting', 'FL Nov-Mar.', habitat); Wild Food UK berries 'Starting green ripening to red'.",
+      "Harvest 17/12/2026: introduced, not eaten: the standard do-not-harvest sentence. Months [] — nothing is harvested.",
+      "Shipped 17/12/2026: new lookalike entries that meet the shipped standard ship on the owner's standing word (water parsley, 13/12/2026), and he asked for these entries to be shipped.",
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 2, 5, 3, 8. Rejected: 1 (close to 8), 4 (hand, flowers too small), 6 (seedlings), 7 (close to 5).",
+      "Reviewer fixes 17/12/2026: identification 'five narrow lobes … a cone of yellow anthers' reworded to the Flora's 'narrow-triangular, becoming recurved' lobes, 'Anthers 4-5 mm long' and Wild Food UK's 'bright yellow centre' ('five' and 'cone' are on no cited page)."
+    ],
+    "summary" : {
+      "sources" : [
+        "Flora of New Zealand Series, Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Solanum dulcamara L. - Flora of New Zealand Series' (CC BY-NC-SA 4.0; abbreviations spelled out, restated), https://floraseries.landcareresearch.co.nz/taxa/9225a518-1bfe-42a5-a28e-6f9447d364c6, retrieved 17/12/2026",
+        "New Zealand Plant Conservation Network, 'Solanum dulcamara' (all rights reserved; restated), https://www.nzpcn.org.nz/flora/species/solanum-dulcamara/, retrieved 17/12/2026",
+        "RNZIH, reproducing the Ministry of Health list (Nga kupu Oranga Healthy Messages, 1998), 'RNZIH - Horticulture Pages - Poisonous Plants' (facts restated), https://www.rnzih.org.nz/pages/poison.html, retrieved 17/12/2026"
+      ],
+      "text" : "A Eurasian vine of the potato family, brought in as an ornamental and naturalised in New Zealand since 1924. It is widespread from Taranaki, the Volcanic Plateau and Hawke's Bay southwards, and in Buller and Canterbury, and is on DOC's 2024 list of environmental weeds. All of it is poisonous, especially the shining scarlet berries."
+    },
+    "uses" : [
+
+    ],
+    "warnings" : [
+      "All parts of the plant are poisonous, especially the berries.",
+      "The shining scarlet berries can tempt children. If you think a child has eaten any part of it, call the National Poisons Centre on 0800 764 766 straight away."
     ]
   }
 ]
