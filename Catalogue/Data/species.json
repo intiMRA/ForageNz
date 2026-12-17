@@ -152559,7 +152559,13 @@
     ],
     "maoriName" : "",
     "months" : [
-
+      8,
+      9,
+      10,
+      11,
+      12,
+      1,
+      2
     ],
     "moreImagesURL" : "https://inaturalist.nz/taxa/181739",
     "origin" : "pest",
@@ -152615,7 +152621,8 @@
       "Lookalikes 17/12/2026: no source names a confusion with another plant, so no cards.",
       "Before you eat checklist 17/12/2026: 4 checks — two identification checks from the leaf and stem description (not the flowers, which may be over when the pods are picked) and two from the edible parts and preparation; cooking is compulsory because no source gives a raw use.",
       "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 7, 3, 4, 8. Rejected: 1 (similar to the kept frames), 2 (hand), 5 (close to 4), 6 (mostly a fern).",
-      "Reviewer fix 17/12/2026: the stem check now restates the whole identification sentence (moderately hairy near the tips, hairless and woody towards the base)."
+      "Reviewer fix 17/12/2026: the stem check now restates the whole identification sentence (moderately hairy near the tips, hairless and woody towards the base).",
+      "Owner decision 17/12/2026 ('yeah rough guides is fine'): months August to February set as a rough guide, the assistant's reading of the Flora's 'FL Jul-Jan.' and SANBI's pods that 'form shortly after flowering'; no New Zealand source dates the pods."
     ],
     "summary" : {
       "sources" : [
@@ -152743,7 +152750,8 @@
       "Lookalikes 17/12/2026: toetoe is named everywhere as the plant to tell it from, but has no entry (dropped on the owner's word, 11/12/2026), so the difference is written in identification and warnings, not as a card.",
       "PFAF check 17/12/2026: done (use above); Edible Uses 'None known', Known Hazards 'None known'. Ngā Rauropi Whakaoranga: introduced plant, no record.",
       "Shipped 17/12/2026: the owner asked for this use to be written and the entry shipped ('Pampas grass write'; 'then ship them').",
-      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 1, 2, 5, 4. Rejected: 3 (distant, by a driveway), 7 (distant), 8 (no pampas visible)."
+      "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 1, 2, 5, 4. Rejected: 3 (distant, by a driveway), 7 (distant), 8 (no pampas visible).",
+      "Owner decision 17/12/2026 ('yeah rough guides is fine'): use months March to May set as a rough guide: PFAF's 'harvested in the autumn' read as New Zealand autumn."
     ],
     "summary" : {
       "sources" : [
@@ -152764,7 +152772,9 @@
           "text" : "Wearing gloves, cut the leaves into usable pieces and soak them in clean water for 24 hours. Cook them for 2 hours with lye, then beat them in a blender. The source gives no amount of lye. The fibre makes a yellow paper. It is easy to process but breaks down quickly and gives only a small amount of fibre."
         },
         "months" : [
-
+          3,
+          4,
+          5
         ],
         "parts" : {
           "sources" : [
@@ -152889,7 +152899,8 @@
       "Lookalikes 17/12/2026: the Flora names Salix elaeagnos (no entry) and the S. × calodendron hybrids (no entry); written in identification, no cards. PFAF check 17/12/2026: done (use above); Known Hazards 'None known'. Ngā Rauropi Whakaoranga: introduced plant, no record.",
       "Shipped 17/12/2026: the owner asked for this use to be written and the entry shipped ('Osier write'; 'then ship them').",
       "Photos 17/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 3, 8, 2, 4. Rejected: 1 and 7 (distant thickets, one with a person), 5 (broad leaves that do not match the description), 6 (close to 2).",
-      "Reviewer fix 17/12/2026: 'still' dropped from 'sometimes used for basket making here' (Flora 1988)."
+      "Reviewer fix 17/12/2026: 'still' dropped from 'sometimes used for basket making here' (Flora 1988).",
+      "Owner decision 17/12/2026 ('yeah rough guides is fine'): use months May to August set as a rough guide: Basketry & Beyond's British dormant season ('usually between November and March') moved to New Zealand, after leaf fall and before the catkins open (Flora 'FL Sep-Oct.')."
     ],
     "summary" : {
       "sources" : [
@@ -152912,7 +152923,10 @@
           "text" : "Basket willow is cut back almost to ground level each year, which makes it grow long, flexible shoots; it can be cut every second year instead for thicker rods to use as uprights. Cut with secateurs or loppers in a clean, downward-sloping cut of about 45°. Freshly cut rods can be left for several weeks, about 6–8, until they are half dry but still pliable, and woven without soaking. Otherwise sort the rods into bundles of similar length and store them dry. Dry rods must be soaked before weaving: for rods with the bark on, allow about a day for every 30 cm of length, and two or three times as long in very cold water. They are ready when the butt end wraps round your hand without cracking and has no dry core. Then wrap them in a damp, well-wrung towel for at least an hour, overnight if you can, to mellow before weaving. Rods with the bark on keep for up to a week once soaked; do not soak them a second time, as the bark will flake. The rods make baskets and hoops, and were traditionally used for crab pots."
         },
         "months" : [
-
+          5,
+          6,
+          7,
+          8
         ],
         "parts" : {
           "sources" : [
