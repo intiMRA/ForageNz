@@ -744,17 +744,17 @@ method source, and the report lists them under *Recipe required*.
 
 | Entry | Lead (from the scope questions) | Owner's answer |
 |---|---|---|
-| `grand-fir` | moth repellent: PFAF, the aromatic leaves are used as a moth repellent (no method given) | later |
-| `cow-parsley` | mosquito repellent (from the earlier lead): not on the PFAF Other Uses text re-read today; no source read give | later |
-| `atlas-cedar` | warning for the cosmetics use: the do-not-eat caution needs a handling warning but PFAF gives none ('Known Hazards: None known'); owner to supply one. | yes, once there is a recipe |
-| `japanese-cedar` | insect repellent and room scent: Aroma-Zone 'Japanese cedarwood essential oil', essential oil steam-distilled from the wood, repellent and diffused; page not re-read today, so source, part and method unconfirmed | yes, once there is a recipe |
-| `wild-fennel` | Knox 2013 pp. 262, 264, 266, 268 names fennel leaves, flowers and seeds for scent tinctures, glycerine extracts, flower pomades and infused oils: add as cosmetics (scent)? Not a lead for this entry. | later |
-| `scarlet-pimpernel` | Scarlet pimpernel is doNotEat; the cosmetics use rests on one PFAF line (Nepal) with the part given only as 'the squeezed plant'. Keep? | later |
-| `harakeke` | paper by lye cook: Plants For A Future 'Phormium tenax' (Other Uses): leaves scraped, soaked in water 2 hours, cooked 24 hours with lye, then beaten in a ball mill for 4 hours to make a cream paper. Fibre kind (paper), but the page gives no lye handling advice, so the rule that a lye method needs a source-stated warning cannot be met. Owner to decide whether to add it with a warning of their own. | yes, once there is a recipe |
-| `douglas-fir` | insecticide: PFAF 'The plant has insecticidal properties', no part or method given, so nothing to put to the owner beyond the note | later |
-| `red-raspberry` | lye warning in the raspberry paper use has no source (PFAF gives none); please supply a sourced caution or drop the use | later |
-| `yew` | insecticide: Plants For A Future 'Taxus baccata' (Other Uses: 'A decoction of the leaves is used as an insecticide'), https://pfaf.org/user/Plant.aspx?LatinName=Taxus+baccata — part leaves, method decoction, no quantities; yew is poisonous in every part but the aril flesh | later |
-| `nasturtium` | insecticide/pest spray: Plants For A Future 'Tropaeolum majus' (Other Uses: 'An insecticide can be made from an infusion of leaves and soap flakes'), https://pfaf.org/user/Plant.aspx?LatinName=Tropaeolum+majus — part leaves, method infusion with soap flakes, no quantities; the Goodness is… flower-and-leaf spray lead was not reachable | later |
+
+- 17/12/2026, owner ('The "Recipe required" table … find onem'): every row settled and removed.
+  **Written:** wild fennel cosmetics (Knox's glycerine extract, infused oil and pomade, whose variation lists name fennel; balm card);
+  nasturtium craft (garden aphid spray: Herbal Academy, Epic Gardening, Country Farm Lifestyles, with PFAF); harakeke paper (Birgit
+  Moffatt and Carol Fagan's soda-ash method and PFAF's lye method, with the catalogue's washing-soda and lye warnings); red raspberry
+  paper (PFAF, Bell 1988, with the lye warning). **Already settled:** Atlas cedar — both uses already carry a handling warning; a
+  supplier's safety sheet (Oshadhi, H317) classes the oil as a skin sensitiser but others disagree, so nothing stronger was added.
+  **Dropped, use named but no method on any page naming the species:** grand fir moth repellent (PFAF and copies), cow parsley
+  mosquito repellent (Woodland Trust and Wakefield Museums, one line each), Douglas fir insecticide (PFAF), yew insecticide (PFAF;
+  highly poisonous), Japanese cedar repellent and room scent (Aroma-Zone is an essential-oil shop page; PFAF's incense line has no method).
+  **Scarlet pimpernel:** no second source beyond PFAF's line from Manandhar (copies only); its existing one-line cosmetics use is left as shipped.
 
 ## Decisions (owner, 26/11/2026)
 

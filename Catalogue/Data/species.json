@@ -45701,7 +45701,8 @@
       "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next batch'). Written uses: fibre, craft (existing); dye (Isla Fabu; Kate Alberta Weaving).",
       "Abbreviations spelled out 16/12/2026 (owner: 'the Barberry text has a lot of weird things in it … also a lot of ;' and 'it might not only be barberry, check the other entries for the same mistake'): identification — the source's abbreviations written in full (island codes N., S., St., K., Ch., A., Ant., C. as island names; N.Z., Id, sp., spp., vars, frs, fls, lvs, diam., ∞ and the like); no fact changed.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Moore and Edgar (1970) Flora of New Zealand. Volume 2.].",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Paper 17/12/2026 (owner 17/12/2026: 'The \"Recipe required\" table … find onem'; the lead was held because the lye method had no sourced warning): two New Zealand home-papermaking pages — Birgit Moffatt ('cutting pieces about 1 to 2cm long', 'I cut about 500g and soaked the whole lot for about 48 hours in water', 'boiled with in water with added soda ash (I used washing crystals from the supermarket)', 'Boiled for about 3 hours', 'the leaf starts to fall to bits', 'rinsed it well till the leaves dont feel slimy anymore', the flax beater 'took about 20 min') and Carol Fagan (outer growths only, 'boiled in soda ash for nearly three hours', 'the sugeta screen and deckle to form the paper') — and PFAF's lye method ('scraped to remove the outer skin', 'soaked in water for 2 hours', 'cooked for 24 hours with lye', 'beaten in a ball mill for 4 hours', 'a cream paper'; Bell 1988). Warnings: Clark Products (Napier), Safety Data Sheet 'Sodium carbonate' (ref. SCA00439, issued 17/10/2018, version 1.1), https://clarkproducts.co.nz/wp-content/uploads/2021/12/Sodium-Carbonate.pdf — the catalogue's washing-soda warning (as on barberry and hawthorn); Clark Products (Napier), Safety Data Sheet 'Caustic Soda Pearl' (sodium hydroxide; issued 23/06/2023, version 2.0), https://clarkproducts.co.nz/wp-content/uploads/2023/08/CAUSTIC-SODA-PEARL_June-2023.pdf, retrieved 01/12/2026 — the catalogue's lye warning (as on chickweed and pampas grass). The existing outer-leaves harvest warning covers the cutting."
     ],
     "summary" : {
       "sources" : [
@@ -45719,9 +45720,12 @@
         "method" : {
           "sources" : [
             "Swarbrick, Nancy, 'Flax and flax working – Māori use of flax' (1/03/2009), Te Ara – the Encyclopedia of New Zealand (CC BY-NC 4.0), https://teara.govt.nz/en/flax-and-flax-working/page-2 (live page behind a bot check; read from a Wayback Machine capture), retrieved 27/11/2026 — restated",
-            "Ngā Rauropi Whakaoranga 'Phormium tenax. Harakeke.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/f7dbd5a8-9779-451f-ad75-72f1866c6e1b, retrieved 27/11/2026 — restated (Colenso 1868a, 1868b; Taylor 1855; Best 1912, 1925; Te Rangi Hiroa 1924 and others)"
+            "Ngā Rauropi Whakaoranga 'Phormium tenax. Harakeke.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/f7dbd5a8-9779-451f-ad75-72f1866c6e1b, retrieved 27/11/2026 — restated (Colenso 1868a, 1868b; Taylor 1855; Best 1912, 1925; Te Rangi Hiroa 1924 and others)",
+            "Birgit Moffatt, 'Making Harakeke Paper – Birgit Moffatt', https://www.birgitmoffatt.com/making-harakeke-paper/, retrieved 17/12/2026 — restated",
+            "Carol Fagan, 'Making Harakeke Paper (NZ Flax) — Carol's Adventures in Textile Art and Gardening', https://www.carolfagan.com/https/contrabass-beige-nfdysquarespacecom/config/pages/64f797e6579b55502fe8cc66blog-1-4/making-harakeke-paper-nz-flax, retrieved 17/12/2026 — restated",
+            "Plants For A Future, 'Phormium tenax' (Other Uses, cited there to Bell, L.A., Plant Fibres for Papermaking, Liliaceae Press 1988 [189]), https://pfaf.org/user/Plant.aspx?LatinName=Phormium+tenax, retrieved 17/12/2026 — restated"
           ],
-          "text" : "The green flesh is scraped from the leaf with a sharp shell to free the fibre (muka). The muka is pounded until soft, washed and sometimes dyed, then twisted, plaited or woven into cords, ropes, fishing lines, nets, traps, footwear and clothing. Split leaves, with or without scraping, are plaited or woven into nets, net-ropes, baskets, containers and mats. For paper, the flax is soaked in a solution of alum, which turns it readily into a pulp."
+          "text" : "The green flesh is scraped from the leaf with a sharp shell to free the fibre (muka). The muka is pounded until soft, washed and sometimes dyed, then twisted, plaited or woven into cords, ropes, fishing lines, nets, traps, footwear and clothing. Split leaves, with or without scraping, are plaited or woven into nets, net-ropes, baskets, containers and mats. For paper, the flax is soaked in a solution of alum, which turns it readily into a pulp. Home papermakers cut trimmings left from harvesting for weaving into pieces 1–2 cm long (about 500 g), soak them in water for about 48 hours, then boil them in water with soda ash (washing crystals) for about 3 hours, until the leaf starts to fall apart. Rinse the pulp well until it no longer feels slimy, beat the fibres (a flax beater took about 20 minutes) and form the sheets with a screen and deckle. Another method scrapes the outer skin off leaves harvested in summer, soaks them for 2 hours, cooks the fibres for 24 hours with lye and beats them for 4 hours, giving a cream paper. None of the sources gives the amount of soda ash or lye."
         },
         "months" : [
 
@@ -45737,7 +45741,9 @@
 
         ],
         "warnings" : [
-          "Cut only the outer leaves. The central shoot (rito) and the leaves on either side of it are left to protect the plant."
+          "Cut only the outer leaves. The central shoot (rito) and the leaves on either side of it are left to protect the plant.",
+          "Washing soda (sodium carbonate) irritates the skin and eyes and is harmful if its dust is breathed in: wear gloves and eye protection when measuring it and handling the hot alkaline baths, and avoid raising its dust. If it gets in your eyes, hold the eyelids apart and rinse them with running water for at least 15 minutes.",
+          "Lye (sodium hydroxide, caustic soda) causes severe skin burns and eye damage, is harmful if swallowed or on the skin, eats into some metals and reacts violently with acids. Wear gloves and eye or face protection, don't breathe its dust or fumes, and keep it away from children and pets. Add it to cold liquid, never hot: it boils up and spits. If it gets on your skin, take off any soaked clothing and rinse the skin with running water. If it gets in your eyes, hold the eyelids open, rinse with plenty of water for 15 minutes and get urgent help. If swallowed, rinse the mouth, do not make the person vomit, and call the National Poisons Centre (0800 764 766) or a doctor."
         ]
       },
       {
@@ -70120,7 +70126,7 @@
       }
     ],
     "plannedUses" : [
-
+      "craft"
     ],
     "preparation" : {
       "sources" : [
@@ -70207,7 +70213,8 @@
       "Trusted-source round 02/12/2026 (owner 02/12/2026: 'find the plan use texts if you cant even find a hint that the use exists then remove the use from them'): cosmetics: lead kept — hair rinse: only one page (Goodness is...) gives a recipe for nasturtium alone; the others are herb blends, so it stays a lead (read: Goodness is... (no author named), 'nasturtiums - a tea, a pesto and a cure', https://goodnessis.com/nasturtiums-a-tea-a-pesto-and-a-cure/; Tina Sams, The Essential Herbal, 'Gather some of those nasturtiums!', http://theessentialherbal.blogspot.com/2018/10/gather-some-of-those-nasturtiums.html; Jackie, Herbs 'n Oils, 'Nasturtiums', https://herbs-n-oils.blogspot.com/2011/01/nasturtiums.html)",
       "Unwritten leads moved to the plan 02/12/2026 (owner 02/12/2026: 'keep in plan unless written'): cosmetics — kept as leads in docs/plans/useful-plants.md, off the entry until written.",
       "Other uses reviewed 02/12/2026: shipped. Shipped before (8dc05aa); no use is written, and unwritten leads stay in the plan, not on the entry (owner 02/12/2026: 'keep in plan unless written').",
-      "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand); habitat: (Flora of New Zealand); identification: (Flora of New Zealand); identification: (NZPCN)."
+      "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand); habitat: (Flora of New Zealand); identification: (Flora of New Zealand); identification: (NZPCN).",
+      "Other use 17/12/2026 (owner 17/12/2026: 'The \"Recipe required\" table … find onem'; lead PFAF 'An insecticide can be made from an infusion of leaves and soap flakes'): craft (garden aphid spray) from three pages naming nasturtium — Herbal Academy ('1 ounce nasturtium leaves', '2 cups water', '1 tablespoon liquid castile soap', 'Allow to steep for 10 minutes; then strain leaves', 'Use this mixture sparingly to help control aphid infestations in your garden'), Epic Gardening ('a cup of nasturtium flowers and leaves and place them in 4 cups of boiling water', 'steep for about 20-30 minutes') and Country Farm Lifestyles ('Mix 1 cup nasturtium leaves with 1 cup of water. Simmer together on top of stove in an old pot for about 15 minutes. Cool and strain. Dilute with equal parts mixture to water'), with PFAF's line. None of the three garden pages gives the Latin name (PFAF does); 'nasturtium' in a garden context is this plant. Months [] — leaves are used through the growing season. Not used: an unverified 'University of Vermont' effectiveness figure on an AI-style page."
     ],
     "summary" : {
       "sources" : [
@@ -70216,7 +70223,35 @@
       "text" : "Garden escapee with peppery leaves, edible flowers, and seed pods that pickle into passable capers.\nIn New Zealand: North Island: warmer lowland parts, especially in coastal areas; South Island: mainly northern coastal areas but occurring south to Southland; Stewart Island: Halfmoon Bay; Kermadec Islands: Raoul Island, occasional. Native to the northern Andes, it was first recorded naturalised here in 1883. The species is very commonly cultivated and there are many cultivars differing in flower colour, extent of petal doubling and habit; many such forms have not yet been found wild."
     },
     "uses" : [
+      {
+        "kind" : "craft",
+        "method" : {
+          "sources" : [
+            "Herbal Academy, 'Three Nasturtium Recipes for Summer - Herbal Academy blog' ('Natural Aphid Spray'), https://theherbalacademy.com/blog/three-nasturtium-recipes-for-summer/, retrieved 17/12/2026 — restated; 1 ounce → 28 g, cups as NZ 250 ml",
+            "Epic Gardening, '10 Reasons To Grow Nasturtiums With Vegetables in Your Garden', https://www.epicgardening.com/nasturtiums-with-vegetables/, retrieved 17/12/2026 — restated; cups as NZ 250 ml",
+            "Country Farm Lifestyles, 'Natural Garden Pest Control with Homemade Recipes', https://www.countryfarm-lifestyles.com/natural-pesticides.html, retrieved 17/12/2026 — restated",
+            "Plants For A Future, 'Tropaeolum majus' (Other Uses: 'An insecticide can be made from an infusion of leaves and soap flakes' [201]), https://pfaf.org/user/Plant.aspx?LatinName=Tropaeolum+majus, retrieved 17/12/2026 — restated"
+          ],
+          "text" : "Garden aphid spray: pour 500 ml of boiling water over about 28 g of nasturtium leaves in a heatproof jar, steep for 10 minutes and strain. Stir in 1 tablespoon of liquid castile soap, pour it into a spray bottle and use it sparingly on aphids. Without soap, a cup of nasturtium flowers and leaves can be steeped, covered, in 4 cups of boiling water for 20 to 30 minutes, strained and sprayed on fruit trees, vegetables and other plants through the growing season; or a cup of leaves simmered for about 15 minutes in a cup of water in an old pot, cooled, strained and diluted with an equal amount of water, against woolly aphids."
+        },
+        "months" : [
 
+        ],
+        "parts" : {
+          "sources" : [
+            "Herbal Academy, 'Three Nasturtium Recipes for Summer - Herbal Academy blog' ('Natural Aphid Spray'), https://theherbalacademy.com/blog/three-nasturtium-recipes-for-summer/, retrieved 17/12/2026 — restated; 1 ounce → 28 g, cups as NZ 250 ml",
+            "Epic Gardening, '10 Reasons To Grow Nasturtiums With Vegetables in Your Garden', https://www.epicgardening.com/nasturtiums-with-vegetables/, retrieved 17/12/2026 — restated; cups as NZ 250 ml",
+            "Country Farm Lifestyles, 'Natural Garden Pest Control with Homemade Recipes', https://www.countryfarm-lifestyles.com/natural-pesticides.html, retrieved 17/12/2026 — restated"
+          ],
+          "text" : "Leaves, and flowers."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+
+        ]
+      }
     ],
     "warnings" : [
       "Strongly peppery, and it can irritate the lining of the stomach and gut; it is not advised for infants or small children, or for people with stomach ulcers or kidney disease."
@@ -86456,7 +86491,8 @@
     "plannedUses" : [
       "craft",
       "cosmetics",
-      "dye"
+      "dye",
+      "fibre"
     ],
     "preparation" : {
       "sources" : [
@@ -86525,7 +86561,8 @@
       "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next'): new dye use from Leena, Riihivilla 'Experimenting for sources of tannins' (wild raspberry leaves and shoot tops, 200 g per 100 g yarn, boiled an hour, cooled overnight; iron soak dark grey on unmordanted yarn, grey-green on alum). One page, on the owner's word; iron with Botanical Colors' handling note.",
       "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026 'next'). Written uses: craft, cosmetics (existing); dye (Leena, Riihivilla).",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fruit group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fruit group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Paper 17/12/2026 (owner 17/12/2026: 'The \"Recipe required\" table … find onem'; the lead was held for a sourced lye warning): PFAF Other Uses 'A fibre obtained from the stems is used in making paper', 'The stems are harvested in the summer after the fruit has been eaten, the leaves are removed and the stems are steamed until the fibres can be stripped. The fibres are cooked for 2 hours with lye and then hand beaten with mallets or ball milled for 3 hours. The paper is light brown in colour' (Bell 1988 [189]). One source with a method, as raupo's paper. Lye warning: Clark Products (Napier), Safety Data Sheet 'Caustic Soda Pearl' (sodium hydroxide; issued 23/06/2023, version 2.0), https://clarkproducts.co.nz/wp-content/uploads/2023/08/CAUSTIC-SODA-PEARL_June-2023.pdf, retrieved 01/12/2026 — the catalogue's lye warning (as on chickweed and pampas grass). Use months [] — the summer after fruiting is given in the parts text; no New Zealand source dates it."
     ],
     "summary" : {
       "sources" : [
@@ -86621,6 +86658,30 @@
         ],
         "warnings" : [
           "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      },
+      {
+        "kind" : "fibre",
+        "method" : {
+          "sources" : [
+            "Plants For A Future, 'Rubus idaeus' (Other Uses, cited there to Bell, L.A., Plant Fibres for Papermaking, Liliaceae Press 1988 [189]), https://pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus, retrieved 17/12/2026 — restated"
+          ],
+          "text" : "For paper: strip the leaves from the stems and steam the stems until the fibres can be stripped off. Cook the fibres for 2 hours with lye, then beat them by hand with mallets, or in a ball mill for 3 hours. The paper is light brown. The source gives no amount of lye."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Plants For A Future, 'Rubus idaeus' (Other Uses, cited there to Bell, L.A., Plant Fibres for Papermaking, Liliaceae Press 1988 [189]), https://pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus, retrieved 17/12/2026 — restated"
+          ],
+          "text" : "Stems (canes), harvested in summer after the fruit has been picked."
+        },
+        "recipes" : [
+
+        ],
+        "warnings" : [
+          "Lye (sodium hydroxide, caustic soda) causes severe skin burns and eye damage, is harmful if swallowed or on the skin, eats into some metals and reacts violently with acids. Wear gloves and eye or face protection, don't breathe its dust or fumes, and keep it away from children and pets. Add it to cold liquid, never hot: it boils up and spits. If it gets on your skin, take off any soaked clothing and rinse the skin with running water. If it gets in your eyes, hold the eyelids open, rinse with plenty of water for 15 minutes and get urgent help. If swallowed, rinse the mouth, do not make the person vomit, and call the National Poisons Centre (0800 764 766) or a doctor."
         ]
       }
     ],
@@ -117341,7 +117402,8 @@
     ],
     "plannedUses" : [
       "dye",
-      "craft"
+      "craft",
+      "cosmetics"
     ],
     "preparation" : {
       "sources" : [
@@ -117412,7 +117474,8 @@
       "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026: 'get everything that was previousely shipped ready to ship and if they are all upto standard ship them', after the shipped-entries source round). Shipped before the uses feature, so it ships again with these written uses: craft (Plants For A Future); dye (J. M. Jamison, backyard dyer blog; Cozy Memories, Naturally Dyeing blog; Candace Hunter, The Practical Herbalist; Honey Folk Clothing; Botanical Colors; cards: Yellow on wool, greens with iron).",
       "Before you eat checklist 15/12/2026 (owner 15/12/2026: 'build them sart with 1 (the most work)'): 7 checks, each restating a sentence already on this page (identification, lookalike cards, warnings or preparation) with that sentence's credit; no new claims.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
-      "Checklist honesty audit 17/12/2026 (batch 10): spray check worded as the credited Spinoff article ('avoid areas that may have been sprayed … or places close to … busy roads'), not 'routinely sprayed'."
+      "Checklist honesty audit 17/12/2026 (batch 10): spray check worded as the credited Spinoff article ('avoid areas that may have been sprayed … or places close to … busy roads'), not 'routinely sprayed'.",
+      "Cosmetics 17/12/2026 (owner 17/12/2026: 'The \"Recipe required\" table … find onem'; the Recipe required lead 'Knox 2013 pp. 262, 264, 266, 268 names fennel'): glycerine extract, infused oil and pomade from Knox's Wild Ways pages, whose variation lists name 'fennel leaves, flowers and seeds' (glycerine extractions, p. 264; infused oils, p. 268) and 'fennel flowers' (enfleurage, p. 266) — the same footing as sweet broom's scents; the fresh-oil settling step and botulism note from Lovely Greens; the 'Fennel balm' card from Homestead and Chill (balm on every oil). The sun-sensitivity warning repeats the craft use's sourced line; the mould line is Knox's ('bits left in the oil may encourage mould'). Not used: perfume blending with bought essential oils."
     ],
     "summary" : {
       "sources" : [
@@ -117480,6 +117543,36 @@
         ],
         "warnings" : [
           "Iron sulphate: wear a mask and gloves when measuring it, keep it away from children, and use it sparingly on wool and silk, which it weakens over time."
+        ]
+      },
+      {
+        "kind" : "cosmetics",
+        "method" : {
+          "sources" : [
+            "Johanna Knox, A Forager's Treasury (2013), 'Glycerine extractions', 'Pomades', 'Your enfleurage frame' and 'Infused oils' (Wild Ways), pp. 263–268, whose variations name 'fennel leaves, flowers and seeds' (glycerine, p. 264; infused oils, p. 268) and 'fennel flowers' (enfleurage, p. 266) (owner's PDF, searched with a script), retrieved 17/12/2026 — restated",
+            "Tanya Anderson, Lovely Greens, '7 Ways to Make Infused Oil for Skin, Salves, and Soap' (03/12/2024), https://lovelygreens.com/herb-infused-oil-for-skincare-salves/, retrieved 02/12/2026 — general fresh-material settling step and botulism note; restated"
+          ],
+          "text" : "Fennel leaves, flowers and seeds can scent a glycerine extract or an infused oil, and the flowers a pomade. Glycerine extract: pick over the freshest plant material, cram it into a sterilised jar and add just enough glycerine to coat it well, stirring with a chopstick; it should be coated, not swimming. After 24 hours or more, strain it into a clean jar, add fresh fennel and coat it again; repeat until the extract is watery but strong-smelling, then strain it through several layers of muslin or a coffee filter, bottle it and keep it cool and dark. Infused oil: wash the fennel, leave it flat in a dry place for a few hours to wilt, crush or tear it, cram it into a jar and fill to the top with an odourless vegetable oil or good extra-virgin olive oil, keeping all the plant under the oil. Keep it tightly covered in a cool dark place for 1 to 3 days, strain through muslin, pressing gently, and recharge with fresh fennel for a stronger scent. As fresh plant material can carry water and botulism spores, let the strained oil settle overnight in a tall jar and pour it off, leaving the bottom 1 cm behind; bottle it and keep it in the fridge. Pomade (enfleurage): spread an odourless solid fat or butter such as mango butter or virgin coconut oil about 5 mm thick inside a closed frame or two matching shallow dishes, lay fennel flowers on it, close it and leave it in a cool place for 24 hours, then change the flowers daily, often ten times or more, until the fat smells strong enough."
+        },
+        "months" : [
+
+        ],
+        "parts" : {
+          "sources" : [
+            "Johanna Knox, A Forager's Treasury (2013), 'Glycerine extractions', 'Pomades', 'Your enfleurage frame' and 'Infused oils' (Wild Ways), pp. 263–268, whose variations name 'fennel leaves, flowers and seeds' (glycerine, p. 264; infused oils, p. 268) and 'fennel flowers' (enfleurage, p. 266) (owner's PDF, searched with a script), retrieved 17/12/2026 — restated"
+          ],
+          "text" : "Leaves, flowers and seeds."
+        },
+        "recipes" : [
+          {
+            "method" : "A general salve method for any infused oil; the page names no plant. Use the fennel oil made as above. For a standard salve, about 240 ml (1 cup) infused oil to 28 g (¼ cup) beeswax pastilles or shavings; use 3 parts oil to 1 of beeswax by volume for a firm balm, 4 for a standard salve and up to 5 for a soft one. A tablespoon or two of shea, cocoa or mango butter makes it creamier and a little softer. Put the oil, wax and any butter in the top of a double boiler, or a heatproof bowl over a pan, with enough water in the lower pan to touch its base, and heat, stirring now and then, until everything has melted. Leave it uncovered: condensation dripping in spoils the salve. Take it off the heat and pour it while hot into tins or jars, re-warming it if it starts to set. Leave it to cool and harden for several hours or overnight before putting the lids on. Makes just over 250 ml.",
+            "sourceURL" : "https://homesteadandchill.com/make-salve-or-balms-recipe-101/",
+            "title" : "Fennel balm"
+          }
+        ],
+        "warnings" : [
+          "Skin contact with the sap or essential oil is said to cause sensitivity to sunlight or a skin reaction in some people.",
+          "Plant bits left in an infused oil may encourage mould, so strain it well, bottle it and keep it in the fridge."
         ]
       }
     ],
