@@ -263,6 +263,7 @@ public enum SpeciesID: String, Codable, Sendable, Hashable, CaseIterable {
     case giantKnotweed = "giant-knotweed"
     case giantPuffball = "giant-puffball"
     case giantUmbrellaSedge = "giant-umbrella-sedge"
+    case gingidiaDecipiens = "gingidia-decipiens"
     case gingidiaGrisea = "gingidia-grisea"
     case goldenrod = "goldenrod"
     case gooseberry = "gooseberry"
