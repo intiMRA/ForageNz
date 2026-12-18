@@ -22,11 +22,21 @@ struct ListDetailView: View {
     private func content(for list: SpeciesListSnapshot) -> some View {
         let members = store.members(of: list)
         let results = filter.apply(to: members.species, currentMonth: store.currentMonth, index: store.searchIndex)
-        return ScrollView {
-            LazyVStack {
+        // A List rather than a scroll view: swipe actions only work on List rows. Its separators
+        // and background are off so the rows draw as the field guide's do.
+        return List {
+            Group {
                 OriginGuidance(origin: filter.origin)
                 SearchUnderstoodLine(search: filter.search(currentMonth: store.currentMonth))
-                GroupedSpeciesList(species: results)
+                GroupedSpeciesList(species: results) { species in
+                    SpeciesRowButton(species: species)
+                        .swipeActions {
+                            Button("Remove", systemImage: "trash", role: .destructive) {
+                                Task { await lists.remove(speciesIDRaw: species.id, fromList: list.id) }
+                            }
+                            .accessibilityIdentifier("removeFromList")
+                        }
+                }
 
                 if list.speciesIDsRaw.isEmpty {
                     ContentUnavailableView(
@@ -42,8 +52,12 @@ struct ListDetailView: View {
                     missingSection(members.missingIDsRaw, in: list)
                 }
             }
-            .padding(.horizontal, .medium)
+            .listRowInsets(Layout.cardListRowInsets)
+            .listRowSeparator(.hidden)
+            .listRowBackground(Color.clear)
         }
+        .listStyle(.plain)
+        .scrollContentBackground(.hidden)
         .navigationTitle(list.name)
         .sheet(isPresented: $showsSpeciesPicker) {
             SpeciesPickerView(title: "Add to \(list.name)", excluding: Set(members.species.compactMap(\.typedID))) { species in

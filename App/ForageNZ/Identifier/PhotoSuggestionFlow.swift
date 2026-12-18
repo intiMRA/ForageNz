@@ -35,6 +35,7 @@ struct PhotoSuggestionRequest: Identifiable {
 struct PhotoSuggestionFlow: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.speciesModels) private var factory
+    @Environment(\.addToMap) private var addToMap
 
     @State private var suggestions: PhotoSuggestionStore
     @State private var router = Router()
@@ -61,6 +62,13 @@ struct PhotoSuggestionFlow: View {
                 }
         }
         .environment(\.router, router)
+        // The map is behind this cover: close it first, or the placement starts out of sight.
+        .environment(\.addToMap, addToMap.map { addToMap in
+            AddToMapAction { species in
+                dismiss()
+                addToMap(species)
+            }
+        })
         .onDisappear { work?.cancel() }
     }
 

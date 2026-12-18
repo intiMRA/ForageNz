@@ -28,7 +28,12 @@ final class FindsMapViewModel {
     var centre = Coordinate(CLLocationCoordinate2D.newZealandCentre)
     var selectedFindID: FindSnapshot.ID?
     var showsSpeciesPicker = false
+    /// The search field and filter menu, shared by the map and the list.
+    var filter = SpeciesFilter()
     private(set) var isPlacing = false
+    /// The species chosen before the cross went up, from a species page's "Add to map": the
+    /// placement then saves it straight away instead of asking which species it was.
+    private(set) var placingSpecies: SpeciesID?
     private(set) var showsList = false
     /// The camera frames the finds once, the first time they load, and is the user's after that.
     private var hasFittedFinds = false
@@ -43,26 +48,50 @@ final class FindsMapViewModel {
         position = .region(MKCoordinateRegion(around: coordinate))
     }
 
-    func startPlacing() {
+    func startPlacing(_ species: SpeciesID? = nil) {
         showsList = false
         selectedFindID = nil
         isPlacing = true
+        placingSpecies = species
     }
 
     func cancelPlacing() {
         isPlacing = false
+        placingSpecies = nil
     }
 
     /// Placing happens on the map; leaving it ends the placement, or "+" would stay greyed
     /// out over a list with no cross to place.
     func toggleList() {
         showsList.toggle()
-        isPlacing = false
+        cancelPlacing()
     }
 
     func save(find: FindSnapshot) {
-        isPlacing = false
+        cancelPlacing()
         selectedFindID = find.id
+    }
+
+    /// Whether the search or a filter is narrowing the finds. Not while placing: the search
+    /// bar is hidden then, so narrowing would hide finds with nothing on screen to say why.
+    var isFiltering: Bool { !isPlacing && (filter.narrowsByFacet || !filter.query.isEmpty) }
+
+    /// The finds whose species match the search and filters. A find whose species has left the
+    /// guide has nothing to match, so it shows only while nothing is narrowing.
+    func visiblePins(
+        _ pins: [FindPinModel],
+        species: [ForageSpecies],
+        index: SpeciesSearch.Index,
+        currentMonth: ForageMonth
+    ) -> [FindPinModel] {
+        guard isFiltering else { return pins }
+        let matching = Set(filter.apply(to: species, currentMonth: currentMonth, index: index).compactMap(\.typedID))
+        return pins.filter { pin in pin.speciesID.map(matching.contains) ?? false }
+    }
+    
+    func hasSelected(coordinate: Coordinate) {
+        toggleList()
+        positionHasChanged(coordinate: coordinate)
     }
 }
 

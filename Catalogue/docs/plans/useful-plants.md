@@ -744,17 +744,17 @@ method source, and the report lists them under *Recipe required*.
 
 | Entry | Lead (from the scope questions) | Owner's answer |
 |---|---|---|
-| `grand-fir` | moth repellent: PFAF, the aromatic leaves are used as a moth repellent (no method given) | later |
-| `cow-parsley` | mosquito repellent (from the earlier lead): not on the PFAF Other Uses text re-read today; no source read give | later |
-| `atlas-cedar` | warning for the cosmetics use: the do-not-eat caution needs a handling warning but PFAF gives none ('Known Hazards: None known'); owner to supply one. | yes, once there is a recipe |
-| `japanese-cedar` | insect repellent and room scent: Aroma-Zone 'Japanese cedarwood essential oil', essential oil steam-distilled from the wood, repellent and diffused; page not re-read today, so source, part and method unconfirmed | yes, once there is a recipe |
-| `wild-fennel` | Knox 2013 pp. 262, 264, 266, 268 names fennel leaves, flowers and seeds for scent tinctures, glycerine extracts, flower pomades and infused oils: add as cosmetics (scent)? Not a lead for this entry. | later |
-| `scarlet-pimpernel` | Scarlet pimpernel is doNotEat; the cosmetics use rests on one PFAF line (Nepal) with the part given only as 'the squeezed plant'. Keep? | later |
-| `harakeke` | paper by lye cook: Plants For A Future 'Phormium tenax' (Other Uses): leaves scraped, soaked in water 2 hours, cooked 24 hours with lye, then beaten in a ball mill for 4 hours to make a cream paper. Fibre kind (paper), but the page gives no lye handling advice, so the rule that a lye method needs a source-stated warning cannot be met. Owner to decide whether to add it with a warning of their own. | yes, once there is a recipe |
-| `douglas-fir` | insecticide: PFAF 'The plant has insecticidal properties', no part or method given, so nothing to put to the owner beyond the note | later |
-| `red-raspberry` | lye warning in the raspberry paper use has no source (PFAF gives none); please supply a sourced caution or drop the use | later |
-| `yew` | insecticide: Plants For A Future 'Taxus baccata' (Other Uses: 'A decoction of the leaves is used as an insecticide'), https://pfaf.org/user/Plant.aspx?LatinName=Taxus+baccata — part leaves, method decoction, no quantities; yew is poisonous in every part but the aril flesh | later |
-| `nasturtium` | insecticide/pest spray: Plants For A Future 'Tropaeolum majus' (Other Uses: 'An insecticide can be made from an infusion of leaves and soap flakes'), https://pfaf.org/user/Plant.aspx?LatinName=Tropaeolum+majus — part leaves, method infusion with soap flakes, no quantities; the Goodness is… flower-and-leaf spray lead was not reachable | later |
+
+- 17/12/2026, owner ('The "Recipe required" table … find onem'): every row settled and removed.
+  **Written:** wild fennel cosmetics (Knox's glycerine extract, infused oil and pomade, whose variation lists name fennel; balm card);
+  nasturtium craft (garden aphid spray: Herbal Academy, Epic Gardening, Country Farm Lifestyles, with PFAF); harakeke paper (Birgit
+  Moffatt and Carol Fagan's soda-ash method and PFAF's lye method, with the catalogue's washing-soda and lye warnings); red raspberry
+  paper (PFAF, Bell 1988, with the lye warning). **Already settled:** Atlas cedar — both uses already carry a handling warning; a
+  supplier's safety sheet (Oshadhi, H317) classes the oil as a skin sensitiser but others disagree, so nothing stronger was added.
+  **Dropped, use named but no method on any page naming the species:** grand fir moth repellent (PFAF and copies), cow parsley
+  mosquito repellent (Woodland Trust and Wakefield Museums, one line each), Douglas fir insecticide (PFAF), yew insecticide (PFAF;
+  highly poisonous), Japanese cedar repellent and room scent (Aroma-Zone is an essential-oil shop page; PFAF's incense line has no method).
+  **Scarlet pimpernel:** no second source beyond PFAF's line from Manandhar (copies only); its existing one-line cosmetics use is left as shipped.
 
 ## Decisions (owner, 26/11/2026)
 
@@ -1145,6 +1145,11 @@ Owner 03/12/2026: 'get everything that was previousely shipped ready to ship and
 - Sweet chestnut cordage — only a one-sentence forum method (Bushcraft UK, lannyman8: 'chestnut' inner bark boiled in lye, split, twisted; no amounts, species inferred); Pure Bushcraft says sweet chestnut bark is not a good cordage material. Not written (lye would also need its handling warning and a real method).
 - Kōwhai flower dye — none beyond Birgit Moffatt; Ali Brown, Te Mara Reo, Zealandia and the NZ Journal of Forestry Science kōwhai review name flowers (and bark, Tipa 2004) without a method.
 
+**Held-leads check 17/12/2026 (owner: 'chech 2, 3, and 4 drop any that you cannot find sources for'):**
+- Chickweed lip balm — **written** as a recipe on chickweed: second source Alternative Knitting (names Stellaria media; 85 g oil to 15 g beeswax) with Melbourne Foraging Collective.
+- Dropped, no second page with a method naming the species: European plum leaf bath (The Fox and the Knight says 'European plum tree', Fran Rushworth only 'plum trees'; no mordant on the first and the colours disagree), French lavender bundles (Chestnut Herbs' method names only Lavandula spp. and L. angustifolia), sweet chestnut cordage (Jack Raven only; Pure Bushcraft calls it a poor cordage bark), tree-of-heaven paper (Hand Papermaking names it but gives no method), kōwhai flower dye (Birgit Moffatt only, no amounts, species not named).
+- CSV-round leads: pukatea (museum objects only), viper's bugloss (PFAF 'A red dye is obtained from the root', no method) and whauwhaupaku (khaki dye from ripe berries with alum, one unsourced club page, no amounts) dropped and their rows removed; comfrey (`common-comfrey`, dye: Knox's comfrey method with the iron colours from Elka Textiles, which names Symphytum officinale; do not eat, card both ways with foxglove) and feverfew (`feverfew`, PFAF insecticide spray) built and shipped 17/12/2026.
+
 ## Uses sweep (03/12/2026)
 
 Owner 03/12/2026: 'do another sweep and see if you can find any interesting/useful uses for any of the species in the catalogue'. 282 entries with no use and no at-risk flag split into eight triage batches. The session's web-search budget ran out almost at once, so only batch 1 (fungi) and a few batch 2 species were searched; batches 2–8 need re-running. **Written:** common inkcap ink (Mungo Says Bah; The Mushroom Diary). **Leads found (one source or hint):**
@@ -1202,33 +1207,14 @@ species whose pages name no in-scope use (*Agapanthus praecox*, *Alnus cordata*,
 
 | Species | Use leads (kind) | NZTCS note | Where it was seen |
 |---|---|---|---|
-| Aka Kiore (*Metrosideros perforata*) | NRW fields: domestic — Aka toki - thin strong stem of this climbing plant used for lashing handles for some adzes (toki). Selected, trimmed, steamed in hangi until | — | https://rauropiwhakaoranga.landcareresearch.co.nz/names/bf4ad4b2-c3f5-455f-bed1-e96cd6fc6d23 |
-| Akeake (*Dodonaea viscosa*) | PFAF Other uses names: dye, fibre NRW fields: domestic — Used as hardwood for war implements, carved walking staves (Taylor 1855; Colenso 1868a, 1868b; Best 1907) The heaviest of New Zealand woods.; pastime — Possibly the "Olearia" termed ramarama by Tūhoe, and used for making certain toys, such as tops and kororohu. Thought to make more sound tha | — | https://pfaf.org/user/Plant.aspx?LatinName=Dodonaea+viscosa ; https://rauropiwhakaoranga.landcareresearch.co.nz/names/f9766d6d-2062-44d6-bec4-be0771e5ac46 |
-| Black Wattle (*Acacia mearnsii*) | PFAF Other uses names: dye, fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Acacia+mearnsii |
 | Common Comfrey (*Symphytum officinale*) | PFAF Other uses names: fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Symphytum+officinale |
-| Coreopsis (*Coreopsis tinctoria*) | PFAF Other uses names: dye, fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Coreopsis+tinctoria |
-| Crack Willow (*Salix fragilis*) | PFAF Other uses names: dye, fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Salix+fragilis |
 | English Ivy (*Hedera helix*) | PFAF Other uses names: dye, cosmetics | — | https://pfaf.org/user/Plant.aspx?LatinName=Hedera+helix |
 | Feverfew (*Tanacetum parthenium*) | PFAF Other uses names: fibre, cosmetics, craft | — | https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+parthenium |
-| Giant Reed (*Arundo donax*) | PFAF Other uses names: dye, fibre, craft | — | https://pfaf.org/user/Plant.aspx?LatinName=Arundo+donax |
-| Kuta / Kutakuta (*Eleocharis sphacelata*) | NRW fields: fibre — Used for plaiting mats, kete, hats, some garments. Potae taua - mourning caps or fillets (without a crown). Worn by widows in former times. ; domestic — Coarse floor mats made (Best 1898); pastime — In Wairarapa, kites framework sometimes covered with kuta leaves ( Best 1925) | — | https://rauropiwhakaoranga.landcareresearch.co.nz/names/59a64e3a-e7f6-421c-8412-eeba12c728cc |
-| Manatu (*Plagianthus regius*) | PFAF Other uses names: fibre NRW fields: fibre — Twigs manufactured into paper in England (Kirk 1889) "The bark, which is thick and fibrous, might be employed in the manufacture of ropes or; domestic — Tough bark used for tying (Kirk 1889). Remarkably tough branches "... may be used like packing twine in tying; and I have found them very se | (subsp. chathamicus: At Risk) | https://pfaf.org/user/Plant.aspx?LatinName=Plagianthus+regius ; https://rauropiwhakaoranga.landcareresearch.co.nz/names/f0a81e1e-beb1-4b6a-a6ff-6e6a76bee594 |
-| Mangemange (*Lygodium articulatum*) | NRW fields: domestic — Bundles of mangemange tied round sack used for soaking fermenting corn to stop sack"s deterioration. Especially if corn left in water for lo; pastime — Possibly used for lashing on a tōrino (flute) (Best 1925) | — | https://rauropiwhakaoranga.landcareresearch.co.nz/names/06732dae-dcaf-4409-af2a-427d69e917b3 |
-| Mauritius Hemp (*Furcraea foetida*) | PFAF Other uses names: fibre, cosmetics | — | https://pfaf.org/user/Plant.aspx?LatinName=Furcraea+foetida |
-| Neinei (*Dracophyllum latifolium*) | NRW fields: fibre — Northern tribes made a few superior articles of apparel from the leaves (Colenso 1868a, 1868b; Best 1907); domestic — Channelled stems made valued walking-sticks (Colenso 1868a, 1868b; Best 1907); pastime — Best 1925 describes a modern flute probably made of neinei. Mair, (ibid) says kōauau sometimes made from neinei. Also see Best 1907. | — | https://rauropiwhakaoranga.landcareresearch.co.nz/names/ff83158d-aab9-4265-beaf-186e636302f2 |
-| New Zealand Linen Flax (*Linum monogynum*) | PFAF Other uses names: fibre | (var. chathamicum: Threatened) | https://pfaf.org/user/Plant.aspx?LatinName=Linum+monogynum |
-| Old Man's Beard (*Clematis vitalba*) | PFAF Other uses names: fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Clematis+vitalba |
 | Osier / Basket Willow (*Salix viminalis*) | PFAF Other uses names: dye, fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Salix+viminalis |
 | Pampas Grass (*Cortaderia selloana*) | PFAF Other uses names: fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Cortaderia+selloana |
-| Periwinkle (*Vinca major*) | PFAF Other uses names: fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Vinca+major |
-| Pokaka (*Elaeocarpus hookerianus*) | PFAF Other uses names: dye NRW fields: dyes — Used, like hīnau, as mordant to make black dye. Process described in Best 1898. (See also White, from ms. in Dominion Museum, quoted in Asto; domestic — "The women put [pikao] in a waka.. in which kiripokaka (pokaka bark) was steeping. This was to soften the pikao for pleating (whatu)." (Beat | — | https://pfaf.org/user/Plant.aspx?LatinName=Elaeocarpus+hookerianus ; https://rauropiwhakaoranga.landcareresearch.co.nz/names/e72ab591-d4ab-4501-b73e-5d538bdc97bb |
-| Pukatea (*Laurelia novae-zelandiae*) | NRW fields: domestic — Wallace 1989 found 3 bowls, 2 mauls, an eel club and a hoto made of pukatea among museum artefacts he tested. Pukatea is a very light wood.  | — | https://rauropiwhakaoranga.landcareresearch.co.nz/names/09dcad2f-3ee8-41e3-8a57-cca22c0fe9c8 |
-| Rice-paper Plant (*Tetrapanax papyrifer*) | PFAF Other uses names: fibre | — | https://pfaf.org/user/Plant.aspx?LatinName=Tetrapanax+papyrifer |
 | Tansy (*Tanacetum vulgare*) | PFAF Other uses names: dye, cosmetics, craft | — | https://pfaf.org/user/Plant.aspx?LatinName=Tanacetum+vulgare |
-| Taramea (*Aciphylla squarrosa*) | PFAF Other uses names: cosmetics | (var. squarrosa: At Risk) | https://pfaf.org/user/Plant.aspx?LatinName=Aciphylla+squarrosa |
-| Tikumu (*Celmisia spectabilis*) | NRW fields: fibre — Some tribes seem to have used leaf to make rough capes (Best 1907).; domestic — The downy undersurface of the leaf used by females to ornament their hair (Kirk, in Taylor 1870; Colenso 1868a, 1881b) | (subsp. lanceolata: At Risk) | https://rauropiwhakaoranga.landcareresearch.co.nz/names/32f4af7f-eaa0-48fb-b6fd-59906557de59 |
-| Viper's Bugloss (*Echium vulgare*) | PFAF Other uses names: dye | — | https://pfaf.org/user/Plant.aspx?LatinName=Echium+vulgare |
 | Weld (*Reseda luteola*) | PFAF Other uses names: dye | — | https://pfaf.org/user/Plant.aspx?LatinName=Reseda+luteola |
-| Whau (*Entelea arborescens*) | NRW fields: fibre — A Tahitian with Nicholson's party said the tree was common in Tahiti and used for cloth manufacture (Mistaken for Broussonetia - Ed. ); dyes — Bark and wood used as a dye ( Reed and Brett's 1874); pastime — Best 1925: Pieces of wood used in stick games (White quoted) Used for darts (teka). Poi occasionally made from light wood, either houama or  | — | https://rauropiwhakaoranga.landcareresearch.co.nz/names/c185b6cc-1553-487f-91a5-01d6095e762b |
-| Whauwhaupaku (*Pseudopanax arboreus*) | NRW fields: dyes — Khaki dye (Wall, Cranwell 1943); domestic — The gum, pia houhou, used in join of water vessel to prevent leakage (Best 1927). Bark sometimes used to make small water vessels ( Best 190; pastime — Waiapu natives say that wood used for fashioning a flute taken from a tree growing in an exposed condition ( Best 1925) | — | https://rauropiwhakaoranga.landcareresearch.co.nz/names/e394f651-c7cb-44ce-b187-915941580b3c |
-| Wild Teasel (*Dipsacus fullonum*) | PFAF Other uses names: dye, fibre, craft | — | https://pfaf.org/user/Plant.aspx?LatinName=Dipsacus+fullonum |
+
+- 17/12/2026: osier (*Salix viminalis*) built and shipped as `basket-willow` (basketry; PFAF's dye lead names no method and is not written) and pampas grass (*Cortaderia selloana*) as `common-pampas-grass` (paper), on the owner's word ('Pampas grass write, Osier write'); see docs/plans/new-species.md.
+- 17/12/2026, owner ('yeah remove anything that we wont add'): lead rows removed for species declined or cut in the candidates round (docs/plans/new-species.md, 17/12/2026): *Metrosideros perforata*, *Dodonaea viscosa*, *Acacia mearnsii*, *Coreopsis tinctoria*, *Salix fragilis*, *Arundo donax*, *Eleocharis sphacelata*, *Plagianthus regius*, *Furcraea foetida*, *Dracophyllum latifolium*, *Linum monogynum*, *Clematis vitalba*, *Vinca major*, *Elaeocarpus hookerianus*, *Tetrapanax papyrifer*, *Celmisia spectabilis*, *Entelea arborescens*, *Dipsacus fullonum*.
+- 17/12/2026, same instruction: mangemange (*Lygodium articulatum*, trap-making) and taramea (*Aciphylla squarrosa*, at risk) removed — both left out on the owner's word, 11/12/2026.

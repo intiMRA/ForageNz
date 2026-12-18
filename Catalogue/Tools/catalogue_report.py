@@ -206,6 +206,19 @@ DECLINED = {
         "probably a parasite of other fungi (Cooper), not a beech partner": [
             ("chalciporus-aurantiacus", "silver-beech"), ("chalciporus-aurantiacus", "hard-beech")
         ],
+        # GloBI refresh 17/12/2026 (owner 17/12/2026: 'chech 2, 3, and 4 drop any that you cannot find sources for').
+        "no NZ record naming this tree (Biota: New Zealand hosts are pines, kanuka and pin oak)": [
+            ("rufous-milkcap", "silver-beech"), ("rufous-milkcap", "douglas-fir")
+        ],
+        "a generalist on dead wood (Biota: about 30 New Zealand hosts), not tied to one tree (owner scope 16/11/2026)": [
+            ("wood-ear", "loquat")
+        ],
+        "a lichen on bark, not a root, parasite or dead-wood partner; one GloBI row (no honest kind, decline)": [
+            ("black-sheet-lichen", "totara"), ("black-sheet-lichen", "pohutukawa")
+        ],
+        "an epiphyte or climber on the plant, not a root, parasite or dead-wood partner; one GloBI row (no honest kind, decline)": [
+            ("hounds-tongue-fern", "nikau"), ("kahakaha", "rimu"), ("barberry", "large-leaved-muehlenbeckia")
+        ],
     }.items()
     for pair in pairs
 }
@@ -215,6 +228,15 @@ DECLINED_HOSTS = {
     ("shaggy-inkcap", "Dittrichia graveolens"): "an untraced root-partner record for a decomposer (owner 24/11/2026: decline)",
     ("shaggy-inkcap", "Lolium perenne"): "a GloBI host row with no study for a grassland decomposer; no honest partnership kind (owner 24/11/2026: skip)",
     ("birch-bolete", "Avenella flexuosa subsp. flexuosa"): "a grass is not a bolete root partner; GloBI row with no study, no Biota record (owner 24/11/2026: skip)",
+    ("fairy-ring-champignon", "Agrostis capillaris"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("fairy-ring-champignon", "Lolium perenne"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("field-mushroom", "Agrostis capillaris"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("field-mushroom", "Lolium perenne"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("giant-puffball", "Agrostis capillaris"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("giant-puffball", "Lolium perenne"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("horse-mushroom", "Agrostis capillaris"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("horse-mushroom", "Lolium perenne"): "a grassland decomposer on a pasture grass; no root, parasite or dead-wood kind fits (17/12/2026, as shaggy inkcap's Lolium row)",
+    ("wood-ear", "Melicytus ramiflorus ramiflorus"): "a generalist on dead wood (Biota: about 30 New Zealand hosts), and māhoe was left out on the owner's word (11/12/2026)",
 }
 # Fungi declined with every tree, and why.
 DECLINED_WITH_TREES = {"peppery-bolete": "treated as a parasite of fly agaric, not a tree partner"}

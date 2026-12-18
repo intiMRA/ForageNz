@@ -101,6 +101,10 @@ extension CautionLevel {
         }
     }
 
+    /// The untinted slab: what a harmless row sits on, and a card with no species behind it
+    /// (a find whose species has left the guide).
+    static let plainRowBackground: CardFill = .tint(Color(.rowCardBackground))
+
     /// The slab a list row sits on. Only the two cases the reader may not take colour it —
     /// if every row were tinted, the tint would stop meaning anything.
     ///
@@ -109,7 +113,7 @@ extension CautionLevel {
     var rowBackground: CardFill {
         switch self {
         case .straightforward, .careRequired, .notFood:
-            return .tint(Color(.rowCardBackground))
+            return Self.plainRowBackground
         case .doNotEat:
             return .tint(Color(.riskDeadlyBackground))
         // The only case with no drawn background, because it is the only ramp. The card role's
