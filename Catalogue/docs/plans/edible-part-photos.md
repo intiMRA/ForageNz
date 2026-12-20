@@ -1,145 +1,202 @@
-# Plan: show the edible part in a photo
+# Plan: show the part you use in a photo
 
-**Status:** planned, not started. Written 26/11/2026 at the owner's request; decisions settled
-the same day (see *Decisions*). **Built after `useful-plants.md`, and only when the owner
-explicitly says to build it.
+**Status:** planned, not started. First written 26/11/2026; rewritten 17/12/2026 at the owner's request
+("make a solid plan for the plant parts do not implement though") against the catalogue as it is now
+(728 entries, 2,954 photos, App/ + Catalogue/ split, uses with their own parts, the Before you eat
+checklist, the full-screen photo viewer). **Nothing is built until the owner says to build it**, and
+the design (step 3) needs his go before it ships.
 
 ## Goal
 
-The Edible parts section is text only: "Young stems, no thicker than about 1.5 cm… also the leafy
-side stalks, the flowering heads, the black seeds, and the root, cooked." A forager reading that on
-a hillside has to map each phrase onto the plant in front of them. The page should *show* it:
+Edible parts and each use's parts are text only: "Young stems, no thicker than about 1.5 cm… also the
+leafy side stalks, the flowering heads, the black seeds, and the root, cooked." A forager on a hillside
+has to map each phrase onto the plant in front of them. The page should *show* it:
 
-1. **Part photos** — a photo is tagged with the edible part it shows, and the Edible parts section
-   carries a strip of those photos, each labelled with the part ("Young stems", "Flowering heads").
-2. **Marked photos** — on top of that, the part can be circled on the photo, so a photo of a whole
-   plant can still point at the one bit you pick.
+1. **Part photos** — a photo is tagged with the part it shows, and the Edible parts section (and each
+   Other use's parts) carries a strip of those photos, each labelled with the part.
+2. **Marked photos** — on top of that, an ellipse can point at the part on a photo of the whole plant.
 
-Part photos are cheap and come first; marks build on them.
+Part photos come first and may turn out to be enough (decision 2). Marks build on them.
+
+## Where things stand (survey, 17/12/2026)
+
+- **Entries that can carry an edible-part mark:** 576 (496 care required, 80 straightforward), with
+  2,326 photos; every one has at least one photo. Not eligible for food marks: 123 do not eat, 5
+  psychoactive, 24 not food (these can still carry *use* marks, below).
+- **Captions already naming a part** (food entries): flower 641, leaves/leaf 772, fruit 223, stem 141,
+  cap 78, shoot 66, seed 65, berries 46, gills 36, frond 32, pod 9, nut 8, bulb 7, root 5, tuber 1.
+  412 of the 576 food entries have at least one photo whose caption shares a part word with the
+  Edible parts text — the cheap first pass. Roots, tubers, young shoots, pods and seeds are badly
+  under-photographed.
+- **Uses:** 232 entries carry 413 uses, each with its own `parts` text (e.g. harakeke leaves for muka).
+- **Licences:** CC BY 2,064, CC BY-NC 492, CC0 393, public domain 3 (NZPCN, deo-ringaal), **CC BY-SA 2**
+  (burdock). No ND.
+- **App:** `SpeciesDetailView` draws Edible parts as a `textSection`; photos live in
+  `Components/SpeciesPhotoStrip.swift` (horizontal strip, caption + credit under each) and its
+  `FullScreenPhotoViewer` (zoomable pager, presented through UIKit so the page shows through on
+  dismiss). Images decode through `BundledPhoto` and its cache.
+- **Model:** `SpeciesPhoto` (fileName, caption, credit, sourceURL) exists **twice** — in
+  `Catalogue/Model/` and `App/ForageNZ/Catalogue/Model/` — because the two folders share no files; both
+  copies change together, and `catalogue-tool --export` writes only data.
+- **Editor:** photos are managed in `CatalogueEditor/PhotoSectionView.swift` (rows, staging, import).
 
 ## ⚠️ Why this is a safety surface
 
-A circle on a photo says "eat this bit" more loudly than any sentence on the page. A wrong one is
-worse than none: a circle on unripe fruit, on the raw root of a plant that is only safe cooked, or
-on the leaves of a plant whose leaves are poisonous will be believed. So the same rules apply as
-for any edibility text (README; memory: edibility states, not reports):
+A circle on a photo says "eat this bit" more loudly than any sentence. A wrong one is worse than none:
+a circle on unripe fruit, on the raw root of a plant only safe cooked, or on the leaves of a plant whose
+leaves are poisonous will be believed. Rules (README; memories: edibility states not reports, checklist
+rules, months = harvest window):
 
-- **A mark only shows what the Edible parts text already says.** Its label is a part named in
-  `edibleParts.text`, in those words, with the text's qualifier where there is one ("Root —
-  cooked", "Berries — ripe, seeds removed"). No mark adds a part, a stage or a preparation the text
-  does not carry; if the text needs changing, change the text (with a source) first.
-- **No edible marks on "Do not eat" or "Psychoactive" entries** (126 of 500 today). Blocking rule.
-- **The stage in the photo must match the stage that is eaten.** Unripe fruit, flowered-out woody
-  stems or old fronds do not get the mark, even if they are the right organ. The harvest window
-  (`months`, owner 12/10) already dates the collected part; a photo outside it is not used.
-- **Only photos of the right species.** iNaturalist research grade, NZPCN, or the owner's own —
-  the photos already shipped meet this. A photo whose identification is in any doubt is not marked.
-- **Verified by the owner, every one.** Claude proposes; nothing ships until the owner has
-  confirmed it in the editor (owner, 26/11). See *Decisions*.
-- **A mark is not an identification.** The Edible parts strip sits below Identification and the
-  lookalike cards, and on any entry with a lookalike card the strip carries one line: "Check the
-  identification and lookalikes first."
+1. **A mark only shows what the page already says.** Its `part` is a phrase from the text it belongs to
+   — `edibleParts.text` for food, that use's `parts.text` for a use — in the text's own words, with the
+   text's qualifier where there is one ("Root — cooked", "Berries — ripe"). No mark adds a part, stage
+   or preparation. If the text is wrong, fix the text (with a source) first.
+2. **No food marks on do-not-eat, psychoactive or not-food entries.** Use marks are allowed on them,
+   only against a use's parts text, and drawn and labelled as that use ("Dye: leaves"), never as food.
+3. **The stage must match.** Unripe fruit, flowered-out woody stems, old fronds or mature puffballs do
+   not get a food mark even if the organ is right. Proposals carry the photo's observation month; one
+   outside the entry's `months` window is flagged for a closer look (report, not blocking — a photo
+   can be correct out of season, e.g. leaves).
+4. **Right species only.** The shipped photos already meet this (research grade, NZPCN, owner's own).
+   A photo whose identification is in any doubt is not marked.
+5. **The owner verifies every tag and mark.** Claude and the scripts only propose; the editor's
+   Confirm is the only thing that makes a mark live (owner, 26/11).
+6. **A mark is not an identification.** On any entry with a lookalike card the strip carries one line:
+   "Check How to find it and Lookalikes first."
+7. **Licences.** Marks are drawn at run time over the untouched file. Allowed on CC0, CC BY, CC BY-NC
+   and public domain, with the credit gaining "part marked by ForageNZ" (CC BY's "indicate if changes
+   were made"). **Not allowed on CC BY-SA or ND** (share-alike on an annotated rendering is unclear;
+   the two burdock frames stay unmarked). Validation enforces this.
 
-## Model
-
-`SpeciesPhoto` gains an optional list of marks:
+## Model (both copies)
 
 ```swift
-public struct PhotoMark: Codable, Sendable, Hashable {
-    /// The edible part this photo shows, in the words of `edibleParts.text`.
+public nonisolated struct PhotoMark: Codable, Sendable, Hashable {
+    /// Which text the label comes from: food (`edibleParts`) or one of the entry's uses.
+    public enum Scope: Codable, Sendable, Hashable { case food, use(UseKind) }
+    public let scope: Scope
+    /// The part this photo shows, in the words of that text (folded match, see Validation).
     public let part: String
-    /// Ellipse around the part, in unit coordinates of the image (0…1, origin top-left).
-    /// nil = the whole photo shows the part (a part photo, step 1).
+    /// Ellipse around the part in unit image coordinates (0…1, origin top-left); nil = the whole photo
+    /// shows the part (a part photo).
     public let region: UnitRect?
-    /// The use this mark belongs to (food, fibre, dye…), from `useful-plants.md`.
-    public let use: UseKind
-    /// false until the owner confirms it in the editor; Claude's proposals land as false.
+    /// false until the owner confirms it in the editor; every proposal lands as false.
     public let reviewed: Bool
 }
+// SpeciesPhoto gains: public let marks: [PhotoMark]   (decodeIfPresent, omitted from JSON when empty)
 ```
 
-- `marks` is omitted from the JSON when empty (`decodeIfPresent`), so the 2,044 existing photos
-  keep their bytes; the `swiftjson.py` dumper must keep that true.
-- **Drawn at run time, never burned into the HEIC.** The file stays the photographer's image; the
-  app strokes the ellipse over it. That keeps one file per photo (no second marked copy in the
-  bundle), lets the mark be edited without re-encoding, and keeps the licence simple: every shipped
-  photo is CC0, CC BY or CC BY-NC (no ND, no SA today), which all allow adaptation with attribution,
-  and the credit line on a marked photo adds "edible part marked by ForageNZ" as CC BY's
-  "indicate if changes were made" asks. A future ND photo must not be marked (validation).
-- Marks are part of the photo, so they follow it if it is reordered or re-captioned.
+- **Unreviewed marks never ship, and never block.** The old plan made `reviewed: false` on a shipped
+  entry a blocker — with hundreds of proposals sitting in species.json that would block every export.
+  Instead `catalogue-tool --export` drops unreviewed marks from the app copy, and the report counts
+  them as the review queue. Validation still blocks an *unreviewed mark in the app copy* (a test, so an
+  export bug can't leak one).
+- Existing photos keep their bytes: `marks` is omitted when empty, and the JSON writer round-trip test
+  (`sources.dump_catalogue` / the Swift normaliser) must stay byte-identical for unmarked photos.
+- Marks belong to the photo, so they follow reordering and re-captioning; deleting a photo deletes them.
 
-## Validation (`SpeciesValidation`)
+## Validation (`SpeciesValidation`, both targets)
 
 Blocking:
+- a food mark on a doNotEat, psychoactive or notFood entry;
+- a use mark whose `UseKind` the entry has no use for;
+- a `part` not found in its text after folding (case, macrons, hyphens, plural "-s/-es", the same
+  folding as search);
+- a region outside 0…1, with zero size, or covering more than ~90% of the photo (use "whole photo");
+- a mark on a CC BY-SA, ND or unknown-licence photo;
+- (app copy only) any mark with `reviewed: false`.
 
-- a mark on a `doNotEat` or `psychoactive` entry;
-- a mark whose `part` does not appear in `edibleParts.text` (folded for case, macrons and hyphens,
-  the same folding as search);
-- a region outside 0…1 or with zero size;
-- a mark on a photo whose credit is ND.
-- a mark with `reviewed: false` on a non-draft entry.
+Report only (`catalogue_report.py`, new "Part photos" section):
+- review queue: proposals per group, waiting for the owner;
+- parts named in a text with no reviewed photo — the to-do list for staging;
+- proposals whose photo month falls outside the entry's harvest window;
+- the same part marked on several photos of one entry (fine, worth a look).
 
-Report only (`catalogue_report.py` gains an "Edible part photos" column):
+## App (design needs the owner's go before it ships)
 
-- edible parts named in the text with no photo showing them — the to-do list for staging;
-- an entry with marks on more than one photo for the same part (fine, but worth a look).
-
-## App
-
-- **Edible parts section:** a horizontal strip under the text, reusing the detail photo strip and
-  the 64 MB decode cache (`7a778c8`). Each tile shows the photo, its marks, and the part label as a
-  caption chip. Tapping opens the photo larger with the mark.
-- **Mark style:** a 3 pt ellipse stroke in a fixed accent with a dark halo so it reads on pale
-  flowers and dark leaves alike, light and dark mode. No fill — the part must stay visible.
-- **Main photo strip:** shows the marks too (owner, 26/11), with the same style and label chip, so
-  a marked photo looks the same wherever it appears.
-- **VoiceOver:** "Photo, edible part marked: young stems." The label is the accessibility text.
-- **Non-food uses:** this is built after `useful-plants.md`, so `PhotoMark` carries the use it
-  belongs to (food, fibre, dye…) from the start, and a harakeke photo can mark the leaf used for
-  weaving the same way. Validation then checks the label against that use's part text rather than
-  only `edibleParts.text`.
+- **Edible parts section:** a horizontal strip under the text, built from `SpeciesPhotoStrip`'s card
+  (same size tokens from `Layout`, same caption/credit, same `BundledPhoto` cache), filtered to photos
+  with a reviewed food mark. The label chip shows the part ("Young stems"). Tapping opens
+  `FullScreenPhotoViewer` on that photo, with the mark drawn.
+- **Other uses:** each use with marked photos gets the same strip under its Parts line.
+- **Mark drawing:** a SwiftUI `Canvas`/`Shape` overlay (not baked into pixels): a 3 pt ellipse stroke in
+  a design-library accent with a dark halo so it reads on pale flowers and dark leaves in light and dark
+  mode; no fill. In the full-screen viewer the overlay must zoom and pan with the image (it sits inside
+  the zoomed content, not over the scroll view).
+- **Main photo strip:** shows marks too (owner 26/11) with the same overlay and chip, so a marked photo
+  looks the same everywhere.
+- **Accessibility:** VoiceOver reads "Photo, part shown: young stems" (food) or "Photo, dye: leaves"
+  (use); the chip text is the label. Dynamic Type for the chip.
+- **SwiftUI only** for the new views (memory: SwiftUI over UIKit); view state in the existing view model.
+- **Before you eat:** no change in this plan. A later option is a "see the part" thumbnail next to an
+  identify check — not proposed here.
 
 ## Editor (CatalogueEditor)
 
-- Photos tab: select a photo, **Mark edible part**, drag an ellipse, pick the part from a menu of
-  phrases taken from the entry's Edible parts text (free text allowed but validated as above).
-  "Whole photo" makes a part photo with no region.
-- The Safety tab's blocking list shows mark failures with the other edibility blockers.
+- In `PhotoSectionView`, each photo row gets **Tag part**: a menu of phrases taken from the entry's
+  Edible parts text and each use's parts text (split on commas, "and", semicolons), plus free text
+  validated as above. "Whole photo" creates a part photo with no region.
+- **Mark** opens the photo larger; drag to draw the ellipse, drag handles to adjust.
+- A **review mode** lists the entry's unreviewed proposals one at a time with Confirm / Edit / Reject;
+  Confirm is the only thing that sets `reviewed: true`. A group filter makes group-by-group review easy.
+- Mark blockers show in the Safety tab with the other edibility blockers.
 
-## Content work
+## Content work (after the code ships)
 
-1. **Survey.** Script lists, per non-blocked entry, the parts named in Edible parts and the
-   photos whose captions suggest them ("Ripe fruit", "Flower head", "Leafy shoots"…). Caption
-   matching is a suggestion list for review, not a tag — nothing is written by the script.
-2. **Part tags.** Group by group (memory: group-by-group review), confirm or reject each
-   suggestion. Many entries already have the photo: captions today include Ripe fruit (9),
-   Berries (6+), Flower/Flowers (90), Leaves/Leaf (114), Seeds (6), Leafy shoots (3).
-3. **Missing parts.** Roots, young shoots and seeds are under-photographed. Stage them through
-   the existing iNaturalist pipeline (research grade, open licence, captions per memory: photo
-   caption style); never `--write` after review (memory: photo tool refetches). Owner photo
-   curation stands — removed photos are not re-added for this.
-4. **Marks.** Only where a part photo shows more than the part, or the part is small in frame.
+1. **Caption survey script** (`Tools/part_photo_survey.py`): for each eligible entry, split the Edible
+   parts and use parts text into phrases and propose a *whole-photo tag* where a caption names the
+   part in the text's own words ("Ripe fruit" ↔ "ripe fruit"). Writes proposals with `reviewed: false`;
+   no image is looked at. Expected yield: tags on roughly 400 entries.
+2. **Owner review, group by group** (memory: group-by-group review) in the editor's review mode —
+   confirm, edit or reject each tag. Nothing ships unconfirmed.
+3. **Missing parts:** for parts with no photo (roots, tubers, young shoots, pods, seeds), stage frames
+   through `Tools/fetch_catalogue_photos.py` (research grade, CC0/CC BY; never `--write` after review;
+   captions in house style). Owner photo curation stands: removed photos are not re-added for this.
+4. **Ellipses (only if decision 2 says so):** Claude views each part photo where the part is small or
+   shares the frame with inedible parts, and proposes a region; the owner confirms each one. No cheaper
+   route is as accurate, so this is the expensive step and is done last, group by group.
 
 ## Tests
 
-- `SpeciesValidationTests`: each blocking rule above, plus a valid mark passing.
-- `CatalogueTests`: every shipped mark passes validation; JSON round-trip leaves unmarked photos'
-  bytes unchanged.
-- A snapshot or UI test of the Edible parts strip with one marked and one whole-photo tile.
-- Targeted runs only while building; the full suite before push (memory: test scope).
+- `SpeciesValidationTests` (catalogue package): each blocking rule, plus a valid food mark, a valid use
+  mark on a do-not-eat entry, and a whole-photo tag.
+- Export test: unreviewed marks are dropped from the app copy; reviewed ones survive byte-for-byte.
+- JSON round-trip: unmarked photos' bytes unchanged in both copies.
+- App `CatalogueTests`: every shipped mark passes validation and none is unreviewed.
+- A UI test of the Edible parts strip (one whole-photo tile, one marked tile) and of the overlay in the
+  full-screen viewer; design-reviewer gate on the views.
+- Targeted runs while building; the full suite before push (memory: test scope).
 
-## Decisions (owner, 26/11/2026)
+## Build order and size
 
-1. **Claude proposes, the owner verifies every mark and tag.** Each proposal carries
-   `reviewed: false` in the JSON; validation blocks shipping an unreviewed mark, and the editor's
-   confirm button is the only thing that sets it. Owner: "unless there is a cheaper way that is as
-   accurate". The cheaper way for **part tags** is the caption survey: where a photo's caption
-   already names the part in the Edible parts text's own words ("Ripe fruit" against "ripe
-   fruit"), the script proposes the tag without Claude looking at the photo. It is still only a
-   proposal, so the owner's check stays; the saving is in proposing, not verifying. **Ellipses**
-   have no cheaper route that is as accurate — they need someone looking at the photo — so Claude
-   views each photo and proposes the region.
-2. **Circles or part photos only:** decided during the build, once part photos are in use.
-3. **Marks show on the main photo strip too**, not only in the Edible parts section.
-4. **Poisonous-part marks:** out of this plan.
-5. **Order:** after `useful-plants.md`, and only when the owner explicitly says to build.
+| Step | What | Rough size |
+|---|---|---|
+| 1 | `PhotoMark` model in both copies, validation, export filtering, tests | small |
+| 2 | Editor: tag menu, ellipse drawing, review mode | medium |
+| 3 | App: Edible parts / use strips, overlay in strip and viewer, accessibility (owner design sign-off) | medium |
+| 4 | Survey script + first proposals (tags only) | small |
+| 5 | Owner review group by group; staging of missing parts | long, owner time |
+| 6 | Ellipses, if decided | long, Claude + owner time |
+
+Steps 1–3 ship together behind no flag: with zero reviewed marks the app looks exactly as today, so the
+code can merge before any content.
+
+## Decisions
+
+Settled (owner, 26/11/2026):
+1. Claude proposes, the owner verifies every tag and mark; the caption survey is the cheaper way to
+   propose tags; ellipses need someone looking at the photo.
+2. Circles or part photos only: decided during the build, once part photos are in use.
+3. Marks show on the main photo strip too.
+4. Poisonous-part marks ("don't eat this bit"): out of this plan.
+5. Order: after `useful-plants.md` (done), and only when the owner says to build.
+
+Open — for the owner before step 1:
+- **A. Use marks:** include non-food uses (harakeke leaf for muka, dye leaves) from the start, as above,
+  or food only first?
+- **B. CC BY-SA photos:** keep them unmarked (as planned), or treat run-time marks as fine for SA too?
+- **C. Strip placement:** under the Edible parts text (planned), or a single "Parts" strip near the top
+  of the page?
+- **D. Review queue in species.json:** proposals live in the master data as `reviewed: false` (planned),
+  or in a separate proposals file the editor merges on confirm, so species.json only ever holds
+  confirmed marks?
