@@ -236,7 +236,12 @@ struct IdentifierModelStoreTests {
 
 /// Answers every request with the status and body set for its URL path.
 private final class StubURLProtocol: URLProtocol {
-    static let responses = Mutex<[String: (status: Int, body: Data)]>([:])
+    struct Stub {
+        let status: Int
+        let body: Data
+    }
+
+    static let responses = Mutex<[String: Stub]>([:])
 
     override class func canInit(with request: URLRequest) -> Bool { true }
     override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
@@ -264,7 +269,7 @@ struct URLSessionModelFileDownloaderTests {
 
     @Test func aFinishedDownloadIsMovedToItsDestination() async throws {
         let path = "/ok-\(UUID().uuidString)"
-        StubURLProtocol.responses.withLock { $0[path] = (200, Data("weights".utf8)) }
+        StubURLProtocol.responses.withLock { $0[path] = StubURLProtocol.Stub(status: 200, body: Data("weights".utf8)) }
         let destination = FileManager.default.temporaryDirectory.appending(path: "\(UUID().uuidString)/file.bin")
 
         try await downloader.download("file.bin", from: URL(string: "https://example.invalid\(path)")!, to: destination) { _ in }
@@ -274,7 +279,7 @@ struct URLSessionModelFileDownloaderTests {
 
     @Test func anErrorStatusIsReportedAndNothingIsWritten() async {
         let path = "/missing-\(UUID().uuidString)"
-        StubURLProtocol.responses.withLock { $0[path] = (404, Data("Not Found".utf8)) }
+        StubURLProtocol.responses.withLock { $0[path] = StubURLProtocol.Stub(status: 404, body: Data("Not Found".utf8)) }
         let destination = FileManager.default.temporaryDirectory.appending(path: "\(UUID().uuidString)/file.bin")
 
         await #expect(throws: IdentifierModelError.httpStatus(asset: "file.bin", code: 404)) {

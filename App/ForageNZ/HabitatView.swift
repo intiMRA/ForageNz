@@ -29,7 +29,7 @@ struct HabitatView: View {
     var arrangement: Arrangement = .grid
 
     private var names: String {
-        habitats.map { String(localized: $0.displayName) }.joined(separator: ", ")
+        habitats.map { String(localized: $0.displayName) }.joined(separator: .commaSeparator)
     }
 
     var body: some View {

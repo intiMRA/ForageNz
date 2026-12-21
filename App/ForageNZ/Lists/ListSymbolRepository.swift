@@ -22,7 +22,7 @@ nonisolated struct ListSymbolCatalogue: Sendable, Equatable, Decodable {
     /// Dots count as spaces, so "leaf circle" finds `leaf.circle.fill`.
     func symbols(in category: Category?, matching query: String) -> [String] {
         let pool = category?.symbols ?? symbols
-        let words = query.lowercased().split { $0 == " " || $0 == "." }
+        let words = query.lowercased().split { $0 == .space || $0 == .fullStop }
         guard !words.isEmpty else { return pool }
         return pool.filter { name in words.allSatisfy { name.contains($0) } }
     }

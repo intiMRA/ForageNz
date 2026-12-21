@@ -17,7 +17,7 @@ nonisolated struct RecipeCard: Equatable, Sendable {
     struct IngredientGroup: Equatable, Sendable {
         /// "Filling", "Seasoning"; `nil` for a recipe's only list.
         let name: String?
-        let items: [String]
+        var items: [String]
     }
 
     struct Step: Equatable, Sendable {
@@ -60,7 +60,7 @@ nonisolated struct RecipeCard: Equatable, Sendable {
             sentence = String(sentence[end...]).capitalizingFirstLetter()
         }
         if Self.yieldLine.matchesPrefix(sentence) && sentence.count < 80 {
-            yield.append(sentence.trimmingTrailing("."))
+            yield.append(sentence.trimmingTrailing(.fullStop))
             return
         }
 
@@ -77,7 +77,7 @@ nonisolated struct RecipeCard: Equatable, Sendable {
         let (listed, aside) = Self.splitAside(body)
         // After the first step only an unmistakable list still counts: "First infuse the
         // vodka …. 75 ml sake, 15 ml gin, 15 ml of the vodka …"
-        let strong = Self.commaItems(listed.trimmingTrailing("."))
+        let strong = Self.commaItems(listed.trimmingTrailing(.fullStop))
             .filter { Self.quantity.matchesPrefix($0) }
             .count >= 3
         if (!started || strong) && Self.isIngredientList(listed) {
@@ -213,15 +213,15 @@ private extension RecipeCard {
     static func isTrailer(_ part: String) -> Bool {
         guard trailer.matchesPrefix(part) else { return false }
         guard participle.matchesPrefix(part) else { return true }
-        return part.split(separator: " ").count <= 3 || preposition.matches(part)
+        return part.split(separator: .space).count <= 3 || preposition.matches(part)
     }
 
     static func commaItems(_ text: String) -> [String] {
-        let parts = topLevelSplit(text, on: ",").flatMap { plusBreak.split($0) }
+        let parts = topLevelSplit(text, on: .comma).flatMap { plusBreak.split($0) }
         var items: [String] = []
         for part in parts {
             if !items.isEmpty && isTrailer(part) {
-                items[items.count - 1] += ", " + part
+                items[items.count - 1] += .commaSeparator + part
             }
             else {
                 items.append(part)
@@ -231,7 +231,7 @@ private extension RecipeCard {
         var index = items.count - 2
         while index >= 0 {
             if conditional.matchesPrefix(items[index]) {
-                items[index...(index + 1)] = [items[index] + ", " + items[index + 1]]
+                items[index...(index + 1)] = [items[index] + .commaSeparator + items[index + 1]]
                 if index > 0 && items[index - 1].hasSuffix(" and") {
                     items[index - 1] = String(items[index - 1].dropLast(4))
                 }
@@ -255,12 +255,12 @@ private extension RecipeCard {
     /// ("2 cloves garlic, minced; olive oil; …"); a single one separates comma lists, and
     /// "for the seasoning, …" after it starts a group of its own.
     static func ingredientGroups(label: String?, text: String) -> [IngredientGroup] {
-        let parts = topLevelSplit(text.trimmingTrailing("."), on: ";")
-        var groups: [(name: String?, items: [String])] = [(label, [])]
+        let parts = topLevelSplit(text.trimmingTrailing(.fullStop), on: .semicolon)
+        var groups = [IngredientGroup(name: label, items: [])]
         for whole in parts {
             var part = whole
             if let named = groupLabel.wholeMatchGroups(part) {
-                groups.append((named[0].capitalizingFirstLetter(), []))
+                groups.append(IngredientGroup(name: named[0].capitalizingFirstLetter(), items: []))
                 part = named[1]
             }
             for piece in thenBreak.split(part) {
@@ -284,7 +284,7 @@ private extension RecipeCard {
     }
 
     static func opensWithInstruction(_ text: String) -> Bool {
-        let words = text.split(separator: " ", maxSplits: 2)
+        let words = text.split(separator: .space, maxSplits: 2)
             .map { $0.trimmingTrailing(",:").lowercased() }
         guard let first = words.first else { return false }
         // "Carefully twist …", "Half fill a jar …"
@@ -299,7 +299,7 @@ private extension RecipeCard {
     /// "Equal parts sorrel, sugar and water; the author usually uses 250 ml of each." — a
     /// list, then a remark about it after its one semicolon.
     static func splitAside(_ text: String) -> (list: String, aside: String?) {
-        let parts = topLevelSplit(text, on: ";")
+        let parts = topLevelSplit(text, on: .semicolon)
         if parts.count == 2,
            verbish.matches(parts[1]),
            !verbish.matches(parentheses.removingMatches(in: parts[0])) {
@@ -312,14 +312,14 @@ private extension RecipeCard {
         if opensWithInstruction(text) {
             return false
         }
-        let semicolons = text.filter { $0 == ";" }.count
+        let semicolons = text.filter { $0 == .semicolon }.count
         if semicolons >= 2 {
             return true
         }
         // "In a large saucepan, bring the sugar …", "The night before, soak …"
-        let commaParts = topLevelSplit(text, on: ",")
+        let commaParts = topLevelSplit(text, on: .comma)
         for part in commaParts.dropFirst() {
-            let verb = (part.split(separator: " ").first.map(String.init) ?? "").lowercased()
+            let verb = (part.split(separator: .space).first.map(String.init) ?? "").lowercased()
             if imperatives.contains(verb) && !nounsToo.contains(verb) && !verb.hasSuffix("ly") {
                 return false
             }
@@ -333,7 +333,7 @@ private extension RecipeCard {
         }
         // "400 g dried pasta and 5 ml salt for the water."
         return quantity.matchesPrefix(text)
-            && (lists >= 1 || commaItems(text.trimmingTrailing(".")).count >= 2)
+            && (lists >= 1 || commaItems(text.trimmingTrailing(.fullStop)).count >= 2)
     }
 }
 

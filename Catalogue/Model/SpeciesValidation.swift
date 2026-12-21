@@ -76,7 +76,7 @@ public extension ForageSpecies {
 
         if id.trimmed.isEmpty {
             blocking(.id, "Needs an identifier.")
-        } else if id.contains(where: { !($0.isLowercase && $0.isLetter) && !$0.isNumber && $0 != "-" }) {
+        } else if id.contains(where: { !($0.isLowercase && $0.isLetter) && !$0.isNumber && $0 != .hyphen }) {
             blocking(.id, "Use lowercase letters, digits and hyphens only.")
         } else if id.first?.isNumber == true {
             blocking(.id, "Start with a letter — the id becomes a Swift enum case.")
@@ -296,7 +296,7 @@ public extension ForageSpecies {
         }
 
         let processing = ([use.method.text] + use.recipes.flatMap { [$0.title, $0.method] })
-            .joined(separator: "\n")
+            .joined(separator: .newline)
         if use.warnings.isEmpty, let chemical = Self.firstPhrase(of: Self.harshChemicalPhrases, in: processing) {
             messages.append("\(name): mentions \(chemical), so it needs a warning saying how to handle it.")
         }
@@ -304,7 +304,7 @@ public extension ForageSpecies {
         // No medical claims on any use (owner, 26/11/2026: "no medical claims"). Recipe pages sell
         // balms and teas on healing claims; the claim stays behind and the preparation comes.
         let written = ([use.parts.text, use.method.text] + use.warnings
-            + use.recipes.flatMap { [$0.title, $0.method] }).joined(separator: "\n")
+            + use.recipes.flatMap { [$0.title, $0.method] }).joined(separator: .newline)
         let claimPhrases = use.kind == .cosmetics
             ? Self.medicinalClaimPhrases + Self.cosmeticsTreatmentPhrases
             : Self.medicinalClaimPhrases
@@ -420,11 +420,11 @@ public extension ForageSpecies {
         let mapped = folded.lowercased().map { character -> Character in
             if character.isLetter && character.isASCII { return character }
             if character.isNumber { return character }
-            return "-"
+            return .hyphen
         }
         return String(mapped)
-            .split(separator: "-", omittingEmptySubsequences: true)
-            .joined(separator: "-")
+            .split(separator: .hyphen, omittingEmptySubsequences: true)
+            .joined(separator: .hyphen)
     }
 }
 

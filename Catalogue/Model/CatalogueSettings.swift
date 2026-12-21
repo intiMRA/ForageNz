@@ -56,7 +56,7 @@ public nonisolated struct CatalogueSettings: Codable, Sendable, Equatable {
     public func save(to url: URL) throws(Failure) {
         do {
             let data = try CatalogueFile.encoder().encode(self)
-            try (data + Data("\n".utf8)).write(to: url, options: .atomic)
+            try (data + Data(String.newline.utf8)).write(to: url, options: .atomic)
         } catch {
             throw .unwritable(String(describing: error))
         }

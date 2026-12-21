@@ -113,7 +113,7 @@ struct SpeciesRow<BelowPhoto: View>: View {
                 .bold()
                 .font(.footnote)
             Text(model.seasonDescription)
-                .font(model.seasonDescription.contains(",") ? .caption2 : .footnote)
+                .font(model.seasonDescription.contains(String.comma) ? .caption2 : .footnote)
                 .foregroundStyle(.secondary)
                 .italic()
         }

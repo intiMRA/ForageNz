@@ -172,7 +172,7 @@ actor LiveIdentifierModelStore: IdentifierModelStore {
             try? fileManager.removeItem(at: folder.appending(path: name))
         }
         let downloads = folder.appending(path: IdentifierModelStorePaths.downloads)
-        let listed = Set(release.files.compactMap { $0.path.split(separator: "/").first.map(String.init) })
+        let listed = Set(release.files.compactMap { $0.path.split(separator: .pathSeparator).first.map(String.init) })
         for name in (try? fileManager.contentsOfDirectory(atPath: downloads.path)) ?? [] where !listed.contains(name) {
             try? fileManager.removeItem(at: downloads.appending(path: name))
         }
@@ -202,7 +202,7 @@ actor LiveIdentifierModelStore: IdentifierModelStore {
     /// The downloads still to fetch, plus room for compiling the two packages before they are deleted.
     private static func checkSpace(at folder: URL, for missing: [IdentifierModelRelease.File], release: IdentifierModelRelease) throws(IdentifierModelError) {
         let packages = [release.bioclip.package, release.waikato.package]
-        let packageBytes = release.files.filter { file in packages.contains { file.path.hasPrefix($0 + "/") } }.reduce(0) { $0 + $1.bytes }
+        let packageBytes = release.files.filter { file in packages.contains { file.path.hasPrefix($0 + .pathSeparator) } }.reduce(0) { $0 + $1.bytes }
         let needed = missing.reduce(0) { $0 + $1.bytes } + packageBytes
         guard let available = try? folder.resourceValues(forKeys: [.volumeAvailableCapacityForImportantUsageKey])
             .volumeAvailableCapacityForImportantUsage else { return }

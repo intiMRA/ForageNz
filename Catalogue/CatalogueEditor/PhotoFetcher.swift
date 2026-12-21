@@ -127,7 +127,7 @@ enum PhotoFetcher {
     /// The script's own per-entry line, e.g. `  puha: 4 of 4 staged` or a reason there are none.
     private static func outcome(from output: String, speciesId: String) -> Outcome {
         let line = output
-            .split(separator: "\n", omittingEmptySubsequences: true)
+            .split(separator: .newline, omittingEmptySubsequences: true)
             .map { $0.trimmingCharacters(in: .whitespaces) }
             .last { $0.hasPrefix("\(speciesId):") }
 
@@ -140,7 +140,7 @@ enum PhotoFetcher {
     }
 
     private static func lastMeaningfulLine(of text: String) -> String? {
-        text.split(separator: "\n")
+        text.split(separator: .newline)
             .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
             .last { !$0.isEmpty }
     }

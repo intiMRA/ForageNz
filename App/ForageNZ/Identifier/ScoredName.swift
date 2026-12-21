@@ -38,7 +38,7 @@ extension String {
         let words = ascii.lowercased()
             .split(whereSeparator: \.isWhitespace)
             .filter { !Self.ignoredNameWords.contains($0) }
-        return words.prefix(2).joined(separator: " ")
+        return words.prefix(2).joined(separator: .space)
     }
 
     private nonisolated static let ignoredNameWords: Set<Substring> = ["x", "subsp.", "var."]

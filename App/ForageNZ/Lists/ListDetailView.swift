@@ -94,7 +94,7 @@ struct ListDetailView: View {
 
     /// A removed entry's id as words ("wild-fennel" → "Wild fennel"): its name went with it.
     static func readableName(_ idRaw: String) -> String {
-        let words = idRaw.replacingOccurrences(of: "-", with: " ")
+        let words = idRaw.replacingOccurrences(of: String.hyphen, with: String.space)
         return words.prefix(1).uppercased() + words.dropFirst()
     }
 

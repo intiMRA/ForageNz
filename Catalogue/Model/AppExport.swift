@@ -46,7 +46,7 @@ public nonisolated enum AppExport {
 
         public func summary(dryRun: Bool) -> String {
             let verb = dryRun ? "Would update" : "Updated"
-            let files = changedFiles.isEmpty ? "no data files" : changedFiles.joined(separator: ", ")
+            let files = changedFiles.isEmpty ? "no data files" : changedFiles.joined(separator: .commaSeparator)
             return "\(verb) \(target.name): \(files); photos added \(photosToCopy.count), removed \(photosToDelete.count)"
         }
     }
@@ -72,7 +72,7 @@ public nonisolated enum AppExport {
                 withJSONObject: entries.map(cleaner.publicEntry),
                 options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
             )
-            return data + Data("\n".utf8)
+            return data + Data(String.newline.utf8)
         } catch let failure as Failure {
             throw failure
         } catch {
