@@ -13,7 +13,9 @@ private func makeSpecies(
     summary: SourcedText = "A plant.",
     habitat: SourcedText = "Ground.",
     habitats: [Habitat] = [],
-    identification: SourcedText = "Green."
+    identification: SourcedText = "Green.",
+    recipes: [Recipe] = [],
+    uses: [SpeciesUse] = []
 ) -> ForageSpecies {
     ForageSpecies(
         id: id,
@@ -29,8 +31,14 @@ private func makeSpecies(
         habitats: habitats,
         identification: identification,
         edibleParts: "Leaves.",
-        preparation: "Boil."
+        preparation: "Boil.",
+        recipes: recipes,
+        uses: uses
     )
+}
+
+private func makeUse(_ kind: UseKind, recipe: String? = nil) -> SpeciesUse {
+    SpeciesUse(kind: kind, parts: "Leaves.", method: "Steep.", recipes: recipe.map { [Recipe(title: $0, method: "Melt.")] } ?? [])
 }
 
 /// Runs every query twice — folding the text on the fly and through a prebuilt index, as the
@@ -117,29 +125,96 @@ struct SpeciesSearchTests {
     @Test("Plurals read as their facet word only where English makes them so")
     func pluralRule() {
         typealias Vocabulary = SpeciesSearch.Vocabulary
-        #expect(Vocabulary.habitat(for: "beaches") == .coastal)
-        #expect(Vocabulary.habitat(for: "dunes") == .coastal)
-        #expect(Vocabulary.habitat(for: "grasses") == .grassland)
-        #expect(Vocabulary.habitat(for: "paddocks") == .grassland)
-        #expect(Vocabulary.group(for: "mushrooms") == .fungi)
+        #expect(Vocabulary.facet(for: "beaches") == .habitat(.coastal))
+        #expect(Vocabulary.facet(for: "dunes") == .habitat(.coastal))
+        #expect(Vocabulary.facet(for: "estuaries") == .habitat(.coastal))
+        #expect(Vocabulary.facet(for: "grasses") == .habitat(.grassland))
+        #expect(Vocabulary.facet(for: "paddocks") == .habitat(.grassland))
+        #expect(Vocabulary.facet(for: "mushrooms") == .group(.fungi))
         // "es" comes off only after ch/sh/ss/x/z, and "s" never off "ss"/"us"/"is".
-        #expect(Vocabulary.habitat(for: "seaes") == nil)
-        #expect(Vocabulary.habitat(for: "grasss") == nil)
+        #expect(Vocabulary.facet(for: "seaes") == nil)
+        #expect(Vocabulary.facet(for: "grasss") == nil)
     }
 
-    @Test("Group words and synonyms narrow by group, in the plural and as two words")
+    @Test("Group words and synonyms narrow by group, in the plural too")
     func groupSynonyms() {
         let species = [
             makeSpecies(id: "field", commonName: "Field mushroom", group: .fungi),
-            makeSpecies(id: "flax", commonName: "Harakeke", group: .useful),
             makeSpecies(id: "dock", commonName: "Dock", group: .greens),
-            makeSpecies(id: "blackberry", commonName: "Blackberry", group: .fruit)
+            makeSpecies(id: "blackberry", commonName: "Blackberry", group: .fruit),
+            makeSpecies(id: "kelp", commonName: "Kelp", group: .seaweed),
+            makeSpecies(id: "horopito", commonName: "Horopito", group: .herbs)
         ]
         #expect(ids("fruits", in: species) == ["blackberry"])
-        #expect(ids("mushrooms", in: species) == ["field"])
-        #expect(ids("crafts", in: species) == ["flax"])
-        #expect(ids("skin care", in: species) == ["flax"])
-        #expect(ids("cosmetics", in: species) == ["flax"])
+        for word in ["mushrooms", "fungus", "toadstools"] { #expect(ids(word, in: species) == ["field"], "\(word)") }
+        #expect(ids("algae", in: species) == ["kelp"])
+        #expect(ids("spices", in: species) == ["horopito"])
+    }
+
+    @Test("Words that name a non-food use find every entry with that use, whatever its group")
+    func useWords() {
+        let species = [
+            makeSpecies(id: "weld", commonName: "Weld", group: .useful, uses: [makeUse(.dye)]),
+            makeSpecies(id: "dandelion", commonName: "Dandelion", uses: [makeUse(.dye), makeUse(.cosmetics)]),
+            makeSpecies(id: "flax", commonName: "Harakeke", group: .useful, uses: [makeUse(.fibre)]),
+            makeSpecies(id: "horsetail", commonName: "Soapwort", group: .useful, uses: [makeUse(.craft)]),
+            makeSpecies(id: "dock", commonName: "Dock", summary: "Once used to dye wool.")
+        ]
+        for word in ["dye", "dye plants", "natural dyes"] { #expect(ids(word, in: species) == ["weld", "dandelion"], "\(word)") }
+        for word in ["cosmetics", "skin care"] { #expect(ids(word, in: species) == ["dandelion"], "\(word)") }
+        for word in ["weaving", "rope", "fiber"] { #expect(ids(word, in: species) == ["flax"], "\(word)") }
+        #expect(ids("crafts", in: species) == ["horsetail"])
+    }
+
+    @Test("Seasons narrow by the New Zealand months, and \"now\" by this month")
+    func seasons() {
+        let species = [
+            makeSpecies(id: "january", commonName: "Alpha", months: [.january]),
+            makeSpecies(id: "april", commonName: "Beta", months: [.april]),
+            makeSpecies(id: "july", commonName: "Gamma", months: [.july]),
+            makeSpecies(id: "october", commonName: "Delta", months: [.october]),
+            makeSpecies(id: "squash", commonName: "Winter squash", months: [.march])
+        ]
+        #expect(ids("summer", in: species) == ["january"])
+        #expect(ids("autumn", in: species) == ["april", "squash"])
+        #expect(ids("spring", in: species) == ["october"])
+        // A season inside a species name does not hide that species.
+        #expect(ids("winter", in: species) == ["squash", "july"])
+        #expect(ids("winter squash", in: species) == ["squash"])
+        for query in ["what is ripe now", "this month", "plants I can find now"] {
+            let search = SpeciesSearch(query, currentMonth: .july)
+            #expect(search.months == [.july], "\(query)")
+            #expect(search.terms.isEmpty, "\(query)")
+        }
+    }
+
+    @Test("\"Non-native\" is not read as native")
+    func nonNative() {
+        let species = [
+            makeSpecies(id: "native", commonName: "Karamū", origin: .native),
+            makeSpecies(id: "introduced", commonName: "Dock", origin: .introduced),
+            makeSpecies(id: "pest", commonName: "Gorse", origin: .pest)
+        ]
+        #expect(ids("non-native", in: species) == ["introduced", "pest"])
+        #expect(ids("exotic plants", in: species) == ["introduced", "pest"])
+        #expect(ids("invasive", in: species) == ["pest"])
+        #expect(ids("indigenous", in: species) == ["native"])
+    }
+
+    @Test("A dish is found by recipe title; anything else a title names is not")
+    func dishes() {
+        let recipe = Recipe(title: "Nettle soup with garlic", method: "Boil.")
+        let species = [
+            makeSpecies(id: "nettle", commonName: "Nettle", recipes: [recipe]),
+            makeSpecies(id: "garlic", commonName: "Wild garlic"),
+            makeSpecies(id: "yarrow", commonName: "Yarrow", uses: [makeUse(.cosmetics, recipe: "Yarrow balm")])
+        ]
+        #expect(ids("soup", in: species) == ["nettle"])
+        #expect(ids("soups", in: species) == ["nettle"])
+        let pie = makeSpecies(id: "apple", commonName: "Apple", recipes: [Recipe(title: "Apple pie", method: "Bake.")])
+        #expect(ids("pies", in: [pie]) == ["apple"])
+        #expect(ids("balm", in: species) == ["yarrow"])
+        #expect(ids("garlic", in: species) == ["garlic"])
     }
 
     @Test("An entry named by the whole query is found even when one of its words names a facet")
@@ -161,6 +236,22 @@ struct SpeciesSearchTests {
         ]
         #expect(ids("cress", in: species) == ["cress", "watercress"])
         #expect(ids("ash", in: species).isEmpty)
+        // Only at the end of a name's word: "pean" ends European, "urop" is just inside it.
+        let european = [makeSpecies(id: "plum", commonName: "European plum")]
+        #expect(ids("pean", in: european) == ["plum"])
+        #expect(ids("urop", in: european).isEmpty)
+    }
+
+    @Test("A plural word finds entries that say it in the singular")
+    func pluralTerms() {
+        let species = [
+            makeSpecies(id: "root", commonName: "Alpha", identification: "A thick root."),
+            makeSpecies(id: "cherry", commonName: "Sour cherry"),
+            makeSpecies(id: "taro", commonName: "Taro", summary: "Eaten like a potato.")
+        ]
+        #expect(ids("potatoes", in: species) == ["taro"])
+        #expect(ids("roots", in: species) == ["root"])
+        #expect(ids("cherries", in: species) == ["cherry"])
     }
 
     @Test("The screen reports which words were read as facets")
@@ -188,19 +279,27 @@ struct SpeciesSearchTests {
                 || (word.hasSuffix("f") && known.contains(word.dropLast() + "ves"))
         }
 
-        for (word, group) in SpeciesSearch.Vocabulary.groups {
-            #expect(carried(word, by: [String(localized: group.displayName), group.rawValue]), "\(word)")
-        }
-        for (word, origins) in SpeciesSearch.Vocabulary.origins {
-            let labels = origins.flatMap { [String(localized: $0.displayName), $0.rawValue] }
+        for (word, facet) in SpeciesSearch.Vocabulary.labels {
+            let labels: [String] = switch facet {
+            case .group(let group): [String(localized: group.displayName), group.rawValue]
+            case .origins(let origins): origins.flatMap { [String(localized: $0.displayName), $0.rawValue] }
+            case .habitat(let habitat):
+                [String(localized: habitat.displayName), String(localized: habitat.shortLabel), habitat.rawValue]
+            case .months(let months): months.flatMap { [$0.displayName, $0.shortName] }
+            case .use(let use): [String(localized: use.displayName), use.rawValue]
+            case .currentMonth: []
+            }
             #expect(carried(word, by: labels), "\(word)")
         }
-        for (word, habitat) in SpeciesSearch.Vocabulary.habitats {
-            let labels = [String(localized: habitat.displayName), String(localized: habitat.shortLabel), habitat.rawValue]
-            #expect(carried(word, by: labels), "\(word)")
-        }
-        for (word, month) in SpeciesSearch.Vocabulary.months {
-            #expect(carried(word, by: [month.displayName, month.shortName]), "\(word)")
+    }
+
+    @Test("Every synonym is reachable as typed: folded, at most two words, and no label or filler already")
+    func synonymsAreReachable() {
+        for word in SpeciesSearch.Vocabulary.synonyms.keys {
+            #expect(SpeciesSearch.fold(word) == word)
+            #expect(word.split(separator: " ").count <= 2, "\(word)")
+            #expect(SpeciesSearch.Vocabulary.labels[word] == nil, "\(word)")
+            #expect(!SpeciesSearch.Vocabulary.filler.contains(word), "\(word)")
         }
     }
 }

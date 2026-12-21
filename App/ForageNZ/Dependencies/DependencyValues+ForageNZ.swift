@@ -18,6 +18,11 @@ extension DependencyValues {
         set { self[SpeciesRepositoryKey.self] = newValue }
     }
 
+    var semanticSearchRepository: any SemanticSearchRepository {
+        get { self[SemanticSearchRepositoryKey.self] }
+        set { self[SemanticSearchRepositoryKey.self] = newValue }
+    }
+
     var landStatusRepository: any LandStatusRepository {
         get { self[LandStatusRepositoryKey.self] }
         set { self[LandStatusRepositoryKey.self] = newValue }
@@ -56,6 +61,10 @@ extension DependencyValues {
 
 private enum SpeciesRepositoryKey: DependencyKey {
     static let liveValue: any SpeciesRepository = BundledSpeciesRepository()
+}
+
+private enum SemanticSearchRepositoryKey: DependencyKey {
+    static let liveValue: any SemanticSearchRepository = BundledSemanticSearchRepository()
 }
 
 private enum LandStatusRepositoryKey: DependencyKey {

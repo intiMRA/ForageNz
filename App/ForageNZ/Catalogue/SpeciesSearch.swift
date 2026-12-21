@@ -1,12 +1,12 @@
 import Foundation
 
 /// What a typed query asks for: the words to look for in an entry's text, and any words that
-/// name one of the guide's own facets — a group, an origin, a habitat, a month.
+/// name one of the guide's own facets — a group, an origin, a habitat, a month, a non-food use.
 ///
 /// "fungi march" narrows to fungi in season in March; "kanuka" finds kānuka; "native fruit"
 /// finds native and endemic fruit, "watercress stream" finds watercress among wetland entries.
 /// The facet words are the guide's own labels (see `Vocabulary`, which a test holds to the
-/// labels), plus the habitat synonyms the owner approved (docs/plans/ai-search.md, table A).
+/// labels), plus synonyms (docs/plans/ai-search.md, tables A and D).
 ///
 /// A word that names a facet can also be part of a species name — "bush" in bush lawyer. So an
 /// entry whose names contain the whole query is always a result, whatever the facets say.
@@ -16,62 +16,51 @@ nonisolated struct SpeciesSearch: Equatable {
     /// Folded words left after the facet words and filler words are taken out. Each must
     /// appear somewhere in an entry's text.
     let terms: [String]
-    let groups: Set<ForageGroup>
-    let origins: Set<ForageOrigin>
-    let habitats: Set<Habitat>
-    let months: Set<ForageMonth>
+    private(set) var groups: Set<ForageGroup> = []
+    private(set) var origins: Set<ForageOrigin> = []
+    private(set) var habitats: Set<Habitat> = []
+    private(set) var months: Set<ForageMonth> = []
+    private(set) var uses: Set<UseKind> = []
 
     /// Whether any word in the query named a facet — what the screen reports back.
     var recognisesFacets: Bool {
-        !groups.isEmpty || !origins.isEmpty || !habitats.isEmpty || !months.isEmpty
+        !groups.isEmpty || !origins.isEmpty || !habitats.isEmpty || !months.isEmpty || !uses.isEmpty
     }
 
     /// `currentMonth` is what "in season" means; it is read only if the query says it.
     init(_ query: String, currentMonth: @autoclosure () -> ForageMonth) {
         phrase = Self.fold(query)
-        var words = phrase.split(separator: " ").map(String.init)
-        var groups = Set<ForageGroup>()
-        var origins = Set<ForageOrigin>()
-        var habitats = Set<Habitat>()
-        var months = Set<ForageMonth>()
-
-        // Two-word labels first, so "in season" is not read as the filler "in" plus "season".
+        let words = phrase.split(separator: .space).map(String.init)
+        var terms: [String] = []
+        var facets: [Facet] = []
         var index = 0
-        while index < words.count - 1 {
-            let pair = words[index] + " " + words[index + 1]
-            if pair == Vocabulary.inSeason {
-                months.insert(currentMonth())
-            } else if let habitat = Vocabulary.habitat(for: pair) {
-                habitats.insert(habitat)
-            } else if let group = Vocabulary.group(for: pair) {
-                groups.insert(group)
-            } else {
-                index += 1
+        while index < words.count {
+            // Two words before one, so "in season" is not read as the filler "in" plus "season".
+            if index + 1 < words.count, let facet = Vocabulary.facet(for: words[index] + .space + words[index + 1]) {
+                facets.append(facet)
+                index += 2
                 continue
             }
-            words.removeSubrange(index...index + 1)
-        }
-
-        var terms: [String] = []
-        for word in words {
-            if let group = Vocabulary.group(for: word) {
-                groups.insert(group)
-            } else if let matched = Vocabulary.origins[word] {
-                origins.formUnion(matched)
-            } else if let habitat = Vocabulary.habitat(for: word) {
-                habitats.insert(habitat)
-            } else if let month = Vocabulary.months[word] {
-                months.insert(month)
+            let word = words[index]
+            if let facet = Vocabulary.facet(for: word) {
+                facets.append(facet)
             } else if !Vocabulary.filler.contains(word) {
                 terms.append(word)
             }
+            index += 1
         }
-
         self.terms = terms
-        self.groups = groups
-        self.origins = origins
-        self.habitats = habitats
-        self.months = months
+
+        for facet in facets {
+            switch facet {
+            case .group(let group): groups.insert(group)
+            case .origins(let named): origins.formUnion(named)
+            case .habitat(let habitat): habitats.insert(habitat)
+            case .months(let named): months.formUnion(named)
+            case .currentMonth: months.insert(currentMonth())
+            case .use(let use): uses.insert(use)
+            }
+        }
     }
 
     /// A search put together from parts rather than read from typed words — what the
@@ -82,7 +71,8 @@ nonisolated struct SpeciesSearch: Equatable {
         groups: Set<ForageGroup> = [],
         origins: Set<ForageOrigin> = [],
         habitats: Set<Habitat> = [],
-        months: Set<ForageMonth> = []
+        months: Set<ForageMonth> = [],
+        uses: Set<UseKind> = []
     ) {
         phrase = ""
         self.terms = terms.map(Self.fold).filter { !$0.isEmpty }
@@ -90,54 +80,122 @@ nonisolated struct SpeciesSearch: Equatable {
         self.origins = origins
         self.habitats = habitats
         self.months = months
+        self.uses = uses
     }
 
     /// The same filters with no words to match.
     var withoutTerms: SpeciesSearch {
-        SpeciesSearch(terms: [], groups: groups, origins: origins, habitats: habitats, months: months)
+        SpeciesSearch(terms: [], groups: groups, origins: origins, habitats: habitats, months: months, uses: uses)
     }
 
     /// Whether the search asks for anything at all; one that does not matches everything.
     var isEmpty: Bool { phrase.isEmpty && terms.isEmpty && !recognisesFacets }
 
-    /// The entries that answer the query, best match first; ties keep the order given.
+    /// Below this cosine similarity an entry no word matched is not shown. Measured on the
+    /// catalogue: entries a query is about score 0.45–0.65, most of the rest under 0.4.
+    static let relatedSimilarity: Float = 0.45
+    /// Nor is one further than this below the closest entry: inside a group every entry is
+    /// close to the group's word ("oyster mushroom" scores every fungus near 0.5), so only
+    /// the ones nearly as close as the best are worth showing.
+    static let relatedMargin: Float = 0.1
+    /// At most this many entries no word matched follow the word matches.
+    static let maximumRelated = 20
+
+    /// An entry that answers the query, with what ranks it among the others.
+    private struct Candidate {
+        let entry: ForageSpecies
+        /// Its place in the order given, which settles ties.
+        let offset: Int
+        /// How well its words match; 0 for an entry only close in meaning.
+        let score: Int
+        let similarity: Float
+
+        func ranksBefore(_ other: Candidate) -> Bool {
+            if score != other.score { return score > other.score }
+            if similarity != other.similarity { return similarity > other.similarity }
+            return offset < other.offset
+        }
+    }
+
+    /// The entries that answer the query, best match first. The word matches come first, by
+    /// `score`, then by closeness in meaning (`SemanticSearch`), then in the order given. Then,
+    /// still within the facets, the entries no word matched but whose meaning is close: at
+    /// least `relatedSimilarity`, and within `relatedMargin` of the closest entry shown.
     /// `index` holds the entries' text already folded; an entry it lacks is folded here.
     func results(from species: [ForageSpecies], index: Index = .empty) -> [ForageSpecies] {
         guard !isEmpty else { return species }
-        return species.enumerated()
-            .compactMap { offset, entry in score(entry, index.text(for: entry)).map { (offset, entry, $0) } }
-            .sorted { $0.2 != $1.2 ? $0.2 > $1.2 : $0.0 < $1.0 }
-            .map(\.1)
+        let similarities = index.similarities(to: meaning)
+        let phrase = SearchWord(phrase)
+        let words = terms.map(SearchWord.init)
+        var matched: [Candidate] = []
+        var related: [Candidate] = []
+        var closest: Float = -1
+        for (offset, entry) in species.enumerated() {
+            let similarity = similarities[entry.id]
+            if let score = score(entry, index.text(for: entry), phrase: phrase, words: words) {
+                matched.append(Candidate(entry: entry, offset: offset, score: score, similarity: similarity ?? -1))
+                closest = max(closest, similarity ?? -1)
+            } else if let similarity, similarity >= Self.relatedSimilarity, matchesFacets(entry) {
+                related.append(Candidate(entry: entry, offset: offset, score: 0, similarity: similarity))
+                closest = max(closest, similarity)
+            }
+        }
+        let cutOff = closest - Self.relatedMargin
+        related.removeAll { $0.similarity < cutOff }
+        matched.sort { $0.ranksBefore($1) }
+        related.sort { $0.ranksBefore($1) }
+        return matched.map(\.entry) + related.prefix(Self.maximumRelated).map(\.entry)
     }
 
-    /// How well an entry answers the query, or `nil` if it does not. Names outrank the
-    /// summary, which outranks the identification and habitat prose, all matched at the start of
-    /// a word; a word found inside a name ("cress" in watercress) ranks last. Prose is never
-    /// matched mid-word, so "ash" does not find every entry that says "wash".
-    private func score(_ entry: ForageSpecies, _ text: FoldedText) -> Int? {
-        let names = text.names
-        let phraseInName = !phrase.isEmpty && Self.startsWord(names, phrase)
+    /// What the query means, for `SemanticSearch` to compare with each entry: the words as
+    /// typed, facet words included ("berry" ranks the fruit by how berry-like they are), or,
+    /// for a search put together from parts, its words.
+    private var meaning: String {
+        phrase.isEmpty ? terms.joined(separator: .space) : phrase
+    }
 
-        guard phraseInName || matchesFacets(entry) else { return nil }
+    /// What a match adds to an entry's score: the whole query first, then each word.
+    private enum Rank {
+        static let queryStartsName = 100
+        static let queryEndsName = 50
+        static let name = 4
+        static let summary = 3
+        static let recipeTitle = 3
+        static let prose = 2
+        static let nameEnd = 1
+    }
 
-        let summary = text.summary
-        let prose = text.prose
-        var total = phraseInName ? 100 : 0
-        for term in terms {
-            if Self.startsWord(names, term) {
-                total += 4
-            } else if Self.startsWord(summary, term) {
-                total += 3
-            } else if Self.startsWord(prose, term) {
-                total += 2
-            } else if names.contains(term) {
-                // Inside a name, at the lowest rank: "cress" still finds watercress.
-                total += 1
-            } else if !phraseInName {
+    /// How well an entry answers the query, or `nil` if it does not. The whole query naming the
+    /// entry comes first: at the start of a word in a name ("bush lawyer"), then at the end of
+    /// one ("berry" in blackberry). Such an entry is a result even if other words are missing.
+    /// Otherwise the facets must fit and every word must be found.
+    private func score(_ entry: ForageSpecies, _ text: FoldedText, phrase: SearchWord, words: [SearchWord]) -> Int? {
+        let startsName = phrase.startsWord(in: text.names)
+        guard startsName || matchesFacets(entry) else { return nil }
+        let endsName = !startsName && phrase.endsWord(in: text.singularNames)
+
+        var total = startsName ? Rank.queryStartsName : endsName ? Rank.queryEndsName : 0
+        for word in words {
+            if let score = Self.score(word, in: text) {
+                total += score
+            } else if !startsName && !endsName {
                 return nil
             }
         }
         return total
+    }
+
+    /// Names outrank the summary and, for a dish such as "jam", the recipe titles, which outrank
+    /// the identification and habitat prose, all matched at the start of a word. A word that
+    /// ends a name ("cress" in watercress) ranks last. Nothing else is matched mid-word, so "ash" does not find every
+    /// entry that says "wash", nor "rope" every European plant.
+    private static func score(_ word: SearchWord, in text: FoldedText) -> Int? {
+        if word.startsWord(in: text.names) { return Rank.name }
+        if word.startsWord(in: text.summary) { return Rank.summary }
+        if word.isDish, word.startsWord(in: text.recipeTitles) { return Rank.recipeTitle }
+        if word.startsWord(in: text.prose) { return Rank.prose }
+        if word.endsWord(in: text.singularNames) { return Rank.nameEnd }
+        return nil
     }
 
     private func matchesFacets(_ entry: ForageSpecies) -> Bool {
@@ -145,178 +203,24 @@ nonisolated struct SpeciesSearch: Equatable {
         if !origins.isEmpty, !origins.contains(entry.origin) { return false }
         if !habitats.isEmpty, habitats.isDisjoint(with: entry.habitats) { return false }
         if !months.isEmpty, !months.contains(where: entry.isInSeason(in:)) { return false }
+        if !uses.isEmpty, !entry.uses.contains(where: { uses.contains($0.kind) }) { return false }
         return true
     }
 
     // MARK: - Folding
 
-    /// An entry's text as search reads it. Folding walks every character, so each entry is
-    /// folded once, ahead of time.
-    struct FoldedText: Sendable {
-        let names: String
-        let summary: String
-        /// The identification and habitat prose, which rank below the summary.
-        let prose: String
-
-        init(_ entry: ForageSpecies) {
-            names = SpeciesSearch.fold(entry.searchableNames)
-            summary = SpeciesSearch.fold(entry.summary.text)
-            prose = SpeciesSearch.fold(entry.identification.text + " " + entry.habitat.text)
-        }
-    }
-
-    /// The catalogue's text folded ahead of time, by entry id. Built once when the catalogue
-    /// loads (`SpeciesStore.searchIndex`).
-    struct Index: Sendable {
-        private let texts: [String: FoldedText]
-
-        static let empty = Index(texts: [:])
-
-        init(_ species: [ForageSpecies]) {
-            texts = Dictionary(species.map { ($0.id, FoldedText($0)) }, uniquingKeysWith: { first, _ in first })
-        }
-
-        private init(texts: [String: FoldedText]) {
-            self.texts = texts
-        }
-
-        func text(for entry: ForageSpecies) -> FoldedText {
-            texts[entry.id] ?? FoldedText(entry)
-        }
-    }
-
     /// Lowercased, without macrons or other marks, with punctuation as spaces and runs of
     /// space collapsed — so "Tūtae-kākā" and "tutae kaka" fold to the same words.
     static func fold(_ text: String) -> String {
         let plain = text.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "en_NZ"))
-        let spaced = plain.unicodeScalars.map { CharacterSet.alphanumerics.contains($0) ? Character($0) : " " }
-        return String(spaced).split(separator: " ").joined(separator: " ")
-    }
-
-    /// Whether `word` appears in `text` at the start of a word — "bush lawyer" in "bush lawyer
-    /// tataramoa", but "ash" not in "wash". Both sides are folded, so spaces separate words.
-    private static func startsWord(_ text: String, _ word: String) -> Bool {
-        text.hasPrefix(word) || text.contains(" " + word)
-    }
-}
-
-extension SpeciesSearch {
-    /// The guide's own words for its facets, folded. Each one is taken from a label the app
-    /// already shows (`displayName`, `shortLabel` or the raw value), plus the singular of a
-    /// plural label; `SpeciesSearchTests` fails any word the labels do not carry.
-    enum Vocabulary {
-        static let inSeason = "in season"
-
-        static let groups: [String: ForageGroup] = [
-            "greens": .greens, "leaves": .greens, "leaf": .greens,
-            "herbs": .herbs, "herb": .herbs, "flavour": .herbs,
-            "fruit": .fruit, "berries": .fruit, "berry": .fruit,
-            "fungi": .fungi,
-            "seaweed": .seaweed,
-            "nuts": .nuts, "nut": .nuts, "seeds": .nuts, "seed": .nuts,
-            "useful": .useful
-        ]
-
-        /// Words that mean a group without being its label, as typed or in the plural
-        /// ("mushrooms", "crafts").
-        static let groupSynonyms: [String: ForageGroup] = [
-            "mushroom": .fungi,
-            "cosmetic": .useful, "skincare": .useful, "skin care": .useful, "craft": .useful
-        ]
-
-        /// The group a word or two-word phrase names — a label or a synonym, as typed or in
-        /// the plural.
-        static func group(for words: String) -> ForageGroup? {
-            singularCandidates(of: words).lazy.compactMap { groups[$0] ?? groupSynonyms[$0] }.first
-        }
-
-        /// "native" takes in the endemic entries too: endemic species are native ones found
-        /// nowhere else, which is how `ForageOrigin.isNative` reads it.
-        static let origins: [String: Set<ForageOrigin>] = [
-            "endemic": [.endemic],
-            "native": [.native, .endemic],
-            "introduced": [.introduced],
-            "weed": [.pest], "weeds": [.pest], "pest": [.pest], "pests": [.pest]
-        ]
-
-        static let habitats: [String: Habitat] = [
-            "coastal": .coastal, "coast": .coastal, "shore": .coastal,
-            "forest": .forest, "bush": .forest,
-            "shrubland": .shrubland, "hedgerow": .shrubland,
-            "grassland": .grassland, "pasture": .grassland,
-            "wetland": .wetland, "riverbank": .wetland,
-            "alpine": .alpine, "tussock": .alpine,
-            "urban": .urban, "gardens": .urban, "garden": .urban,
-            "disturbed": .disturbed, "waste ground": .disturbed, "disturbed ground": .disturbed
-        ]
-
-        /// "may" is both the name and the short name of May, hence the merge.
-        /// Words that mean a habitat without being its label — the words
-        /// `Tools/classify_habitats.py` reads as that habitat when it classifies the catalogue's
-        /// prose. Approved by the owner 25/11/2026 (docs/plans/ai-search.md, table A); add a
-        /// word here only with the same approval. "mānuka" and "kānuka" are left out: as
-        /// search words they are names. A name such as "sea rocket" is still found
-        /// whole (`nameBeatsFacet`).
-        static let habitatSynonyms: [String: Habitat] = {
-            let words: [Habitat: [String]] = [
-                .coastal: ["coastline", "seashore", "beach", "dune", "sand dune", "estuary", "saltmarsh",
-                           "tidal", "intertidal", "mangrove", "harbour", "rock pool", "seaside", "sea", "ocean"],
-                .forest: ["woodland", "woods", "canopy", "understorey", "plantation", "podocarp", "shelter belt"],
-                .shrubland: ["scrub", "scrubland", "gorse", "broom", "hedge", "thicket", "bracken", "regenerating"],
-                .grassland: ["paddock", "meadow", "lawn", "grass", "grassy", "farmland", "farm", "turf", "playing field"],
-                .wetland: ["swamp", "bog", "marsh", "river", "stream", "streamside", "creek", "pond", "lake",
-                           "lakeside", "ditch", "drain", "seepage", "freshwater", "riparian", "waterlogged"],
-                .alpine: ["subalpine", "scree", "herbfield", "treeline", "mountain", "high country", "snowline"],
-                .urban: ["suburb", "suburban", "city", "town", "berm", "street", "backyard", "allotment",
-                         "cemetery", "churchyard", "park"],
-                .disturbed: ["roadside", "verge", "wayside", "wasteland", "railway", "rubbish", "vacant",
-                             "abandoned", "derelict", "fallow", "trackside", "car park", "pavement", "kerb"]
-            ]
-            return Dictionary(uniqueKeysWithValues: words.flatMap { habitat, list in list.map { ($0, habitat) } })
-        }()
-
-        /// The habitat a word or two-word phrase names — a label or an approved synonym, as
-        /// typed or in the plural ("streams", "paddocks", "beaches").
-        static func habitat(for words: String) -> Habitat? {
-            singularCandidates(of: words).lazy.compactMap { habitats[$0] ?? habitatSynonyms[$0] }.first
-        }
-
-        /// `words` as typed, then without a plural "es" or "s".
-        ///
-        /// "es" comes off only after the endings English adds it to ("beaches", "marshes",
-        /// "grasses", "boxes"); "s" never comes off a word ending in "ss", "us" or "is", which
-        /// are not plurals ("moss", "humus", "this").
-        private static func singularCandidates(of words: String) -> [String] {
-            var candidates = [words]
-            if words.hasSuffix("es"), ["ches", "shes", "sses", "xes", "zes"].contains(where: words.hasSuffix) {
-                candidates.append(String(words.dropLast(2)))
-            }
-            if words.hasSuffix("s"), !["ss", "us", "is"].contains(where: words.hasSuffix) {
-                candidates.append(String(words.dropLast()))
-            }
-            return candidates
-        }
-
-        static let months: [String: ForageMonth] = Dictionary(
-            ForageMonth.allCases.flatMap { [(fold($0.displayName), $0), (fold($0.shortName), $0)] },
-            uniquingKeysWith: { first, _ in first }
-        )
-
-        /// Words that carry no meaning for a search, so "fruit in March" asks for fruit and
-        /// March, not for entries whose text contains "in", and "what can I pick in March" is
-        /// not left asking for entries that say "pick".
-        static let filler: Set<String> = [
-            "a", "an", "the", "and", "or", "in", "on", "at", "by", "of", "with", "for", "to",
-            "from", "near", "under", "what", "which", "where", "is", "are", "can", "i", "my",
-            "me", "some", "any", "now", "pick", "find", "forage", "foraging", "grow", "growing",
-            "grows", "look", "something", "things"
-        ]
+        let spaced = plain.unicodeScalars.map { CharacterSet.alphanumerics.contains($0) ? Character($0) : .space }
+        return String(spaced).split(separator: .space).joined(separator: .space)
     }
 }
 
 extension ForageSpecies {
     /// The three names, for search to rank above the rest of the text.
     nonisolated var searchableNames: String {
-        [commonName, maoriName, scientificName].compactMap(\.self).joined(separator: " ")
+        [commonName, maoriName, scientificName].compactMap(\.self).joined(separator: .space)
     }
 }

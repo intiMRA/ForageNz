@@ -175,6 +175,12 @@ nonisolated enum AboutCopy {
             name: "Swift Collections",
             credit: "Copyright © Apple Inc. and the Swift project authors. Apache License 2.0 with Runtime Library Exception.",
             url: "https://github.com/apple/swift-collections"
+        ),
+        Credit(
+            id: "minilm",
+            name: "all-MiniLM-L6-v2",
+            credit: "By the sentence-transformers project. Apache License 2.0. Converted to Core ML with 8-bit weights; ranks search results by meaning.",
+            url: "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
         )
     ]
 

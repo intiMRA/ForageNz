@@ -18,9 +18,9 @@ final class SpeciesStore {
     /// `species` by id, so a row or card finds its entry without scanning the catalogue.
     private var speciesByID: [String: ForageSpecies] = [:]
 
-    /// Every entry's text folded for search, drafts included, built once per load. Not
-    /// observed: it changes only with `catalogue`, which `species` already reports.
-    @ObservationIgnored private(set) var searchIndex = SpeciesSearch.Index.empty
+    /// Every entry's text folded for search, drafts included, built once per load. Observed:
+    /// semantic ranking joins it after the catalogue shows, and the lists re-rank when it does.
+    private(set) var searchIndex = SpeciesSearch.Index.empty
 
     /// The non-food use kinds some listed entry carries, in `UseKind` order. The filter menu
     /// offers only these, so it never offers a use that would empty every list.
@@ -42,6 +42,7 @@ final class SpeciesStore {
     var unverifiedCount: Int { catalogue.count { $0.draft } }
 
     @ObservationIgnored @Dependency(\.speciesRepository) private var repository
+    @ObservationIgnored @Dependency(\.semanticSearchRepository) private var semanticSearchRepository
 
     /// The month the guide is currently showing. It reads the clock through the dependency
     /// context rather than `Date.now`, so a test can put the app in February without waiting
@@ -71,6 +72,19 @@ final class SpeciesStore {
             useKinds = []
             Self.logger.error("Catalogue load failed: \(String(describing: error), privacy: .public)")
             loadState = .failed(message: error.userMessage)
+            return
+        }
+        await loadSemanticSearch()
+    }
+
+    /// Ranking by meaning, added once the catalogue is showing so it never delays it. Without
+    /// it search still works, ranking by words alone.
+    private func loadSemanticSearch() async {
+        do {
+            let semantic = try await semanticSearchRepository.loadSemanticSearch()
+            searchIndex = searchIndex.with(semantic)
+        } catch {
+            Self.logger.error("Semantic search unavailable: \(String(describing: error), privacy: .public)")
         }
     }
 

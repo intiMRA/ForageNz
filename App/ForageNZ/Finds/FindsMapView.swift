@@ -17,7 +17,7 @@ struct FindsMapView: View {
         let pins = viewModel.visiblePins(
             finds.finds.map(models.createFindPinModel),
             species: store.species,
-            index: store.searchIndex,
+            index: store.searchIndex.wordsOnly,
             currentMonth: store.currentMonth
         )
         Group {

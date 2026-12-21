@@ -55,7 +55,12 @@ private actor FlakyRepository: SpeciesRepository {
 /// created — so construction has to happen *inside* `withDependencies`, not around it.
 @MainActor
 private func makeStore(repository: any SpeciesRepository) -> SpeciesStore {
-    withDependencies { $0.speciesRepository = repository } operation: { SpeciesStore() }
+    withDependencies {
+        $0.speciesRepository = repository
+        $0.semanticSearchRepository = UnavailableSemanticSearchRepository()
+    } operation: {
+        SpeciesStore()
+    }
 }
 
 private func makeSpecies(

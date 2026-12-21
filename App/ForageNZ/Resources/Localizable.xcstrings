@@ -103,6 +103,9 @@
     "All icons" : {
       "comment" : "A picker option that shows every icon category."
     },
+    "all-MiniLM-L6-v2" : {
+
+    },
     "Alpine" : {
 
     },
@@ -137,6 +140,9 @@
 
     },
     "BioCLIP 2" : {
+
+    },
+    "By the sentence-transformers project. Apache License 2.0. Converted to Core ML with 8-bit weights; ranks search results by meaning." : {
 
     },
     "Call %@" : {

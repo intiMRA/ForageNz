@@ -59,6 +59,7 @@ struct AboutCopyTests {
         #expect(credits["pointfree"] == "Copyright © Point-Free, Inc. MIT licence, below.")
         #expect(credits["lottie"] == "Copyright © Airbnb, Inc. Apache License 2.0.")
         #expect(credits["swiftCollections"] == "Copyright © Apple Inc. and the Swift project authors. Apache License 2.0 with Runtime Library Exception.")
+        #expect(credits["minilm"] == "By the sentence-transformers project. Apache License 2.0. Converted to Core ML with 8-bit weights; ranks search results by meaning.")
         #expect(AboutCopy.mitLicence.contains("The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software."))
         #expect(AboutCopy.mitLicence.contains("WITHOUT WARRANTY OF ANY KIND"))
     }
