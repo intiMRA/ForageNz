@@ -1,9 +1,10 @@
 # Plan: show the part you use in a photo
 
-**Status:** steps 1–4 built 22/12/2026 on branch `edible-part-photos` (owner: "tackle the last plan").
-Steps 5 and 6 are open: the owner reviews the proposals in the editor (*Review parts*), and the app's
-design has his go (22/12/2026). Until a tag is confirmed the app looks exactly as before. First written
-26/11/2026, rewritten 17/12/2026.
+**Status:** steps 1–5 done on branch `edible-part-photos` (built 22/12/2026, reviewed by the owner 22–23/12/2026).
+842 tags on 342 entries are confirmed and in the app. Of the 903 proposals he said yes to 773 and no to 130; 108
+new photos were added for the 50 parts that were left with none ("find better photos for the nos", all approved
+23/12/2026). Open: photos for the other parts nobody has photographed (1,441, listed in the report), and step 6,
+ellipses, if he wants them.
 
 **Built differently from the plan below:**
 - The survey is `catalogue-tool --propose-parts` (Swift), not `Tools/part_photo_survey.py`. It shares

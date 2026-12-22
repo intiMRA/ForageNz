@@ -190,6 +190,9 @@ struct PartTextTests {
         ("The ripe fruit. The leaves, stems and green fruit are not food.", ["Ripe fruit"]),
         ("Everything else is poisonous, including the seed.", []),
         ("The plant. Especially once it starts to flower.", []),
+        ("Young tips and leaves, picked before the plant flowers.", [
+            "Young tips — picked before the plant flowers", "Leaves — picked before the plant flowers",
+        ]),
         ("Leaf stalks and flower heads.", ["Leaf stalks", "Flower heads"]),
     ])
     func phrases(text: String, expected: [String]) {

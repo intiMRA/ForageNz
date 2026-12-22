@@ -192,8 +192,8 @@ private nonisolated struct FoundPart {
         let head = trimmed[..<noun.range.upperBound]
         // "Especially the crimson flower" is the crimson flower.
         let name = head.matches(of: #/\b(?:the|its|their)\s+/#).last.map { head[$0.range.upperBound...] } ?? head
-        // "Especially once it starts to flower" is a time, not a flower.
-        guard Self.connectives.isDisjoint(with: PartWords.words(in: String(name))) else { return nil }
+        // "Picked before the plant flowers" is a time, not a flower.
+        guard Self.connectives.isDisjoint(with: PartWords.words(in: String(head))) else { return nil }
         // A plant is a part only when the text says which: the whole of it, or a young one.
         if noun.name == PartNoun.plant, Self.plantKinds.isDisjoint(with: PartWords.words(in: String(name))) { return nil }
         start = name.startIndex
@@ -244,7 +244,7 @@ nonisolated struct PartNoun {
         "drupe", "feijoa", "fibre", "fig", "flesh", "floret", "flower", "flowerhead", "fiddlehead", "frond", "fruit",
         "grain", "gum", "haw", "head", "heart", "hip", "husk", "juice", "kernel", "leaf", "leaflet", "mushroom",
         "nectar", "needle", "nut", "olive", "pad", "peel", "petal", "pip", "pith", plant, "plum", "pod", "pollen",
-        "pulp", "resin", "rhizome", "rind", "root", "rootstock", "rosette", "runner", "sap", "scale", "scape", "seed",
+        "pulp", "receptacle", "resin", "rhizome", "rind", "root", "rootstock", "rosette", "runner", "sap", "scale", "scape", "seed",
         "seedhead", "seedling", "shoot", "skin", "spike", "spore", "sprout", "stalk", "stamen", "stem", "stipe", "stolon",
         "strobilus", "tendril", "thallus", "tip", "top", "trunk", "tuber", "twig", "wood",
     ]
