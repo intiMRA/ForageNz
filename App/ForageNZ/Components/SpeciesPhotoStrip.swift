@@ -8,22 +8,16 @@ import UIKit
 /// the photo is useful, and credits are a licence obligation. Tapping a photo opens it full
 /// screen, where it can be zoomed to see the detail the strip is too small to show.
 struct SpeciesPhotoStrip: View {
-    let species: ForageSpecies
+    let photos: [MarkedPhotoModel]
+    let moreImagesURL: URL?
 
     var body: some View {
         VStack(alignment: .leading, spacing: .xSmall) {
-            if !species.photos.isEmpty {
-                ScrollView(.horizontal) {
-                    LazyHStack(alignment: .top, spacing: .small) {
-                        ForEach(species.photos) { photo in
-                            photoCard(photo)
-                        }
-                    }
-                }
-                .scrollIndicators(.hidden)
+            if !photos.isEmpty {
+                PhotoStrip(photos: photos, identifierPrefix: "speciesPhoto")
             }
 
-            if let url = species.moreImagesURL {
+            if let url = moreImagesURL {
                 VStack(alignment: .leading, spacing: .xxxSmall) {
                     Link(destination: url) {
                         HStack(spacing: .xxSmall) {
@@ -44,53 +38,30 @@ struct SpeciesPhotoStrip: View {
             }
         }
     }
-
-    private func photoCard(_ photo: SpeciesPhoto) -> some View {
-        VStack(alignment: .leading, spacing: .xxSmall) {
-            Button {
-                FullScreenPhotoViewer.present(photos: species.photos, selection: photo.id)
-            } label: {
-                BundledPhoto(fileName: photo.fileName)
-                    .frame(width: Layout.photoWidth, height: Layout.photoHeight)
-                    .clipShape(Layout.cardShape)
-            }
-            .buttonStyle(.plain)
-            .accessibilityLabel(photo.caption)
-            .accessibilityHint("Opens the photo full screen")
-            .accessibilityIdentifier("speciesPhoto.\(photo.fileName)")
-
-            Text(photo.caption)
-                .font(.caption)
-
-            Text(photo.credit)
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .italic()
-        }
-        .frame(width: Layout.photoWidth)
-    }
 }
 
-/// Every photo of one species, one at a time and full screen, swiped between like Photos.
+/// The photos of one strip, one at a time and full screen, swiped between like Photos.
 /// The caption and credit stay on screen: the credit is a licence obligation wherever the
 /// photo is shown, and the caption says which feature to look at once zoomed in. The credit
 /// links to the photo's own page, where its licence is stated in full.
 ///
 /// Swiping the photo up or down off the screen closes it, as in Photos, with the species page
 /// showing through as it goes.
-private struct FullScreenPhotoViewer: View {
-    let photos: [SpeciesPhoto]
-    @State var selection: SpeciesPhoto.ID
+struct FullScreenPhotoViewer: View {
+    let photos: [MarkedPhotoModel]
+    @State var selection: MarkedPhotoModel.ID
     let close: (_ animated: Bool) -> Void
     /// Hides the close button and caption while a photo is dragged. Flipped only at the start
     /// and end of a drag: the drag itself lives in UIKit, so the pager isn't re-rendered per frame.
     @State private var isDragging = false
+    /// Off until asked for, so a photo is first seen as it was taken. Kept while swiping.
+    @State private var showsCircles = false
 
     /// Presented by UIKit rather than with `fullScreenCover`: a cover takes the page beneath
     /// it out of the window, so a photo dragged away revealed an empty screen instead of the
     /// species page. `.overFullScreen` leaves that page in place behind the viewer.
     @MainActor
-    static func present(photos: [SpeciesPhoto], selection: SpeciesPhoto.ID) {
+    static func present(photos: [MarkedPhotoModel], selection: MarkedPhotoModel.ID) {
         guard let presenter = topViewController() else { return }
         let viewer = FullScreenPhotoViewer(photos: photos, selection: selection) { [weak presenter] animated in
             presenter?.dismiss(animated: animated)
@@ -107,8 +78,9 @@ private struct FullScreenPhotoViewer: View {
         TabView(selection: $selection) {
             ForEach(photos) { photo in
                 ZoomablePhoto(
-                    fileName: photo.fileName,
-                    caption: photo.caption,
+                    fileName: photo.photo.fileName,
+                    accessibilityLabel: photo.accessibilityLabel,
+                    regions: showsCircles ? photo.regions : [],
                     onDragChanged: { isDragging = $0 },
                     // The photo has already left the screen; a second fade would only delay.
                     onDismiss: { close(false) }
@@ -122,9 +94,14 @@ private struct FullScreenPhotoViewer: View {
         .overlay(alignment: .topTrailing) {
             closeButton
         }
+        .overlay(alignment: .topLeading) {
+            if selectedPhoto?.regions.isEmpty == false {
+                circleButton
+            }
+        }
         .overlay(alignment: .bottom) {
-            if let photo = photos.first(where: { $0.id == selection }) {
-                captionPanel(photo)
+            if let selectedPhoto {
+                captionPanel(selectedPhoto)
             }
         }
         .animation(.easeOut(duration: 0.15), value: isDragging)
@@ -132,6 +109,25 @@ private struct FullScreenPhotoViewer: View {
         // A drag that reaches the bottom edge would otherwise be taken by the home indicator,
         // cancelling it mid-flight.
         .defersSystemGestures(on: .bottom)
+    }
+
+    private var selectedPhoto: MarkedPhotoModel? {
+        photos.first { $0.id == selection }
+    }
+
+    private var circleButton: some View {
+        Button {
+            showsCircles.toggle()
+        } label: {
+            Label(showsCircles ? "Hide circle" : "Circle the part", systemImage: showsCircles ? "circle.slash" : "circle.dashed")
+                .font(.callout.weight(.semibold))
+                .foregroundStyle(.white)
+                .padding(.all, .small)
+                .conditionalGlass(in: Capsule(), tint: .black.opacity(0.4), isInteractive: true, legacy: .black.opacity(0.5))
+        }
+        .accessibilityIdentifier(showsCircles ? "photoViewer.hideCircle" : "photoViewer.showCircle")
+        .padding(.all, .medium)
+        .opacity(isDragging ? 0 : 1)
     }
 
     private var closeButton: some View {
@@ -152,17 +148,24 @@ private struct FullScreenPhotoViewer: View {
 
     /// Only the link takes touches: a drag that starts on the caption or the panel still
     /// reaches the photo beneath, so it can be swiped away from anywhere.
-    private func captionPanel(_ photo: SpeciesPhoto) -> some View {
+    private func captionPanel(_ photo: MarkedPhotoModel) -> some View {
         VStack(alignment: .leading, spacing: .xxSmall) {
-            Text(photo.caption)
+            ForEach(photo.labels, id: \.self) { label in
+                Text(label)
+                    .font(.callout.weight(.semibold))
+                    .allowsHitTesting(false)
+                    .accessibilityIdentifier("photoViewer.part")
+            }
+            Text(photo.photo.caption)
                 .font(.callout)
                 .allowsHitTesting(false)
-            Text(photo.credit)
+            Text(photo.credit(isCircled: showsCircles))
                 .font(.caption)
                 .italic()
                 .opacity(0.8)
                 .allowsHitTesting(false)
-            if let url = photo.sourceURL {
+                .accessibilityIdentifier("photoViewer.credit")
+            if let url = photo.photo.sourceURL {
                 Link(destination: url) {
                     Label("View the original photo", systemImage: "safari")
                         .font(.caption)
@@ -209,7 +212,8 @@ private struct FullScreenPhotoViewer: View {
 /// still reaches the pager.
 private struct ZoomablePhoto: UIViewRepresentable {
     let fileName: String
-    let caption: String
+    let accessibilityLabel: String
+    let regions: [UnitRect]
     let onDragChanged: (Bool) -> Void
     let onDismiss: () -> Void
 
@@ -217,7 +221,7 @@ private struct ZoomablePhoto: UIViewRepresentable {
         let view = ZoomingImageView(
             image: BundledPhoto.image(named: fileName, maxPixelSize: Layout.fullScreenPhotoDecodePixelSize)
         )
-        view.imageView.accessibilityLabel = caption
+        view.imageView.accessibilityLabel = accessibilityLabel
         updateUIView(view, context: context)
         return view
     }
@@ -225,6 +229,7 @@ private struct ZoomablePhoto: UIViewRepresentable {
     func updateUIView(_ view: ZoomingImageView, context: Context) {
         view.onDragChanged = onDragChanged
         view.onDismiss = onDismiss
+        view.regions = regions
     }
 }
 
@@ -232,6 +237,14 @@ private final class ZoomingImageView: UIScrollView, UIScrollViewDelegate {
     let imageView = UIImageView()
     var onDragChanged: ((Bool) -> Void)?
     var onDismiss: (() -> Void)?
+    /// The parts to circle; empty hides the circles.
+    var regions: [UnitRect] = [] {
+        didSet {
+            if regions != oldValue { marks.configuration = markConfiguration }
+        }
+    }
+    /// Inside the image view, so it zooms, pans and is dragged away with the photo.
+    private lazy var marks = markConfiguration.makeContentView()
     private lazy var dismissPan = UIPanGestureRecognizer(target: self, action: #selector(dragToDismiss(_:)))
 
     /// How far, in points, the photo must be dragged before letting go closes it.
@@ -246,6 +259,9 @@ private final class ZoomingImageView: UIScrollView, UIScrollViewDelegate {
         imageView.isAccessibilityElement = true
         imageView.accessibilityTraits = .image
         addSubview(imageView)
+        marks.frame = imageView.bounds
+        marks.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        imageView.addSubview(marks)
         // The viewer's backdrop is this view's own colour, so dragging can fade it frame by
         // frame without touching SwiftUI state.
         backgroundColor = .black
@@ -296,6 +312,12 @@ private final class ZoomingImageView: UIScrollView, UIScrollViewDelegate {
 
     func scrollViewDidZoom(_ scrollView: UIScrollView) {
         centre()
+        if !regions.isEmpty { marks.configuration = markConfiguration }
+    }
+
+    private var markConfiguration: some UIContentConfiguration {
+        UIHostingConfiguration { PhotoMarkOverlay(regions: regions, zoom: zoomScale) }
+            .margins(.all, 0)
     }
 
     /// Keeps a photo smaller than the screen in the middle of it, at any zoom.

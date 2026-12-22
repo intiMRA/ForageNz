@@ -17,6 +17,12 @@ private enum Destination {
     case exporting(ExportPreview)
     case leaving(LeaveWarning)
     case refused(Refusal)
+    case reviewingParts(PartReviewRequest)
+}
+
+/// The part review, opened afresh each time.
+private struct PartReviewRequest: Identifiable {
+    let id = UUID()
 }
 
 /// A catalogue change waiting on what to do with unsaved edits.
@@ -157,6 +163,14 @@ struct EditorRootView: View {
                     .disabled(store.layout == nil)
             }
             ToolbarItem(placement: .primaryAction) {
+                let waiting = PartReview.queue(in: store.species).count
+                Button("Review parts (\(waiting))", systemImage: "tag") {
+                    destination = .reviewingParts(PartReviewRequest())
+                }
+                .disabled(waiting == 0)
+                .help("Confirm or reject the \(waiting) part tags waiting on photos")
+            }
+            ToolbarItem(placement: .primaryAction) {
                 Button("Sync", systemImage: "arrow.clockwise") { startReloading() }
                     .keyboardShortcut("r")
                     .help("Re-read species.json from disk — picks up catalogue-tool, the Python tools, or a git pull (⌘R)")
@@ -221,6 +235,9 @@ struct EditorRootView: View {
                 onChangeApp: { pickFolder(for: .exportApp) },
                 onCancel: { destination = nil }
             )
+        }
+        .sheet(item: $destination.reviewingParts) { _ in
+            PartReviewSheet(store: store) { selectedId = $0.id }
         }
         .alert(item: $destination.leaving) { _ in
             Text("Save changes first?")

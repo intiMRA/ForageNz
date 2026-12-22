@@ -29,7 +29,7 @@ This folder is self-contained so it can become its own repository. The iOS app l
 |---|---|
 | `Data/species.json`, `Data/Photos/` | The master catalogue and its photographs. The app ships copies, refreshed by the export. |
 | `catalogue.json` | The catalogue's settings: its name, the region its photos come from, and the app it exports to. |
-| `Model/` | The catalogue model (`ForageSpecies`, `ForageMonth`, `ForageGroup`/`ForageOrigin`, `Habitat`, `CautionLevel`, `Lookalike`, `Recipe`), `CatalogueFile` for load/save, `SpeciesValidation`, `PhotoImporter`, `PhotoAudit`, `CatalogueLayout`/`CatalogueSettings`, `CatalogueReferences`, `AppExport`/`AppTarget`/`PublicSources`, `SpeciesIDGenerator` and `CatalogueLocator`. Compiled into the editor and, through `Package.swift`, into `catalogue-tool`. |
+| `Model/` | The catalogue model (`ForageSpecies`, `ForageMonth`, `ForageGroup`/`ForageOrigin`, `Habitat`, `CautionLevel`, `Lookalike`, `Recipe`), `CatalogueFile` for load/save, `SpeciesValidation`, `PhotoMark` and its rules, survey and review queue, `PhotoImporter`, `PhotoAudit`, `CatalogueLayout`/`CatalogueSettings`, `CatalogueReferences`, `AppExport`/`AppTarget`/`PublicSources`, `SpeciesIDGenerator` and `CatalogueLocator`. Compiled into the editor and, through `Package.swift`, into `catalogue-tool`. |
 | `CatalogueEditor.xcodeproj`, `CatalogueEditor/` | The macOS editor app, with `CatalogueEditorTests/` and `CatalogueEditorUITests/`. |
 | `Shared/` | The editor's copies of the app's `Layout`, `CautionPalette`, `CatalogueArtwork`, `Colors.xcassets` and `Catalogue.xcassets`. Duplicated on purpose: the two projects share no files. |
 | `Package.swift`, `Tools/Catalogue/` | `catalogue-tool` (`--normalise`, `--check`, `--export`) and the model tests (`swift test`, ~2 s, no simulator). |
@@ -105,6 +105,8 @@ the repo root; `swift build` has no simulator to wait for.
 | `swift run catalogue-tool --export <app>` | Copy the catalogue into an app; `--dry-run` reports without writing |
 | `swift run catalogue-tool --photos` | Photo audit: byte budget, missing files, orphans, entries under their target |
 | `swift run catalogue-tool --attach <manifest.json>` | Attach staged photos that have a caption written; skip the rest |
+| `swift run catalogue-tool --propose-parts` | Propose part tags from photo captions, unconfirmed, on photos that carry none; `--dry-run` lists them. A rejected tag comes back on a second run |
+| `swift run catalogue-tool --part-gaps docs/part-photo-gaps.json` | The parts no confirmed photo shows, for the report |
 | `swift run catalogue-tool --index` | Vision feature-print index; reports within-species spread and unreadable files |
 | `swift run catalogue-tool --evaluate <dir>` | Closed-set matcher accuracy over a labelled photo directory |
 | `swift run catalogue-tool --openset <in-dir> <out-dir>` | Can a distance threshold reject species not in the catalogue? |
@@ -131,6 +133,7 @@ the authority; check it before you run something.
 | `link_species.py` | Link the species a warning names to their pages (`[hemlock](forage-species:hemlock)`), first mention per entry; `--skip` leaves out pairs that only look like a name | `--write` | — |
 | `audit_names.py` | Check every scientific name against NZOR: real, current, recorded here | never | NZOR |
 | `fetch_eval_photos.py` | Download openly licensed photos into a gitignored matcher evaluation set | on a plain run | iNaturalist |
+| `fetch_photo_months.py` | Record the month each photo was taken in `docs/photo-months.json`, for the report's part-photo checks | on a plain run | iNaturalist |
 | `check_target_membership.py` | Fail if a model source is not compiled by both app targets | never | — |
 | `catalogue_report.py` | The one HTML report, `docs/catalogue.html`: every entry by app group then species group, with state, photos, months, gaps, cards, habitat evidence and `OWED` lines | never (writes only the report) | — |
 
@@ -584,6 +587,13 @@ A caption is required because "the stem base" is the entire reason a photo helps
 credit is required because CC BY obliges it — the app displays both. The credit is also the
 only record of a photo's licence: iNaturalist's attribution names it, so the CC BY-NC set the
 app would have to strip if it ever stopped being free is `grep 'CC BY-NC'` away.
+
+### Part tags
+
+A photo can say which part it shows: an edible part, or the part gathered for a use, in the words of
+that text, with an ellipse around it if needed. Tag one under the photo in the **Photos** tab, or work
+through the proposals with **Review parts** in the toolbar. **Confirm** is the only thing that sends a
+tag to the app; export drops the rest. The rules are in `docs/plans/edible-part-photos.md`.
 
 ## Photo matching — measured, then removed from the app
 

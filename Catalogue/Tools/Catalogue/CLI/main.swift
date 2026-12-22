@@ -304,6 +304,53 @@ if let flag = arguments.firstIndex(of: "--attach") {
     exit(failed == 0 ? 0 : 1)
 }
 
+// Propose part marks from the photo captions. Every one is unreviewed: the editor's part review
+// is what confirms them.
+if arguments.contains("--propose-parts") {
+    let before = loadCatalogue()
+    let after = before.map(PartPhotoSurvey.proposing(on:))
+    let changed = zip(before, after).filter { $0 != $1 }.map(\.1)
+    let added = zip(before, after).reduce(0) { total, pair in
+        total + pair.1.photos.reduce(0) { $0 + $1.marks.count } - pair.0.photos.reduce(0) { $0 + $1.marks.count }
+    }
+    if arguments.contains("--dry-run") {
+        for entry in changed {
+            for photo in entry.photos {
+                for mark in photo.marks where !mark.reviewed {
+                    print("\(entry.id) · \(photo.fileName) “\(photo.caption)” → \(mark.scope.textName): \(mark.part)")
+                }
+            }
+        }
+    } else {
+        do {
+            try CatalogueFile.save(after, to: url)
+        } catch {
+            FileHandle.standardError.write(Data("Couldn't write the catalogue: \(error)\n".utf8))
+            exit(1)
+        }
+    }
+    print("\(added) proposal(s) on \(changed.count) entries")
+    exit(0)
+}
+
+// Write the parts no confirmed photo shows, for the report's to-do list.
+if let flag = arguments.firstIndex(of: "--part-gaps") {
+    guard arguments.count > flag + 1 else {
+        FileHandle.standardError.write(Data("--part-gaps needs the path of the JSON file to write\n".utf8))
+        exit(2)
+    }
+    let gaps = PartPhotoSurvey.gaps(in: loadCatalogue())
+    do {
+        let data = try CatalogueFile.encoder().encode(gaps)
+        try data.write(to: URL(fileURLWithPath: arguments[flag + 1]), options: .atomic)
+    } catch {
+        FileHandle.standardError.write(Data("Couldn't write the parts list: \(error)\n".utf8))
+        exit(1)
+    }
+    print("\(gaps.count) part(s) with no confirmed photo")
+    exit(0)
+}
+
 // Copy the catalogue into an app. Nothing is written while anything blocks.
 if let flag = arguments.firstIndex(of: "--export") {
     guard arguments.count > flag + 1 else {
@@ -354,6 +401,8 @@ catalogue-tool — headless catalogue maintenance
   --index                build the photo match index and report its separation
   --evaluate <dir>       leave-one-out accuracy over a directory of labelled photos
   --openset <in> <out>   open-set separation between catalogue and unknown photos
+  --propose-parts        propose part marks from photo captions; --dry-run lists them
+  --part-gaps <file>     write the parts no confirmed photo shows, as JSON for the report
   --export <app folder>  copy the catalogue into an app; --dry-run reports without writing
   --catalogue <path>     use a different catalogue: its folder or its species.json
 

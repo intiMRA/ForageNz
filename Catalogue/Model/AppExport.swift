@@ -60,10 +60,11 @@ public nonisolated enum AppExport {
         }
     }
 
-    /// The catalogue as an app ships it: the same entries, their sources cut to citations.
+    /// The catalogue as an app ships it: the same entries, their sources cut to citations and
+    /// their photos carrying only the marks a person has confirmed.
     public static func publicCatalogue(_ species: [ForageSpecies]) throws(Failure) -> Data {
         do {
-            let encoded = try CatalogueFile.encoder().encode(species)
+            let encoded = try CatalogueFile.encoder().encode(species.map(\.withReviewedMarksOnly))
             guard let entries = try JSONSerialization.jsonObject(with: encoded) as? [[String: Any]] else {
                 throw Failure.unreadable("The catalogue did not encode as a list of entries.")
             }

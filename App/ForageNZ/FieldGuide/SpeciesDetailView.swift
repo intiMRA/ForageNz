@@ -123,7 +123,7 @@ struct SpeciesDetailView: View {
             }
             
             if !species.photos.isEmpty || species.moreImagesURL != nil {
-                SpeciesPhotoStrip(species: species)
+                SpeciesPhotoStrip(photos: model.photos, moreImagesURL: species.moreImagesURL)
                     .padding(.bottom, .xSmall)
             }
             season
@@ -162,7 +162,14 @@ struct SpeciesDetailView: View {
     @ViewBuilder
     private var edibleParts: some View {
         if !species.edibleParts.isBlank {
-            textSection(image: Image(.forkKnife), title: "Edible parts", text: species.edibleParts.text)
+            VStack(alignment: .leading, spacing: .empty) {
+                textSection(image: Image(.forkKnife), title: "Edible parts", text: species.edibleParts.text)
+                PartPhotoStrip(
+                    photos: model.ediblePartPhotos,
+                    hasLookalikes: !species.lookalikes.isEmpty,
+                    identifierPrefix: "ediblePart"
+                )
+            }
         }
     }
 
@@ -382,6 +389,11 @@ struct SpeciesDetailView: View {
 
             Text(use.parts.text)
                 .font(.callout)
+            PartPhotoStrip(
+                photos: model.partPhotos(for: use),
+                hasLookalikes: !species.lookalikes.isEmpty,
+                identifierPrefix: "usePart.\(use.kind.rawValue)"
+            )
             Text(use.method.text)
                 .font(.callout)
 

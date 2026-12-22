@@ -342,6 +342,13 @@ struct PhotoSectionView: View {
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                 }
+
+                PhotoMarksEditor(
+                    species: species,
+                    photo: photo,
+                    photoURL: photoDirectory?.appending(path: photo.fileName),
+                    onChange: onChange
+                )
             }
 
             Button {
@@ -410,7 +417,8 @@ struct PhotoSectionView: View {
             fileName: current.fileName,
             caption: caption ?? current.caption,
             credit: credit ?? current.credit,
-            sourceURL: sourceURL ?? current.sourceURL
+            sourceURL: sourceURL ?? current.sourceURL,
+            marks: current.marks
         )
         onChange(species.with(photos: next))
     }

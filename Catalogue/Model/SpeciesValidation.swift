@@ -70,8 +70,8 @@ public extension ForageSpecies {
         func blocking(_ field: ValidationField, at index: Int? = nil, _ message: String) {
             issues.append(ValidationIssue(field: field, index: index, message: message, severity: .blocking))
         }
-        func advisory(_ field: ValidationField, _ message: String) {
-            issues.append(ValidationIssue(field: field, message: message, severity: .advisory))
+        func advisory(_ field: ValidationField, at index: Int? = nil, _ message: String) {
+            issues.append(ValidationIssue(field: field, index: index, message: message, severity: .advisory))
         }
 
         if id.trimmed.isEmpty {
@@ -213,6 +213,14 @@ public extension ForageSpecies {
             }
             if photo.credit.trimmed.isEmpty {
                 blocking(.photos, at: index, "Needs attribution — the licence requires it and the app shows it.")
+            }
+            for mark in photo.marks {
+                let check = markCheck(mark, on: photo)
+                for problem in check.problems {
+                    // A proposal never ships, so a wrong one must not stop the rest shipping.
+                    if mark.reviewed { blocking(.photos, at: index, problem) } else { advisory(.photos, at: index, problem) }
+                }
+                for doubt in check.doubts { advisory(.photos, at: index, doubt) }
             }
         }
 

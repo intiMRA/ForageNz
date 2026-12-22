@@ -1,10 +1,30 @@
 # Plan: show the part you use in a photo
 
-**Status:** planned, not started. First written 26/11/2026; rewritten 17/12/2026 at the owner's request
-("make a solid plan for the plant parts do not implement though") against the catalogue as it is now
-(728 entries, 2,954 photos, App/ + Catalogue/ split, uses with their own parts, the Before you eat
-checklist, the full-screen photo viewer). **Nothing is built until the owner says to build it**, and
-the design (step 3) needs his go before it ships.
+**Status:** steps 1–4 built 22/12/2026 on branch `edible-part-photos` (owner: "tackle the last plan").
+Steps 5 and 6 are open: the owner reviews the proposals in the editor (*Review parts*), and the app's
+design has his go (22/12/2026). Until a tag is confirmed the app looks exactly as before. First written
+26/11/2026, rewritten 17/12/2026.
+
+**Built differently from the plan below:**
+- The survey is `catalogue-tool --propose-parts` (Swift), not `Tools/part_photo_survey.py`. It shares
+  its reading of the texts with the editor's tag menu and the validation, so all three agree.
+- A label's qualifier must be the one the text gives that part, and a label must name a part of the
+  plant: "Leaves, raw; the root, cooked" allows "Root — cooked" and blocks "Root — raw". A label that
+  leaves the qualifier out, or whose part is only in a sentence saying what not to use, is questioned
+  but can be confirmed: the word lists behind both checks are too blunt to overrule a person.
+- The app test checks that every shipped mark is confirmed and that food marks are only on food. The
+  full rules run in the catalogue, whose export refuses a confirmed mark that breaks one.
+- The rules block only on confirmed marks; on a proposal they are advisory, since it never ships.
+- A mark on a use blocks when the entry has two uses of that kind: it could not say which it means.
+- Editing a confirmed mark's part or ellipse unconfirms it.
+- The ellipse is white with a dark halo, not the accent green, which disappears on leaves.
+- Circles are off until asked for (owner, 22/12/2026: "it should be toggled not always circled"). The
+  cards show the part's label only; the full-screen viewer has a *Circle the part* button, and the
+  credit says "part marked by ForageNZ" while the circle shows.
+- Photo months come from iNaturalist (`Tools/fetch_photo_months.py`), as the catalogue has none.
+
+**First survey, 22/12/2026:** 903 proposals on 342 entries, all whole-photo tags, none confirmed.
+One was removed by hand: fishpole bamboo's "Canes", which its food text only describes.
 
 ## Goal
 
@@ -191,12 +211,8 @@ Settled (owner, 26/11/2026):
 4. Poisonous-part marks ("don't eat this bit"): out of this plan.
 5. Order: after `useful-plants.md` (done), and only when the owner says to build.
 
-Open — for the owner before step 1:
-- **A. Use marks:** include non-food uses (harakeke leaf for muka, dye leaves) from the start, as above,
-  or food only first?
-- **B. CC BY-SA photos:** keep them unmarked (as planned), or treat run-time marks as fine for SA too?
-- **C. Strip placement:** under the Edible parts text (planned), or a single "Parts" strip near the top
-  of the page?
-- **D. Review queue in species.json:** proposals live in the master data as `reviewed: false` (planned),
-  or in a separate proposals file the editor merges on confirm, so species.json only ever holds
-  confirmed marks?
+Settled (owner, 22/12/2026):
+- **A. Use marks:** food and uses from the start.
+- **B. CC BY-SA photos:** kept unmarked.
+- **C. Strip placement:** under the Edible parts text, and under each use's parts.
+- **D. Review queue:** in species.json as `reviewed: false`, dropped at export.

@@ -60,7 +60,12 @@ extension DependencyValues {
 }
 
 private enum SpeciesRepositoryKey: DependencyKey {
-    static let liveValue: any SpeciesRepository = BundledSpeciesRepository()
+    static let liveValue: any SpeciesRepository = {
+        #if DEBUG
+        if PartPhotoUITestStub.isActive { return PartPhotoStubRepository() }
+        #endif
+        return BundledSpeciesRepository()
+    }()
 }
 
 private enum SemanticSearchRepositoryKey: DependencyKey {
