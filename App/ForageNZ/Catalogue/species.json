@@ -664,6 +664,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/184422141"
+      },
+      {
+        "caption" : "Leafy stalk held in the hand, United States",
+        "credit" : "(c) Matt Pelikan, some rights reserved (CC BY)",
+        "fileName" : "alexanders-10.heic",
+        "marks" : [
+          {
+            "part" : "Leafy side stalks — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/118822025"
+      },
+      {
+        "caption" : "Thick green stem and leaf sheath, United Kingdom",
+        "credit" : "(c) foxandcubs, some rights reserved (CC BY-NC)",
+        "fileName" : "alexanders-11.heic",
+        "marks" : [
+          {
+            "part" : "Leafy side stalks — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/20970712"
       }
     ],
     "plannedUses" : [
@@ -1138,6 +1164,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/270100065"
+      },
+      {
+        "caption" : "Yellow flower seen from the front, France",
+        "credit" : "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
+        "fileName" : "aluminium-plant-6.heic",
+        "marks" : [
+          {
+            "part" : "Nectar",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/116567067"
       }
     ],
     "plannedUses" : [
@@ -1391,6 +1430,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/137468298"
+      },
+      {
+        "caption" : "Green stem with leaves in the hand, Canada",
+        "credit" : "(c) Jeff Carter, some rights reserved (CC BY-NC)",
+        "fileName" : "american-sea-rocket-11.heic",
+        "marks" : [
+          {
+            "part" : "Young stems — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/229087954"
       }
     ],
     "plannedUses" : [
@@ -4437,6 +4489,19 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:Curuba_Frucht_2.jpg"
+      },
+      {
+        "caption" : "Halved fruit with seeds in orange aril",
+        "credit" : "(c) Joseph Knight, some rights reserved (CC BY-NC)",
+        "fileName" : "banana-passionfruit-12.heic",
+        "marks" : [
+          {
+            "part" : "Orange aril",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/202500382"
       }
     ],
     "plannedUses" : [
@@ -6449,6 +6514,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/257430364"
+      },
+      {
+        "caption" : "Single stem with leaves held in the hand, United States",
+        "credit" : "(c) louanne_maes, some rights reserved (CC BY-NC)",
+        "fileName" : "birds-eye-speedwell-6.heic",
+        "marks" : [
+          {
+            "part" : "Stalks",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/72238566"
       }
     ],
     "plannedUses" : [
@@ -6706,6 +6784,32 @@
         "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
         "fileName" : "bishop-pine-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/402024923"
+      },
+      {
+        "caption" : "Young green cone on the shoot",
+        "credit" : "no rights reserved",
+        "fileName" : "bishop-pine-9.heic",
+        "marks" : [
+          {
+            "part" : "Young green cones — steeped in sugar for a syrup and strained out",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/141574163"
+      },
+      {
+        "caption" : "Young green cone against a thumb",
+        "credit" : "(c) Dave Holland, some rights reserved (CC BY-NC)",
+        "fileName" : "bishop-pine-10.heic",
+        "marks" : [
+          {
+            "part" : "Young green cones — steeped in sugar for a syrup and strained out",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/35878382"
       }
     ],
     "plannedUses" : [
@@ -8362,6 +8466,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/246029557"
+      },
+      {
+        "caption" : "Young stems held in the hand, United States",
+        "credit" : "(c) Maya, some rights reserved (CC BY-NC)",
+        "fileName" : "black-medick-6.heic",
+        "marks" : [
+          {
+            "part" : "Young stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/282972323"
       }
     ],
     "plannedUses" : [
@@ -10639,6 +10756,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/159188788"
+      },
+      {
+        "caption" : "Young leafy shoot held in the hand",
+        "credit" : "(c) John Barkla, some rights reserved (CC BY)",
+        "fileName" : "bladder-campion-9.heic",
+        "marks" : [
+          {
+            "part" : "Young shoots",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/101313218"
+      },
+      {
+        "caption" : "Young bright green shoots",
+        "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
+        "fileName" : "bladder-campion-10.heic",
+        "marks" : [
+          {
+            "part" : "Young shoots",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/375114131"
       }
     ],
     "plannedUses" : [
@@ -11609,6 +11752,45 @@
         "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
         "fileName" : "bog-yellow-cress-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/151900745"
+      },
+      {
+        "caption" : "Green seed pods along a stem, United States",
+        "credit" : "(c) Susan J. Hewitt, some rights reserved (CC BY-NC)",
+        "fileName" : "bog-yellow-cress-6.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/18634815"
+      },
+      {
+        "caption" : "Slender seed pods on a stem, United States",
+        "credit" : "(c) Susan J. Hewitt, some rights reserved (CC BY-NC)",
+        "fileName" : "bog-yellow-cress-7.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/18634744"
+      },
+      {
+        "caption" : "Stems with leaves held in the hand, Russia",
+        "credit" : "(c) Sergey Basalaev, some rights reserved (CC BY)",
+        "fileName" : "bog-yellow-cress-8.heic",
+        "marks" : [
+          {
+            "part" : "Stems — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/374842765"
       }
     ],
     "plannedUses" : [
@@ -15029,6 +15211,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/322696233"
+      },
+      {
+        "caption" : "Leaf bases at the heart of a young plant",
+        "credit" : "(c) Liadan Dickie, some rights reserved (CC BY)",
+        "fileName" : "cabbage-tree-5.heic",
+        "marks" : [
+          {
+            "part" : "Bases — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/147145148"
       }
     ],
     "plannedUses" : [
@@ -16257,6 +16452,19 @@
         "credit" : "no rights reserved",
         "fileName" : "canary-island-pine-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/38466438"
+      },
+      {
+        "caption" : "Young green cone among needles, Spain",
+        "credit" : "(c) Andreas Duckwe, some rights reserved (CC BY-NC)",
+        "fileName" : "canary-island-pine-7.heic",
+        "marks" : [
+          {
+            "part" : "Young green cones — steeped in sugar for a syrup and strained out",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/151833986"
       }
     ],
     "plannedUses" : [
@@ -18175,6 +18383,45 @@
         "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
         "fileName" : "century-plant-4.heic",
         "sourceURL" : "http://naturewatch.org.nz/observations/422452"
+      },
+      {
+        "caption" : "Clusters of green unopened flower buds, Spain",
+        "credit" : "(c) aggranada, some rights reserved (CC BY-NC)",
+        "fileName" : "century-plant-9.heic",
+        "marks" : [
+          {
+            "part" : "Flowers — before the flowers open",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/83752414"
+      },
+      {
+        "caption" : "Green flower buds on the stalk, Taiwan",
+        "credit" : "(c) 胡正恆(Jackson Hu), some rights reserved (CC BY)",
+        "fileName" : "century-plant-10.heic",
+        "marks" : [
+          {
+            "part" : "Flowers — before the flowers open",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/170620697"
+      },
+      {
+        "caption" : "Emerging flower stalk, unopened, Spain",
+        "credit" : "no rights reserved",
+        "fileName" : "century-plant-11.heic",
+        "marks" : [
+          {
+            "part" : "Flower stalk — before the flowers open",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/37946871"
       }
     ],
     "plannedUses" : [
@@ -20429,6 +20676,19 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:Chayote_root_(3).jpg"
+      },
+      {
+        "caption" : "Vine stem tip in the palm, Guatemala",
+        "credit" : "(c) Marvin Molina, some rights reserved (CC BY-NC)",
+        "fileName" : "choko-8.heic",
+        "marks" : [
+          {
+            "part" : "Stem tips — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/32871612"
       }
     ],
     "plannedUses" : [
@@ -22961,6 +23221,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/278009817"
+      },
+      {
+        "caption" : "Green round fruit held in the fingers",
+        "credit" : "(c) Nathan Odgers, some rights reserved (CC BY)",
+        "fileName" : "common-mallow-7.heic",
+        "marks" : [
+          {
+            "part" : "Immature seed — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/102387474"
+      },
+      {
+        "caption" : "Green fruit discs held in the hand, Algeria",
+        "credit" : "(c) Mehdi Chetibi, some rights reserved (CC BY)",
+        "fileName" : "common-mallow-8.heic",
+        "marks" : [
+          {
+            "part" : "Immature seed — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/112754338"
       }
     ],
     "plannedUses" : [
@@ -25020,6 +25306,19 @@
         "credit" : "no rights reserved",
         "fileName" : "common-storksbill-6.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/183419124"
+      },
+      {
+        "caption" : "Reddish stems held in the hand, United States",
+        "credit" : "(c) Kyle Eaton, some rights reserved (CC BY-NC)",
+        "fileName" : "common-storksbill-7.heic",
+        "marks" : [
+          {
+            "part" : "Young stems — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/200038146"
       }
     ],
     "plannedUses" : [
@@ -25655,6 +25954,19 @@
         "credit" : "(c) nick_goldwater, some rights reserved (CC BY)",
         "fileName" : "contorta-pine-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/16711688"
+      },
+      {
+        "caption" : "Trunk with patches of bark stripped away, United States",
+        "credit" : "(c) charlottejhh, some rights reserved (CC BY-NC)",
+        "fileName" : "contorta-pine-9.heic",
+        "marks" : [
+          {
+            "part" : "Inner bark — cut in early spring, raw or cooked, fresh or dried — a famine food",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/223347734"
       }
     ],
     "plannedUses" : [
@@ -27224,6 +27536,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/176402024"
+      },
+      {
+        "caption" : "Green stem held in the hand",
+        "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
+        "fileName" : "cow-parsley-6.heic",
+        "marks" : [
+          {
+            "part" : "Young stems — peeled and eaten raw or steamed",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/34669923"
+      },
+      {
+        "caption" : "Stems with leaf sheath, United Kingdom",
+        "credit" : "(c) kaylaellis, some rights reserved (CC BY-NC)",
+        "fileName" : "cow-parsley-7.heic",
+        "marks" : [
+          {
+            "part" : "Young stems — peeled and eaten raw or steamed",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/24845425"
       }
     ],
     "plannedUses" : [
@@ -28748,6 +29086,45 @@
         "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
         "fileName" : "curled-dock-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/6832985"
+      },
+      {
+        "caption" : "Young narrow leaf with wavy edge",
+        "credit" : "(c) Bruce Calvert, some rights reserved (CC BY)",
+        "fileName" : "curled-dock-8.heic",
+        "marks" : [
+          {
+            "part" : "Young leaves — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "http://naturewatch.org.nz/observations/6845466"
+      },
+      {
+        "caption" : "Young leaf rosette, United Kingdom",
+        "credit" : "(c) lesseroniondeity, some rights reserved (CC BY-NC)",
+        "fileName" : "curled-dock-9.heic",
+        "marks" : [
+          {
+            "part" : "Young leaves — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/254047494"
+      },
+      {
+        "caption" : "Red stem held in hand, United States",
+        "credit" : "(c) Lissa Martinez, some rights reserved (CC BY-NC)",
+        "fileName" : "curled-dock-10.heic",
+        "marks" : [
+          {
+            "part" : "Stems — raw or cooked, peeled for the inner part",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/25360197"
       }
     ],
     "plannedUses" : [
@@ -29038,6 +29415,19 @@
         "credit" : "(c) Murray NZ, some rights reserved (CC BY)",
         "fileName" : "cut-leaved-cranesbill-4.heic",
         "sourceURL" : "http://naturewatch.org.nz/observations/4460244"
+      },
+      {
+        "caption" : "Taproot and root crown, dug up",
+        "credit" : "(c) Mike Lusk, some rights reserved (CC BY-NC)",
+        "fileName" : "cut-leaved-cranesbill-6.heic",
+        "marks" : [
+          {
+            "part" : "Root — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "http://naturewatch.org.nz/observations/4425419"
       }
     ],
     "plannedUses" : [
@@ -31532,6 +31922,32 @@
         "credit" : "(c) Pat Enright, some rights reserved (CC BY-NC)",
         "fileName" : "drooping-prickly-pear-3.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/67271709"
+      },
+      {
+        "caption" : "Ripe red-pink fruit on pad, South Africa",
+        "credit" : "(c) Steven Lauwers, some rights reserved (CC BY-NC)",
+        "fileName" : "drooping-prickly-pear-9.heic",
+        "marks" : [
+          {
+            "part" : "Ripe fruit",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/321818224"
+      },
+      {
+        "caption" : "Ripe red fruit hanging on pads, South Africa",
+        "credit" : "(c) MG Dlamini, some rights reserved (CC BY-NC)",
+        "fileName" : "drooping-prickly-pear-10.heic",
+        "marks" : [
+          {
+            "part" : "Ripe fruit",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/246540114"
       }
     ],
     "plannedUses" : [
@@ -32509,6 +32925,32 @@
         "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
         "fileName" : "dwarf-mallow-4.heic",
         "sourceURL" : "http://naturewatch.org.nz/observations/2717596"
+      },
+      {
+        "caption" : "Dry seeds in a palm, United States",
+        "credit" : "(c) M. Whitson, some rights reserved (CC BY)",
+        "fileName" : "dwarf-mallow-5.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/241553057"
+      },
+      {
+        "caption" : "Green immature fruit",
+        "credit" : "(c) Nathan Odgers, some rights reserved (CC BY)",
+        "fileName" : "dwarf-mallow-6.heic",
+        "marks" : [
+          {
+            "part" : "Immature seeds — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/260854738"
       }
     ],
     "plannedUses" : [
@@ -37576,6 +38018,19 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:Starr_080815-9794_Brassica_campestris_var._chinensis.jpg"
+      },
+      {
+        "caption" : "Round root with purple-white skin, lifted, United States",
+        "credit" : "(c) Carol Mullen, some rights reserved (CC BY-NC)",
+        "fileName" : "field-mustard-12.heic",
+        "marks" : [
+          {
+            "part" : "Root",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/169050168"
       }
     ],
     "plannedUses" : [
@@ -41521,6 +41976,19 @@
         "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
         "fileName" : "garden-pansy-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/144026849"
+      },
+      {
+        "caption" : "Leaf rosette",
+        "credit" : "(c) cotton, some rights reserved (CC BY-NC)",
+        "fileName" : "garden-pansy-6.heic",
+        "marks" : [
+          {
+            "part" : "Young leaves — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/344365233"
       }
     ],
     "plannedUses" : [
@@ -41797,6 +42265,32 @@
         "credit" : "(c) Mel Whiting, some rights reserved (CC BY)",
         "fileName" : "garden-parsley-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/323154472"
+      },
+      {
+        "caption" : "Ripe brown seed head, United States",
+        "credit" : "(c) Jason Flor Flores, some rights reserved (CC BY-NC)",
+        "fileName" : "garden-parsley-6.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — recorded as eaten in only one source",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/411095569"
+      },
+      {
+        "caption" : "Ripe seeds in a hand",
+        "credit" : "(c) Dave Holland, some rights reserved (CC BY-NC)",
+        "fileName" : "garden-parsley-7.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — recorded as eaten in only one source",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/69904995"
       }
     ],
     "plannedUses" : [
@@ -42310,6 +42804,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/159899334"
+      },
+      {
+        "caption" : "Thick green stem beside a hand, Russia",
+        "credit" : "(c) дарья нетяга, some rights reserved (CC BY-NC)",
+        "fileName" : "giant-knotweed-7.heic",
+        "marks" : [
+          {
+            "part" : "Older stems — cooked and best peeled",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/379739656"
+      },
+      {
+        "caption" : "Tall mature cane, Canada",
+        "credit" : "(c) Richard Guillet, some rights reserved (CC BY-NC)",
+        "fileName" : "giant-knotweed-8.heic",
+        "marks" : [
+          {
+            "part" : "Older stems — cooked and best peeled",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/55905246"
       }
     ],
     "plannedUses" : [
@@ -43876,6 +44396,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/89772885"
+      },
+      {
+        "caption" : "Ripe brown seed head, Uruguay",
+        "credit" : "(c) patanat, some rights reserved (CC BY-NC)",
+        "fileName" : "grain-amaranth-11.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — cooked, popped or sprouted",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/285854311"
       }
     ],
     "plannedUses" : [
@@ -46293,6 +46826,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/403212859"
+      },
+      {
+        "caption" : "Upright stems with seed pods in a hand, United States",
+        "credit" : "(c) theforeman, some rights reserved (CC BY-NC)",
+        "fileName" : "hairy-bittercress-10.heic",
+        "marks" : [
+          {
+            "part" : "Stems — raw or cooked, with a hot, peppery cress-like flavour",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/72972002"
       }
     ],
     "plannedUses" : [
@@ -48281,6 +48827,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/323042513"
+      },
+      {
+        "caption" : "Dry seed pods on a stem, United States",
+        "credit" : "no rights reserved",
+        "fileName" : "hedge-mustard-9.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/63163868"
       }
     ],
     "plannedUses" : [
@@ -54647,6 +55206,32 @@
         "credit" : "(c) Kate McAlpine, some rights reserved (CC BY)",
         "fileName" : "japanese-honeysuckle-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/209360187"
+      },
+      {
+        "caption" : "Open white flower seen into, Italy",
+        "credit" : "(c) Gianni Del Bufalo bygdb, some rights reserved (CC BY)",
+        "fileName" : "japanese-honeysuckle-8.heic",
+        "marks" : [
+          {
+            "part" : "Sweet drop of nectar",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/26257574"
+      },
+      {
+        "caption" : "Open flower with tube and stamens",
+        "credit" : "no rights reserved",
+        "fileName" : "japanese-honeysuckle-9.heic",
+        "marks" : [
+          {
+            "part" : "Sweet drop of nectar",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/18302712"
       }
     ],
     "plannedUses" : [
@@ -55062,6 +55647,32 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:Reynoutria_japonica_stem_(03).jpg"
+      },
+      {
+        "caption" : "Winged seed fruits in a palm, United States",
+        "credit" : "(c) Alexis Batista, some rights reserved (CC BY-NC)",
+        "fileName" : "japanese-knotweed-13.heic",
+        "marks" : [
+          {
+            "part" : "Seed — recorded as food in one plant database only",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/106880487"
+      },
+      {
+        "caption" : "Dry winged fruits on a spray, United States",
+        "credit" : "(c) Nathaniel Sharp, some rights reserved (CC BY-NC)",
+        "fileName" : "japanese-knotweed-14.heic",
+        "marks" : [
+          {
+            "part" : "Seed — recorded as food in one plant database only",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/19048473"
       }
     ],
     "plannedUses" : [
@@ -61809,6 +62420,32 @@
         "credit" : "(c) Maurice Rodway, some rights reserved (CC BY-NC)",
         "fileName" : "lesser-burdock-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/66401232"
+      },
+      {
+        "caption" : "Cut green stalk end in fingers, United States",
+        "credit" : "(c) Dilrukshan Priyantha Wijesinghe, some rights reserved (CC BY)",
+        "fileName" : "lesser-burdock-6.heic",
+        "marks" : [
+          {
+            "part" : "Leaf stalks — raw or cooked, before the flowering stem rises",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/193988369"
+      },
+      {
+        "caption" : "Roots of plants exposed in a bank, Canada",
+        "credit" : "(c) Jeff White, some rights reserved (CC BY-NC)",
+        "fileName" : "lesser-burdock-7.heic",
+        "marks" : [
+          {
+            "part" : "Roots — of first-year plants, raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/82935533"
       }
     ],
     "plannedUses" : [
@@ -65043,6 +65680,13 @@
         "caption" : "Toothed leaves on red stalks",
         "credit" : "(c) claire, some rights reserved (CC BY)",
         "fileName" : "makomako-3.heic",
+        "marks" : [
+          {
+            "part" : "Leaves",
+            "reviewed" : true,
+            "scope" : "dye"
+          }
+        ],
         "sourceURL" : "https://www.inaturalist.org/observations/260934207"
       },
       {
@@ -65060,6 +65704,11 @@
             "part" : "Ripe berries — which range from red to almost black, raw or cooked",
             "reviewed" : true,
             "scope" : "food"
+          },
+          {
+            "part" : "Ripe black berries",
+            "reviewed" : true,
+            "scope" : "dye"
           }
         ],
         "sourceURL" : "http://naturewatch.org.nz/observations/2739203"
@@ -65073,6 +65722,11 @@
             "part" : "Ripe berries — which range from red to almost black, raw or cooked",
             "reviewed" : true,
             "scope" : "food"
+          },
+          {
+            "part" : "Ripe black berries",
+            "reviewed" : true,
+            "scope" : "dye"
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/116057164"
@@ -65801,6 +66455,45 @@
         "credit" : "no rights reserved",
         "fileName" : "maritime-pine-6.heic",
         "sourceURL" : "http://naturewatch.org.nz/observations/6804745"
+      },
+      {
+        "caption" : "Winged brown seeds",
+        "credit" : "(c) rustleowl, some rights reserved (CC BY-NC)",
+        "fileName" : "maritime-pine-9.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/123325175"
+      },
+      {
+        "caption" : "Winged seeds laid out",
+        "credit" : "(c) rustleowl, some rights reserved (CC BY-NC)",
+        "fileName" : "maritime-pine-10.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/123327362"
+      },
+      {
+        "caption" : "Young green cone on branch",
+        "credit" : "(c) Pete Woodall, some rights reserved (CC BY-NC)",
+        "fileName" : "maritime-pine-11.heic",
+        "marks" : [
+          {
+            "part" : "Young green cones — steeped in sugar for a syrup and strained out",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/203527964"
       }
     ],
     "plannedUses" : [
@@ -66144,6 +66837,19 @@
         "credit" : "(c) Jordyn Ashcroft, some rights reserved (CC BY)",
         "fileName" : "matai-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/142123463"
+      },
+      {
+        "caption" : "Ripe purple-black fruit in a hand",
+        "credit" : "(c) Derek Craig, some rights reserved (CC BY-NC)",
+        "fileName" : "matai-6.heic",
+        "marks" : [
+          {
+            "part" : "Flesh — of the ripe purple-black fruit, raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/106896221"
       }
     ],
     "plannedUses" : [
@@ -66779,6 +67485,19 @@
         "credit" : "no rights reserved",
         "fileName" : "mexican-weeping-pine-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/400872125"
+      },
+      {
+        "caption" : "Young green cones on a branch",
+        "credit" : "(c) John Luck, some rights reserved (CC BY-NC)",
+        "fileName" : "mexican-weeping-pine-9.heic",
+        "marks" : [
+          {
+            "part" : "Young green cones — steeped in sugar for a syrup and strained out",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/19689901"
       }
     ],
     "plannedUses" : [
@@ -67119,6 +67838,19 @@
         "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
         "fileName" : "microseris-2.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/197289438"
+      },
+      {
+        "caption" : "Dug roots, one cut open, Australia",
+        "credit" : "(c) racheldelastic, some rights reserved (CC BY-NC)",
+        "fileName" : "microseris-9.heic",
+        "marks" : [
+          {
+            "part" : "Roots — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/384770951"
       }
     ],
     "plannedUses" : [
@@ -71877,6 +72609,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/225370769"
+      },
+      {
+        "caption" : "Tight purple-green flower head",
+        "credit" : "(c) garywwilson, some rights reserved (CC BY)",
+        "fileName" : "plantain-12.heic",
+        "marks" : [
+          {
+            "part" : "Unopened flower heads",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/94898515"
+      },
+      {
+        "caption" : "Closed green flower head, United States",
+        "credit" : "(c) caf50, some rights reserved (CC BY-NC)",
+        "fileName" : "plantain-13.heic",
+        "marks" : [
+          {
+            "part" : "Unopened flower heads",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/288628031"
       }
     ],
     "plannedUses" : [
@@ -72254,6 +73012,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/95905346"
+      },
+      {
+        "caption" : "Young shoot with fresh leaves",
+        "credit" : "(c) EcoElijah, some rights reserved (CC BY-NC)",
+        "fileName" : "nasturtium-8.heic",
+        "marks" : [
+          {
+            "part" : "Young shoots",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/209580074"
+      },
+      {
+        "caption" : "Young plant, soft new leaves",
+        "credit" : "(c) catchwords, some rights reserved (CC BY)",
+        "fileName" : "nasturtium-9.heic",
+        "marks" : [
+          {
+            "part" : "Young shoots",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/251535811"
       }
     ],
     "plannedUses" : [
@@ -72691,6 +73475,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/148239191"
+      },
+      {
+        "caption" : "Red star-topped fruit",
+        "credit" : "no rights reserved",
+        "fileName" : "native-ice-plant-8.heic",
+        "marks" : [
+          {
+            "part" : "Fruit",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/254271932"
+      },
+      {
+        "caption" : "Red star-topped fruit among leaves",
+        "credit" : "(c) Karri Horton Hartley, some rights reserved (CC BY-NC)",
+        "fileName" : "native-ice-plant-9.heic",
+        "marks" : [
+          {
+            "part" : "Fruit",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/205449878"
       }
     ],
     "plannedUses" : [
@@ -76266,6 +77076,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/32883975"
+      },
+      {
+        "caption" : "Small bulb at stem base, in the hand",
+        "credit" : "(c) Linda Jane Keegan, some rights reserved (CC BY-NC)",
+        "fileName" : "onion-weed-9.heic",
+        "marks" : [
+          {
+            "part" : "Small bulbs",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/351898058"
       }
     ],
     "plannedUses" : [
@@ -77218,6 +78041,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/221761040"
+      },
+      {
+        "caption" : "Plant lifted with roots showing",
+        "credit" : "(c) Ryan Bauckham, some rights reserved (CC BY-NC)",
+        "fileName" : "ox-eye-daisy-9.heic",
+        "marks" : [
+          {
+            "part" : "Root",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/191892095"
       }
     ],
     "plannedUses" : [
@@ -77820,6 +78656,32 @@
           }
         ],
         "sourceURL" : "http://naturewatch.org.nz/observations/2819112"
+      },
+      {
+        "caption" : "Slender stem held up, United States",
+        "credit" : "(c) Caleb Hute, some rights reserved (CC BY-NC)",
+        "fileName" : "pale-pink-wood-sorrel-5.heic",
+        "marks" : [
+          {
+            "part" : "Stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/412529271"
+      },
+      {
+        "caption" : "Stem with leaf joint, United Kingdom",
+        "credit" : "no rights reserved",
+        "fileName" : "pale-pink-wood-sorrel-6.heic",
+        "marks" : [
+          {
+            "part" : "Stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/370264375"
       }
     ],
     "plannedUses" : [
@@ -82379,6 +83241,19 @@
         "credit" : "(c) Mike Wood, some rights reserved (CC BY-NC)",
         "fileName" : "ponderosa-pine-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/119325471"
+      },
+      {
+        "caption" : "Single winged seed beside a ruler, United States",
+        "credit" : "(c) lyyfy, some rights reserved (CC BY-NC)",
+        "fileName" : "ponderosa-pine-7.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/328970290"
       }
     ],
     "plannedUses" : [
@@ -83682,6 +84557,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/161317214"
+      },
+      {
+        "caption" : "Young plant with upright shoot, United States",
+        "credit" : "(c) Marshal Zabel, some rights reserved (CC BY-NC)",
+        "fileName" : "prickly-lettuce-8.heic",
+        "marks" : [
+          {
+            "part" : "Young shoots — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/171819884"
       }
     ],
     "plannedUses" : [
@@ -87371,6 +88259,45 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/15703925"
+      },
+      {
+        "caption" : "Rhizome pieces, cleaned",
+        "credit" : "(c) Joseph Knight, some rights reserved (CC BY-NC)",
+        "fileName" : "raupo-9.heic",
+        "marks" : [
+          {
+            "part" : "Rhizome — the inner part, raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/348893100"
+      },
+      {
+        "caption" : "Spike with yellow pollen-bearing top",
+        "credit" : "(c) Michael Berardozzi, some rights reserved (CC BY)",
+        "fileName" : "raupo-10.heic",
+        "marks" : [
+          {
+            "part" : "Pollen",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/329667810"
+      },
+      {
+        "caption" : "Spikes shedding yellow pollen, Taiwan",
+        "credit" : "(c) LI TZU HSUAN, some rights reserved (CC BY-NC)",
+        "fileName" : "raupo-11.heic",
+        "marks" : [
+          {
+            "part" : "Pollen",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/117979337"
       }
     ],
     "plannedUses" : [
@@ -92517,6 +93444,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/62686093"
+      },
+      {
+        "caption" : "Narrow grass-like leaves, Italy",
+        "credit" : "(c) plntzplz000, some rights reserved (CC BY-NC)",
+        "fileName" : "rosy-garlic-11.heic",
+        "marks" : [
+          {
+            "part" : "Leaves — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/282627587"
       }
     ],
     "plannedUses" : [
@@ -94155,6 +95095,45 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:SalsifyRoot.JPG"
+      },
+      {
+        "caption" : "Long narrow leaves held up",
+        "credit" : "(c) Chris Chadwick, some rights reserved (CC BY-NC)",
+        "fileName" : "salsify-11.heic",
+        "marks" : [
+          {
+            "part" : "Young leaves — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/106164345"
+      },
+      {
+        "caption" : "Flowering shoot with closed bud, held",
+        "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
+        "fileName" : "salsify-12.heic",
+        "marks" : [
+          {
+            "part" : "Flowering shoots — raw or cooked like asparagus",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/38347063"
+      },
+      {
+        "caption" : "Closed bud on pale green stalk",
+        "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
+        "fileName" : "salsify-13.heic",
+        "marks" : [
+          {
+            "part" : "Flowering shoots — raw or cooked like asparagus",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/18858800"
       }
     ],
     "plannedUses" : [
@@ -95572,6 +96551,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/257102234"
+      },
+      {
+        "caption" : "Single winged seed in the palm, Austria",
+        "credit" : "(c) luckychris, some rights reserved (CC BY-NC)",
+        "fileName" : "scots-pine-12.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/280468242"
       }
     ],
     "plannedUses" : [
@@ -97527,6 +98519,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/241985630"
+      },
+      {
+        "caption" : "Green stem with paired leaves, held, United States",
+        "credit" : "(c) fiona_d_nrs323, some rights reserved (CC BY-NC)",
+        "fileName" : "self-heal-7.heic",
+        "marks" : [
+          {
+            "part" : "Stems — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/295561173"
+      },
+      {
+        "caption" : "Stem held up in the hand, United States",
+        "credit" : "(c) Calvin Andries, some rights reserved (CC BY-NC)",
+        "fileName" : "self-heal-8.heic",
+        "marks" : [
+          {
+            "part" : "Stems — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/81418637"
       }
     ],
     "plannedUses" : [
@@ -104017,6 +105035,32 @@
         "credit" : "(c) Andrew Spurgeon, some rights reserved (CC BY-NC)",
         "fileName" : "solanders-geranium-1.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/33118158"
+      },
+      {
+        "caption" : "Plant lifted with orange roots",
+        "credit" : "(c) Mike Lusk, some rights reserved (CC BY-NC)",
+        "fileName" : "solanders-geranium-6.heic",
+        "marks" : [
+          {
+            "part" : "Root — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/8487035"
+      },
+      {
+        "caption" : "Plant lifted, roots in the hand, Australia",
+        "credit" : "(c) Jay-Jay Werny, some rights reserved (CC BY)",
+        "fileName" : "solanders-geranium-7.heic",
+        "marks" : [
+          {
+            "part" : "Root — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/300825756"
       }
     ],
     "plannedUses" : [
@@ -104214,6 +105258,50 @@
         "credit" : "no rights reserved",
         "fileName" : "south-african-ice-plant-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/97602626"
+      },
+      {
+        "caption" : "Yellow fruit with the dried flower on top, South Africa",
+        "credit" : "(c) Marie Hoensbroech, some rights reserved (CC BY-NC)",
+        "fileName" : "south-african-ice-plant-5.heic",
+        "marks" : [
+          {
+            "part" : "Fruit",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/45302068"
+      },
+      {
+        "caption" : "Split fruit with dark seeds in pulp",
+        "credit" : "(c) Dave Holland, some rights reserved (CC BY-NC)",
+        "fileName" : "south-african-ice-plant-6.heic",
+        "marks" : [
+          {
+            "part" : "Fruit",
+            "reviewed" : true,
+            "scope" : "food"
+          },
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/42120429"
+      },
+      {
+        "caption" : "Seed on a fingertip",
+        "credit" : "(c) Dave Holland, some rights reserved (CC BY-NC)",
+        "fileName" : "south-african-ice-plant-7.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/42120429"
       }
     ],
     "plannedUses" : [
@@ -107035,6 +108123,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/1013696"
+      },
+      {
+        "caption" : "Open pod with seeds inside",
+        "credit" : "(c) Benjamin Lavin, some rights reserved (CC BY)",
+        "fileName" : "stock-8.heic",
+        "marks" : [
+          {
+            "part" : "Seed pods — only as a famine food, used when all else fails",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/265231348"
+      },
+      {
+        "caption" : "Pod split open in the hand",
+        "credit" : "(c) Benjamin Lavin, some rights reserved (CC BY)",
+        "fileName" : "stock-9.heic",
+        "marks" : [
+          {
+            "part" : "Seed pods — only as a famine food, used when all else fails",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/265231348"
       }
     ],
     "plannedUses" : [
@@ -107641,6 +108755,32 @@
           }
         ],
         "sourceURL" : "http://naturewatch.org.nz/observations/3969724"
+      },
+      {
+        "caption" : "Young green shoot tip held in a hand",
+        "credit" : "(c) stephen-ao, some rights reserved (CC BY-NC)",
+        "fileName" : "kareao-6.heic",
+        "marks" : [
+          {
+            "part" : "Soft new shoot tips — while they still snap off easily",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/323116304"
+      },
+      {
+        "caption" : "Young green shoot held in a hand",
+        "credit" : "(c) Jacqui Geux, some rights reserved (CC BY)",
+        "fileName" : "kareao-7.heic",
+        "marks" : [
+          {
+            "part" : "Soft new shoot tips — while they still snap off easily",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/8016696"
       }
     ],
     "plannedUses" : [
@@ -108582,6 +109722,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/30843221"
+      },
+      {
+        "caption" : "Raceme of small green pods, held, Canada",
+        "credit" : "(c) lderby, some rights reserved (CC BY-NC)",
+        "fileName" : "sweet-alyssum-8.heic",
+        "marks" : [
+          {
+            "part" : "Young green seed pods — raw, with the hot bite of other mustards",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/143842826"
+      },
+      {
+        "caption" : "Flower head with young green pods below, United States",
+        "credit" : "no rights reserved",
+        "fileName" : "sweet-alyssum-9.heic",
+        "marks" : [
+          {
+            "part" : "Young green seed pods — raw, with the hot bite of other mustards",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/249103824"
       }
     ],
     "plannedUses" : [
@@ -110700,6 +111866,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/12317954"
+      },
+      {
+        "caption" : "Fruit cut open, yellow kernel",
+        "credit" : "(c) xfionasmalx, some rights reserved (CC BY-NC)",
+        "fileName" : "taraire-11.heic",
+        "marks" : [
+          {
+            "part" : "Kernel — after roasting or boiling",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/6832406"
       }
     ],
     "plannedUses" : [
@@ -111589,6 +112768,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/68138756"
+      },
+      {
+        "caption" : "Kernel out of the fruit, in the palm",
+        "credit" : "(c) Dave Holland, some rights reserved (CC BY-NC)",
+        "fileName" : "tawa-9.heic",
+        "marks" : [
+          {
+            "part" : "Kernel — cooked only",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/70620823"
       }
     ],
     "plannedUses" : [
@@ -120619,6 +121811,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/7855013"
+      },
+      {
+        "caption" : "Slender orange root, dug, United States",
+        "credit" : "no rights reserved",
+        "fileName" : "wild-carrot-11.heic",
+        "marks" : [
+          {
+            "part" : "Young roots — cooked — thin and stringy, and they soon turn too woody to eat",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/137565799"
       }
     ],
     "plannedUses" : [
@@ -123456,6 +124661,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/26616209"
+      },
+      {
+        "caption" : "Small dark seeds beside a ruler, United States",
+        "credit" : "(c) AlmndButtrToast, some rights reserved (CC BY-NC)",
+        "fileName" : "willow-weed-7.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/305305302"
+      },
+      {
+        "caption" : "Dry seed heads with dark seeds, in the hand, Russia",
+        "credit" : "(c) Ольга Курякова, some rights reserved (CC BY-NC)",
+        "fileName" : "willow-weed-8.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/34866548"
       }
     ],
     "plannedUses" : [
@@ -131908,6 +133139,19 @@
         "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
         "fileName" : "mikimiki-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/268898063"
+      },
+      {
+        "caption" : "Blue-flecked fruit on the twigs",
+        "credit" : "(c) Lloyd Esler, some rights reserved (CC BY-NC)",
+        "fileName" : "mikimiki-14.heic",
+        "marks" : [
+          {
+            "part" : "Ripe fruit",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/111109629"
       }
     ],
     "plannedUses" : [
@@ -133134,6 +134378,19 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:Starr-150918-0698-Arctium_lappa-stem_and_leaf_underside-Hawea_Pl_Olinda-Maui_(24669318983).jpg"
+      },
+      {
+        "caption" : "Cut stem showing the pale pith, Germany",
+        "credit" : "(c) Alexander Wünsche, some rights reserved (CC BY-NC)",
+        "fileName" : "burdock-34.heic",
+        "marks" : [
+          {
+            "part" : "Pith",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/316330055"
       }
     ],
     "plannedUses" : [
@@ -133345,6 +134602,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/279382735"
+      },
+      {
+        "caption" : "Green stem with spiny wings, United States",
+        "credit" : "(c) Scott and Marla, some rights reserved (CC BY-NC)",
+        "fileName" : "californian-thistle-18.heic",
+        "marks" : [
+          {
+            "part" : "Stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/240954881"
+      },
+      {
+        "caption" : "Green stem held between fingers, United States",
+        "credit" : "(c) Matt Lavin, some rights reserved (CC BY)",
+        "fileName" : "californian-thistle-19.heic",
+        "marks" : [
+          {
+            "part" : "Stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/105801966"
       }
     ],
     "plannedUses" : [
@@ -133838,6 +135121,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/207814067"
+      },
+      {
+        "caption" : "Pale rhizome held in a hand, United States",
+        "credit" : "(c) Frog, some rights reserved (CC BY-NC)",
+        "fileName" : "houttuynia-17.heic",
+        "marks" : [
+          {
+            "part" : "Root — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/291897290"
+      },
+      {
+        "caption" : "Lifted plant with its roots, China",
+        "credit" : "(c) huangfayu, some rights reserved (CC BY-NC)",
+        "fileName" : "houttuynia-18.heic",
+        "marks" : [
+          {
+            "part" : "Root — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/267290942"
       }
     ],
     "plannedUses" : [
@@ -134531,6 +135840,32 @@
         "credit" : "(c) Possums' End, some rights reserved (CC BY)",
         "fileName" : "chilean-rhubarb-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/144504474"
+      },
+      {
+        "caption" : "Prickly leaf stalk, close up",
+        "credit" : "(c) mattward, some rights reserved (CC BY-NC)",
+        "fileName" : "chilean-rhubarb-16.heic",
+        "marks" : [
+          {
+            "part" : "Young leaf stalks — peeled, cooked as a vegetable or eaten raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/99516961"
+      },
+      {
+        "caption" : "Leaf stalk held by hand, Chile",
+        "credit" : "(c) loescherc, some rights reserved (CC BY-NC)",
+        "fileName" : "chilean-rhubarb-17.heic",
+        "marks" : [
+          {
+            "part" : "Young leaf stalks — peeled, cooked as a vegetable or eaten raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/192464749"
       }
     ],
     "plannedUses" : [
@@ -135116,6 +136451,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/407742635"
+      },
+      {
+        "caption" : "Dry seed heads, Romania",
+        "credit" : "(c) Alexandru Pintilioaie, some rights reserved (CC BY-NC)",
+        "fileName" : "crimson-clover-16.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — sprouted and eaten in salads or dried and ground into flour",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/247609732"
+      },
+      {
+        "caption" : "Ripe dry seed head, close up, United States",
+        "credit" : "(c) Zihao Wang, some rights reserved (CC BY)",
+        "fileName" : "crimson-clover-17.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — sprouted and eaten in salads or dried and ground into flour",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/166446344"
       }
     ],
     "plannedUses" : [
@@ -136528,6 +137889,19 @@
         "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
         "fileName" : "horseradish-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/37498526"
+      },
+      {
+        "caption" : "Lifted root piece, Canada",
+        "credit" : "no rights reserved",
+        "fileName" : "horseradish-16.heic",
+        "marks" : [
+          {
+            "part" : "Young root — raw or cooked, grated as a hot condiment",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/393591680"
       }
     ],
     "plannedUses" : [
@@ -137124,6 +138498,19 @@
         "credit" : "(c) Nathan Odgers, some rights reserved (CC BY)",
         "fileName" : "wireweed-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/69792138"
+      },
+      {
+        "caption" : "Single seed, close view, United States",
+        "credit" : "(c) Dilrukshan Priyantha Wijesinghe, some rights reserved (CC BY)",
+        "fileName" : "wireweed-16.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/6702944"
       }
     ],
     "plannedUses" : [
@@ -137883,6 +139270,19 @@
         "credit" : "(c) boytouchgrass, some rights reserved (CC BY)",
         "fileName" : "tree-spinach-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/146840457"
+      },
+      {
+        "caption" : "Seed head going brown, Austria",
+        "credit" : "(c) joe_rabe, some rights reserved (CC BY-NC)",
+        "fileName" : "tree-spinach-16.heic",
+        "marks" : [
+          {
+            "part" : "Seed — cooked, ground into a powder and used with wheat or other cereals for bread",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/241071570"
       }
     ],
     "plannedUses" : [
@@ -138087,6 +139487,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/193899619"
+      },
+      {
+        "caption" : "Swollen pale stem bases, trimmed, China",
+        "credit" : "(c) Marco Grandis, some rights reserved (CC BY-NC)",
+        "fileName" : "manchurian-wild-rice-18.heic",
+        "marks" : [
+          {
+            "part" : "Stem bases",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/243585321"
       }
     ],
     "plannedUses" : [
@@ -139014,6 +140427,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/289255699"
+      },
+      {
+        "caption" : "Brown spikelets in the hand, United States",
+        "credit" : "(c) James K. Wetterer, some rights reserved (CC BY-NC)",
+        "fileName" : "nutgrass-15.heic",
+        "marks" : [
+          {
+            "part" : "Seed",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/169056355"
       }
     ],
     "plannedUses" : [
@@ -140147,6 +141573,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/91358362"
+      },
+      {
+        "caption" : "Young prickly stem held in the hand, Chile",
+        "credit" : "(c) kmmccart, some rights reserved (CC BY-NC)",
+        "fileName" : "scotch-thistle-17.heic",
+        "marks" : [
+          {
+            "part" : "Cooked young flower stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/192635181"
       }
     ],
     "plannedUses" : [
@@ -140416,6 +141855,32 @@
         "credit" : "(c) Jon Sullivan, some rights reserved (CC BY)",
         "fileName" : "sweet-cherry-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/24170690"
+      },
+      {
+        "caption" : "Amber gum on trunk wound, United States",
+        "credit" : "(c) Andrew Gray, some rights reserved (CC BY-NC)",
+        "fileName" : "sweet-cherry-14.heic",
+        "marks" : [
+          {
+            "part" : "Gum",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/270496737"
+      },
+      {
+        "caption" : "Gum lump on a branch, United Kingdom",
+        "credit" : "(c) aneezablade, some rights reserved (CC BY-NC)",
+        "fileName" : "sweet-cherry-15.heic",
+        "marks" : [
+          {
+            "part" : "Gum",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/31575390"
       }
     ],
     "plannedUses" : [
@@ -141333,6 +142798,19 @@
         "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
         "fileName" : "apricot-6.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/35503077"
+      },
+      {
+        "caption" : "Large amber bead of gum on the bark, Iran",
+        "credit" : "(c) Mahdi Aliabadi, some rights reserved (CC BY-NC)",
+        "fileName" : "apricot-18.heic",
+        "marks" : [
+          {
+            "part" : "Edible gum",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/328501488"
       }
     ],
     "plannedUses" : [
@@ -141698,6 +143176,19 @@
         "credit" : "(c) Jacqui Geux, some rights reserved (CC BY)",
         "fileName" : "fig-4.heic",
         "sourceURL" : "http://naturewatch.org.nz/observations/2926596"
+      },
+      {
+        "caption" : "Drop of white sap on a cut stem, United States",
+        "credit" : "(c) Kyle Eaton, some rights reserved (CC BY-NC)",
+        "fileName" : "fig-14.heic",
+        "marks" : [
+          {
+            "part" : "Milky sap",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/381305550"
       }
     ],
     "plannedUses" : [
@@ -146783,6 +148274,13 @@
         "caption" : "Plume of small yellow flower heads on arching branches",
         "credit" : "(c) mark_smale, some rights reserved (CC BY-NC)",
         "fileName" : "goldenrod-1.heic",
+        "marks" : [
+          {
+            "part" : "Flowers",
+            "reviewed" : true,
+            "scope" : "dye"
+          }
+        ],
         "sourceURL" : "https://www.inaturalist.org/observations/200701042"
       },
       {
@@ -146818,6 +148316,11 @@
             "part" : "Flowering stems — cooked",
             "reviewed" : true,
             "scope" : "food"
+          },
+          {
+            "part" : "Flowers",
+            "reviewed" : true,
+            "scope" : "dye"
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/132077681"
@@ -151349,6 +152852,19 @@
         "credit" : "no rights reserved",
         "fileName" : "bolivian-fuchsia-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/108007740"
+      },
+      {
+        "caption" : "Dark purple berries hanging",
+        "credit" : "(c) Dave Holland, some rights reserved (CC BY-NC)",
+        "fileName" : "bolivian-fuchsia-9.heic",
+        "marks" : [
+          {
+            "part" : "Ripe berries — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/74014276"
       }
     ],
     "plannedUses" : [
@@ -151563,6 +153079,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/107460403"
+      },
+      {
+        "caption" : "Narrow young leaves in a hand",
+        "credit" : "(c) Benjamin Wright, some rights reserved (CC BY-NC)",
+        "fileName" : "lesser-stitchwort-11.heic",
+        "marks" : [
+          {
+            "part" : "Young leaves",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/411126771"
+      },
+      {
+        "caption" : "Stem with leaf pair held in a hand",
+        "credit" : "no rights reserved",
+        "fileName" : "lesser-stitchwort-12.heic",
+        "marks" : [
+          {
+            "part" : "Shoots",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/416027988"
       }
     ],
     "plannedUses" : [
@@ -151808,6 +153350,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/122287484"
+      },
+      {
+        "caption" : "Green seed pods hanging, United Kingdom",
+        "credit" : "(c) campbellfmh, some rights reserved (CC BY-NC)",
+        "fileName" : "himalayan-balsam-11.heic",
+        "marks" : [
+          {
+            "part" : "Seed pods",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/244018297"
+      },
+      {
+        "caption" : "Single black seed in a palm, Germany",
+        "credit" : "(c) mircogruppi, some rights reserved (CC BY-NC)",
+        "fileName" : "himalayan-balsam-12.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/401653713"
       }
     ],
     "plannedUses" : [
@@ -151990,6 +153558,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/53142968"
+      },
+      {
+        "caption" : "Young leaves and stems held in the hand",
+        "credit" : "(c) Becky Cameron, some rights reserved (CC BY-NC)",
+        "fileName" : "cuckooflower-11.heic",
+        "marks" : [
+          {
+            "part" : "Young shoots",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/409400589"
       }
     ],
     "plannedUses" : [
@@ -152201,6 +153782,45 @@
         "credit" : "(c) reinderw, some rights reserved (CC BY-NC)",
         "fileName" : "goutweed-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/105538950"
+      },
+      {
+        "caption" : "Brown seed umbel held in fingers, Germany",
+        "credit" : "no rights reserved",
+        "fileName" : "goutweed-9.heic",
+        "marks" : [
+          {
+            "part" : "Seeds",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/178061517"
+      },
+      {
+        "caption" : "Green stem with a leaf joint, Austria",
+        "credit" : "(c) Otmar Braunecker, some rights reserved (CC BY-NC)",
+        "fileName" : "goutweed-10.heic",
+        "marks" : [
+          {
+            "part" : "Stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/84666427"
+      },
+      {
+        "caption" : "Green stem with leaf joint, Ukraine",
+        "credit" : "(c) Alexander Baransky, some rights reserved (CC BY-NC)",
+        "fileName" : "goutweed-11.heic",
+        "marks" : [
+          {
+            "part" : "Stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/130488658"
       }
     ],
     "plannedUses" : [
@@ -152529,6 +154149,19 @@
         "credit" : "(c) Alice Shanks, some rights reserved (CC BY)",
         "fileName" : "box-elder-4.heic",
         "sourceURL" : "http://naturewatch.org.nz/observations/5209990"
+      },
+      {
+        "caption" : "Sap icicle at a branch wound, Canada",
+        "credit" : "(c) Séraphin Poudrier, some rights reserved (CC BY-NC)",
+        "fileName" : "box-elder-9.heic",
+        "marks" : [
+          {
+            "part" : "Sap — drunk fresh or boiled down to a syrup and used as a sweetener",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/155926961"
       }
     ],
     "plannedUses" : [
@@ -152765,6 +154398,32 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:Oenothera-biennis-root.jpg"
+      },
+      {
+        "caption" : "Young upright leafy shoot, Ukraine",
+        "credit" : "(c) bondarenko_l, some rights reserved (CC BY-NC)",
+        "fileName" : "common-evening-primrose-12.heic",
+        "marks" : [
+          {
+            "part" : "Shoots — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/397476789"
+      },
+      {
+        "caption" : "Stalk held in the hand, United States",
+        "credit" : "(c) hrm010, some rights reserved (CC BY-NC)",
+        "fileName" : "common-evening-primrose-13.heic",
+        "marks" : [
+          {
+            "part" : "Young flowering stalks — peeled",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/247136317"
       }
     ],
     "plannedUses" : [
@@ -153511,6 +155170,19 @@
         "credit" : "(c) Benjamin Lavin, some rights reserved (CC BY)",
         "fileName" : "crowfoot-grass-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/269749722"
+      },
+      {
+        "caption" : "Whole plant with roots, pulled up, United States",
+        "credit" : "(c) alanakamakaila, some rights reserved (CC BY-NC)",
+        "fileName" : "crowfoot-grass-9.heic",
+        "marks" : [
+          {
+            "part" : "Root — raw",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/182377921"
       }
     ],
     "plannedUses" : [
@@ -153928,6 +155600,19 @@
         "credit" : "(c) Daniel Papworth, some rights reserved (CC BY)",
         "fileName" : "european-white-waterlily-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/196638427"
+      },
+      {
+        "caption" : "Flower bud on a long stalk",
+        "credit" : "(c) Kerry Ford, some rights reserved (CC BY)",
+        "fileName" : "european-white-waterlily-9.heic",
+        "marks" : [
+          {
+            "part" : "Flower stalks",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/109025325"
       }
     ],
     "plannedUses" : [
@@ -156444,6 +158129,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/193209186"
+      },
+      {
+        "caption" : "Plant with white bulb base, United States",
+        "credit" : "(c) Felix Blesch, some rights reserved (CC BY)",
+        "fileName" : "wild-leek-11.heic",
+        "marks" : [
+          {
+            "part" : "Bulbs — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/208162542"
+      },
+      {
+        "caption" : "Bulb base with leaves, United States",
+        "credit" : "(c) possumtrotter, some rights reserved (CC BY-NC)",
+        "fileName" : "wild-leek-12.heic",
+        "marks" : [
+          {
+            "part" : "Bulbs — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/148617887"
       }
     ],
     "plannedUses" : [
