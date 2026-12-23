@@ -65,11 +65,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "alsike-clover",
-    "part" : "Seeds — ground into flour",
-    "scope" : "food"
-  },
-  {
     "entry" : "aluminium-plant",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
@@ -207,11 +202,6 @@
   {
     "entry" : "banana-passionfruit",
     "part" : "Many seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "banana-passionfruit",
-    "part" : "Orange aril",
     "scope" : "food"
   },
   {
@@ -367,11 +357,6 @@
   {
     "entry" : "black-tree-fern",
     "part" : "Pith — of the stalks of young fronds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "black-walnut",
-    "part" : "Kernel — of the ripe nut, raw or cooked",
     "scope" : "food"
   },
   {
@@ -707,11 +692,6 @@
   {
     "entry" : "choko",
     "part" : "Stem tips — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "choko",
-    "part" : "Tuberous root — cooked",
     "scope" : "food"
   },
   {
@@ -1476,11 +1456,6 @@
   },
   {
     "entry" : "fishtail-oxalis",
-    "part" : "Bulbs",
-    "scope" : "food"
-  },
-  {
-    "entry" : "fishtail-oxalis",
     "part" : "Root",
     "scope" : "dye"
   },
@@ -1665,11 +1640,6 @@
     "scope" : "dye"
   },
   {
-    "entry" : "grape",
-    "part" : "Ripe fruit — raw or dried",
-    "scope" : "food"
-  },
-  {
     "entry" : "greater-plantain",
     "part" : "Older leaves — cooked",
     "scope" : "food"
@@ -1708,11 +1678,6 @@
     "entry" : "hangehange",
     "part" : "Bark",
     "scope" : "dye"
-  },
-  {
-    "entry" : "harakeke",
-    "part" : "Nectar",
-    "scope" : "food"
   },
   {
     "entry" : "harakeke",
@@ -2178,11 +2143,6 @@
     "entry" : "lesser-burdock",
     "part" : "Stems",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "linseed",
-    "part" : "Ripe seed — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "linseed",
@@ -2791,11 +2751,6 @@
   },
   {
     "entry" : "pineappleweed",
-    "part" : "Tender stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pineappleweed",
     "part" : "Older stems",
     "scope" : "food"
   },
@@ -2845,11 +2800,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "potato",
-    "part" : "Tubers — cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "prickly-lettuce",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
@@ -2857,11 +2807,6 @@
   {
     "entry" : "prickly-lettuce",
     "part" : "Young shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prickly-pear",
-    "part" : "Young pads — cooked as a vegetable",
     "scope" : "food"
   },
   {
@@ -2936,16 +2881,6 @@
   },
   {
     "entry" : "radish",
-    "part" : "Young seed pods — raw or pickled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "radish",
-    "part" : "Seeds — raw or sprouted",
-    "scope" : "food"
-  },
-  {
-    "entry" : "radish",
     "part" : "Young pods",
     "scope" : "food"
   },
@@ -2993,11 +2928,6 @@
     "entry" : "raupo",
     "part" : "Female flower heads",
     "scope" : "craft"
-  },
-  {
-    "entry" : "red-campion",
-    "part" : "Young leaves",
-    "scope" : "food"
   },
   {
     "entry" : "red-campion",
@@ -3491,11 +3421,6 @@
   },
   {
     "entry" : "creeping-saltbush",
-    "part" : "Seed — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "creeping-saltbush",
     "part" : "Soft seeds",
     "scope" : "food"
   },
@@ -3668,11 +3593,6 @@
     "entry" : "sweet-violet",
     "part" : "Purple petals",
     "scope" : "craft"
-  },
-  {
-    "entry" : "sydney-golden-wattle",
-    "part" : "Seeds — cooked in the ripening pods",
-    "scope" : "food"
   },
   {
     "entry" : "sydney-golden-wattle",
@@ -3881,11 +3801,6 @@
   },
   {
     "entry" : "white-clover",
-    "part" : "Young flowers — raw in salads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "white-clover",
     "part" : "Petals",
     "scope" : "food"
   },
@@ -3897,11 +3812,6 @@
   {
     "entry" : "white-poplar",
     "part" : "Inner bark — raw or cooked, or dried and ground into flour",
-    "scope" : "food"
-  },
-  {
-    "entry" : "white-poplar",
-    "part" : "Outer bark — raw or cooked, or dried and ground into flour",
     "scope" : "food"
   },
   {
@@ -3978,11 +3888,6 @@
     "entry" : "wild-fennel",
     "part" : "Flowers",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "wild-garlic",
-    "part" : "Flowers",
-    "scope" : "food"
   },
   {
     "entry" : "wild-garlic",
@@ -4256,17 +4161,7 @@
   },
   {
     "entry" : "rape",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rape",
     "part" : "Sprouted seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rape",
-    "part" : "Seed",
     "scope" : "food"
   },
   {
@@ -4292,11 +4187,6 @@
   {
     "entry" : "indian-shot",
     "part" : "Very young tubers — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "jerusalem-artichoke",
-    "part" : "Tubers — raw or cooked",
     "scope" : "food"
   },
   {
@@ -4345,16 +4235,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "beet",
-    "part" : "Root — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "silver-wattle",
-    "part" : "Gum",
-    "scope" : "food"
-  },
-  {
     "entry" : "sour-cherry",
     "part" : "Gum",
     "scope" : "food"
@@ -4377,11 +4257,6 @@
   {
     "entry" : "sycamore",
     "part" : "Sap — drunk or boiled down to syrup",
-    "scope" : "food"
-  },
-  {
-    "entry" : "turkey-oak",
-    "part" : "Seed — cooked, up to 2.5 cm long",
     "scope" : "food"
   },
   {
@@ -4417,11 +4292,6 @@
   {
     "entry" : "kiwifruit",
     "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "yellow-nut-grass",
-    "part" : "Tubers — raw, cooked or dried and ground to a powder",
     "scope" : "food"
   },
   {
@@ -4627,11 +4497,6 @@
   {
     "entry" : "box-elder",
     "part" : "Sap — drunk fresh or boiled down to a syrup and used as a sweetener",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-evening-primrose",
-    "part" : "Root — of the first-year plant, cooked",
     "scope" : "food"
   },
   {

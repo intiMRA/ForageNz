@@ -920,6 +920,19 @@
         "credit" : "(c) Colin Meurk, some rights reserved (CC BY)",
         "fileName" : "alsike-clover-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/321956561"
+      },
+      {
+        "caption" : "Yellow-brown clover seeds",
+        "credit" : "Unknown author, Public domain, via Wikimedia Commons",
+        "fileName" : "alsike-clover-5.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — ground into flour",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Trifolium_hybridum_seeds_trhy_003_php.jpg"
       }
     ],
     "plannedUses" : [
@@ -972,7 +985,8 @@
       "Fabaceae greens and fruit standards check 15/11/2026: the Lookalike card to Pale-pink wood sorrel line still read 'its preparation and warnings are still owed' and pointed to that entry's drafting lines; both were filled there (warnings 16/10/2026, preparation 03/11/2026) and that drafting text was reworded in the 03/11/2026 shipped-entries sweep, so this line now uses the same wording as pale-pink wood sorrel's own copy of it. No card, test or risk changed. Months stored as all twelve instead of [] — the same meaning in the app (year-round), matching how red and white clover store the same owner rule of 28/10/2026; the year-round decision and its sources are the 04/11/2026 shipped-entries sweep line above.",
       "Owner decision 15/11/2026: card risk 'edible' on the card opening pale-pink wood sorrel confirmed (owner: 'Confirm edible'); this closes the 'Owner to confirm' in the Lookalike card to Pale-pink wood sorrel line above.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 3 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 3 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. alsike-clover-5.heic (File:Trifolium hybridum seeds trhy 003 php.jpg; https://commons.wikimedia.org/wiki/File:Trifolium_hybridum_seeds_trhy_003_php.jpg, photo 1438474, Unknown author, Public domain, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -4627,6 +4641,19 @@
         "credit" : "(c) tworandalls, some rights reserved (CC BY-NC)",
         "fileName" : "banana-passionfruit-10.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/347745939"
+      },
+      {
+        "caption" : "Halved fruit with many seeds in orange aril",
+        "credit" : "ChiemseeMan, Public domain, via Wikimedia Commons",
+        "fileName" : "banana-passionfruit-11.heic",
+        "marks" : [
+          {
+            "part" : "Orange aril",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Curuba_Frucht_2.jpg"
       }
     ],
     "plannedUses" : [
@@ -4701,7 +4728,8 @@
       "Owner accepted the Fruit & berries standards check 22/11/2026 ('4 accept').",
       "Link check 11/12/2026 (catalogue-wide source review): the recipe 'Banana passionfruit jelly' page https://estherfilbrun.com/2022/01/banana-passionfruit-jelly/ now returns 404; its card links to the Internet Archive copy https://web.archive.org/web/20260812182144/https://estherfilbrun.com/2022/01/banana-passionfruit-jelly/.",
       "Reverse lookalike card 11/12/2026: card to blue passionflower (`blue-passionflower`) added when that entry shipped; sources quoted on that entry's Lookalikes 11/12/2026 line.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fruit group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', fruit group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. banana-passionfruit-11.heic (File:Curuba Frucht 2.jpg; https://commons.wikimedia.org/wiki/File:Curuba_Frucht_2.jpg, photo 1112924, ChiemseeMan, Public domain, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -9818,6 +9846,19 @@
         "credit" : "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
         "fileName" : "black-walnut-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/187404569"
+      },
+      {
+        "caption" : "Dry nuts cut open",
+        "credit" : "Aniskov, CC BY 4.0, via Wikimedia Commons",
+        "fileName" : "black-walnut-6.heic",
+        "marks" : [
+          {
+            "part" : "Kernel — of the ripe nut, raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Black_walnut1.jpg"
       }
     ],
     "plannedUses" : [
@@ -9911,7 +9952,8 @@
       "Other uses, owner's scope answers 27/11/2026 (owner chose 'Write it' on the scope-questions page), sources re-read 27/11/2026: q33 craft from Plants For A Future, 'Juglans nigra' (PFAF read. No quantities or steps given; none added.)",
       "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): dye gains Catharine Ellis's 'Black Walnut Season' (Juglans nigra: one fresh nut, about 90 g, per 20 g fibre, at least double for dried nuts of about 30 g; mesh bag, simmer until the skin splits, slow heat, overnight; no mordant on protein fibre; ferrous afterbath; gather green) as a recipe card and harvest note. Not used: Long Ridge Natural Dyes (no author or date).",
       "Existing-uses round 03/12/2026 (owner 03/12/2026: 'next batch'): craft gains a hull ink from Alan Li 'How To Make Black Walnut Ink' (a dozen walnuts, hulls simmered about 3 hours just covered, strained through coffee filters, fridge) and Elaine Luther 'Making Walnut Ink from Black Walnut Hulls' (after Nick Neddo: simmered 2–3 hours, coffee filter, whole cloves, iron water 1 tablespoon per cup), as a recipe card. Left out: Luther's gelatin binder and Li's clove oil.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', seaweed and nuts group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', seaweed and nuts group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. black-walnut-6.heic (File:Black walnut1.jpg; https://commons.wikimedia.org/wiki/File:Black_walnut1.jpg, photo 84501797, Aniskov, CC BY 4.0, via Wikimedia Commons)."
     ],
     "sourcingNote" : "",
     "summary" : {
@@ -21416,6 +21458,32 @@
         "credit" : "(c) Hasmeeta Shukla, some rights reserved (CC BY-NC)",
         "fileName" : "choko-2.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/179632136"
+      },
+      {
+        "caption" : "Tuberous root, cleaned",
+        "credit" : "Downtowngal, CC0, via Wikimedia Commons",
+        "fileName" : "choko-6.heic",
+        "marks" : [
+          {
+            "part" : "Tuberous root — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Chayote_root_(2).jpg"
+      },
+      {
+        "caption" : "Tuberous root, cleaned",
+        "credit" : "Downtowngal, CC0, via Wikimedia Commons",
+        "fileName" : "choko-7.heic",
+        "marks" : [
+          {
+            "part" : "Tuberous root — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Chayote_root_(3).jpg"
       }
     ],
     "plannedUses" : [
@@ -21489,7 +21557,8 @@
       "Owner link round 01/12/2026 (four links, read 01/12/2026). Used for a new fibre use (the planned kind from PFAF's stem fibres for baskets and hats, which gave no method): May Lotito, 'Crafting with plant residues', Permies plant fibers forum (thread with photos dated November–December 2023), https://permies.com/t/234589/Crafting-plant-residues, retrieved 01/12/2026 — restated; chayote (Sechium edule) named — vines from the spent plant wilted, slit, the vascular bundles peeled off, the skin coiled, dried and soaked, then twined, woven or braided into a crownless hat; whole vines soaked and dried to just damp for weaving (a birdhouse). Ruth Woods, Craft School Oz, 'Natural Basket Weaving: Collecting Vines and Basket Making' (25/03/2024), https://www.craftschooloz.com/post/natural-basket-weaving-vines-and-creeper-for-basket-making, retrieved 01/12/2026 — restated; vines generally, choko not named — coiling green vines into about 30 cm bundles and soaking times by thickness, a generic vine method that fits Permies' whole-vine weaving (genus/unnamed-page rule: choko vines are long and pliable when damp). Doris Messick, 'Weave a Basket out of Vines', Mother Earth News (01/08/1993), https://www.motherearthnews.com/diy/weave-a-basket-zmaz93asztak/, retrieved 01/12/2026 — a generic random-weave basket for any long flexible vine (honeysuckle suggested), written as the use's recipe, restated; its bark-boiling step and vine list (wisteria, honeysuckle, kudzu, grape, Virginia creeper, akebia, kiwi, supplejack, bittersweet) not used here. Craft School Oz's vine list (ivy, grape, honeysuckle, passionfruit, jasmine, kiwi, Muehlenbeckia, wisteria, clematis and others) does not name choko. No handling warning given or needed beyond a knife. Months [] — the vines are taken when the plant comes down (frost cuts it back in late autumn and winter in colder places, but not everywhere), and no New Zealand source dates it.",
       "Owner link round 01/12/2026: AmigoFoods, 'Chayote: Taste, How to Pick and Cook It, Plus Easy Latin Recipes' (24/10/2026), https://blog.amigofoods.com/chayote/, retrieved 01/12/2026 — recipe 'Costa Rican choko picadillo' from its 'Picadillo de chayote', restated, metric (NZ 250 ml cup, 15 ml tablespoon; 12-inch skillet = 30 cm, ¼-inch dice = 6 mm, 1½ lb = 680 g, 4 oz = 115 g), every amount checked against the page; its 'Chayote salteado' not added (near-duplicate of 'Sautéed choko'). Confirms, no change: edible flesh, seed, young skin, shoots and roots; the sap warning (raw sap dries to a sticky film and in some people causes redness and itching; gloves, as the National Center for Home Food Preservation advises). Not used: nutrition table, names by country, health-claim paragraph (rejects the claims itself), Amazon links.",
       "Other uses reviewed 01/12/2026, shipped (owner 01/12/2026: 'yes' to 'Ship choko?'): shipped before, and the one planned use is written (fibre: vine skin and whole vines, Permies with Craft School Oz and Mother Earth News). The use rests on one species-named page.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 8 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 8 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. choko-6.heic (File:Chayote root (2).jpg; https://commons.wikimedia.org/wiki/File:Chayote_root_(2).jpg, photo 59346875, Downtowngal, CC0, via Wikimedia Commons); choko-7.heic (File:Chayote root (3).jpg; https://commons.wikimedia.org/wiki/File:Chayote_root_(3).jpg, photo 59346874, Downtowngal, CC0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -39991,6 +40060,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/148134116"
+      },
+      {
+        "caption" : "Bulb with fibrous roots",
+        "credit" : "John Tann from Sydney, Australia, CC BY 2.0, via Wikimedia Commons",
+        "fileName" : "fishtail-oxalis-6.heic",
+        "marks" : [
+          {
+            "part" : "Bulbs",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Oxalis_latifolia_bulb_(6530257145).jpg"
       }
     ],
     "plannedUses" : [
@@ -40043,7 +40125,8 @@
       "Other uses reviewed 29/11/2026, shipped (owner 29/11/2026: 'ship what is ready. meaning was in the catalogue before and has all uses filled in'): shipped before, and every planned use is written (dye).",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand); habitat: (Flora of New Zealand); identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.]; identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4, 'Oxalis vallicola'.].",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Checklist honesty audit 17/12/2026 (batch 5 and catalogue-wide condition sweep): the oxalic-acid condition check now says 'take particular care', as the page does, not 'You do not have'."
+      "Checklist honesty audit 17/12/2026 (batch 5 and catalogue-wide condition sweep): the oxalic-acid condition check now says 'take particular care', as the page does, not 'You do not have'.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. fishtail-oxalis-6.heic (File:Oxalis latifolia bulb (6530257145).jpg; https://commons.wikimedia.org/wiki/File:Oxalis_latifolia_bulb_(6530257145).jpg, photo 38231911, John Tann from Sydney, Australia, CC BY 2.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -46426,6 +46509,19 @@
           }
         ],
         "sourceURL" : "https://commons.wikimedia.org/wiki/File:Tendril_of_Solaris_grapes_growing_in_Chateaux_Luna_vineyard.jpg"
+      },
+      {
+        "caption" : "Dark grapes ripening in the cluster, United States",
+        "credit" : "Forest and Kim Starr, CC BY 3.0 us, via Wikimedia Commons",
+        "fileName" : "grape-11.heic",
+        "marks" : [
+          {
+            "part" : "Ripe fruit — raw or dried",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Starr-090814-4403-Vitis_vinifera-fruit-Kihei-Maui_(24972406715).jpg"
       }
     ],
     "plannedUses" : [
@@ -46491,7 +46587,8 @@
       "Photo caption 04/12/2026: the owner's photo 5 captioned (owner 04/12/2026: '1 yes').",
       "Shipped 04/12/2026 (owner 04/12/2026: '1 yes').",
       "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. All from New Zealand. grape-6.heic (Auckland, Glenfield, Eskdale Bush Scenic Reserve Network (Kelmar Park Scenic Reserve); http://naturewatch.org.nz/observations/4765753, photo 5801624, no rights reserved, 2 agreeing identifications); grape-7.heic (Aongatete, New Zealand; https://www.inaturalist.org/observations/64654549, photo 103974854, (c) Jacqui Geux, some rights reserved (CC BY), 2 agreeing identifications); grape-8.heic (North Island, Te Araroa, Gisborne, NZ; https://www.inaturalist.org/observations/333399641, photo 605278266, (c) Emma Burns, some rights reserved (CC BY), 2 agreeing identifications); grape-9.heic (Taharoa Domain, Dargaville, Northland, NZ; https://www.inaturalist.org/observations/420842682, photo 775844953, (c) tomasblokker, some rights reserved (CC BY-NC), 2 agreeing identifications).",
-      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. grape-10.heic (File:Tendril of Solaris grapes growing in Chateaux Luna vineyard.jpg; https://commons.wikimedia.org/wiki/File:Tendril_of_Solaris_grapes_growing_in_Chateaux_Luna_vineyard.jpg, photo 86040429, W.carter, CC0, via Wikimedia Commons)."
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. grape-10.heic (File:Tendril of Solaris grapes growing in Chateaux Luna vineyard.jpg; https://commons.wikimedia.org/wiki/File:Tendril_of_Solaris_grapes_growing_in_Chateaux_Luna_vineyard.jpg, photo 86040429, W.carter, CC0, via Wikimedia Commons).",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. grape-11.heic (File:Starr-090814-4403-Vitis vinifera-fruit-Kihei-Maui (24972406715).jpg; https://commons.wikimedia.org/wiki/File:Starr-090814-4403-Vitis_vinifera-fruit-Kihei-Maui_(24972406715).jpg, photo 71847618, Forest and Kim Starr, CC BY 3.0 us, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -48952,6 +49049,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/21156677"
+      },
+      {
+        "caption" : "Open flower with long stamens",
+        "credit" : "Pseudopanax at English Wikipedia, Public domain, via Wikimedia Commons",
+        "fileName" : "harakeke-8.heic",
+        "marks" : [
+          {
+            "part" : "Nectar",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:New_Zealand_flax_flower_against_blue_sky_(Phormium_tenax).jpg"
+      },
+      {
+        "caption" : "Red flowers, close up",
+        "credit" : "Pseudopanax at English Wikipedia, Public domain, via Wikimedia Commons",
+        "fileName" : "harakeke-9.heic",
+        "marks" : [
+          {
+            "part" : "Nectar",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Red_flowers_of_New_Zealand_flax_(Phormium_tenax).jpg"
       }
     ],
     "plannedUses" : [
@@ -49003,7 +49126,8 @@
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
       "Paper 17/12/2026 (owner 17/12/2026: 'The \"Recipe required\" table … find onem'; the lead was held because the lye method had no sourced warning): two New Zealand home-papermaking pages — Birgit Moffatt ('cutting pieces about 1 to 2cm long', 'I cut about 500g and soaked the whole lot for about 48 hours in water', 'boiled with in water with added soda ash (I used washing crystals from the supermarket)', 'Boiled for about 3 hours', 'the leaf starts to fall to bits', 'rinsed it well till the leaves dont feel slimy anymore', the flax beater 'took about 20 min') and Carol Fagan (outer growths only, 'boiled in soda ash for nearly three hours', 'the sugeta screen and deckle to form the paper') — and PFAF's lye method ('scraped to remove the outer skin', 'soaked in water for 2 hours', 'cooked for 24 hours with lye', 'beaten in a ball mill for 4 hours', 'a cream paper'; Bell 1988). Warnings: Clark Products (Napier), Safety Data Sheet 'Sodium carbonate' (ref. SCA00439, issued 17/10/2018, version 1.1), https://clarkproducts.co.nz/wp-content/uploads/2021/12/Sodium-Carbonate.pdf — the catalogue's washing-soda warning (as on barberry and hawthorn); Clark Products (Napier), Safety Data Sheet 'Caustic Soda Pearl' (sodium hydroxide; issued 23/06/2023, version 2.0), https://clarkproducts.co.nz/wp-content/uploads/2023/08/CAUSTIC-SODA-PEARL_June-2023.pdf, retrieved 01/12/2026 — the catalogue's lye warning (as on chickweed and pampas grass). The existing outer-leaves harvest warning covers the cutting.",
       "Part photos 23/12/2026: research-grade iNaturalist photos added because no photo here clearly showed the part gathered; viewed at full size, then approved by the owner. All from New Zealand. harakeke-5.heic (Mahurangi Regional Park, Warkworth, Auckland, NZ; https://www.inaturalist.org/observations/336549051, (c) Frazer Dale Biodiversity Guy, some rights reserved (CC BY-NC), 3 agreeing identifications); harakeke-6.heic (Kauaeranga Valley Christian Camp; https://www.inaturalist.org/observations/337634863, (c) Eli Wanhill, some rights reserved (CC BY-NC), 3 agreeing identifications).",
-      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. All from New Zealand. harakeke-7.heic (Grey, NZ-WC, NZ; https://www.inaturalist.org/observations/21156677, photo 32705788, (c) War Weeds, some rights reserved (CC BY), 2 agreeing identifications)."
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. All from New Zealand. harakeke-7.heic (Grey, NZ-WC, NZ; https://www.inaturalist.org/observations/21156677, photo 32705788, (c) War Weeds, some rights reserved (CC BY), 2 agreeing identifications).",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. harakeke-8.heic (File:New Zealand flax flower against blue sky (Phormium tenax).jpg; https://commons.wikimedia.org/wiki/File:New_Zealand_flax_flower_against_blue_sky_(Phormium_tenax).jpg, photo 47029833, Pseudopanax at English Wikipedia, Public domain, via Wikimedia Commons); harakeke-9.heic (File:Red flowers of New Zealand flax (Phormium tenax).jpg; https://commons.wikimedia.org/wiki/File:Red_flowers_of_New_Zealand_flax_(Phormium_tenax).jpg, photo 47029826, Pseudopanax at English Wikipedia, Public domain, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -65385,6 +65509,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/19689078"
+      },
+      {
+        "caption" : "Ripe brown seed capsule on its stalk",
+        "credit" : "INRA DIST from France, CC BY 2.0, via Wikimedia Commons",
+        "fileName" : "linseed-5.heic",
+        "marks" : [
+          {
+            "part" : "Ripe seed — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Lin_capsule_Cl_1_j_Weber_(23975570592).jpg"
       }
     ],
     "plannedUses" : [
@@ -65461,7 +65598,8 @@
       "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026: 'get everything that was previousely shipped ready to ship and if they are all upto standard ship them', after the shipped-entries source round). Shipped before the uses feature, so it ships again with these written uses: fibre (Plants For A Future; Wikipedia; Cindy Conner, Mother Earth News); craft (Plants For A Future); cosmetics (Laura, Loving Curls; Ariana Davis, Pioneerthinking).",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: habitat: (Flora of New Zealand); identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.]; identification: (restated from the Flora's description and genus key).",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', seaweed and nuts group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Honesty audit 17/12/2026: the amount check now says the 32–33 g figure is for adults, as the warning and the Food Standards Australia New Zealand/MPI survey give it."
+      "Honesty audit 17/12/2026: the amount check now says the 32–33 g figure is for adults, as the warning and the Food Standards Australia New Zealand/MPI survey give it.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. linseed-5.heic (File:Lin capsule Cl 1 j Weber (23975570592).jpg; https://commons.wikimedia.org/wiki/File:Lin_capsule_Cl_1_j_Weber_(23975570592).jpg, photo 46105196, INRA DIST from France, CC BY 2.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -77289,6 +77427,45 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/165082864"
+      },
+      {
+        "caption" : "Young flower head splitting its sheath",
+        "credit" : "(c) Jacqui Geux, some rights reserved (CC BY)",
+        "fileName" : "nikau-10.heic",
+        "marks" : [
+          {
+            "part" : "Young flower head — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/60375094"
+      },
+      {
+        "caption" : "Pink flower branches below the crownshaft",
+        "credit" : "no rights reserved",
+        "fileName" : "nikau-11.heic",
+        "marks" : [
+          {
+            "part" : "Young flower head — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "http://naturewatch.org.nz/observations/2556373"
+      },
+      {
+        "caption" : "Flower bud in its papery sheath",
+        "credit" : "Geoff McKay from Palmerston North, New Zealand, CC BY 2.0, via Wikimedia Commons",
+        "fileName" : "nikau-12.heic",
+        "marks" : [
+          {
+            "part" : "Young flower head — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Nikau_Palm_Flower_Cluster_(50584780123).jpg"
       }
     ],
     "plannedUses" : [
@@ -77326,7 +77503,8 @@
       "Shipped 04/12/2026 (owner 04/12/2026: '2 yes' to captioning the owner's photos 4 and 5, then 'then ship').",
       "Reverse lookalike card 11/12/2026: card to bangalow palm (`bangalow-palm`) added when that entry shipped; sources quoted on that entry's Warnings and Lookalikes lines (Jury: 'in those early stages, they closely resemble young nikau palms'; Auckland Council: 'Ensure correct identification and nikau are not controlled').",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. All from New Zealand. nikau-9.heic (Whangarei, NZ-NO, NZ; https://www.inaturalist.org/observations/165082864, photo 285720812, (c) Joey Santore, some rights reserved (CC BY), 3 agreeing identifications)."
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. All from New Zealand. nikau-9.heic (Whangarei, NZ-NO, NZ; https://www.inaturalist.org/observations/165082864, photo 285720812, (c) Joey Santore, some rights reserved (CC BY), 3 agreeing identifications).",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. nikau-10.heic (Aongatete, New Zealand; https://www.inaturalist.org/observations/60375094, photo 96535333, (c) Jacqui Geux, some rights reserved (CC BY), 2 agreeing identifications); nikau-11.heic (Auckland, St Heliers, Dingle Dell; http://naturewatch.org.nz/observations/2556373, photo 2845983, no rights reserved, 3 agreeing identifications); nikau-12.heic (File:Nikau Palm Flower Cluster (50584780123).jpg; https://commons.wikimedia.org/wiki/File:Nikau_Palm_Flower_Cluster_(50584780123).jpg, photo 113079044, Geoff McKay from Palmerston North, New Zealand, CC BY 2.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -84569,6 +84747,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/65574547"
+      },
+      {
+        "caption" : "Green stems at the base of the plant, United States",
+        "credit" : "Forest and Kim Starr, CC BY 3.0 us, via Wikimedia Commons",
+        "fileName" : "pineappleweed-10.heic",
+        "marks" : [
+          {
+            "part" : "Tender stems",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Starr-130801-2784-Matricaria_discoidea-leaves_and_stem-Summit_HNP-Maui_(24632354733).jpg"
       }
     ],
     "plannedUses" : [
@@ -84662,7 +84853,8 @@
       "Other uses reviewed 03/12/2026: shipped (owner 03/12/2026: 'get everything that was previousely shipped ready to ship and if they are all upto standard ship them', after the shipped-entries source round). Shipped before the uses feature, so it ships again with these written uses: craft (Plants For A Future).",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand); habitat: (Flora of New Zealand); identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', herbs group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Part photos 23/12/2026: research-grade iNaturalist photos added because no photo here clearly showed the part gathered; viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. pineappleweed-8.heic (Bainbridge Island, WA 98110, USA; https://www.inaturalist.org/observations/118102510, (c) DeeF, some rights reserved (CC BY), 2 agreeing identifications); pineappleweed-9.heic (Ashton 7774, New Zealand; https://www.inaturalist.org/observations/65574547, (c) wadia, some rights reserved (CC BY-NC), 3 agreeing identifications)."
+      "Part photos 23/12/2026: research-grade iNaturalist photos added because no photo here clearly showed the part gathered; viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. pineappleweed-8.heic (Bainbridge Island, WA 98110, USA; https://www.inaturalist.org/observations/118102510, (c) DeeF, some rights reserved (CC BY), 2 agreeing identifications); pineappleweed-9.heic (Ashton 7774, New Zealand; https://www.inaturalist.org/observations/65574547, (c) wadia, some rights reserved (CC BY-NC), 3 agreeing identifications).",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. pineappleweed-10.heic (File:Starr-130801-2784-Matricaria discoidea-leaves and stem-Summit HNP-Maui (24632354733).jpg; https://commons.wikimedia.org/wiki/File:Starr-130801-2784-Matricaria_discoidea-leaves_and_stem-Summit_HNP-Maui_(24632354733).jpg, photo 71934749, Forest and Kim Starr, CC BY 3.0 us, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -87052,6 +87244,32 @@
         "credit" : "(c) Chris Ecroyd, some rights reserved (CC BY)",
         "fileName" : "potato-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/19076190"
+      },
+      {
+        "caption" : "Tubers dug from the soil",
+        "credit" : "Сарапулов, CC BY 4.0, via Wikimedia Commons",
+        "fileName" : "potato-19.heic",
+        "marks" : [
+          {
+            "part" : "Tubers — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_02.jpg"
+      },
+      {
+        "caption" : "Tubers lifted with the plant",
+        "credit" : "Сарапулов, CC BY 4.0, via Wikimedia Commons",
+        "fileName" : "potato-20.heic",
+        "marks" : [
+          {
+            "part" : "Tubers — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_03.jpg"
       }
     ],
     "plannedUses" : [
@@ -87135,7 +87353,8 @@
       "Name line checked 15/12/2026 (owner 15/12/2026: 'potato months and Māori name line research'): Ngā Rauropi Whakaoranga, 'Solanum tuberosum', https://rauropiwhakaoranga.landcareresearch.co.nz/names/c0a376bd-5a07-4681-9684-17ff1138fedf, retrieved 15/12/2026, gives rīwai (Shortland), hīwai, parareka, kapana (Kaipara, Beever 1991) and taewa with its variants (Williams 1971) as 'Generic names for potato'. The line keeps rīwai, taewa, parareka and hīwai; kapana and paratē are left out as Kaipara-only names, paratē also being Williams's word for maize, mahetau because Williams records it as a variety, and taewha, taiawa, taiwha and taiwa as spellings of taewa.",
       "Months 15/12/2026 (owner 15/12/2026: 'bunning should have it lol there is no reason why wild poptatoes would have a different month range than domestic potatoes'): December to May. Bunnings New Zealand, 'How To Plant, Grow And Harvest Potatoes', https://www.bunnings.co.nz/diy-advice/garden/planting-and-growing/how-to-plant-grow-and-harvest-potatoes, retrieved 15/12/2026 — restated ('You can start digging out small 'new' potatoes around four weeks after the plant has flowered', 'For larger potatoes, wait until the plant dies back'; no months given), read against the Flora's 'FL Nov-Apr' for New Zealand plants: about four weeks after the first flowers is December, and plants flowering in April are dug in May. Potatoes New Zealand, quoted by FreshPlaza, 'Overall, the new season crop is looking promising', https://www.freshplaza.com/north-america/article/9780291/overall-the-new-season-crop-is-looking-promising/, retrieved 15/12/2026 — restated ('The main harvest usually begins from February through May, depending on the region'), agrees. Wild plants are taken to follow the crop's timing on the owner's word. The sourcing note owing months is removed.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand).",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. potato-19.heic (File:Картопляні бульби 02.jpg; https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_02.jpg, photo 141196447, Сарапулов, CC BY 4.0, via Wikimedia Commons); potato-20.heic (File:Картопляні бульби 03.jpg; https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_03.jpg, photo 141196445, Сарапулов, CC BY 4.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -87845,6 +88064,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/261461072"
+      },
+      {
+        "caption" : "Green pads with small new growth",
+        "credit" : "Yellow.Cat from Roma, Italy, CC BY 2.0, via Wikimedia Commons",
+        "fileName" : "prickly-pear-6.heic",
+        "marks" : [
+          {
+            "part" : "Young pads — cooked as a vegetable",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Prickly_pear_fruits_and_flowers_(4752055302).jpg"
       }
     ],
     "plannedUses" : [
@@ -87914,7 +88146,8 @@
       "Owner link round 02/12/2026 (3 links pasted, no instruction). Dye use extended on both prickly pears by the common-name rule, as with Jamison's page. Used: Heritage Dye Plants blog, 'Dyeing with Prickly Pear' (27/04/2019 per page), https://heritagedyeplants.home.blog/2019/04/26/dyeing-with-prickly-pear/, retrieved 02/12/2026 — Opuntia fruit in general (bought at a Mexican grocery, species not named): peeled fruit mashed in a jar with about the same volume of water and mordanted wool, left on top of the fridge; wool peachy pink after one day, red-purple by day three, deepening over a week; a second batch in the strained, week-fermented liquid gave alum-mordanted wool a purer red-purple, silk magenta, cotton barely pink; vinegar or diluted lime juice little change (a touch pinker), baking soda in water dusty rose and dark muted violet — written as one test under 'Results vary'. Not used from it: the hydrated lime (calcium hydroxide) alkaline dip that turned the fibre greenish yellow — the page gives no handling warning for it (an irritant), so left out as iron is; the first batch's wool is only 'mordanted' (alum named for the second batch), so the jar method says 'mordanted wool'. Brenda Griffith, 'Prickly Pear PINK' (Everything, Everywhere, All at Once, 26/07/2017), https://glassincarnate.blogspot.com/2017/07/prickly-pear-pink.html, retrieved 02/12/2026 — not used directly: its method is a reader's summary of Rebecca Burgess's book Harvesting Color (ferment the fruit about a week, then the fibre in the mash a week to ten days; 'a pinkish tan'), not the book itself; followed to the post it links, Small Things (Ginny Sheller), 'Prickly Pear {Yarn}' (November 2015 per URL), https://gsheller.com/2015/11/prickly-pear-yarn.html, retrieved 02/12/2026 — used: ripe fruit gathered from under the plants (New Mexico, species not named), covered with a bit of water in buckets, fermented a little over a week, the liquid filtered off and mordanted yarn soaked in it over a week; mordant and colour are not stated in the text (colour shown only in photos), so none taken. Also not used from Griffith's post: the Journal of Saudi Chemical Society paper it links (Opuntia lasiacantha, another species, pigment extracted with a centrifuge — a laboratory method); her note to self to burn the fine spines off over a gas flame (a plan, not something done); the comments (a boiled-fruit method, freezing for juice, a blowtorch) — commenters' reports. Not used: The Chalkboard, 'I Dye: How To Make Natural Dyes From Wild Plants' (Chelsea Heffner, Wildcraft Studio School, 06/08/2014), https://thechalkboardmag.com/dye-make-natural-dyes-wild-plants/, retrieved 02/12/2026 — prickly pear fruit only named in a list of Southern California dye plants beside one generic simmered pot recipe (heat, which Jamison's page says turns the colour tan; cream of tartar with no handling note); a plant list with a generic recipe is not a source. Editing an existing use, so the entry's draft state is unchanged.",
       "Other uses reviewed 02/12/2026, shipped (owner 02/12/2026: 'ship?', after the prickly pear link round): shipped before, and every planned use is written (craft: stem gum mixed with oil for candles and the juice of boiled stem segments added to plaster and whitewash, from Plants For A Future; dye: unheated fermented fruit with alum-mordanted wool from J. M. Jamison, the ferment-first variant from Ginny Sheller's Small Things, the jar batch and after-dips from Heritage Dye Plants).",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Checklist honesty audit 17/12/2026 (batch 7): spine check worded as a check."
+      "Checklist honesty audit 17/12/2026 (batch 7): spine check worded as a check.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. prickly-pear-6.heic (File:Prickly pear fruits and flowers (4752055302).jpg; https://commons.wikimedia.org/wiki/File:Prickly_pear_fruits_and_flowers_(4752055302).jpg, photo 24642907, Yellow.Cat from Roma, Italy, CC BY 2.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -90734,6 +90967,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/31390018"
+      },
+      {
+        "caption" : "Green young pods on the stem",
+        "credit" : "Leo Michels, Public domain, via Wikimedia Commons",
+        "fileName" : "radish-11.heic",
+        "marks" : [
+          {
+            "part" : "Young seed pods — raw or pickled",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Raphanus_sativus_silique_IP0209056.jpg"
+      },
+      {
+        "caption" : "Reddish-brown seeds, close up",
+        "credit" : "Hugowolf at English Wikipedia, CC BY 3.0, via Wikimedia Commons",
+        "fileName" : "radish-12.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — raw or sprouted",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:RadishSeeds.jpg"
       }
     ],
     "plannedUses" : [
@@ -90810,7 +91069,8 @@
       "Brassicaceae NZ-source rewrite 21/11/2026 (owner 21/11/2026: apply the 21/11 prefer-NZ-sources rule to the Greens & leaves entries, batch by batch): summary — Wikipedia's lead (R. raphanistrum subsp. sativus; the taproot as a vegetable, 'the entire plant is edible') replaced by NZPCN's family and Flora of New Zealand Online's 'Annual or biennial. Taproot tuberous … white or red'; the edible parts are on their own field. Edible parts and preparation keep their Wikipedia credit beside Useful Temperate Plants, Garden Betty and Wonky Box; no New Zealand source gives them.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand); habitat: (Flora of New Zealand); identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Checklist honesty audit 17/12/2026 (batch 7): leaf check restores 'or cook them as greens'."
+      "Checklist honesty audit 17/12/2026 (batch 7): leaf check restores 'or cook them as greens'.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. radish-11.heic (File:Raphanus sativus silique IP0209056.jpg; https://commons.wikimedia.org/wiki/File:Raphanus_sativus_silique_IP0209056.jpg, photo 1624817, Leo Michels, Public domain, via Wikimedia Commons); radish-12.heic (File:RadishSeeds.jpg; https://commons.wikimedia.org/wiki/File:RadishSeeds.jpg, photo 37201005, Hugowolf at English Wikipedia, CC BY 3.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -91657,6 +91917,19 @@
         "credit" : "(c) John Barkla, some rights reserved (CC BY)",
         "fileName" : "red-campion-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/413497666"
+      },
+      {
+        "caption" : "Hairy paired leaves on an upright stem, United Kingdom",
+        "credit" : "Kieran Roy Powell, CC BY 4.0, via Wikimedia Commons",
+        "fileName" : "red-campion-9.heic",
+        "marks" : [
+          {
+            "part" : "Young leaves",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Silene_dioica_Aberystwyth_leaves.jpg"
       }
     ],
     "plannedUses" : [
@@ -91693,7 +91966,8 @@
       "Other uses, owner link round 27/11/2026 (Silene): the owner pasted six pages on campion and soapwort soap with no instruction. Pages written for one species stay on it; none names only Silene. For this entry: the three red campion pages and Plants For A Future's own red campion page all write the root soap for this species (Congleton: root simmered in hot water for washing clothes; Woodland Ways: roots high in saponins, boiled and the water used to wash delicate linen; Organic Roofs: roots boiled, a soap substitute for their saponins), so it is this entry's craft use. No page gives a skin or hair wash for red campion, so no cosmetics use is written; cosmetics stays planned for the owner's review. The soap is written as craft, since it washes clothes. The fish warning restates the Known Hazards of Plants For A Future and Useful Temperate Plants (one source) ('much more toxic to some creatures, such as fish'). Months left empty: no page gives a time for digging the roots. No recipe: no page gives quantities or times. Not used: Minimalist Beauty, 'Soapwort Root - A Natural Cleanser' (Dawn Michelle, 5 December, year not shown; https://www.minimalistbeauty.com/blog/soapwort-root-a-natural-cleanser, retrieved 27/11/2026) is written for soapwort, which is Saponaria, not Silene, so its root cleanser goes on no campion; Healthline, 'African Dream Root' (Ryan Raman, 15/04/2021; https://www.healthline.com/nutrition/african-dream-root, retrieved 27/11/2026) is about Silene undulata of the Eastern Cape, drunk as a foam for dreams, with no soap or other non-food use, so nothing is taken from it. Organic Roofs' snakebite seed folklore is medical and not used.",
       "Other uses reviewed 27/11/2026: the owner approved the craft use ('ship them and commit n push') and the entry ships again. Planned cosmetics dropped: no source gave a part and method for it.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. red-campion-9.heic (File:Silene dioica Aberystwyth leaves.jpg; https://commons.wikimedia.org/wiki/File:Silene_dioica_Aberystwyth_leaves.jpg, photo 194160064, Kieran Roy Powell, CC BY 4.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -109999,6 +110273,19 @@
         "credit" : "(c) wellmaintainedhedge, some rights reserved (CC BY-NC)",
         "fileName" : "creeping-saltbush-5.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/262773942"
+      },
+      {
+        "caption" : "Dark round seeds",
+        "credit" : "Bassem, Public domain, via Wikimedia Commons",
+        "fileName" : "creeping-saltbush-6.heic",
+        "marks" : [
+          {
+            "part" : "Seed — cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Atriplex_prostrata_seeds_atpr_001_php-ar.jpg"
       }
     ],
     "plannedUses" : [
@@ -110050,7 +110337,8 @@
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: habitat: (Flora of New Zealand); identification: [From: Webb et al. (1988) Flora of New Zealand. Volume 4.].",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 7 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
       "Checklist honesty audit 17/12/2026 (batch 5 and catalogue-wide condition sweep): 'You are not eating the seeds raw' removed: the page says the seed is eaten cooked but also to sprinkle young soft seeds over food, and gives no raw hazard. The page conflict is flagged for the owner.",
-      "Owner decision 17/12/2026 ('Creeping saltbush both likely'): edible parts now give both the cooked seed and the young, soft seeds sprinkled over food, as the preparation already did; the seeds' emetic and purgative warning stays."
+      "Owner decision 17/12/2026 ('Creeping saltbush both likely'): edible parts now give both the cooked seed and the young, soft seeds sprinkled over food, as the preparation already did; the seeds' emetic and purgative warning stays.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. creeping-saltbush-6.heic (File:Atriplex prostrata seeds atpr 001 php-ar.jpg; https://commons.wikimedia.org/wiki/File:Atriplex_prostrata_seeds_atpr_001_php-ar.jpg, photo 20443183, Bassem, Public domain, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -114796,6 +115084,32 @@
         "credit" : "(c) Arnim Littek, some rights reserved (CC BY)",
         "fileName" : "sydney-golden-wattle-3.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/255747829"
+      },
+      {
+        "caption" : "Open ripe pods with black seeds, Australia",
+        "credit" : "(c) vespers, some rights reserved (CC BY-NC)",
+        "fileName" : "sydney-golden-wattle-5.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — cooked in the ripening pods",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/244455892"
+      },
+      {
+        "caption" : "Black seeds with yellow arils",
+        "credit" : "Unknown author, Public domain, via Wikimedia Commons",
+        "fileName" : "sydney-golden-wattle-6.heic",
+        "marks" : [
+          {
+            "part" : "Seeds — cooked in the ripening pods",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Aclo_001_lhp.jpg"
       }
     ],
     "plannedUses" : [
@@ -114843,7 +115157,8 @@
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: identification: [From: Webb et al. (1985) Flora of New Zealand. Volume 4 as Racosperma longifolium (Andrews) Mart.].",
       "Identification 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): the removed Flora trailer named the description's earlier name, so it is kept in the text as 'This description was written under the earlier name Racosperma longifolium.'",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Checklist honesty audit 17/12/2026 (batch 8): cooking check restores steaming."
+      "Checklist honesty audit 17/12/2026 (batch 8): cooking check restores steaming.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. sydney-golden-wattle-5.heic (Bonney Reserve Nature Trail, Seven Mile Rd, Meningie SA 5264, Australia; https://www.inaturalist.org/observations/244455892, photo 436047876, (c) vespers, some rights reserved (CC BY-NC), 2 agreeing identifications); sydney-golden-wattle-6.heic (File:Aclo 001 lhp.jpg; https://commons.wikimedia.org/wiki/File:Aclo_001_lhp.jpg, photo 1893632, Unknown author, Public domain, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -124961,6 +125276,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/954144"
+      },
+      {
+        "caption" : "White flower head, United States",
+        "credit" : "(c) khdair_s_6, some rights reserved (CC BY-NC)",
+        "fileName" : "white-clover-5.heic",
+        "marks" : [
+          {
+            "part" : "Young flowers — raw in salads",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/201263803"
+      },
+      {
+        "caption" : "Fresh white flower head, Australia",
+        "credit" : "no rights reserved",
+        "fileName" : "white-clover-6.heic",
+        "marks" : [
+          {
+            "part" : "Young flowers — raw in salads",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/258225042"
       }
     ],
     "plannedUses" : [
@@ -125052,7 +125393,8 @@
       "Cyanide wording corrected 17/12/2026 (owner 17/12/2026: 'fix those and review make sure that we are not lying'): MPI, 'Cyanogenic Glycosides – Information sheet' (14/11/2017): 'Food processing procedures such as soaking, fermentation or drying will reduce the levels of hydrogen cyanide' — cooking figures there are for cassava only, and nothing shows any method makes white clover safe, so 'cooking' was cut from warning 3 and 'raw' from the checklist; the 'cook, soak or dry' check was removed. Office of the Gene Technology Regulator, 'The Biology of Trifolium repens L. (White Clover)' (2021): 'Cyanogenesis is the release of hydrogen cyanide from damaged plant tissue'.",
       "Checklist 17/12/2026: the cyanide check removed — without 'raw' it forbade chewing the leaves the page lists as eaten raw or cooked, and no source shows a preparation that makes white clover safe. Owner to decide whether the raw-leaf advice should stay.",
       "Owner decision 17/12/2026 ('White clover keep'): the raw-or-cooked leaf advice stays as sourced, with the cyanide warnings beside it.",
-      "Checklist honesty audit 17/12/2026 (batch 9): identify check removed: it needs a stage the eaten part is picked before (flower heads; young leaves picked before flowering)."
+      "Checklist honesty audit 17/12/2026 (batch 9): identify check removed: it needs a stage the eaten part is picked before (flower heads; young leaves picked before flowering).",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. white-clover-5.heic (Riverhills Park, Tampa, Temple Terrace, FL, US; https://www.inaturalist.org/observations/201263803, photo 355253314, (c) khdair_s_6, some rights reserved (CC BY-NC), 2 agreeing identifications); white-clover-6.heic (Delaney Cct, Carindale, QLD, AU; https://www.inaturalist.org/observations/258225042, photo 463276121, no rights reserved, 2 agreeing identifications)."
     ],
     "summary" : {
       "sources" : [
@@ -125219,6 +125561,19 @@
         "credit" : "no rights reserved",
         "fileName" : "white-poplar-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/205486855"
+      },
+      {
+        "caption" : "Deeply furrowed grey bark, Poland",
+        "credit" : "Przykuta, CC BY 3.0, via Wikimedia Commons",
+        "fileName" : "white-poplar-41.heic",
+        "marks" : [
+          {
+            "part" : "Outer bark — raw or cooked, or dried and ground into flour",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:%C5%9Awierklaniec_Populus_alba_bark_12.06.2010_p.jpg"
       }
     ],
     "plannedUses" : [
@@ -125261,7 +125616,8 @@
       "Owner link round 30/11/2026 (six links on bark basketry and dyes, pages read 30/11/2026): nothing changed. Woolery, 'Guide to Natural Dyes' (blog), https://woolery.com/blogs/the-woolery-blog/guide-to-natural-dyes, retrieved 30/11/2026 lists 'Poplar: leaves' among yellow dyes with no method or amount (the same list as Mairet's), so it is not a dye method for any poplar. Matt Tommey's 'poplar bark' basketry pages are tulip poplar (Liriodendron tulipifera), not Populus.",
       "Owner 30/11/2026 ('Populus cant find the info needed double check'; then 'All nine poplars'): Populus search repeated. Used: Tamara Wilder, 'Cordage Fiber Plants Overview' (© 2010; 'COTTONWOOD BARK, Populus spp', 'TREE BAST FIBER PROCESS'), https://static1.squarespace.com/static/5c1c577c7c9327f65e465808/t/5f1aef95640246178b667025/1595600790596/Cordage+Fiber+Overview+for+Proceedings.pdf, retrieved 30/11/2026 — inner bark of 'Populus spp' under her tree-bast process (peel from live branches or trunks when the sap is up, crack off the outer bark, roll and ret several weeks, wash, pound, buff, scrape, store dry), merged into its existing fibre use. Trunks left out: stripping a trunk can kill the tree; branches only. One source; it does not describe the twisting itself. Months 9, 10, 11 = spring, 'when the sap is up'. Not used: Elise Krohn et al., Tend, Gather & Grow 'Cottonwood' (GRuB; P. trichocarpa; capsule and bud dye, bark buckets, resin waterproofing named with no method; bud oil given for joints and skin conditions only, medicinal); Amber Gorski, 'The Basketmaker's Year: Bark Season' (12/03/2026; poplar bark vessels 'scored, folded, and stitched', no method); Douglas Elliott, Mother Earth News 'How to Make Tulip Tree Bark Baskets' (01/05/1979; quaking aspen P. tremuloides 'will also do … not as durable', but lacing is hickory or basswood, neither in NZ).",
       "Owner link round 30/11/2026: Weedbusters 'White poplar' has moved to https://www.weedbusters.org.nz/all-about-weeds/weed-list/white-poplar/ (the old address redirects there); citations updated. Re-read 30/11/2026: description, habitats, spread and damage lines match what the page already says; 'No viable seed is produced' still left off (see the summary line). Nothing changed on the page.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. white-poplar-41.heic (File:Świerklaniec Populus alba bark 12.06.2010 p.jpg; https://commons.wikimedia.org/wiki/File:%C5%9Awierklaniec_Populus_alba_bark_12.06.2010_p.jpg, photo 15466601, Przykuta, CC BY 3.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -126756,6 +127112,32 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/265696045"
+      },
+      {
+        "caption" : "Pale flowers rising from the bulbil head, Austria",
+        "credit" : "(c) Patrick Hacker, some rights reserved (CC BY)",
+        "fileName" : "wild-garlic-10.heic",
+        "marks" : [
+          {
+            "part" : "Flowers",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://www.inaturalist.org/observations/88863078"
+      },
+      {
+        "caption" : "Purple flower buds above the bulbils",
+        "credit" : "AnRo0002, CC0, via Wikimedia Commons",
+        "fileName" : "wild-garlic-11.heic",
+        "marks" : [
+          {
+            "part" : "Flowers",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:20170603Allium_vineale1.jpg"
       }
     ],
     "plannedUses" : [
@@ -126827,7 +127209,8 @@
       "Abbreviations spelled out 16/12/2026 (owner: 'the Barberry text has a lot of weird things in it … also a lot of ;' and 'it might not only be barberry, check the other entries for the same mistake'): summary — the source's abbreviations written in full (island codes N., S., St., K., Ch., A., Ant., C. as island names; N.Z., Id, sp., spp., vars, frs, fls, lvs, diam., ∞ and the like); no fact changed.",
       "In-text citations removed 16/12/2026 (owner 16/12/2026: '1 sure if it is already cited, 2 remove if they are cited in sources'): each was already credited in this entry's sources or the field's citation; removed verbatim: summary: (Flora of New Zealand); identification: (Wikipedia).",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', herbs group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Part photos 23/12/2026: research-grade iNaturalist photos added because no photo here clearly showed the part gathered; viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. wild-garlic-7.heic (Church End & Roundwood, London NW10, UK; https://www.inaturalist.org/observations/265606487, (c) Daniel Cahen, some rights reserved (CC BY), 2 agreeing identifications); wild-garlic-8.heic (Vixette St, Rochester, NY, US; https://www.inaturalist.org/observations/198934791, no rights reserved, 2 agreeing identifications); wild-garlic-9.heic (Warmley, Bristol, UK; https://www.inaturalist.org/observations/265696045, (c) Piotr Wojcik, some rights reserved (CC BY), 2 agreeing identifications)."
+      "Part photos 23/12/2026: research-grade iNaturalist photos added because no photo here clearly showed the part gathered; viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. wild-garlic-7.heic (Church End & Roundwood, London NW10, UK; https://www.inaturalist.org/observations/265606487, (c) Daniel Cahen, some rights reserved (CC BY), 2 agreeing identifications); wild-garlic-8.heic (Vixette St, Rochester, NY, US; https://www.inaturalist.org/observations/198934791, no rights reserved, 2 agreeing identifications); wild-garlic-9.heic (Warmley, Bristol, UK; https://www.inaturalist.org/observations/265696045, (c) Piotr Wojcik, some rights reserved (CC BY), 2 agreeing identifications).",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. wild-garlic-10.heic (Angern an der March, NÖ, Österreich; https://www.inaturalist.org/observations/88863078, photo 146670323, (c) Patrick Hacker, some rights reserved (CC BY), 3 agreeing identifications); wild-garlic-11.heic (File:20170603Allium vineale1.jpg; https://commons.wikimedia.org/wiki/File:20170603Allium_vineale1.jpg, photo 59773436, AnRo0002, CC0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -142192,6 +142575,19 @@
         "credit" : "no rights reserved",
         "fileName" : "rape-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/36008705"
+      },
+      {
+        "caption" : "Green seed pod in the hand",
+        "credit" : "Harry Rose from South West Rocks, Australia, CC BY 2.0, via Wikimedia Commons",
+        "fileName" : "rape-16.heic",
+        "marks" : [
+          {
+            "part" : "Seed",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Brassica_napus_fruit5_(14494775349).jpg"
       }
     ],
     "plannedUses" : [
@@ -142226,7 +142622,8 @@
       "Photos 10/12/2026: Four iNaturalist research-grade New Zealand observations, CC0 or CC BY, chosen to show the yellow flowers, the lobed grey-green leaves (the part eaten) and plants in flower; five frames with hands or people in them left out. Credits on each photo.",
       "Recipes 10/12/2026: none found that are written for Brassica napus with amounts (a rapeseed mustard page could not be opened); no card.",
       "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed, unsupported warning removed, photos captioned, no named lookalike, no recipe found, 0 blockers.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. rape-16.heic (File:Brassica napus fruit5 (14494775349).jpg; https://commons.wikimedia.org/wiki/File:Brassica_napus_fruit5_(14494775349).jpg, photo 40469095, Harry Rose from South West Rocks, Australia, CC BY 2.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -143501,6 +143898,32 @@
         "credit" : "(c) naturewatchwidow, some rights reserved (CC BY)",
         "fileName" : "jerusalem-artichoke-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/260776348"
+      },
+      {
+        "caption" : "Knobbly tubers, lifted",
+        "credit" : "Christian Guthier, CC BY 2.0, via Wikimedia Commons",
+        "fileName" : "jerusalem-artichoke-16.heic",
+        "marks" : [
+          {
+            "part" : "Tubers — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Jerusalem_Artichokes_tubers.jpg"
+      },
+      {
+        "caption" : "Single tuber, cleaned",
+        "credit" : "Thomas Bresson, CC BY 4.0, via Wikimedia Commons",
+        "fileName" : "jerusalem-artichoke-17.heic",
+        "marks" : [
+          {
+            "part" : "Tubers — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:2018-04-10_12-55-08_topinambour-12f.jpg"
       }
     ],
     "plannedUses" : [
@@ -143553,7 +143976,8 @@
       "Photos 10/12/2026: Four iNaturalist research-grade New Zealand observations, CC0 or CC BY, chosen to show the yellow flower heads, the rough leaves and the tall stands that mark where the tubers are; a frame with a person's boots left out. Credits on each photo.",
       "Recipes 10/12/2026: Otago Farmers Market, 'Honey roast Jerusalem artichokes' (https://otagofarmersmarket.org.nz/recipes/honey-roast-jerusalem-artichokes; a market cooking demonstration, no byline) and 'Sauted Jerusalem artichokes with bay leaves' (https://otagofarmersmarket.org.nz/recipes/sauted-jerusalem-artichokes-with-bay-leaves; '2 Tbsp oil' from its method); Nigel Slater, 'Artichokes with Lemon & Parsley', from A Cook's Book (4th Estate), on the Great British Food Awards site (https://www.greatbritishfoodawards.com/recipes/nigel-slaters-artichokes-with-lemon-parsley); KoruKai (Banks Peninsula), 'Growing and Preparing Jerusalem Artichokes' (08/06/2021, https://blog.korukai.co.nz/2021/06/08/growing-and-preparing-jerusalem-artichokes/), its 'Pickled Artichokes with Fennel, Onion and Garlic' (a lacto-ferment; the page's gut-health claims and shop link not used). All retrieved 10/12/2026. Not used: a gratin on a blog that reproduces a Hugh Fearnley-Whittingstall book recipe (the book itself was not read).",
       "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed, photos captioned, no named lookalike, four recipes, 0 blockers.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 4 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. jerusalem-artichoke-16.heic (File:Jerusalem Artichokes tubers.jpg; https://commons.wikimedia.org/wiki/File:Jerusalem_Artichokes_tubers.jpg, photo 16329938, Christian Guthier, CC BY 2.0, via Wikimedia Commons); jerusalem-artichoke-17.heic (File:2018-04-10 12-55-08 topinambour-12f.jpg; https://commons.wikimedia.org/wiki/File:2018-04-10_12-55-08_topinambour-12f.jpg, photo 68204179, Thomas Bresson, CC BY 4.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -146430,6 +146854,32 @@
         "credit" : "(c) Jenny Saito, some rights reserved (CC BY)",
         "fileName" : "beet-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/327627390"
+      },
+      {
+        "caption" : "Purple-skinned beet roots, lifted",
+        "credit" : "Bhaskaranaidu, Public domain, via Wikimedia Commons",
+        "fileName" : "beet-16.heic",
+        "marks" : [
+          {
+            "part" : "Root — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Beet_root.JPG"
+      },
+      {
+        "caption" : "Beetroot, whole and halved",
+        "credit" : "Downtowngal, CC0, via Wikimedia Commons",
+        "fileName" : "beet-17.heic",
+        "marks" : [
+          {
+            "part" : "Root — raw or cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Beet_root_before_bolting.jpg"
       }
     ],
     "plannedUses" : [
@@ -146471,7 +146921,8 @@
       "Flora and Biota presence check 10/12/2026: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Beta vulgaris', https://floraseries.landcareresearch.co.nz/taxa/f8f2a874-0388-444f-b4f2-250ecf4f2769 — naturalised since 1878, 'S.: scattered localities throughout', 'On or near beaches, and a garden escape on to waste ground'; Biota of New Zealand, 'Beta vulgaris', https://biotanz.landcareresearch.co.nz/scientific-names/d6d3d7c3-eefc-4261-bc70-52ff27cbefca — biostatus Exotic, occurrence Wild; GBIF 33 preserved specimens from New Zealand. Present and wild: passes.",
       "Photos 10/12/2026: Four iNaturalist research-grade New Zealand observations, CC0 or CC BY, chosen to show the glossy leaf rosettes (the part eaten) on beaches and a flowering spike; a frame with a hand in it left out. Credits on each photo.",
       "Recipes 10/12/2026: Eatweeds (Robin Harford's site; no byline on the pages), 'Sea beet bhijia curry' (https://www.eatweeds.co.uk/sea-beet-curry-recipe) and 'Sea beet chowder (well maybe)' (https://www.eatweeds.co.uk/seabeet-recipe), retrieved 10/12/2026 — written for sea beet, Beta vulgaris subsp. maritima; the Flora refers New Zealand plants to subsp. vulgaris, so the cards use the leaves of the same species. Spoon measures given in millilitres beside the originals; 'red pepper' written as capsicum; the curry's unplaced turmeric noted on the card. Not used: 'Sea beet feathers and foam' (pheasant), a NZ silverbeet pie from a garden-supply company's site (Daltons; a shop page, not asked).",
-      "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed, photos captioned, no named lookalike, two recipes, 0 blockers."
+      "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed, photos captioned, no named lookalike, two recipes, 0 blockers.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. beet-16.heic (File:Beet root.JPG; https://commons.wikimedia.org/wiki/File:Beet_root.JPG, photo 19149938, Bhaskaranaidu, Public domain, via Wikimedia Commons); beet-17.heic (File:Beet root before bolting.jpg; https://commons.wikimedia.org/wiki/File:Beet_root_before_bolting.jpg, photo 19446519, Downtowngal, CC0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -146569,6 +147020,19 @@
         "credit" : "(c) Leon Perrie, some rights reserved (CC BY)",
         "fileName" : "silver-wattle-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/29686004"
+      },
+      {
+        "caption" : "Amber gum beads on a branch",
+        "credit" : "Patrick_K59, CC BY 2.0, via Wikimedia Commons",
+        "fileName" : "silver-wattle-16.heic",
+        "marks" : [
+          {
+            "part" : "Gum",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Silver_Wattle_resin_(16407198081).jpg"
       }
     ],
     "plannedUses" : [
@@ -146605,7 +147069,8 @@
       "Flora and Biota presence check 10/12/2026: not found in the Flora series search; Biota of New Zealand, 'Acacia dealbata Link', https://biotanz.landcareresearch.co.nz/scientific-names/e66a1918-942a-4681-98dd-4965e7e0c712 — biostatus Exotic, occurrence Wild; GBIF 85 preserved specimens; NZPCN naturalised 1870 and an environmental weed. Present and wild: passes.",
       "Photos 10/12/2026: Four iNaturalist research-grade New Zealand observations, CC0 or CC BY, chosen to show the fluffy yellow flower balls (the part eaten), the silvery twice-divided leaves and a tree; a frame with a person's shadow left out. Credits on each photo.",
       "Recipes 10/12/2026: A Natura Anima (Corsica), 'Gelée de mimosa A Corsic'ana Mimusà Flowers Jewelly!' (https://ana.corsica/recettes/corsicana-mimusa-flowers-jewelly/; 'silver or winter mimosa flowers (Acacia dealbata)', from Anik of La Diligence guesthouse), retrieved 10/12/2026. The page names French setting products; the card gives what they are.",
-      "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed, photos captioned, no named lookalike, one recipe, 0 blockers."
+      "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed, photos captioned, no named lookalike, one recipe, 0 blockers.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. silver-wattle-16.heic (File:Silver Wattle resin (16407198081).jpg; https://commons.wikimedia.org/wiki/File:Silver_Wattle_resin_(16407198081).jpg, photo 45910088, Patrick_K59, CC BY 2.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -147546,6 +148011,19 @@
         "credit" : "(c) Chris Chadwick, some rights reserved (CC BY-NC)",
         "fileName" : "turkey-oak-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/65267482"
+      },
+      {
+        "caption" : "Brown acorn beside its mossy cups, Spain",
+        "credit" : "Javier martin, Public domain, via Wikimedia Commons",
+        "fileName" : "turkey-oak-14.heic",
+        "marks" : [
+          {
+            "part" : "Seed — cooked, up to 2.5 cm long",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Quercus_cerris_acornsandleaves_DehesaBoyalPuertollano.jpg"
       }
     ],
     "plannedUses" : [
@@ -147579,7 +148057,8 @@
       "Photos 10/12/2026: 4 iNaturalist research-grade New Zealand observations, CC0 or CC BY, chosen to show the mossy acorn cups, the deeply lobed leaves and a young tree; frames with hands left out. Credits on each photo.",
       "Recipes 10/12/2026: none; acorn recipes found are generic and none names turkey oak.",
       "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed, photos captioned, no named lookalike, no recipe for this species, 0 blockers.",
-      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', seaweed and nuts group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits."
+      "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', seaweed and nuts group): 5 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. turkey-oak-14.heic (File:Quercus cerris acornsandleaves DehesaBoyalPuertollano.jpg; https://commons.wikimedia.org/wiki/File:Quercus_cerris_acornsandleaves_DehesaBoyalPuertollano.jpg, photo 5085105, Javier martin, Public domain, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -149065,6 +149544,19 @@
         "credit" : "(c) Stephen Thorpe, some rights reserved (CC BY)",
         "fileName" : "yellow-nut-grass-4.heic",
         "sourceURL" : "https://www.inaturalist.org/observations/37178142"
+      },
+      {
+        "caption" : "Dried brown tubers",
+        "credit" : "Tamorlan, CC BY 3.0, via Wikimedia Commons",
+        "fileName" : "yellow-nut-grass-14.heic",
+        "marks" : [
+          {
+            "part" : "Tubers — raw, cooked or dried and ground to a powder",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Cyperus_esculentus_012.jpg"
       }
     ],
     "plannedUses" : [
@@ -149106,7 +149598,8 @@
       "Lookalike cards 10/12/2026 (nutgrass ↔ yellow nut grass): Flora of New Zealand vol. III (Healy & Edgar 1980), 'Cyperus esculentus' (https://floraseries.landcareresearch.co.nz/taxa/a2b3b020-210d-41a8-b614-b6190c344e4a): 'C.esculentus is likely to be confused with C.rotundus but differs in the weak slender rhizomes with terminal tubers, leaves usually > stems, and yellowish to light brown shining glumes'; 'Cyperus rotundus' (https://floraseries.landcareresearch.co.nz/taxa/477ef827-904e-41ff-9265-d3744f6554f9): 'C. rotundus resembles and could be confused only with C. esculentus but differs in the wiry rhizomes with tubers at intervals along their length, leaves usually < stems, and dark red-brown, shinning glumes'; Dwyer 2016, 'Cyperus rotundus L.: an ancient food staple but now designated the world's worst weed', 20th Australasian Weeds Conference (https://caws.org.nz/old-site/awc/2016/awc201612511.pdf): the two 'may grow together in mixed populations, and can be difficult to distinguish before they flower', spikelets 'brown to purple' vs 'yellowish green'. Retrieved 10/12/2026.",
       "Photos 10/12/2026: 4 iNaturalist research-grade New Zealand observations, CC0 or CC BY, chosen to show the golden flower spikelets and plants in flower; frames with hands left out. Credits on each photo.",
       "Recipes 10/12/2026: Marcia Barrington, olive magazine, 'Horchata de Valencia' (https://www.olivemagazine.com/recipes/cocktails-and-drinks/horchata-de-valencia/); Anna Terés, Anna Recetas Fáciles, 'Horchata de chufa' (translated). Retrieved 10/12/2026. Chufa (tiger nut) is the cultivated form of this species: Flora vol. III, 'A form of this sp., sometimes distinguished as var. sativus Boeck. (chufa, earth almond, tiger nut) is cultivated overseas for the edible tubers'. 'chufas' written as yellow nut grass tubers.",
-      "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed (thin), NZ habitat from the Flora, cards both ways with nutgrass, photos captioned, two recipes, 0 blockers."
+      "Shipped 10/12/2026 (owner's goal 10/12/2026: 'If a species is up to our rigid standarts(compare to the shipped species) then feel free to ship it'): presence passed (thin), NZ habitat from the Flora, cards both ways with nutgrass, photos captioned, two recipes, 0 blockers.",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. yellow-nut-grass-14.heic (File:Cyperus esculentus 012.jpg; https://commons.wikimedia.org/wiki/File:Cyperus_esculentus_012.jpg, photo 7154192, Tamorlan, CC BY 3.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
@@ -160226,6 +160719,19 @@
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/35545409"
+      },
+      {
+        "caption" : "Taproot, dug and cleaned",
+        "credit" : "Ziounclesi, CC BY 3.0, via Wikimedia Commons",
+        "fileName" : "common-evening-primrose-11.heic",
+        "marks" : [
+          {
+            "part" : "Root — of the first-year plant, cooked",
+            "reviewed" : true,
+            "scope" : "food"
+          }
+        ],
+        "sourceURL" : "https://commons.wikimedia.org/wiki/File:Oenothera-biennis-root.jpg"
       }
     ],
     "plannedUses" : [
@@ -160261,7 +160767,8 @@
       "Photos 13/12/2026: staged by Tools/fetch_catalogue_photos.py (New Zealand research-grade iNaturalist observations, CC0/CC BY only), viewed on a contact sheet and copied with the manifest credits: staged frames 6, 4, 2, 5. Rejected: 1, 3, 7, 8 (hands in frame, a different or doubtful plant, garden plantings, or close to those kept).",
       "Shipped 13/12/2026 on the owner's standing word ('you can ship any that fit our rigid standards and are comparable to strong entries that have already been shipped'): two independent food records, presence confirmed against the Checklist, Biota, NZOR and NZPCN, PFAF line, months line, every quote machine-checked, captioned photos, cards both ways.",
       "Before you eat checklist 17/12/2026 (owner 17/12/2026: 'can you do the checklists?', greens group): 6 checks, each restating a sentence already on this page — identification, a lookalike card, edible parts, preparation or a warning — with that sentence's credits.",
-      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. common-evening-primrose-9.heic (Bowmont Park, engineered wetland, Calgary, AB, Canada; https://www.inaturalist.org/observations/77533185, photo 126805085, (c) Annette Le Faive, some rights reserved (CC BY-NC), 3 agreeing identifications); common-evening-primrose-10.heic (Overpeck County Park, Ridgefield Park, NJ, US; https://www.inaturalist.org/observations/35545409, photo 56060086, (c) Sandy Wolkenberg, some rights reserved (CC BY), 2 agreeing identifications)."
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country. common-evening-primrose-9.heic (Bowmont Park, engineered wetland, Calgary, AB, Canada; https://www.inaturalist.org/observations/77533185, photo 126805085, (c) Annette Le Faive, some rights reserved (CC BY-NC), 3 agreeing identifications); common-evening-primrose-10.heic (Overpeck County Park, Ridgefield Park, NJ, US; https://www.inaturalist.org/observations/35545409, photo 56060086, (c) Sandy Wolkenberg, some rights reserved (CC BY), 2 agreeing identifications).",
+      "Edible-part photos 23/12/2026: added because no photo here clearly showed the part eaten; each viewed at full size, then approved by the owner. New Zealand records were read first; the overseas ones fill what they did not show, and their captions name the country where it is recorded. common-evening-primrose-11.heic (File:Oenothera-biennis-root.jpg; https://commons.wikimedia.org/wiki/File:Oenothera-biennis-root.jpg, photo 4499481, Ziounclesi, CC BY 3.0, via Wikimedia Commons)."
     ],
     "summary" : {
       "sources" : [
