@@ -1786,6 +1786,11 @@
   },
   {
     "entry" : "hinau",
+    "part" : "Fallen leaves",
+    "scope" : "dye"
+  },
+  {
+    "entry" : "hinau",
     "part" : "Bark",
     "scope" : "dye"
   },
@@ -2233,6 +2238,16 @@
     "entry" : "makomako",
     "part" : "Juice",
     "scope" : "food"
+  },
+  {
+    "entry" : "makomako",
+    "part" : "Leaves",
+    "scope" : "dye"
+  },
+  {
+    "entry" : "makomako",
+    "part" : "Ripe black berries",
+    "scope" : "dye"
   },
   {
     "entry" : "makomako",
@@ -4338,6 +4353,16 @@
     "entry" : "goldenrod",
     "part" : "Young leaves — cooked",
     "scope" : "food"
+  },
+  {
+    "entry" : "goldenrod",
+    "part" : "Young flowers — just opening give the clearest yellow, and older or dried ones give less colour",
+    "scope" : "dye"
+  },
+  {
+    "entry" : "goldenrod",
+    "part" : "Whole plant",
+    "scope" : "dye"
   },
   {
     "entry" : "bangalow-palm",
