@@ -46,21 +46,6 @@
   },
   {
     "entry" : "alexanders",
-    "part" : "Young leaves — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "alexanders",
-    "part" : "Flowering heads — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "alexanders",
-    "part" : "Black seeds — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "alexanders",
     "part" : "Root — cooked",
     "scope" : "food"
   },
@@ -96,22 +81,12 @@
   },
   {
     "entry" : "aluminium-plant",
-    "part" : "Young flowering tips — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "aluminium-plant",
     "part" : "Nectar",
     "scope" : "food"
   },
   {
     "entry" : "american-sea-rocket",
     "part" : "Young stems — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "american-sea-rocket",
-    "part" : "Young seed pods — raw or cooked",
     "scope" : "food"
   },
   {
@@ -256,38 +231,8 @@
   },
   {
     "entry" : "beach-spinach",
-    "part" : "Green leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "beach-spinach",
     "part" : "Berries",
     "scope" : "dye"
-  },
-  {
-    "entry" : "bermuda-buttercup",
-    "part" : "Root — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bermuda-buttercup",
-    "part" : "Lateral underground runners — which tend to be fleshy, have been eaten raw or boiled and served with milk",
-    "scope" : "food"
-  },
-  {
-    "entry" : "birch-bolete",
-    "part" : "Cap — of young, firm specimens",
-    "scope" : "food"
-  },
-  {
-    "entry" : "birch-bolete",
-    "part" : "Stem — of young, firm specimens",
-    "scope" : "food"
-  },
-  {
-    "entry" : "birds-eye-speedwell",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "birds-eye-speedwell",
@@ -401,16 +346,6 @@
   },
   {
     "entry" : "black-nightshade",
-    "part" : "Young leaves — cooked, and the fully ripe",
-    "scope" : "food"
-  },
-  {
-    "entry" : "black-nightshade",
-    "part" : "Shoots — cooked, and the fully ripe",
-    "scope" : "food"
-  },
-  {
-    "entry" : "black-nightshade",
     "part" : "Fully ripe berries",
     "scope" : "craft"
   },
@@ -432,11 +367,6 @@
   {
     "entry" : "black-tree-fern",
     "part" : "Pith — of the stalks of young fronds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "black-tree-fern",
-    "part" : "Young shoots — cooked",
     "scope" : "food"
   },
   {
@@ -466,16 +396,6 @@
   },
   {
     "entry" : "blackberry",
-    "part" : "Ripe black fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "blackberry",
-    "part" : "Young spring leaf tips",
-    "scope" : "food"
-  },
-  {
-    "entry" : "blackberry",
     "part" : "Twigs",
     "scope" : "dye"
   },
@@ -483,16 +403,6 @@
     "entry" : "blackberry",
     "part" : "Outer skin",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "blackcurrant",
-    "part" : "Ripe berries — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "blackcurrant",
-    "part" : "Young leaves",
-    "scope" : "food"
   },
   {
     "entry" : "blackwood",
@@ -511,28 +421,8 @@
   },
   {
     "entry" : "bladder-campion",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bladder-campion",
     "part" : "Roots",
     "scope" : "craft"
-  },
-  {
-    "entry" : "bladder-kelp",
-    "part" : "Blades",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bladder-kelp",
-    "part" : "Flat blades — near the tip of the stipe are the most tender",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bog-yellow-cress",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "bog-yellow-cress",
@@ -576,63 +466,13 @@
   },
   {
     "entry" : "broad-leaved-dock",
-    "part" : "Young leaves — cooked, or raw while still very young",
-    "scope" : "food"
-  },
-  {
-    "entry" : "broad-leaved-dock",
     "part" : "Young stems — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "broad-leaved-dock",
-    "part" : "Seeds — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "broad-leaved-dock",
-    "part" : "Young leaves",
     "scope" : "food"
   },
   {
     "entry" : "broad-leaved-dock",
     "part" : "Roots",
     "scope" : "dye"
-  },
-  {
-    "entry" : "horseweed",
-    "part" : "Leaves — cooked as a vegetable",
-    "scope" : "food"
-  },
-  {
-    "entry" : "broadleaf-sea-lettuce",
-    "part" : "Fronds — raw or cooked, fresh or dried",
-    "scope" : "food"
-  },
-  {
-    "entry" : "brown-oyster-mushroom",
-    "part" : "Whole fruiting body — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bucks-horn-plantain",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bull-kelp",
-    "part" : "Blades",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bush-lily",
-    "part" : "Ripe berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bush-nettle",
-    "part" : "Young leaves — cooked",
-    "scope" : "food"
   },
   {
     "entry" : "cabbage-tree",
@@ -666,11 +506,6 @@
   },
   {
     "entry" : "cabbage-tree",
-    "part" : "Leaves — very fibrous even when young",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cabbage-tree",
     "part" : "Leaves",
     "scope" : "fibre"
   },
@@ -686,17 +521,7 @@
   },
   {
     "entry" : "calendula",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "calendula",
     "part" : "Petals",
-    "scope" : "food"
-  },
-  {
-    "entry" : "calendula",
-    "part" : "Young leaves",
     "scope" : "food"
   },
   {
@@ -706,23 +531,8 @@
   },
   {
     "entry" : "calendula",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "calendula",
     "part" : "Flowers — fresh or dried",
     "scope" : "dye"
-  },
-  {
-    "entry" : "california-poppy",
-    "part" : "Young leaves — cooked, in small amounts",
-    "scope" : "food"
-  },
-  {
-    "entry" : "california-poppy",
-    "part" : "Fresh petals — raw, in small amounts",
-    "scope" : "food"
   },
   {
     "entry" : "canadian-poplar",
@@ -775,31 +585,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "catsear",
-    "part" : "Flower buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "catsear",
-    "part" : "Roots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "catsear",
-    "part" : "Root — roasted and ground to form a coffee substitute",
-    "scope" : "food"
-  },
-  {
-    "entry" : "celery",
-    "part" : "Leaf stalks — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "celery",
-    "part" : "Seeds — whole or ground, as a spice",
-    "scope" : "food"
-  },
-  {
     "entry" : "celery",
     "part" : "Cut leafy stalks",
     "scope" : "craft"
@@ -836,17 +621,7 @@
   },
   {
     "entry" : "cheeseweed-mallow",
-    "part" : "Immature seeds — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cheeseweed-mallow",
     "part" : "Few leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cheeseweed-mallow",
-    "part" : "Seeds",
     "scope" : "food"
   },
   {
@@ -866,17 +641,7 @@
   },
   {
     "entry" : "cherry-guava",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cherry-guava",
     "part" : "Thin skin",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cherry-laurel",
-    "part" : "Fruit flesh — only when fully ripe, raw or cooked, with the stones removed",
     "scope" : "food"
   },
   {
@@ -903,11 +668,6 @@
     "entry" : "cherry-plum",
     "part" : "Young stems",
     "scope" : "dye"
-  },
-  {
-    "entry" : "chickweed",
-    "part" : "Tender stem tips",
-    "scope" : "food"
   },
   {
     "entry" : "chickweed",
@@ -971,11 +731,6 @@
   },
   {
     "entry" : "cleavers",
-    "part" : "Young shoots — before flowering",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cleavers",
     "part" : "Tips — before flowering",
     "scope" : "food"
   },
@@ -1006,16 +761,6 @@
   },
   {
     "entry" : "climbing-dock",
-    "part" : "Young stems — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "climbing-dock",
-    "part" : "Shoots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "climbing-dock",
     "part" : "Young green seed pods",
     "scope" : "food"
   },
@@ -1040,29 +785,9 @@
     "scope" : "dye"
   },
   {
-    "entry" : "coastal-astelia",
-    "part" : "Ripe berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-hogweed",
-    "part" : "Young leaves — and green parts, cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "common-inkcap",
     "part" : "Black liquid of mature caps",
     "scope" : "craft"
-  },
-  {
-    "entry" : "new-zealand-kombu",
-    "part" : "Blade — fresh or dried",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-lawn-daisy",
-    "part" : "Young leaves",
-    "scope" : "food"
   },
   {
     "entry" : "common-lawn-daisy",
@@ -1076,17 +801,7 @@
   },
   {
     "entry" : "common-lawn-daisy",
-    "part" : "Flower stalks",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-lawn-daisy",
     "part" : "Roots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-lawn-daisy",
-    "part" : "Young leaves — raw in salads or cooked as a potherb, and become increasingly astringent with age",
     "scope" : "food"
   },
   {
@@ -1097,21 +812,6 @@
   {
     "entry" : "common-lawn-daisy",
     "part" : "Petals — raw in sandwiches, soups and salads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-lawn-daisy",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-mallow",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-mallow",
-    "part" : "Young leaves",
     "scope" : "food"
   },
   {
@@ -1150,16 +850,6 @@
     "scope" : "cosmetics"
   },
   {
-    "entry" : "common-mouse-ear-chickweed",
-    "part" : "Young stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-mullein",
-    "part" : "Flowers — fresh or dried, for tea, or eaten raw",
-    "scope" : "food"
-  },
-  {
     "entry" : "common-mullein",
     "part" : "Flowers",
     "scope" : "dye"
@@ -1185,16 +875,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "common-orache",
-    "part" : "Shoots — raw or cooked, as a spinach substitute",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-orache",
-    "part" : "Seed — also eaten, ground into a meal",
-    "scope" : "food"
-  },
-  {
     "entry" : "common-pear",
     "part" : "Twigs",
     "scope" : "dye"
@@ -1206,27 +886,12 @@
   },
   {
     "entry" : "common-sorrel",
-    "part" : "Leaves — raw or cooked, with a lemony taste —",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-sorrel",
-    "part" : "Young shoots — raw or cooked, with a lemony taste —",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-sorrel",
     "part" : "Young leaves — best raw, while older leaves turn tough and bitter and are better cooked",
     "scope" : "food"
   },
   {
     "entry" : "common-sorrel",
     "part" : "Root — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-sorrel",
-    "part" : "Seeds — raw or cooked",
     "scope" : "food"
   },
   {
@@ -1251,11 +916,6 @@
   },
   {
     "entry" : "common-storksbill",
-    "part" : "Young leaves — raw or cooked as a pot herb, best picked before the plant flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-storksbill",
     "part" : "Young stems — raw",
     "scope" : "food"
   },
@@ -1270,16 +930,6 @@
     "scope" : "dye"
   },
   {
-    "entry" : "common-vetch",
-    "part" : "Young shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-vetch",
-    "part" : "Young pods — cooked, all in small amounts",
-    "scope" : "food"
-  },
-  {
     "entry" : "contorta-pine",
     "part" : "Seeds — raw or cooked",
     "scope" : "food"
@@ -1287,11 +937,6 @@
   {
     "entry" : "contorta-pine",
     "part" : "Inner bark — cut in early spring, raw or cooked, fresh or dried — a famine food",
-    "scope" : "food"
-  },
-  {
-    "entry" : "contorta-pine",
-    "part" : "Young green cones — steeped in sugar for a syrup and strained out",
     "scope" : "food"
   },
   {
@@ -1326,16 +971,6 @@
   },
   {
     "entry" : "coprosma-distantia",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-obconica",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-rigida",
     "part" : "Ripe fruit",
     "scope" : "food"
   },
@@ -1390,11 +1025,6 @@
     "scope" : "dye"
   },
   {
-    "entry" : "creeping-lawyer",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "creeping-wood-sorrel",
     "part" : "Whole plant — can also be boiled",
     "scope" : "dye"
@@ -1407,11 +1037,6 @@
   {
     "entry" : "curled-dock",
     "part" : "Stems — raw or cooked, peeled for the inner part",
-    "scope" : "food"
-  },
-  {
-    "entry" : "curled-dock",
-    "part" : "Seeds — raw or cooked",
     "scope" : "food"
   },
   {
@@ -1471,37 +1096,12 @@
   },
   {
     "entry" : "darwins-barberry",
-    "part" : "Fruit — raw or cooked and used in preserves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "darwins-barberry",
-    "part" : "Fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "darwins-barberry",
     "part" : "Unfortunately there is a lot of seed",
     "scope" : "food"
   },
   {
     "entry" : "deo-ringaal",
     "part" : "Young shoots — cooked, as a vegetable",
-    "scope" : "food"
-  },
-  {
-    "entry" : "douglas-fir",
-    "part" : "Young shoot tips — in spring, raw, as a tea or as a flavouring",
-    "scope" : "food"
-  },
-  {
-    "entry" : "douglas-fir",
-    "part" : "Older needles",
-    "scope" : "food"
-  },
-  {
-    "entry" : "douglas-fir",
-    "part" : "Older needles — can also be infused in oil or vinegar",
     "scope" : "food"
   },
   {
@@ -1518,16 +1118,6 @@
     "entry" : "douglas-fir",
     "part" : "Young shoot tips",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "doves-foot-cranesbill",
-    "part" : "Fruits",
-    "scope" : "food"
-  },
-  {
-    "entry" : "doves-foot-cranesbill",
-    "part" : "Fruits",
-    "scope" : "food"
   },
   {
     "entry" : "downy-birch",
@@ -1671,13 +1261,13 @@
   },
   {
     "entry" : "dwarf-stinging-nettle",
-    "part" : "This nettle's stems",
+    "part" : "String",
     "scope" : "fibre"
   },
   {
-    "entry" : "eastern-rocket",
-    "part" : "Leaves — raw or boiled",
-    "scope" : "food"
+    "entry" : "dwarf-stinging-nettle",
+    "part" : "This nettle's stems",
+    "scope" : "fibre"
   },
   {
     "entry" : "eastern-white-pine",
@@ -1726,16 +1316,6 @@
   },
   {
     "entry" : "elderflower",
-    "part" : "Flower heads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "elderflower",
-    "part" : "Ripe berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "elderflower",
     "part" : "Berries — fresh or frozen",
     "scope" : "dye"
   },
@@ -1748,11 +1328,6 @@
     "entry" : "elderflower",
     "part" : "Stalks",
     "scope" : "craft"
-  },
-  {
-    "entry" : "english-oak",
-    "part" : "Brown acorns — once their bitter tannins have been leached out",
-    "scope" : "food"
   },
   {
     "entry" : "english-oak",
@@ -1800,26 +1375,6 @@
     "scope" : "craft"
   },
   {
-    "entry" : "european-barberry",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "european-barberry",
-    "part" : "Fruit — has a very acid flavour and is mainly used in preserves, though children and some adults seem to like it raw when it is fully ripe",
-    "scope" : "food"
-  },
-  {
-    "entry" : "european-beech",
-    "part" : "Nuts — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "european-beech",
-    "part" : "Young leaves — for the first few weeks after they open in spring",
-    "scope" : "food"
-  },
-  {
     "entry" : "european-beech",
     "part" : "Leaf buds",
     "scope" : "craft"
@@ -1861,23 +1416,8 @@
   },
   {
     "entry" : "fat-hen",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "fat-hen",
     "part" : "Roots — fresh",
     "scope" : "craft"
-  },
-  {
-    "entry" : "feijoa",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "feijoa",
-    "part" : "Flower petals",
-    "scope" : "food"
   },
   {
     "entry" : "fiddle-dock",
@@ -1901,22 +1441,12 @@
   },
   {
     "entry" : "field-mustard",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "field-mustard",
     "part" : "Root",
     "scope" : "food"
   },
   {
     "entry" : "field-mustard",
     "part" : "Root — can also be eaten raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "field-mustard",
-    "part" : "Seeds — can also be eaten raw",
     "scope" : "food"
   },
   {
@@ -1955,26 +1485,6 @@
     "scope" : "dye"
   },
   {
-    "entry" : "flowering-currant",
-    "part" : "Ripe berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "flowering-currant",
-    "part" : "Berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chinese-quince",
-    "part" : "Fruit — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chinese-quince",
-    "part" : "Fruit",
-    "scope" : "food"
-  },
-  {
     "entry" : "forest-cabbage-tree",
     "part" : "Root",
     "scope" : "food"
@@ -1991,23 +1501,8 @@
   },
   {
     "entry" : "french-lavender",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "french-lavender",
     "part" : "Flowering stems — once the flowers have been removed for pot-pourri",
     "scope" : "craft"
-  },
-  {
-    "entry" : "french-mallow",
-    "part" : "Seed — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "french-mallow",
-    "part" : "Seed",
-    "scope" : "food"
   },
   {
     "entry" : "french-mallow",
@@ -2026,16 +1521,6 @@
   },
   {
     "entry" : "provence-rose",
-    "part" : "Petals — raw or cooked, in salads, crystallised or pickled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "provence-rose",
-    "part" : "Ripe hips",
-    "scope" : "food"
-  },
-  {
-    "entry" : "provence-rose",
     "part" : "Petals — picked when freshly opened",
     "scope" : "cosmetics"
   },
@@ -2046,18 +1531,8 @@
   },
   {
     "entry" : "fruit-salad-plant",
-    "part" : "Soft cream flesh — under the scales, once the scales come away by themselves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "fruit-salad-plant",
     "part" : "Aerial roots — dried or fresh",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "fuchsia-colensoi",
-    "part" : "Ripe berries — dark purple or almost black, raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "fuchsia-colensoi",
@@ -2066,22 +1541,7 @@
   },
   {
     "entry" : "garden-orache",
-    "part" : "Young leaves — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "garden-orache",
-    "part" : "Growing tips — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "garden-orache",
     "part" : "Older leaves — cooked like spinach",
-    "scope" : "food"
-  },
-  {
-    "entry" : "garden-orache",
-    "part" : "Seed — cooked, can be ground into a meal",
     "scope" : "food"
   },
   {
@@ -2131,11 +1591,6 @@
   },
   {
     "entry" : "giant-knotweed",
-    "part" : "Young shoots — in spring, raw or cooked — in salads or cooked like asparagus",
-    "scope" : "food"
-  },
-  {
-    "entry" : "giant-knotweed",
     "part" : "Older stems — cooked and best peeled",
     "scope" : "food"
   },
@@ -2145,19 +1600,14 @@
     "scope" : "food"
   },
   {
+    "entry" : "giant-puffball",
+    "part" : "Fruitbody",
+    "scope" : "craft"
+  },
+  {
     "entry" : "giant-umbrella-sedge",
     "part" : "Leaves",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "gooseberry",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "gorse",
-    "part" : "Flowers",
-    "scope" : "food"
   },
   {
     "entry" : "gorse",
@@ -2196,17 +1646,7 @@
   },
   {
     "entry" : "grain-amaranth",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "grain-amaranth",
     "part" : "Seeds — cooked, popped or sprouted",
-    "scope" : "food"
-  },
-  {
-    "entry" : "grain-amaranth",
-    "part" : "Red flower",
     "scope" : "food"
   },
   {
@@ -2225,33 +1665,8 @@
     "scope" : "dye"
   },
   {
-    "entry" : "grand-fir",
-    "part" : "Young shoot tips",
-    "scope" : "food"
-  },
-  {
     "entry" : "grape",
     "part" : "Ripe fruit — raw or dried",
-    "scope" : "food"
-  },
-  {
-    "entry" : "grape",
-    "part" : "Young leaves — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "grape",
-    "part" : "Young tendrils — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "grape",
-    "part" : "Flower — clusters, cooked as a vegetable",
-    "scope" : "food"
-  },
-  {
-    "entry" : "greater-plantain",
-    "part" : "Young leaves — raw or cooked",
     "scope" : "food"
   },
   {
@@ -2261,23 +1676,8 @@
   },
   {
     "entry" : "greater-plantain",
-    "part" : "Young green flower spikes — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "greater-plantain",
     "part" : "Leaves",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "greek-fir",
-    "part" : "Young shoot tips",
-    "scope" : "food"
-  },
-  {
-    "entry" : "green-sea-fingers",
-    "part" : "Fronds — fresh or dried",
-    "scope" : "food"
   },
   {
     "entry" : "grey-poplar",
@@ -2300,18 +1700,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "hairy-bittercress",
-    "part" : "Young seed pods",
-    "scope" : "food"
-  },
-  {
     "entry" : "halls-totara",
     "part" : "Ripe receptacles — on which the seed sits — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "halls-totara",
-    "part" : "Succulent 'fruit' — on which the seed sits — raw",
     "scope" : "food"
   },
   {
@@ -2322,11 +1712,6 @@
   {
     "entry" : "harakeke",
     "part" : "Nectar",
-    "scope" : "food"
-  },
-  {
-    "entry" : "harakeke",
-    "part" : "Seeds",
     "scope" : "food"
   },
   {
@@ -2356,21 +1741,6 @@
   },
   {
     "entry" : "hawthorn",
-    "part" : "Flesh — of ripe haws",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hawthorn",
-    "part" : "Young spring leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hawthorn",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hawthorn",
     "part" : "Leaves",
     "scope" : "dye"
   },
@@ -2383,16 +1753,6 @@
     "entry" : "hawthorn",
     "part" : "Chop small twigs",
     "scope" : "dye"
-  },
-  {
-    "entry" : "heather",
-    "part" : "Flowering shoot tips — with their leaves — steeped for tea",
-    "scope" : "food"
-  },
-  {
-    "entry" : "heather",
-    "part" : "Flowers — with their leaves — steeped for tea",
-    "scope" : "food"
   },
   {
     "entry" : "heather",
@@ -2431,17 +1791,7 @@
   },
   {
     "entry" : "hedge-mustard",
-    "part" : "Shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hedge-mustard",
     "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hedge-woundwort",
-    "part" : "Young shoots — raw or cooked",
     "scope" : "food"
   },
   {
@@ -2461,32 +1811,7 @@
   },
   {
     "entry" : "henbit-deadnettle",
-    "part" : "Shoots — raw or cooked, as can the stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "henbit-deadnettle",
     "part" : "Young leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "herb-robert",
-    "part" : "Leaves — fresh or steeped as a tea",
-    "scope" : "food"
-  },
-  {
-    "entry" : "herb-robert",
-    "part" : "Leaves — dried and kept for tea or added to salads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "himalayan-honeysuckle",
-    "part" : "Fully ripe berries — only",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hinau",
-    "part" : "Flesh — of the ripe purple-black berries, made into a meal and cakes",
     "scope" : "food"
   },
   {
@@ -2550,21 +1875,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "honey-locust",
-    "part" : "Sweet pulp — inside the ripe pods",
-    "scope" : "food"
-  },
-  {
-    "entry" : "honey-locust",
-    "part" : "Mature seeds — after soaking and cooking",
-    "scope" : "food"
-  },
-  {
-    "entry" : "honey-mushroom",
-    "part" : "Caps — and the tender upper part of",
-    "scope" : "food"
-  },
-  {
     "entry" : "honey-mushroom",
     "part" : "Young caps",
     "scope" : "food"
@@ -2578,11 +1888,6 @@
     "entry" : "hooked-dock",
     "part" : "Stalks",
     "scope" : "dye"
-  },
-  {
-    "entry" : "hops",
-    "part" : "Young shoots — cooked",
-    "scope" : "food"
   },
   {
     "entry" : "hops",
@@ -2625,33 +1930,8 @@
     "scope" : "dye"
   },
   {
-    "entry" : "horse-mushroom",
-    "part" : "Cap",
-    "scope" : "food"
-  },
-  {
-    "entry" : "horse-mushroom",
-    "part" : "Stem",
-    "scope" : "food"
-  },
-  {
-    "entry" : "horse-mushroom",
-    "part" : "Young caps",
-    "scope" : "food"
-  },
-  {
-    "entry" : "horse-mushroom",
-    "part" : "Older caps",
-    "scope" : "food"
-  },
-  {
     "entry" : "hounds-tongue-fern",
     "part" : "Young fronds — raw or cooked as greens",
-    "scope" : "food"
-  },
-  {
-    "entry" : "indian-strawberry",
-    "part" : "Ripe fruit — raw, dried, or blended with other fruit into fruit leather",
     "scope" : "food"
   },
   {
@@ -2705,11 +1985,6 @@
     "scope" : "dye"
   },
   {
-    "entry" : "japanese-cherry",
-    "part" : "Flowers — pickled in salt and consumed in tea or with rice gruel",
-    "scope" : "food"
-  },
-  {
     "entry" : "japanese-honeysuckle",
     "part" : "Sweet drop of nectar",
     "scope" : "food"
@@ -2718,21 +1993,6 @@
     "entry" : "japanese-honeysuckle",
     "part" : "Flexible stems — from plants growing wild in hedges, along field and lane edges, at woodland edges and on neglected ground",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "japanese-knotweed",
-    "part" : "Young shoots — cooked — eaten like asparagus or stewed like rhubarb",
-    "scope" : "food"
-  },
-  {
-    "entry" : "japanese-knotweed",
-    "part" : "Young stems — can also be juiced raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "japanese-knotweed",
-    "part" : "Older stems — recorded as food in one plant database only",
-    "scope" : "food"
   },
   {
     "entry" : "japanese-knotweed",
@@ -2755,16 +2015,6 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "japanese-larch",
-    "part" : "Young needles — in spring and early summer, while they are bright, light green and sharp-tasting",
-    "scope" : "food"
-  },
-  {
-    "entry" : "japanese-mahonia",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "japanese-mahonia",
     "part" : "There is relatively little flesh",
     "scope" : "food"
@@ -2772,11 +2022,6 @@
   {
     "entry" : "japanese-mahonia",
     "part" : "Lot of seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "japanese-mahonia",
-    "part" : "Fruit",
     "scope" : "food"
   },
   {
@@ -2790,16 +2035,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "japanese-walnut",
-    "part" : "Green nuts — picked before the inner shell forms, can be pickled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kahikatea",
-    "part" : "Ripe receptacles — the fleshy, yellow to orange-red 'berry' below the black seed — raw",
-    "scope" : "food"
-  },
-  {
     "entry" : "kahikatea",
     "part" : "Resin",
     "scope" : "food"
@@ -2810,49 +2045,14 @@
     "scope" : "dye"
   },
   {
-    "entry" : "kangaroo-apple",
-    "part" : "Fully ripe fruit — only — so ripe that it is orange, with the skin splitting, and falling off the plant",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kanono",
-    "part" : "Fruit — raw",
-    "scope" : "food"
-  },
-  {
     "entry" : "kanono",
     "part" : "Bark",
     "scope" : "dye"
   },
   {
-    "entry" : "kanuka",
-    "part" : "Young shoot tips",
-    "scope" : "food"
-  },
-  {
-    "entry" : "karamu",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "karengo",
-    "part" : "Fronds — fresh, dried or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "kawakawa",
     "part" : "Leaves — fresh and whole",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "kiekie",
-    "part" : "Fleshy white flower — borne only on female plants, once its rough outer skin is removed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kiekie",
-    "part" : "Ripe fruit — borne only on female plants, once its rough outer skin is removed",
-    "scope" : "food"
   },
   {
     "entry" : "kiekie",
@@ -2880,18 +2080,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "kiokio",
-    "part" : "Still-curled fronds — before they open",
-    "scope" : "food"
-  },
-  {
     "entry" : "kohia",
     "part" : "Gum",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kohia",
-    "part" : "Seeds",
     "scope" : "food"
   },
   {
@@ -2920,46 +2110,6 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "land-cress",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "land-cress",
-    "part" : "Young flowering shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "land-cress",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "landscaping-black-morel",
-    "part" : "Whole fruit body — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "larch",
-    "part" : "Young needles — in spring and early summer, while they are bright, almost luminous green, with a sharp, limey, sorrel-like taste",
-    "scope" : "food"
-  },
-  {
-    "entry" : "larch",
-    "part" : "Young pink cones — in spring, pickled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "large-seeded-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "least-yellow-sorrel",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "leatherleaf-mahonia",
     "part" : "Fruit — raw or cooked",
     "scope" : "food"
@@ -2981,18 +2131,8 @@
   },
   {
     "entry" : "leatherleaf-mahonia",
-    "part" : "Yellow flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "leatherleaf-mahonia",
     "part" : "Thick main stems",
     "scope" : "dye"
-  },
-  {
-    "entry" : "lemon-balm",
-    "part" : "Whole plant — edible, but the tender leaves are the part to pick",
-    "scope" : "food"
   },
   {
     "entry" : "lemonwood",
@@ -3040,16 +2180,6 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "lesser-celandine",
-    "part" : "Young leaves — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "lesser-celandine",
-    "part" : "Rosettes — cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "linseed",
     "part" : "Ripe seed — raw or cooked",
     "scope" : "food"
@@ -3072,11 +2202,6 @@
   {
     "entry" : "loblolly-pine",
     "part" : "Young green cones — steeped in sugar for a syrup and strained out",
-    "scope" : "food"
-  },
-  {
-    "entry" : "loblolly-pine",
-    "part" : "Young green needles — chopped and steeped for tea",
     "scope" : "food"
   },
   {
@@ -3131,18 +2256,8 @@
   },
   {
     "entry" : "loquat",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "loquat",
     "part" : "Leaves — fresh from a cut branch or fallen and dried",
     "scope" : "dye"
-  },
-  {
-    "entry" : "love-lies-bleeding",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "love-lies-bleeding",
@@ -3156,11 +2271,6 @@
   },
   {
     "entry" : "makomako",
-    "part" : "Ripe berries — which range from red to almost black, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "makomako",
     "part" : "Juice",
     "scope" : "food"
   },
@@ -3168,11 +2278,6 @@
     "entry" : "makomako",
     "part" : "Bark",
     "scope" : "dye"
-  },
-  {
-    "entry" : "manuka",
-    "part" : "Small branches — boiled with rimu to brew beer",
-    "scope" : "food"
   },
   {
     "entry" : "manuka",
@@ -3285,11 +2390,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "mingimingi",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "miro",
     "part" : "Flesh — of the ripe red fruit, raw or cooked",
     "scope" : "food"
@@ -3302,11 +2402,6 @@
   {
     "entry" : "monterey-pine",
     "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "monterey-pine",
-    "part" : "Young male cones — raw or cooked",
     "scope" : "food"
   },
   {
@@ -3370,16 +2465,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "mountain-flax",
-    "part" : "Flower nectar",
-    "scope" : "food"
-  },
-  {
-    "entry" : "mountain-grape",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "mountain-grape",
     "part" : "Many seeds",
     "scope" : "food"
@@ -3388,11 +2473,6 @@
     "entry" : "mountain-grape",
     "part" : "Thick main stems",
     "scope" : "dye"
-  },
-  {
-    "entry" : "mountain-pine",
-    "part" : "Young green cones — steeped in sugar for a syrup and strained out",
-    "scope" : "food"
   },
   {
     "entry" : "mountain-pine",
@@ -3426,16 +2506,6 @@
   },
   {
     "entry" : "musk-mallow",
-    "part" : "Seed — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "musk-mallow",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "musk-mallow",
     "part" : "Stems",
     "scope" : "fibre"
   },
@@ -3446,32 +2516,12 @@
   },
   {
     "entry" : "musky-storksbill",
-    "part" : "Young plants — raw in salads or cooked as a pot herb",
-    "scope" : "food"
-  },
-  {
-    "entry" : "musky-storksbill",
     "part" : "Whole plant",
     "scope" : "dye"
   },
   {
-    "entry" : "narrow-fruited-watercress",
-    "part" : "Seeds — sprouted for salads, or ground into a mustard",
-    "scope" : "food"
-  },
-  {
-    "entry" : "plantain",
-    "part" : "Young leaves",
-    "scope" : "food"
-  },
-  {
     "entry" : "plantain",
     "part" : "Unopened flower heads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "plantain",
-    "part" : "Seeds",
     "scope" : "food"
   },
   {
@@ -3500,18 +2550,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "nasturtium",
-    "part" : "Green seed pods",
-    "scope" : "food"
-  },
-  {
     "entry" : "native-ice-plant",
     "part" : "Fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "native-ice-plant",
-    "part" : "Leaves",
     "scope" : "food"
   },
   {
@@ -3530,28 +2570,13 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "neptunes-necklace",
-    "part" : "Tender tips",
-    "scope" : "food"
-  },
-  {
     "entry" : "nipplewort",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "nipplewort",
-    "part" : "Shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "nipplewort",
     "part" : "Leaf rosettes — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "norway-spruce",
-    "part" : "Young shoot tips — in spring, raw or as a tea, syrup, salt or flavouring",
     "scope" : "food"
   },
   {
@@ -3571,32 +2596,12 @@
   },
   {
     "entry" : "oat",
-    "part" : "Seed — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oat",
-    "part" : "Seed — can also be ground into a flour and used in making biscuits, sourdough etc",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oat",
     "part" : "Grain — can also be ground into a flour and used in making biscuits, sourdough etc",
     "scope" : "food"
   },
   {
     "entry" : "oat",
     "part" : "Roasted seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oat",
-    "part" : "Green stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oat",
-    "part" : "Leaves",
     "scope" : "food"
   },
   {
@@ -3610,33 +2615,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "olive-oyster",
-    "part" : "Whole fruiting body",
-    "scope" : "food"
-  },
-  {
-    "entry" : "onion-weed",
-    "part" : "Flower stalks",
-    "scope" : "food"
-  },
-  {
     "entry" : "onion-weed",
     "part" : "Small bulbs",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oregano",
-    "part" : "Flowering stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oregon-grape",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oregon-grape",
-    "part" : "Fruit",
     "scope" : "food"
   },
   {
@@ -3657,11 +2637,6 @@
   {
     "entry" : "oregon-grape",
     "part" : "Cooked fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "oregon-grape",
-    "part" : "Fruit — can also be dried and stored for later use",
     "scope" : "food"
   },
   {
@@ -3691,17 +2666,7 @@
   },
   {
     "entry" : "ox-eye-daisy",
-    "part" : "Shoots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "ox-eye-daisy",
     "part" : "Flower buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "ox-eye-daisy",
-    "part" : "Flower heads",
     "scope" : "food"
   },
   {
@@ -3731,17 +2696,7 @@
   },
   {
     "entry" : "ox-eye-daisy",
-    "part" : "Flower heads — raw in salads or used as a garnish",
-    "scope" : "food"
-  },
-  {
-    "entry" : "ox-eye-daisy",
     "part" : "Root — raw — a use that rests on a single source",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pale-willow-weed",
-    "part" : "Young leaves — cooked",
     "scope" : "food"
   },
   {
@@ -3760,28 +2715,8 @@
     "scope" : "dye"
   },
   {
-    "entry" : "patotara",
-    "part" : "Ripe orange-yellow berries — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pekepeke-kiore",
-    "part" : "Young fruit bodies",
-    "scope" : "food"
-  },
-  {
-    "entry" : "peppermint",
-    "part" : "Leaves — raw or cooked, with a strong peppermint flavour, used as a flavouring in salads and cooked foods",
-    "scope" : "food"
-  },
-  {
     "entry" : "peppermint",
     "part" : "Dried leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "peppermint",
-    "part" : "Leaves",
     "scope" : "food"
   },
   {
@@ -3800,11 +2735,6 @@
     "scope" : "cosmetics"
   },
   {
-    "entry" : "peppermint-scented-geranium",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
     "entry" : "perching-astelia",
     "part" : "Ripe berries",
     "scope" : "food"
@@ -3813,21 +2743,6 @@
     "entry" : "perching-astelia",
     "part" : "Snowy white downy fibres",
     "scope" : "craft"
-  },
-  {
-    "entry" : "perennial-sow-thistle",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pikopiko",
-    "part" : "Undeveloped frond tips — only, while still tightly curled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pin-oak",
-    "part" : "Brown acorns — once their bitter tannins have been leached out",
-    "scope" : "food"
   },
   {
     "entry" : "pin-oak",
@@ -3885,16 +2800,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "pink-shamrock",
-    "part" : "Leaf stalks — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pink-shamrock",
-    "part" : "Root — raw",
-    "scope" : "food"
-  },
-  {
     "entry" : "pink-flowered-passionfruit",
     "part" : "Pulp",
     "scope" : "food"
@@ -3936,17 +2841,7 @@
   },
   {
     "entry" : "porcini",
-    "part" : "Stem",
-    "scope" : "food"
-  },
-  {
-    "entry" : "porcini",
     "part" : "Trim any maggot-riddled stem base",
-    "scope" : "food"
-  },
-  {
-    "entry" : "poroporo",
-    "part" : "Fully ripe fruit — only — so ripe that it is orange, with the skin splitting, and falling off the plant",
     "scope" : "food"
   },
   {
@@ -3962,21 +2857,6 @@
   {
     "entry" : "prickly-lettuce",
     "part" : "Young shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prickly-lettuce",
-    "part" : "Unopened flower buds — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prickly-lettuce",
-    "part" : "Whole plant — grows more bitter with age, especially once it starts to flower",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prickly-mingimingi",
-    "part" : "Ripe berries — raw or cooked",
     "scope" : "food"
   },
   {
@@ -4006,37 +2886,7 @@
   },
   {
     "entry" : "prickly-sow-thistle",
-    "part" : "Young leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prickly-sow-thistle",
-    "part" : "Shoots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prickly-sow-thistle",
     "part" : "Shoot tips",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prostrate-amaranth",
-    "part" : "Tender leaves — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "prostrate-amaranth",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "puha",
-    "part" : "Young leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "puha",
-    "part" : "Shoots",
     "scope" : "food"
   },
   {
@@ -4056,17 +2906,7 @@
   },
   {
     "entry" : "purple-amaranth",
-    "part" : "Whole flower head",
-    "scope" : "food"
-  },
-  {
-    "entry" : "purple-amaranth",
     "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "purslane",
-    "part" : "Stems — raw or cooked",
     "scope" : "food"
   },
   {
@@ -4083,11 +2923,6 @@
     "entry" : "quince",
     "part" : "Leaves",
     "scope" : "dye"
-  },
-  {
-    "entry" : "radish",
-    "part" : "Whole plant — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "radish",
@@ -4116,11 +2951,6 @@
   },
   {
     "entry" : "railway-creeper",
-    "part" : "Young leaves — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "railway-creeper",
     "part" : "Tuberous roots — also eaten cooked, but they are bitter",
     "scope" : "food"
   },
@@ -4132,11 +2962,6 @@
   {
     "entry" : "raupo",
     "part" : "Rhizome — the inner part, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "raupo",
-    "part" : "Young shoots — raw or cooked",
     "scope" : "food"
   },
   {
@@ -4181,22 +3006,7 @@
   },
   {
     "entry" : "red-clover",
-    "part" : "Young flower heads — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "red-clover",
-    "part" : "Young flowers — also eaten raw in salads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "red-clover",
     "part" : "Petals",
-    "scope" : "food"
-  },
-  {
-    "entry" : "red-clover",
-    "part" : "Seed",
     "scope" : "food"
   },
   {
@@ -4211,18 +3021,8 @@
   },
   {
     "entry" : "red-deadnettle",
-    "part" : "Young plants — in salads or stir-fried as a spring vegetable",
-    "scope" : "food"
-  },
-  {
-    "entry" : "red-deadnettle",
     "part" : "Whole plant — fresh",
     "scope" : "dye"
-  },
-  {
-    "entry" : "red-oak",
-    "part" : "Brown acorns — once their bitter tannins have been leached out",
-    "scope" : "food"
   },
   {
     "entry" : "red-oak",
@@ -4281,11 +3081,6 @@
   },
   {
     "entry" : "red-raspberry",
-    "part" : "Young shoots — peeled and eaten raw or cooked like asparagus",
-    "scope" : "food"
-  },
-  {
-    "entry" : "red-raspberry",
     "part" : "Last berries",
     "scope" : "craft"
   },
@@ -4300,39 +3095,14 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "red-straw-weed",
-    "part" : "Fronds — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "redroot",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "redroot",
     "part" : "Tender stalks — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "redroot",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "redroot",
     "part" : "Flower spikes — cut with a long stem when the flowers are almost fully open and before they set seed",
     "scope" : "craft"
-  },
-  {
-    "entry" : "redroot-amaranth",
-    "part" : "Young leaves — before the stem turns woody, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "redroot-amaranth",
-    "part" : "Seeds",
-    "scope" : "food"
   },
   {
     "entry" : "redroot-amaranth",
@@ -4342,16 +3112,6 @@
   {
     "entry" : "rengarenga",
     "part" : "Fleshy roots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rimu",
-    "part" : "Young branch tips",
-    "scope" : "food"
-  },
-  {
-    "entry" : "roman-chamomile",
-    "part" : "Flower heads — fresh or dried, for herbal tea — strongly aromatic and bitter, most of all in the single-flowered form",
     "scope" : "food"
   },
   {
@@ -4370,21 +3130,6 @@
     "scope" : "cosmetics"
   },
   {
-    "entry" : "rose-geranium",
-    "part" : "Flowers — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rose-geranium",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rosehip",
-    "part" : "Flesh — of the ripe hip, with the hairs around the seeds removed",
-    "scope" : "food"
-  },
-  {
     "entry" : "rosy-garlic",
     "part" : "Bulbils — raw or cooked",
     "scope" : "food"
@@ -4396,37 +3141,12 @@
   },
   {
     "entry" : "rosy-sandcrocus",
-    "part" : "Small corms — about 1 cm across, can also be eaten raw once the brown outer skin is peeled away",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rosy-sandcrocus",
     "part" : "White flesh",
     "scope" : "food"
   },
   {
     "entry" : "rowan-tree",
-    "part" : "Ripe berries — cooked, frozen or dried — raw they are bitter, astringent and unpalatable, and upset the stomach in quantity",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rowan-tree",
-    "part" : "Young flower",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rowan-tree",
     "part" : "Leaf buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rufous-milkcap",
-    "part" : "Whole mushroom",
-    "scope" : "food"
-  },
-  {
-    "entry" : "saffron-milk-cap",
-    "part" : "Firm young caps",
     "scope" : "food"
   },
   {
@@ -4436,22 +3156,7 @@
   },
   {
     "entry" : "salad-burnet",
-    "part" : "Shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "salad-burnet",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "salad-burnet",
     "part" : "Young seedlings — boiled and eaten, and a herb tea is made from the dried leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "salsify",
-    "part" : "Roots — raw or cooked",
     "scope" : "food"
   },
   {
@@ -4486,17 +3191,7 @@
   },
   {
     "entry" : "salsify",
-    "part" : "Flowers — raw, added to salads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "salsify",
     "part" : "Sprouted seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "samphire",
-    "part" : "Young shoots — the tender new growth, raw or cooked",
     "scope" : "food"
   },
   {
@@ -4532,11 +3227,6 @@
   {
     "entry" : "scots-pine",
     "part" : "Young needles — in spring while they are fresh and green, chopped as a seasoning or for tea",
-    "scope" : "food"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Shoot tips — in spring while they are fresh and green, chopped as a seasoning or for tea",
     "scope" : "food"
   },
   {
@@ -4580,43 +3270,13 @@
     "scope" : "cosmetics"
   },
   {
-    "entry" : "scrambling-fuchsia",
-    "part" : "Ripe dark purple berries — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sea-campion",
-    "part" : "Leaf tips",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sea-campion",
-    "part" : "Leaf tips",
-    "scope" : "food"
-  },
-  {
     "entry" : "sea-celery",
     "part" : "Stems — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "sea-rocket",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sea-rocket",
-    "part" : "Young stems — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sea-rocket",
     "part" : "Flower buds — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sea-rocket",
-    "part" : "Immature seed pods — raw or cooked",
     "scope" : "food"
   },
   {
@@ -4627,16 +3287,6 @@
   {
     "entry" : "self-heal",
     "part" : "Stems — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "self-heal",
-    "part" : "Whole plant — boiled as a leaf vegetable",
-    "scope" : "food"
-  },
-  {
-    "entry" : "self-heal",
-    "part" : "Dried seed heads",
     "scope" : "food"
   },
   {
@@ -4666,37 +3316,7 @@
   },
   {
     "entry" : "shepherds-purse",
-    "part" : "Young leaves — raw or cooked — best before the plant flowers, when they suit salads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shepherds-purse",
     "part" : "Young flowering shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shepherds-purse",
-    "part" : "Flower tips — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shepherds-purse",
-    "part" : "Green seed stalks",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shepherds-purse",
-    "part" : "Fresh seed heads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shepherds-purse",
-    "part" : "Young leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shepherds-purse",
-    "part" : "Seeds — raw or cooked or ground into a meal, though very small and fiddly to collect",
     "scope" : "food"
   },
   {
@@ -4723,11 +3343,6 @@
     "entry" : "shining-gum",
     "part" : "Twigs",
     "scope" : "dye"
-  },
-  {
-    "entry" : "shining-spleenwort",
-    "part" : "Very young shoots",
-    "scope" : "food"
   },
   {
     "entry" : "silver-birch",
@@ -4776,32 +3391,7 @@
   },
   {
     "entry" : "slender-wild-oat",
-    "part" : "Seed — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "slender-wild-oat",
-    "part" : "Seed — cooked whole, though it is more commonly ground into a flour and used as a cereal in all the ways that oats are used, especially as a porridge but also to make biscuits, sourdough bread etc",
-    "scope" : "food"
-  },
-  {
-    "entry" : "slender-wild-oat",
-    "part" : "Seed — can also be sprouted and eaten raw or cooked in salads, stews etc",
-    "scope" : "food"
-  },
-  {
-    "entry" : "slender-wild-oat",
     "part" : "Roasted seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "slender-wild-oat",
-    "part" : "Seed — sometimes harvested from the wild for local use as a food - though usually only in times of shortage or mixed as a weed with other grain crops",
-    "scope" : "food"
-  },
-  {
-    "entry" : "slim-amaranth",
-    "part" : "Leaves — raw or cooked",
     "scope" : "food"
   },
   {
@@ -4811,18 +3401,8 @@
   },
   {
     "entry" : "slim-amaranth",
-    "part" : "Seeds — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "slim-amaranth",
     "part" : "Flower spikes — cut with a long stem when the flowers are almost fully open and before they set seed",
     "scope" : "craft"
-  },
-  {
-    "entry" : "smooth-cats-ear",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "snow-gum",
@@ -4838,16 +3418,6 @@
     "entry" : "snow-gum",
     "part" : "Twigs",
     "scope" : "dye"
-  },
-  {
-    "entry" : "snow-totara",
-    "part" : "Ripe receptacles — the red, swollen, fleshy bracts on which the seed sits — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "snowberries",
-    "part" : "Ripe fleshy 'berries' — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "soapwort",
@@ -4965,16 +3535,6 @@
     "scope" : "dye"
   },
   {
-    "entry" : "sticky-mouse-ear-chickweed",
-    "part" : "Young shoots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "nettle",
-    "part" : "Young tips — picked before the plant flowers",
-    "scope" : "food"
-  },
-  {
     "entry" : "nettle",
     "part" : "Roots",
     "scope" : "dye"
@@ -5021,11 +3581,6 @@
   },
   {
     "entry" : "kareao",
-    "part" : "Ripe red berries — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kareao",
     "part" : "Mostly seed",
     "scope" : "food"
   },
@@ -5040,28 +3595,13 @@
     "scope" : "craft"
   },
   {
-    "entry" : "swamp-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
     "entry" : "swamp-maire",
     "part" : "Bright red berries",
     "scope" : "food"
   },
   {
-    "entry" : "swamp-plantain",
-    "part" : "Young leaves — cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "sweet-alyssum",
     "part" : "Young leaves — raw or cooked, mainly as a pungent flavouring in salads and other dishes",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sweet-alyssum",
-    "part" : "Tender stems — raw or cooked, mainly as a pungent flavouring in salads and other dishes",
     "scope" : "food"
   },
   {
@@ -5078,11 +3618,6 @@
     "entry" : "sweet-broom",
     "part" : "Flowers",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "sweet-chestnut",
-    "part" : "Nut kernel — cooked",
-    "scope" : "food"
   },
   {
     "entry" : "sweet-chestnut",
@@ -5135,11 +3670,6 @@
     "scope" : "craft"
   },
   {
-    "entry" : "sweet-william",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
     "entry" : "sydney-golden-wattle",
     "part" : "Seeds — cooked in the ripening pods",
     "scope" : "food"
@@ -5161,11 +3691,6 @@
   },
   {
     "entry" : "kahakaha",
-    "part" : "Ripe red berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kahakaha",
     "part" : "Leaves",
     "scope" : "fibre"
   },
@@ -5176,22 +3701,7 @@
   },
   {
     "entry" : "taraire",
-    "part" : "Ripe fruit — boiled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "taraire",
     "part" : "Kernel — after roasting or boiling",
-    "scope" : "food"
-  },
-  {
-    "entry" : "taro",
-    "part" : "Young leaves — cooked only",
-    "scope" : "food"
-  },
-  {
-    "entry" : "taro",
-    "part" : "Thick leaf stalks — cooked only",
     "scope" : "food"
   },
   {
@@ -5216,27 +3726,7 @@
   },
   {
     "entry" : "tawa",
-    "part" : "Ripe fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "tawa",
     "part" : "Kernel — cooked only",
-    "scope" : "food"
-  },
-  {
-    "entry" : "tawaka",
-    "part" : "Caps",
-    "scope" : "food"
-  },
-  {
-    "entry" : "tawaka",
-    "part" : "Stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-crassifolia",
-    "part" : "Ripe fruit",
     "scope" : "food"
   },
   {
@@ -5248,11 +3738,6 @@
     "entry" : "titoki",
     "part" : "Tarata gum",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "topped-lavender",
-    "part" : "Flowering stems",
-    "scope" : "food"
   },
   {
     "entry" : "topped-lavender",
@@ -5270,16 +3755,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "totara",
-    "part" : "Fleshy 'berry' — on which the seed sits — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "tree-fuchsia",
-    "part" : "Ripe berries — dark purple to almost black, raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "tree-fuchsia",
     "part" : "Bright blue pollen",
     "scope" : "cosmetics"
@@ -5290,29 +3765,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "tree-mallow",
-    "part" : "Flowers — and the young green seedpods are eaten as for the smaller mallows",
-    "scope" : "food"
-  },
-  {
     "entry" : "tree-of-heaven",
     "part" : "Flowers",
     "scope" : "craft"
   },
   {
     "entry" : "tulip-tree",
-    "part" : "Nectar",
-    "scope" : "food"
-  },
-  {
-    "entry" : "tulip-tree",
     "part" : "Inner bark — for baskets, from saplings or young trees whose bark is still smooth",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "twin-cress",
-    "part" : "Stems — boiled or stewed together with other greens",
-    "scope" : "food"
   },
   {
     "entry" : "twin-cress",
@@ -5322,11 +3782,6 @@
   {
     "entry" : "twin-cress",
     "part" : "Root — use rests on a single source, and another source records only",
-    "scope" : "food"
-  },
-  {
-    "entry" : "variegated-thistle",
-    "part" : "Young leaves — raw or cooked, once the spines are cut off",
     "scope" : "food"
   },
   {
@@ -5360,64 +3815,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "variegated-thistle",
-    "part" : "Seeds — roasted as a coffee substitute, or pressed for oil",
-    "scope" : "food"
-  },
-  {
-    "entry" : "velvet-shank",
-    "part" : "Caps — and the tender upper part of",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wakame",
-    "part" : "Tender blades",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wakame",
-    "part" : "Stalk",
-    "scope" : "food"
-  },
-  {
     "entry" : "walnut",
     "part" : "Kernel",
     "scope" : "food"
   },
   {
     "entry" : "walnut",
-    "part" : "Green immature nuts — picked before the shell begins to harden, can be pickled whole",
-    "scope" : "food"
-  },
-  {
-    "entry" : "walnut",
     "part" : "Kernels",
     "scope" : "craft"
-  },
-  {
-    "entry" : "water-celery",
-    "part" : "Edible young leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "water-celery",
-    "part" : "Tender shoots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "water-pepper",
-    "part" : "Young tips — the most sought after",
-    "scope" : "food"
-  },
-  {
-    "entry" : "water-pepper",
-    "part" : "Flower buds — the most sought after",
-    "scope" : "food"
-  },
-  {
-    "entry" : "water-pepper",
-    "part" : "Flowers — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "water-pepper",
@@ -5430,33 +3835,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "water-pepper",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
     "entry" : "water-plantain",
     "part" : "Starchy rootstock — dried or cooked first",
     "scope" : "food"
   },
   {
     "entry" : "water-plantain",
-    "part" : "Young shoots — dried or cooked first",
-    "scope" : "food"
-  },
-  {
-    "entry" : "water-plantain",
     "part" : "Leaf stalks — after long boiling",
-    "scope" : "food"
-  },
-  {
-    "entry" : "watercress",
-    "part" : "Tender stems — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "watercress",
-    "part" : "Seeds — sprouted, or ground into a mustard",
     "scope" : "food"
   },
   {
@@ -5481,16 +3866,6 @@
   },
   {
     "entry" : "western-hemlock",
-    "part" : "Young shoot tips — nibbled raw, steeped for tea, or used to flavour food",
-    "scope" : "food"
-  },
-  {
-    "entry" : "western-hemlock",
-    "part" : "Tender new needles — nibbled raw, steeped for tea, or used to flavour food",
-    "scope" : "food"
-  },
-  {
-    "entry" : "western-hemlock",
     "part" : "Inner bark — in spring, cooked or dried",
     "scope" : "food"
   },
@@ -5498,16 +3873,6 @@
     "entry" : "western-hemlock",
     "part" : "Bark",
     "scope" : "craft"
-  },
-  {
-    "entry" : "white-campion",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "white-campion",
-    "part" : "Young stems",
-    "scope" : "food"
   },
   {
     "entry" : "white-campion",
@@ -5561,16 +3926,6 @@
   },
   {
     "entry" : "wild-carrot",
-    "part" : "Flower",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-carrot",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-carrot",
     "part" : "Flower heads — picked fresh in summer",
     "scope" : "dye"
   },
@@ -5581,27 +3936,12 @@
   },
   {
     "entry" : "wild-fennel",
-    "part" : "Leaves — raw or cooked — the young ones",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-fennel",
     "part" : "Older leaves",
     "scope" : "food"
   },
   {
     "entry" : "wild-fennel",
     "part" : "Leaf stalks",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-fennel",
-    "part" : "Stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-fennel",
-    "part" : "Flower heads",
     "scope" : "food"
   },
   {
@@ -5661,27 +4001,7 @@
   },
   {
     "entry" : "wild-oat",
-    "part" : "Seed — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-oat",
-    "part" : "Seed — cooked whole, though it is more commonly ground into a flour and used as a cereal in all the ways that oats are used, especially as a porridge but also to make biscuits, sourdough bread etc",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-oat",
-    "part" : "Seed — can also be sprouted and eaten raw or cooked in salads, stews etc",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-oat",
     "part" : "Roasted seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-parsnip",
-    "part" : "Root — raw or cooked",
     "scope" : "food"
   },
   {
@@ -5695,78 +4015,18 @@
     "scope" : "food"
   },
   {
-    "entry" : "wild-radish",
-    "part" : "Young seed pods — raw, cooked or pickled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-radish",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-radish",
-    "part" : "Root — peeled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-radish",
-    "part" : "Pods",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-thyme",
-    "part" : "Flowering tops — raw in salads, as a garnish, or as a flavouring in cooked food, fresh or dried",
-    "scope" : "food"
-  },
-  {
     "entry" : "wild-thyme",
     "part" : "Dried leaves",
     "scope" : "food"
   },
   {
     "entry" : "willow-weed",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "willow-weed",
-    "part" : "Young shoot tips — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "willow-weed",
     "part" : "Seeds",
     "scope" : "food"
   },
   {
     "entry" : "wine-cap-stropharia",
-    "part" : "Stems — always cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wine-cap-stropharia",
     "part" : "Firm young mushrooms",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wine-cap-stropharia",
-    "part" : "Stems — stay crisp when cooked, but the very base can be tough or woody",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sterile-oat",
-    "part" : "Seed — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sterile-oat",
-    "part" : "Seed — cooked whole, though it is more commonly ground into a flour and used as a cereal in all the ways that oats are used, especially as a porridge but also to make biscuits, sourdough bread etc",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sterile-oat",
-    "part" : "Seed — can also be sprouted and eaten raw or cooked in salads, stews etc",
     "scope" : "food"
   },
   {
@@ -5791,11 +4051,6 @@
   },
   {
     "entry" : "wood-blewit",
-    "part" : "Whole mushroom — always cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wood-blewit",
     "part" : "Young caps",
     "scope" : "food"
   },
@@ -5803,11 +4058,6 @@
     "entry" : "wood-blewit",
     "part" : "Whole mushrooms",
     "scope" : "dye"
-  },
-  {
-    "entry" : "wood-ear",
-    "part" : "Whole fruiting body",
-    "scope" : "food"
   },
   {
     "entry" : "woodland-strawberry",
@@ -5827,11 +4077,6 @@
   {
     "entry" : "yarrow",
     "part" : "Young leaves — raw or cooked — bitter, so used in small amounts in salads, as a herb, or cooked as a vegetable in soups and sauces",
-    "scope" : "food"
-  },
-  {
-    "entry" : "yarrow",
-    "part" : "Flowering tops",
     "scope" : "food"
   },
   {
@@ -5861,11 +4106,6 @@
   },
   {
     "entry" : "yew",
-    "part" : "Ripe red aril — flesh only, after the seed has been taken out whole",
-    "scope" : "food"
-  },
-  {
-    "entry" : "yew",
     "part" : "Wood",
     "scope" : "dye"
   },
@@ -5890,72 +4130,7 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "creeping-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-atropurpurea",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-brunnea",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-pseudociliata",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-elatirioides",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-dumosa",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
     "entry" : "chatham-island-karamu",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-cheesemanii",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-ciliata",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-crenulata",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-rubra",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-decurva",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "fowerakers-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-dodonaeifolia",
     "part" : "Ripe fruit",
     "scope" : "food"
   },
@@ -5975,72 +4150,7 @@
     "scope" : "food"
   },
   {
-    "entry" : "needle-leaved-mountain-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-depressa",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "twiggy-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-rotundifolia",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-serrulata",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wavy-leaved-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "small-seeded-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-pedicellata",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-pseudocuneata",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
     "entry" : "coprosma-neglecta",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "thin-leaved-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "turfy-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-wallii",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-cuneata",
     "part" : "Ripe fruit",
     "scope" : "food"
   },
@@ -6050,33 +4160,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "akebia",
-    "part" : "Ripe fruit — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "akebia",
-    "part" : "Bitter skin — fried",
-    "scope" : "food"
-  },
-  {
-    "entry" : "akebia",
-    "part" : "Soft young shoots — in salads or pickled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cardoon",
-    "part" : "Flower buds — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "cardoon",
     "part" : "Blanched stems — cooked or in salads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cardoon",
-    "part" : "Young leaves — raw or cooked",
     "scope" : "food"
   },
   {
@@ -6087,16 +4172,6 @@
   {
     "entry" : "burdock",
     "part" : "Root — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "burdock",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "burdock",
-    "part" : "Young stalks — raw or cooked",
     "scope" : "food"
   },
   {
@@ -6125,18 +4200,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "californian-thistle",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
     "entry" : "canary-island-palm",
     "part" : "Sweet sap",
-    "scope" : "food"
-  },
-  {
-    "entry" : "canary-island-palm",
-    "part" : "Fleshy fruit",
     "scope" : "food"
   },
   {
@@ -6147,11 +4212,6 @@
   {
     "entry" : "catnip",
     "part" : "Older leaves — as a flavouring in cooked food, and fresh",
-    "scope" : "food"
-  },
-  {
-    "entry" : "houttuynia",
-    "part" : "Tender young shoots — raw or cooked as a pot-herb",
     "scope" : "food"
   },
   {
@@ -6171,17 +4231,7 @@
   },
   {
     "entry" : "chilean-guava",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chilean-guava",
     "part" : "Roasted seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chilean-myrtle",
-    "part" : "Fruit — raw or cooked",
     "scope" : "food"
   },
   {
@@ -6190,53 +4240,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "corn-salad",
-    "part" : "Young leaves — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "corn-salad",
-    "part" : "Flowering stems — also eaten raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "corn-spurrey",
-    "part" : "Seed — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "creeping-pohuehue",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "crimson-clover",
     "part" : "Seeds — sprouted and eaten in salads or dried and ground into flour",
     "scope" : "food"
   },
   {
-    "entry" : "elaeagnus",
-    "part" : "Seed — raw or cooked, usually together with the fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "ash",
-    "part" : "Immature seed — usually pickled and used as a condiment",
-    "scope" : "food"
-  },
-  {
-    "entry" : "ash",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
     "entry" : "large-flowered-evening-primrose",
     "part" : "Root — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "large-flowered-evening-primrose",
-    "part" : "Seed",
     "scope" : "food"
   },
   {
@@ -6261,47 +4271,12 @@
   },
   {
     "entry" : "galinsoga",
-    "part" : "Stems — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "galinsoga",
-    "part" : "Flowering shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "galinsoga",
     "part" : "Buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-hazel",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-hazel",
-    "part" : "Soft spring leaves — mostly cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hoary-mustard",
-    "part" : "Young leaves — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hoary-mustard",
-    "part" : "Seeds — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "horseradish",
     "part" : "Young root — raw or cooked, grated as a hot condiment",
-    "scope" : "food"
-  },
-  {
-    "entry" : "horseradish",
-    "part" : "Young leaves — raw or cooked",
     "scope" : "food"
   },
   {
@@ -6326,22 +4301,7 @@
   },
   {
     "entry" : "wireweed",
-    "part" : "Young leaves — and plants, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wireweed",
     "part" : "Seeds — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wireweed",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "small-leaved-pohuehue",
-    "part" : "Seed",
     "scope" : "food"
   },
   {
@@ -6352,26 +4312,6 @@
   {
     "entry" : "leafless-lawyer",
     "part" : "Sap — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "lucerne",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "lucerne",
-    "part" : "Young shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "lucerne",
-    "part" : "Leaves — dried",
-    "scope" : "food"
-  },
-  {
-    "entry" : "lucerne",
-    "part" : "Seed — sprouted or ground to a powder",
     "scope" : "food"
   },
   {
@@ -6386,11 +4326,6 @@
   },
   {
     "entry" : "manchurian-wild-rice",
-    "part" : "Young flower heads",
-    "scope" : "food"
-  },
-  {
-    "entry" : "manchurian-wild-rice",
     "part" : "Young shoots",
     "scope" : "food"
   },
@@ -6400,28 +4335,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "broadleaf",
-    "part" : "Fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "nutgrass",
-    "part" : "Tubers — raw or cooked, or dried and ground into a powder used like a cereal",
-    "scope" : "food"
-  },
-  {
     "entry" : "nutgrass",
     "part" : "Seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "northern-rata",
-    "part" : "Nectar",
-    "scope" : "food"
-  },
-  {
-    "entry" : "spur-valerian",
-    "part" : "Young leaves — raw or cooked as greens",
     "scope" : "food"
   },
   {
@@ -6430,28 +4345,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "rewarewa",
-    "part" : "Nectar",
-    "scope" : "food"
-  },
-  {
     "entry" : "beet",
     "part" : "Root — raw or cooked",
     "scope" : "food"
   },
   {
-    "entry" : "beet",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "silver-wattle",
     "part" : "Gum",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sour-cherry",
-    "part" : "Leaves",
     "scope" : "food"
   },
   {
@@ -6467,16 +4367,6 @@
   {
     "entry" : "scotch-thistle",
     "part" : "Cooked young flower stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "scotch-thistle",
-    "part" : "Young leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "scotch-thistle",
-    "part" : "Occasionally roasted seed",
     "scope" : "food"
   },
   {
@@ -6500,11 +4390,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "water-speedwell",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "apricot",
     "part" : "Seeds — raw or cooked, with bitter seeds only in strict moderation",
     "scope" : "food"
@@ -6512,11 +4397,6 @@
   {
     "entry" : "apricot",
     "part" : "Edible gum",
-    "scope" : "food"
-  },
-  {
-    "entry" : "garlic-chives",
-    "part" : "Leaves — raw or cooked",
     "scope" : "food"
   },
   {
@@ -6550,43 +4430,18 @@
     "scope" : "food"
   },
   {
-    "entry" : "cut-leaved-blackberry",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "dog-rose",
-    "part" : "Fruit — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "dog-rose",
     "part" : "Though there is only a thin layer of flesh",
     "scope" : "food"
   },
   {
     "entry" : "dog-rose",
-    "part" : "Petals — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "dog-rose",
     "part" : "Dried leaves",
     "scope" : "food"
   },
   {
     "entry" : "rosemary",
-    "part" : "Young shoots — raw or cooked, used in small amounts as a flavouring",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rosemary",
     "part" : "Dried leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "nettle-leaved-fathen",
-    "part" : "Seed — cooked",
     "scope" : "food"
   },
   {
@@ -6595,18 +4450,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "bidibid",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
     "entry" : "tawapou",
     "part" : "Flesh — of the ripe fruit is eaten",
-    "scope" : "food"
-  },
-  {
-    "entry" : "monterey-pine-bolete",
-    "part" : "Young caps",
     "scope" : "food"
   },
   {
@@ -6620,63 +4465,8 @@
     "scope" : "craft"
   },
   {
-    "entry" : "gutweed",
-    "part" : "Fronds — dried or deep-fried",
-    "scope" : "food"
-  },
-  {
-    "entry" : "ramarama",
-    "part" : "Ripe berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "neomyrtus",
-    "part" : "Fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "creeping-mat-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shaggy-soldier",
-    "part" : "Young leaves — and greens, cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "charlock",
-    "part" : "Flowering stems — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "charlock",
-    "part" : "Seed — sprouted or ground",
-    "scope" : "food"
-  },
-  {
-    "entry" : "madeira-vine",
-    "part" : "Underground rhizomes — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "blue-passionflower",
-    "part" : "Ripe fruit pulp — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "goldenrod",
     "part" : "Young leaves — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "goldenrod",
-    "part" : "Shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "goldenrod",
-    "part" : "Flowering stems — cooked",
     "scope" : "food"
   },
   {
@@ -6695,16 +4485,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "bovine-bolete",
-    "part" : "Whole mushroom — thoroughly cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "zig-zag-weed",
-    "part" : "Tips",
-    "scope" : "food"
-  },
-  {
     "entry" : "marsh-clubrush",
     "part" : "Tuberous roots",
     "scope" : "food"
@@ -6717,11 +4497,6 @@
   {
     "entry" : "marsh-clubrush",
     "part" : "Tubers — also eaten raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "marsh-clubrush",
-    "part" : "Stems — peeled and eaten",
     "scope" : "food"
   },
   {
@@ -6765,43 +4540,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "floating-sweetgrass",
-    "part" : "Seed — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "orange-day-lily",
-    "part" : "Young shoots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "orange-day-lily",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
     "entry" : "orange-day-lily",
     "part" : "Unopened flower buds",
     "scope" : "food"
   },
   {
-    "entry" : "orange-day-lily",
-    "part" : "Tubers",
-    "scope" : "food"
-  },
-  {
     "entry" : "formosa-lily",
     "part" : "Bulb — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "barnyard-grass",
-    "part" : "Seed — cooked, as a millet, whole or ground into flour",
-    "scope" : "food"
-  },
-  {
-    "entry" : "barnyard-grass",
-    "part" : "Young shoots — of the culm, raw or cooked",
     "scope" : "food"
   },
   {
@@ -6817,26 +4562,6 @@
   {
     "entry" : "barnyard-grass",
     "part" : "Roasted seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "barnyard-grass",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "avocado",
-    "part" : "Ripe fruit flesh — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rough-shell-queensland-nut",
-    "part" : "Seed — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rugosa-rose",
-    "part" : "Ripe hips",
     "scope" : "food"
   },
   {
@@ -6861,16 +4586,6 @@
   },
   {
     "entry" : "himalayan-balsam",
-    "part" : "Young leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "himalayan-balsam",
-    "part" : "Shoots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "himalayan-balsam",
     "part" : "Seed pods",
     "scope" : "food"
   },
@@ -6881,22 +4596,12 @@
   },
   {
     "entry" : "cuckooflower",
-    "part" : "Leaves",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cuckooflower",
     "part" : "Young shoots",
     "scope" : "food"
   },
   {
     "entry" : "cuckooflower",
     "part" : "Flower buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "goutweed",
-    "part" : "Young leaves",
     "scope" : "food"
   },
   {
@@ -6931,11 +4636,6 @@
   },
   {
     "entry" : "common-evening-primrose",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-evening-primrose",
     "part" : "Shoots — raw or cooked",
     "scope" : "food"
   },
@@ -6950,33 +4650,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "common-evening-primrose",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "brown-mustard",
-    "part" : "Flowers — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "brown-mustard",
     "part" : "Young flowering stems — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "brown-mustard",
-    "part" : "Seeds — ground for mustard or used whole in cooking",
-    "scope" : "food"
-  },
-  {
-    "entry" : "brown-mustard",
     "part" : "Sprouted seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "palm-grass",
-    "part" : "Young shoots — mainly the tender",
     "scope" : "food"
   },
   {
@@ -6990,23 +4670,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "palm-grass",
-    "part" : "Grain",
-    "scope" : "food"
-  },
-  {
-    "entry" : "siberian-lyme-grass",
-    "part" : "Seed — as a cereal grain or dried flour",
-    "scope" : "food"
-  },
-  {
     "entry" : "siberian-lyme-grass",
     "part" : "Young underground shoots — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "crowfoot-grass",
-    "part" : "Seed — cooked",
     "scope" : "food"
   },
   {
@@ -7017,11 +4682,6 @@
   {
     "entry" : "crowfoot-grass",
     "part" : "Root — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "meadow-rice-grass",
-    "part" : "Grain",
     "scope" : "food"
   },
   {
@@ -7050,43 +4710,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "saltwort",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "saltwort",
-    "part" : "Growing tips — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chilean-tarweed",
-    "part" : "Seed — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "coltsfoot",
     "part" : "Flower buds — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "coltsfoot",
-    "part" : "Young flowers — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coltsfoot",
     "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coltsfoot",
-    "part" : "Flowers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "primrose",
-    "part" : "Young leaves",
     "scope" : "food"
   },
   {
@@ -7096,52 +4726,7 @@
   },
   {
     "entry" : "meadow-salsify",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "meadow-salsify",
     "part" : "Shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "meadow-salsify",
-    "part" : "Flowering stem — with its buds, cooked like asparagus",
-    "scope" : "food"
-  },
-  {
-    "entry" : "meadow-salsify",
-    "part" : "Unopened flower buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "winter-squash",
-    "part" : "Fruit — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pie-melon",
-    "part" : "Fruit — cooked, best young",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pie-melon",
-    "part" : "Young leaves — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "pie-melon",
-    "part" : "Vine tips — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coriander",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bread-wheat",
-    "part" : "Grain — cooked",
     "scope" : "food"
   },
   {
@@ -7151,52 +4736,12 @@
   },
   {
     "entry" : "wild-leek",
-    "part" : "Leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-leek",
-    "part" : "Flowers — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wild-leek",
     "part" : "Small bulbils — as a flavouring or pickled",
-    "scope" : "food"
-  },
-  {
-    "entry" : "american-pumpkin",
-    "part" : "Flowers — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sorghum",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hollyhock",
-    "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "hollyhock",
-    "part" : "Flower petals — raw",
     "scope" : "food"
   },
   {
     "entry" : "hollyhock",
     "part" : "Flower buds — raw",
-    "scope" : "food"
-  },
-  {
-    "entry" : "love-in-a-mist",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "mile-a-minute",
-    "part" : "Immature pods — cooked",
     "scope" : "food"
   },
   {

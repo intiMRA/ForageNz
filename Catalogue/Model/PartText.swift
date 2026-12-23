@@ -239,13 +239,15 @@ nonisolated struct PartNoun {
     /// Everything the catalogue's parts texts and captions call a part. "Plant" is here for
     /// "young plants" and "whole plant".
     private static let nouns: Set<String> = [
-        "acorn", "apple", "aril", "bark", "base", "berry", "blade", "body", "branch", "bud", "bulb", "bulbil",
-        "burr", "calyx", "cane", "cap", "capsule", "catkin", "cherry", "cladode", "clove", "cob", "cone", "corm", "crown", "crozier", "culm",
-        "drupe", "feijoa", "fibre", "fig", "flesh", "floret", "flower", "flowerhead", "fiddlehead", "frond", "fruit",
-        "grain", "gum", "haw", "head", "heart", "hip", "husk", "juice", "kernel", "leaf", "leaflet", "mushroom",
-        "nectar", "needle", "nut", "olive", "pad", "peel", "petal", "pip", "pith", plant, "plum", "pod", "pollen",
-        "pulp", "receptacle", "resin", "rhizome", "rind", "root", "rootstock", "rosette", "runner", "sap", "scale", "scape", "seed",
-        "seedhead", "seedling", "shoot", "skin", "spike", "spore", "sprout", "stalk", "stamen", "stem", "stipe", "stolon",
-        "strobilus", "tendril", "thallus", "tip", "top", "trunk", "tuber", "twig", "wood",
+        "acorn", "apple", "aril", "bark", "base", "berry", "blade", "body", "bracket", "branch", "branchlet",
+        "bud", "bulb", "bulbil", "burr", "calyx", "cane", "cap", "capsule", "catkin", "cherry", "cladode",
+        "clove", "cob", "cone", "corm", "crown", "crozier", "culm", "drupe", "feijoa", "fibre", "fiddlehead",
+        "fig", "flesh", "floret", "flower", "flowerhead", "frond", "fruit", "fruitbody", "grain", "gum", "haw",
+        "head", "heart", "hip", "husk", "juice", "kernel", "leaf", "leaflet", "mushroom", "nectar", "needle",
+        "nut", "olive", "pad", "peel", "petal", "pip", "pith", plant, "plum", "pod", "pollen", "pulp",
+        "receptacle", "resin", "rhizome", "rind", "root", "rootstock", "rosette", "runner", "sap", "scale",
+        "scape", "seed", "seedhead", "seedling", "shoot", "skin", "spike", "spore", "sprout", "stalk", "stamen",
+        "stem", "stipe", "stolon", "string", "strobilus", "tendril", "thallus", "tip", "top", "trunk", "tuber",
+        "twig", "wood",
     ]
 }

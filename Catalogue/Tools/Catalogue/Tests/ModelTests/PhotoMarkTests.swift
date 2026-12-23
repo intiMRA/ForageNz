@@ -182,6 +182,10 @@ struct PartTextTests {
             "Young tips — picked before the plant flowers", "Leaves — picked before the plant flowers",
         ]),
         ("Leaf stalks and flower heads.", ["Leaf stalks", "Flower heads"]),
+        ("Firm brackets.", ["Firm brackets"]),
+        ("The bead-like strings.", ["Bead-like strings"]),
+        ("The grape-like branchlets, eaten raw.", ["Grape-like branchlets — raw"]),
+        ("The whole fruitbody while it is young.", ["Whole fruitbody — while it is young"]),
     ])
     func phrases(text: String, expected: [String]) {
         #expect(PartText(text).phrases.map(\.label) == expected)
