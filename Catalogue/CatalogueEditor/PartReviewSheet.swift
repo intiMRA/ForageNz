@@ -63,7 +63,7 @@ struct PartReviewSheet: View {
         let check = species.markCheck(proposal.mark, on: photo)
 
         return HStack(alignment: .top, spacing: .medium) {
-            reviewPhoto(at: photoURL, region: proposal.mark.region)
+            reviewPhoto(at: photoURL)
 
             VStack(alignment: .leading, spacing: .small) {
                 VStack(alignment: .leading, spacing: .xxxSmall) {
@@ -88,11 +88,9 @@ struct PartReviewSheet: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                 }
 
-                PhotoMarkRow(species: species, photo: photo, mark: proposal.mark, photoURL: photoURL) { replacement in
+                PhotoMarkRow(species: species, photo: photo, mark: proposal.mark) { replacement in
                     store.update(species.replacing(proposal.mark, with: replacement, onPhoto: photo.fileName))
                 }
-                // A new proposal is a new row: its drawing sheet must not outlive it.
-                .id(photo.fileName)
 
                 HStack {
                     Button("Open entry") {
@@ -121,12 +119,11 @@ struct PartReviewSheet: View {
     }
 
     @ViewBuilder
-    private func reviewPhoto(at url: URL?, region: UnitRect?) -> some View {
+    private func reviewPhoto(at url: URL?) -> some View {
         if let url, let image = NSImage(contentsOf: url) {
             Image(nsImage: image)
                 .resizable()
                 .aspectRatio(contentMode: .fit)
-                .overlay { PhotoMarkOverlay(regions: [region].compactMap(\.self)) }
                 .clipShape(EditorLayout.insetShape)
                 .frame(maxWidth: EditorLayout.reviewPhotoMaximumWidth, maxHeight: .infinity, alignment: .top)
         } else {

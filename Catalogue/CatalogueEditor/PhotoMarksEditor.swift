@@ -1,17 +1,16 @@
 import DesignLibrary
 import SwiftUI
 
-/// The parts one photo shows: tag one from the page's own words, circle it, confirm it.
+/// The parts one photo shows: tag one from the page's own words and confirm it.
 struct PhotoMarksEditor: View {
     let species: ForageSpecies
     let photo: SpeciesPhoto
-    let photoURL: URL?
     let onChange: (ForageSpecies) -> Void
 
     var body: some View {
         VStack(alignment: .leading, spacing: .xSmall) {
             ForEach(Array(photo.marks.enumerated()), id: \.offset) { _, mark in
-                PhotoMarkRow(species: species, photo: photo, mark: mark, photoURL: photoURL) { replacement in
+                PhotoMarkRow(species: species, photo: photo, mark: mark) { replacement in
                     onChange(species.replacing(mark, with: replacement, onPhoto: photo.fileName))
                 }
             }
@@ -52,16 +51,13 @@ struct PhotoMarksEditor: View {
     }
 }
 
-/// One mark: its part, its ellipse, what is wrong with it, and whether a person has confirmed it.
+/// One mark: its part, what is wrong with it, and whether a person has confirmed it.
 struct PhotoMarkRow: View {
     let species: ForageSpecies
     let photo: SpeciesPhoto
     let mark: PhotoMark
-    let photoURL: URL?
     /// `nil` removes the mark.
     let onChange: (PhotoMark?) -> Void
-
-    @State private var isDrawing = false
 
     private var check: PhotoMarkCheck { species.markCheck(mark, on: photo) }
 
@@ -76,9 +72,6 @@ struct PhotoMarkRow: View {
                     set: { onChange(mark.with(part: $0)) }
                 ))
                 .textFieldStyle(.roundedBorder)
-
-                Button(mark.region == nil ? "Circle…" : "Edit circle…") { isDrawing = true }
-                    .disabled(photoURL == nil)
 
                 if mark.reviewed {
                     Label("Confirmed", systemImage: "checkmark.seal.fill")
@@ -100,13 +93,6 @@ struct PhotoMarkRow: View {
             }
 
             PhotoMarkCheckView(check: check)
-        }
-        .sheet(isPresented: $isDrawing) {
-            if let photoURL {
-                MarkRegionSheet(photoURL: photoURL, part: mark.part, region: mark.region) {
-                    onChange(mark.with(region: $0))
-                }
-            }
         }
     }
 }

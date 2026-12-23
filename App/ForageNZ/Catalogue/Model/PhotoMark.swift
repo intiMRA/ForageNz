@@ -11,8 +11,6 @@ public nonisolated struct PhotoMark: Codable, Sendable, Hashable {
     /// The part shown, in the words of that text, with its qualifier after `qualifierSeparator`
     /// where it has one: "Root — cooked".
     public let part: String
-    /// The ellipse around the part, or `nil` when the whole photo shows it.
-    public let region: UnitRect?
     /// `false` for a proposal nobody has confirmed in the editor. Never `true` in anything a
     /// script writes.
     public let reviewed: Bool
@@ -20,10 +18,9 @@ public nonisolated struct PhotoMark: Codable, Sendable, Hashable {
     /// Sets a part apart from the qualifier its text gives it.
     public static let qualifierSeparator = " — "
 
-    public init(scope: Scope, part: String, region: UnitRect? = nil, reviewed: Bool = false) {
+    public init(scope: Scope, part: String, reviewed: Bool = false) {
         self.scope = scope
         self.part = part
-        self.region = region
         self.reviewed = reviewed
     }
 
@@ -51,20 +48,5 @@ public nonisolated struct PhotoMark: Codable, Sendable, Hashable {
             case .use(let kind): kind.rawValue
             }
         }
-    }
-}
-
-/// A rectangle in unit image coordinates: 0 to 1 on both axes, from the top left.
-public nonisolated struct UnitRect: Codable, Sendable, Hashable {
-    public let x: Double
-    public let y: Double
-    public let width: Double
-    public let height: Double
-
-    public init(x: Double, y: Double, width: Double, height: Double) {
-        self.x = x
-        self.y = y
-        self.width = width
-        self.height = height
     }
 }

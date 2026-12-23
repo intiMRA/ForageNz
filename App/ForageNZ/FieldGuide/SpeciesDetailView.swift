@@ -123,7 +123,7 @@ struct SpeciesDetailView: View {
             }
             
             if !species.photos.isEmpty || species.moreImagesURL != nil {
-                SpeciesPhotoStrip(photos: model.photos, moreImagesURL: species.moreImagesURL)
+                SpeciesPhotoStrip(photos: model.identificationPhotos, moreImagesURL: species.moreImagesURL)
                     .padding(.bottom, .xSmall)
             }
             season

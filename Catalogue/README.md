@@ -591,7 +591,7 @@ app would have to strip if it ever stopped being free is `grep 'CC BY-NC'` away.
 ### Part tags
 
 A photo can say which part it shows: an edible part, or the part gathered for a use, in the words of
-that text, with an ellipse around it if needed. Tag one under the photo in the **Photos** tab, or work
+that text. Tag one under the photo in the **Photos** tab, or work
 through the proposals with **Review parts** in the toolbar. **Confirm** is the only thing that sends a
 tag to the app; export drops the rest. The rules are in `docs/plans/edible-part-photos.md`.
 

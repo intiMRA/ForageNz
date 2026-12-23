@@ -1,7 +1,7 @@
 import XCTest
 
-/// The part photos on dandelion's page with its marks stubbed (`-PartPhotoStub`): leaves as a
-/// whole photo, flowers circled, and a flower for the dye.
+/// The part photos on dandelion's page with its marks stubbed (`-PartPhotoStub`): leaves and
+/// flowers for food, and a flower for the dye.
 @MainActor
 final class PartPhotoUITests: XCTestCase {
     private static let existenceTimeout: TimeInterval = 5
@@ -19,39 +19,25 @@ final class PartPhotoUITests: XCTestCase {
     }
 
     func testEdiblePartsShowsItsPhotosAndOpensThemMarked() {
-        let circled = app.buttons["ediblePart.dandelion-2.heic"]
-        let whole = app.buttons["ediblePart.dandelion-4.heic"]
-        scroll(to: circled)
+        XCTAssertEqual(app.buttons["speciesPhoto.dandelion-2.heic"].label, "Flowers and leaves", "The main strip points at a part")
+        let flowers = app.buttons["ediblePart.dandelion-2.heic"]
+        let leaves = app.buttons["ediblePart.dandelion-4.heic"]
+        scroll(to: flowers)
         capture("Edible parts")
 
-        XCTAssertEqual(circled.label, "Flowers and leaves. Part shown: Flowers")
-        XCTAssertEqual(whole.label, "Leaf. Part shown: Leaves")
+        XCTAssertEqual(flowers.label, "Flowers and leaves. Part shown: Flowers")
+        XCTAssertEqual(leaves.label, "Leaf. Part shown: Leaves")
         XCTAssertTrue(app.staticTexts["Check How to find it and Lookalikes first."].exists, "Dandelion has lookalikes, so its part photos must say so")
         XCTAssertFalse(app.buttons["ediblePart.dandelion-5.heic"].exists, "A dye part is shown as food")
 
-        circled.tap()
+        flowers.tap()
         let part = app.staticTexts["photoViewer.part"]
         XCTAssertTrue(part.waitForExistence(timeout: Self.existenceTimeout), "The viewer does not name the part")
         XCTAssertEqual(part.label, "Flowers")
         capture("Full screen")
 
-        let show = app.buttons["photoViewer.showCircle"]
-        let hide = app.buttons["photoViewer.hideCircle"]
-        let credit = app.staticTexts["photoViewer.credit"]
-        XCTAssertTrue(show.exists, "The circle must start hidden")
-        let originalCredit = credit.label
-        show.tap()
-        XCTAssertTrue(hide.waitForExistence(timeout: Self.existenceTimeout), "The circle did not turn on")
-        XCTAssertNotEqual(credit.label, originalCredit, "The credit must say the photo is marked while circled")
-        capture("Full screen, circled")
-
-        app.coordinate(withNormalizedOffset: CGVector(dx: 0.45, dy: 0.42)).doubleTap()
-        capture("Full screen, zoomed")
-        hide.tap()
-        XCTAssertTrue(show.waitForExistence(timeout: Self.existenceTimeout), "The circle did not turn off")
-        XCTAssertEqual(credit.label, originalCredit)
         app.buttons["photoViewer.close"].tap()
-        XCTAssertTrue(circled.waitForExistence(timeout: Self.existenceTimeout), "Closing the viewer did not return to the page")
+        XCTAssertTrue(flowers.waitForExistence(timeout: Self.existenceTimeout), "Closing the viewer did not return to the page")
     }
 
     func testAUseShowsItsOwnPartPhotos() {

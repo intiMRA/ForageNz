@@ -54,8 +54,6 @@ struct FullScreenPhotoViewer: View {
     /// Hides the close button and caption while a photo is dragged. Flipped only at the start
     /// and end of a drag: the drag itself lives in UIKit, so the pager isn't re-rendered per frame.
     @State private var isDragging = false
-    /// Off until asked for, so a photo is first seen as it was taken. Kept while swiping.
-    @State private var showsCircles = false
 
     /// Presented by UIKit rather than with `fullScreenCover`: a cover takes the page beneath
     /// it out of the window, so a photo dragged away revealed an empty screen instead of the
@@ -80,7 +78,6 @@ struct FullScreenPhotoViewer: View {
                 ZoomablePhoto(
                     fileName: photo.photo.fileName,
                     accessibilityLabel: photo.accessibilityLabel,
-                    regions: showsCircles ? photo.regions : [],
                     onDragChanged: { isDragging = $0 },
                     // The photo has already left the screen; a second fade would only delay.
                     onDismiss: { close(false) }
@@ -94,14 +91,9 @@ struct FullScreenPhotoViewer: View {
         .overlay(alignment: .topTrailing) {
             closeButton
         }
-        .overlay(alignment: .topLeading) {
-            if selectedPhoto?.regions.isEmpty == false {
-                circleButton
-            }
-        }
         .overlay(alignment: .bottom) {
-            if let selectedPhoto {
-                captionPanel(selectedPhoto)
+            if let photo = photos.first(where: { $0.id == selection }) {
+                captionPanel(photo)
             }
         }
         .animation(.easeOut(duration: 0.15), value: isDragging)
@@ -109,25 +101,6 @@ struct FullScreenPhotoViewer: View {
         // A drag that reaches the bottom edge would otherwise be taken by the home indicator,
         // cancelling it mid-flight.
         .defersSystemGestures(on: .bottom)
-    }
-
-    private var selectedPhoto: MarkedPhotoModel? {
-        photos.first { $0.id == selection }
-    }
-
-    private var circleButton: some View {
-        Button {
-            showsCircles.toggle()
-        } label: {
-            Label(showsCircles ? "Hide circle" : "Circle the part", systemImage: showsCircles ? "circle.slash" : "circle.dashed")
-                .font(.callout.weight(.semibold))
-                .foregroundStyle(.white)
-                .padding(.all, .small)
-                .conditionalGlass(in: Capsule(), tint: .black.opacity(0.4), isInteractive: true, legacy: .black.opacity(0.5))
-        }
-        .accessibilityIdentifier(showsCircles ? "photoViewer.hideCircle" : "photoViewer.showCircle")
-        .padding(.all, .medium)
-        .opacity(isDragging ? 0 : 1)
     }
 
     private var closeButton: some View {
@@ -159,12 +132,11 @@ struct FullScreenPhotoViewer: View {
             Text(photo.photo.caption)
                 .font(.callout)
                 .allowsHitTesting(false)
-            Text(photo.credit(isCircled: showsCircles))
+            Text(photo.photo.credit)
                 .font(.caption)
                 .italic()
                 .opacity(0.8)
                 .allowsHitTesting(false)
-                .accessibilityIdentifier("photoViewer.credit")
             if let url = photo.photo.sourceURL {
                 Link(destination: url) {
                     Label("View the original photo", systemImage: "safari")
@@ -213,7 +185,6 @@ struct FullScreenPhotoViewer: View {
 private struct ZoomablePhoto: UIViewRepresentable {
     let fileName: String
     let accessibilityLabel: String
-    let regions: [UnitRect]
     let onDragChanged: (Bool) -> Void
     let onDismiss: () -> Void
 
@@ -229,7 +200,6 @@ private struct ZoomablePhoto: UIViewRepresentable {
     func updateUIView(_ view: ZoomingImageView, context: Context) {
         view.onDragChanged = onDragChanged
         view.onDismiss = onDismiss
-        view.regions = regions
     }
 }
 
@@ -237,14 +207,6 @@ private final class ZoomingImageView: UIScrollView, UIScrollViewDelegate {
     let imageView = UIImageView()
     var onDragChanged: ((Bool) -> Void)?
     var onDismiss: (() -> Void)?
-    /// The parts to circle; empty hides the circles.
-    var regions: [UnitRect] = [] {
-        didSet {
-            if regions != oldValue { marks.configuration = markConfiguration }
-        }
-    }
-    /// Inside the image view, so it zooms, pans and is dragged away with the photo.
-    private lazy var marks = markConfiguration.makeContentView()
     private lazy var dismissPan = UIPanGestureRecognizer(target: self, action: #selector(dragToDismiss(_:)))
 
     /// How far, in points, the photo must be dragged before letting go closes it.
@@ -259,9 +221,6 @@ private final class ZoomingImageView: UIScrollView, UIScrollViewDelegate {
         imageView.isAccessibilityElement = true
         imageView.accessibilityTraits = .image
         addSubview(imageView)
-        marks.frame = imageView.bounds
-        marks.autoresizingMask = [.flexibleWidth, .flexibleHeight]
-        imageView.addSubview(marks)
         // The viewer's backdrop is this view's own colour, so dragging can fade it frame by
         // frame without touching SwiftUI state.
         backgroundColor = .black
@@ -312,12 +271,6 @@ private final class ZoomingImageView: UIScrollView, UIScrollViewDelegate {
 
     func scrollViewDidZoom(_ scrollView: UIScrollView) {
         centre()
-        if !regions.isEmpty { marks.configuration = markConfiguration }
-    }
-
-    private var markConfiguration: some UIContentConfiguration {
-        UIHostingConfiguration { PhotoMarkOverlay(regions: regions, zoom: zoomScale) }
-            .margins(.all, 0)
     }
 
     /// Keeps a photo smaller than the screen in the middle of it, at any zoom.

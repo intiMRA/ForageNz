@@ -1,7 +1,7 @@
 import Foundation
 
-/// A catalogue photo with the parts to point out on it: all of them on the main strip, only the
-/// section's own beside a text.
+/// A catalogue photo with the parts to point out on it: none on the main strip, which is for
+/// identifying the species, and the section's own beside a text.
 nonisolated struct MarkedPhotoModel: Equatable, Identifiable {
     let photo: SpeciesPhoto
     let marks: [PhotoMark]
@@ -13,13 +13,6 @@ nonisolated struct MarkedPhotoModel: Equatable, Identifiable {
     var labels: [String] {
         var seen: Set<String> = []
         return marks.map(Self.label).filter { seen.insert($0).inserted }
-    }
-
-    var regions: [UnitRect] { marks.compactMap(\.region) }
-
-    /// The photo's attribution. CC BY asks for changes to be stated, and a circle on it is one.
-    func credit(isCircled: Bool) -> String {
-        regions.isEmpty || !isCircled ? photo.credit : String(localized: "\(photo.credit), part marked by ForageNZ")
     }
 
     var accessibilityLabel: String {
@@ -38,9 +31,9 @@ nonisolated struct MarkedPhotoModel: Equatable, Identifiable {
 }
 
 extension InfoPageModel {
-    /// Every photo, with every confirmed mark on it.
-    var photos: [MarkedPhotoModel] {
-        species.photos.map { MarkedPhotoModel(photo: $0, marks: $0.marks.filter(\.reviewed)) }
+    /// Every photo, with no parts pointed out.
+    var identificationPhotos: [MarkedPhotoModel] {
+        species.photos.map { MarkedPhotoModel(photo: $0, marks: []) }
     }
 
     /// The photos that show an edible part. None on an entry that is not food, whatever its
@@ -55,9 +48,9 @@ extension InfoPageModel {
     }
 
     private func photos(showing scope: PhotoMark.Scope) -> [MarkedPhotoModel] {
-        photos.compactMap { marked in
-            let marks = marked.marks.filter { $0.scope == scope }
-            return marks.isEmpty ? nil : MarkedPhotoModel(photo: marked.photo, marks: marks)
+        species.photos.compactMap { photo in
+            let marks = photo.marks.filter { $0.reviewed && $0.scope == scope }
+            return marks.isEmpty ? nil : MarkedPhotoModel(photo: photo, marks: marks)
         }
     }
 }

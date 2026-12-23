@@ -40,16 +40,11 @@ public extension ForageSpecies {
 public extension PhotoMark {
     /// The same mark, confirmed by a person.
     var confirmed: PhotoMark {
-        PhotoMark(scope: scope, part: part, region: region, reviewed: true)
+        PhotoMark(scope: scope, part: part, reviewed: true)
     }
 
     /// The same mark naming another part. It needs confirming again.
     func with(part: String) -> PhotoMark {
-        part == self.part ? self : PhotoMark(scope: scope, part: part, region: region)
-    }
-
-    /// The same mark around another area, or the whole photo. It needs confirming again.
-    func with(region: UnitRect?) -> PhotoMark {
-        region == self.region ? self : PhotoMark(scope: scope, part: part, region: region)
+        part == self.part ? self : PhotoMark(scope: scope, part: part)
     }
 }

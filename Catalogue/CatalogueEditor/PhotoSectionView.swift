@@ -346,7 +346,6 @@ struct PhotoSectionView: View {
                 PhotoMarksEditor(
                     species: species,
                     photo: photo,
-                    photoURL: photoDirectory?.appending(path: photo.fileName),
                     onChange: onChange
                 )
             }

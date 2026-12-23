@@ -40,9 +40,6 @@
     "%@, %lld species" : {
 
     },
-    "%@, part marked by ForageNZ" : {
-
-    },
     "%@. Part shown: %@" : {
       "localizations" : {
         "en" : {
@@ -195,9 +192,6 @@
 
     },
     "Choose species" : {
-
-    },
-    "Circle the part" : {
 
     },
     "Clear search" : {
@@ -431,9 +425,6 @@
 
     },
     "Herbs & flavour" : {
-
-    },
-    "Hide circle" : {
 
     },
     "Host of" : {

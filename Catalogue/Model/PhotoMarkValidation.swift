@@ -31,13 +31,6 @@ public extension ForageSpecies {
             problems.append("“\(mark.part)” needs one \(mark.scope.textName) text on this entry to come from.")
         }
 
-        if let region = mark.region {
-            if !region.isInsideImage {
-                problems.append("The ellipse for “\(mark.part)” is empty or leaves the photo — draw it again.")
-            } else if region.area > UnitRect.largestMarkedArea {
-                problems.append("The ellipse for “\(mark.part)” covers the whole photo — clear it, and the photo shows the part as a whole.")
-            }
-        }
         if !photo.licenceAllowsMarks {
             problems.append("This photo's licence doesn't clearly allow marking — only CC0, CC BY, CC BY-NC and public domain photos can be marked.")
         }
@@ -66,19 +59,5 @@ public extension SpeciesPhoto {
     /// it. Share-alike and no-derivatives photos do not, nor does a licence nobody recognises.
     var licenceAllowsMarks: Bool {
         credit.contains(#/\bCC0\b|\bCC[ -]BY(?:-NC)?\b(?!-)|no rights reserved|public domain/#.ignoresCase())
-    }
-}
-
-extension UnitRect {
-    /// Above this share of the photo an ellipse points at nothing.
-    static let largestMarkedArea = 0.9
-
-    /// Past 1 by less than a pixel, because 0.345 + 0.655 need not add up to exactly 1.
-    private static let farEdge = 1 + 1e-9
-
-    var area: Double { width * height }
-
-    var isInsideImage: Bool {
-        width > 0 && height > 0 && x >= 0 && y >= 0 && x + width <= Self.farEdge && y + height <= Self.farEdge
     }
 }

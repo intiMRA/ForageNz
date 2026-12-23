@@ -6,7 +6,6 @@ import Testing
 /// Which photos point at a part, and how they say so.
 @Suite("Marked photos")
 struct MarkedPhotoTests {
-    private static let region = UnitRect(x: 0.1, y: 0.1, width: 0.2, height: 0.2)
     private static let leaves = PhotoMark(scope: .food, part: "Young leaves", reviewed: true)
     private static let dyeLeaves = PhotoMark(scope: .use(.dye), part: "Leaves", reviewed: true)
 
@@ -27,7 +26,8 @@ struct MarkedPhotoTests {
     func photosPerSection() {
         let page = page(marks: [[Self.leaves, Self.dyeLeaves], [Self.dyeLeaves], []])
 
-        #expect(page.photos.map(\.marks.count) == [2, 1, 0])
+        #expect(page.identificationPhotos.map(\.id) == ["0.heic", "1.heic", "2.heic"])
+        #expect(page.identificationPhotos.allSatisfy { $0.labels.isEmpty }, "the main strip points at no part")
         #expect(page.ediblePartPhotos.map(\.id) == ["0.heic"])
         #expect(page.ediblePartPhotos.first?.labels == ["Young leaves"])
         #expect(page.partPhotos(for: page.species.uses[0]).map(\.id) == ["0.heic", "1.heic"])
@@ -37,7 +37,6 @@ struct MarkedPhotoTests {
     @Test("An unconfirmed mark is never shown")
     func unreviewedIsHidden() {
         let page = page(marks: [[PhotoMark(scope: .food, part: "Young leaves")]])
-        #expect(page.photos.first?.marks.isEmpty == true)
         #expect(page.ediblePartPhotos.isEmpty)
     }
 
@@ -48,19 +47,11 @@ struct MarkedPhotoTests {
         #expect(page(caution: caution, marks: [[Self.leaves]]).ediblePartPhotos.isEmpty)
     }
 
-    @Test("The credit states the change only while a circle is on the photo")
-    func credit() {
-        let circled = PhotoMark(scope: .food, part: "Young leaves", region: Self.region, reviewed: true)
-        let photos = page(marks: [[Self.leaves], [circled]]).photos
-        #expect(photos.map { $0.credit(isCircled: true) } == ["(c) A (CC BY)", "(c) A (CC BY), part marked by ForageNZ"])
-        #expect(photos.map { $0.credit(isCircled: false) } == ["(c) A (CC BY)", "(c) A (CC BY)"])
-        #expect(photos.map(\.regions) == [[], [Self.region]])
-    }
-
     @Test("VoiceOver hears the part with the photo, and one part once")
     func accessibility() {
-        let photos = page(marks: [[Self.leaves, Self.leaves, Self.dyeLeaves], []]).photos
-        #expect(photos.map(\.accessibilityLabel) == ["Leaf. Part shown: Young leaves, Dye: leaves", "Leaf"])
+        let page = page(marks: [[Self.leaves, Self.leaves, Self.dyeLeaves]])
+        #expect(page.ediblePartPhotos.map(\.accessibilityLabel) == ["Leaf. Part shown: Young leaves"])
+        #expect(page.identificationPhotos.map(\.accessibilityLabel) == ["Leaf"])
     }
 
     /// The catalogue project checks each mark against its text before exporting it. What the app

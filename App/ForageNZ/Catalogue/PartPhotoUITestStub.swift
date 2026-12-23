@@ -1,8 +1,8 @@
 #if DEBUG
 import Foundation
 
-/// Passed by the UI tests so the part photos can be driven before the catalogue has any
-/// confirmed: dandelion's own photos, with a whole-photo tag, an ellipse and a dye part.
+/// Passed by the UI tests so the part photos can be driven against marks that do not
+/// change with the catalogue: dandelion's own photos, tagged for food and for dye.
 nonisolated enum PartPhotoUITestStub {
     static let launchArgument = "-PartPhotoStub"
 
@@ -14,14 +14,7 @@ nonisolated enum PartPhotoUITestStub {
 
     static let marks: [String: [PhotoMark]] = [
         "dandelion-4.heic": [PhotoMark(scope: .food, part: "Leaves", reviewed: true)],
-        "dandelion-2.heic": [
-            PhotoMark(
-                scope: .food,
-                part: "Flowers",
-                region: UnitRect(x: 0.375, y: 0.03, width: 0.135, height: 0.18),
-                reviewed: true
-            )
-        ],
+        "dandelion-2.heic": [PhotoMark(scope: .food, part: "Flowers", reviewed: true)],
         "dandelion-5.heic": [PhotoMark(scope: .use(.dye), part: "Flowers — picked fresh", reviewed: true)],
     ]
 }

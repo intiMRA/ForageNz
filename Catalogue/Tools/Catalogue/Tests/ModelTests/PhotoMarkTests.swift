@@ -6,8 +6,6 @@ import ForageCatalogue
 /// Marks point at food on a photo, so what may carry one, and what ships, is a safety rule.
 @Suite("Photo marks")
 struct PhotoMarkTests {
-    private static let region = UnitRect(x: 0.2, y: 0.3, width: 0.25, height: 0.4)
-
     private func entry(
         caution: CautionLevel = .straightforward,
         edibleParts: SourcedText = "Young leaves, raw. The root, cooked. The berries and green fruit are not food.",
@@ -28,17 +26,17 @@ struct PhotoMarkTests {
         SpeciesUse(kind: .dye, parts: SourcedText(parts, sources: ["A Book"]), method: SourcedText("Simmer.", sources: ["A Book"]))
     }
 
-    private func food(_ part: String, region: UnitRect? = nil, reviewed: Bool = true) -> PhotoMark {
-        PhotoMark(scope: .food, part: part, region: region, reviewed: reviewed)
+    private func food(_ part: String, reviewed: Bool = true) -> PhotoMark {
+        PhotoMark(scope: .food, part: part, reviewed: reviewed)
     }
 
     // MARK: - Rules
 
-    @Test("A confirmed mark in the text's own words is fine, whole photo or ellipse", arguments: [
+    @Test("A confirmed mark in the text's own words is fine", arguments: [
         "Young leaves", "young leaf", "Root — cooked", "Young leaves — raw",
     ])
     func validFoodMark(part: String) {
-        #expect(entry(marks: [food(part), food(part, region: Self.region)]).isPublishable)
+        #expect(entry(marks: [food(part)]).isPublishable)
     }
 
     @Test("A part the text does not name blocks", arguments: [
@@ -99,16 +97,6 @@ struct PhotoMarkTests {
         #expect(!species.isPublishable)
     }
 
-    @Test("An ellipse must sit inside the photo and point at something", arguments: [
-        UnitRect(x: 0.9, y: 0.1, width: 0.2, height: 0.2),
-        UnitRect(x: -0.1, y: 0.1, width: 0.2, height: 0.2),
-        UnitRect(x: 0.1, y: 0.1, width: 0, height: 0.2),
-        UnitRect(x: 0, y: 0, width: 1, height: 0.95),
-    ])
-    func badRegionBlocks(region: UnitRect) {
-        #expect(!entry(marks: [food("Young leaves", region: region)]).isPublishable)
-    }
-
     @Test("Only licences that clearly allow a changed rendering", arguments: [
         ("(c) A, some rights reserved (CC BY)", true),
         ("(c) A, some rights reserved (CC-BY)", true),
@@ -148,7 +136,7 @@ struct PhotoMarkTests {
     @Test("Marks survive a save and reload, and a photo without any writes no key")
     func json() throws {
         let marks = [
-            food("Young leaves", region: Self.region),
+            food("Young leaves"),
             PhotoMark(scope: .use(.dye), part: "Leaves"),
         ]
         let photo = SpeciesPhoto(fileName: "a.heic", caption: "Leaf", credit: "A (CC BY)", marks: marks)
@@ -169,7 +157,7 @@ struct PhotoMarkTests {
 
     @Test("Export ships confirmed marks as they are and drops proposals")
     func exportDropsProposals() throws {
-        let kept = food("Young leaves", region: Self.region)
+        let kept = food("Young leaves")
         let exported = try AppExport.publicCatalogue([entry(marks: [kept, food("Root", reviewed: false)])])
         let decoded = try CatalogueFile.decoder().decode([ForageSpecies].self, from: exported)
         #expect(decoded.first?.photos.first?.marks == [kept])
@@ -225,7 +213,7 @@ struct PartPhotoSurveyTests {
             photos: [SpeciesPhoto(fileName: "a.heic", caption: caption, credit: credit)]
         )
         let marks = PartPhotoSurvey.proposing(on: species).photos[0].marks
-        #expect(marks.allSatisfy { !$0.reviewed && $0.region == nil })
+        #expect(marks.allSatisfy { !$0.reviewed })
         return marks.map(\.part)
     }
 
@@ -324,32 +312,6 @@ struct PartReviewTests {
     func editsNeedConfirming() {
         let confirmed = Self.proposal.confirmed
         #expect(!confirmed.with(part: "Roots").reviewed)
-        #expect(!confirmed.with(region: UnitRect(x: 0, y: 0, width: 0.5, height: 0.5)).reviewed)
-        #expect(confirmed.with(part: "Leaves").reviewed && confirmed.with(region: nil).reviewed)
-    }
-}
-
-@Suite("Drawing an ellipse")
-struct RegionDrawingTests {
-    private static let region = UnitRect(x: 0.2, y: 0.2, width: 0.4, height: 0.4)
-
-    private func drag(from start: UnitPosition, to end: UnitPosition, on region: UnitRect?) -> UnitRect {
-        RegionDrag(startingAt: start, on: region).region(at: end)
-    }
-
-    @Test("A drag draws the same ellipse whichever corner it starts from, and stays on the photo")
-    func draws() {
-        let expected = UnitRect(x: 0.1, y: 0.2, width: 0.3, height: 0.5)
-        #expect(drag(from: .init(x: 0.1, y: 0.2), to: .init(x: 0.4, y: 0.7), on: nil) == expected)
-        #expect(drag(from: .init(x: 0.4, y: 0.7), to: .init(x: 0.1, y: 0.2), on: nil) == expected)
-        #expect(drag(from: .init(x: 0.5, y: 0.5), to: .init(x: 1.4, y: 2), on: nil) == UnitRect(x: 0.5, y: 0.5, width: 0.5, height: 0.5))
-    }
-
-    @Test("A drag from a corner resizes, from inside moves, from outside starts again")
-    func edits() {
-        #expect(drag(from: .init(x: 0.61, y: 0.61), to: .init(x: 0.8, y: 0.7), on: Self.region) == UnitRect(x: 0.2, y: 0.2, width: 0.6, height: 0.5))
-        #expect(drag(from: .init(x: 0.4, y: 0.4), to: .init(x: 0.5, y: 0.3), on: Self.region) == UnitRect(x: 0.3, y: 0.1, width: 0.4, height: 0.4))
-        #expect(drag(from: .init(x: 0.4, y: 0.4), to: .init(x: 1, y: 1), on: Self.region) == UnitRect(x: 0.6, y: 0.6, width: 0.4, height: 0.4))
-        #expect(drag(from: .init(x: 0.8, y: 0.8), to: .init(x: 0.9, y: 0.9), on: Self.region) == UnitRect(x: 0.8, y: 0.8, width: 0.1, height: 0.1))
+        #expect(confirmed.with(part: "Leaves").reviewed)
     }
 }

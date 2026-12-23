@@ -93,7 +93,6 @@
 		7D9935934B1C50B3F6669FB9 /* identifier-cases.json in Resources */ = {isa = PBXBuildFile; fileRef = F573C56EF5AD966B4BEF92DE /* identifier-cases.json */; };
 		7F83D47960CFE20BF784F76C /* FieldGuideUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 452B052BD15DA513EB5F5BF3 /* FieldGuideUITests.swift */; };
 		81159BD9E02D4AB374806AD6 /* TextLinkTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FFA5A6D2CBF0D6DD4FB60E /* TextLinkTests.swift */; };
-		83EBE0CD294A13E500EF0698 /* PhotoMarkOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F226B75ED44F78D62A70F7DA /* PhotoMarkOverlay.swift */; };
 		88884AE952E8D6A46933C56A /* SpeciesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0408E8A6865DA99E0341C7 /* SpeciesRepository.swift */; };
 		8A1716FE308ECF9D00726869 /* RecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1716FC308ECF9D00726869 /* RecipeView.swift */; };
 		8AC1EA9830C783330069DAA5 /* FindsMapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AC1EA9730C7832E0069DAA5 /* FindsMapViewModel.swift */; };
@@ -394,7 +393,6 @@
 		EE102D10E219B5E57D316069 /* FindCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FindCard.swift; sourceTree = "<group>"; };
 		EE23F44C740462604FCC5A42 /* WhereYouAreStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WhereYouAreStore.swift; path = WhereYouAre/WhereYouAreStore.swift; sourceTree = "<group>"; };
 		F09E54A6E3CA58B5AFD2B132 /* InMemoryUserDataRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InMemoryUserDataRepository.swift; sourceTree = "<group>"; };
-		F226B75ED44F78D62A70F7DA /* PhotoMarkOverlay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhotoMarkOverlay.swift; path = ../Components/PhotoMarkOverlay.swift; sourceTree = "<group>"; };
 		F3879044878C62F8D8F549D8 /* land-status.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = "land-status.json"; path = "Catalogue/land-status.json"; sourceTree = "<group>"; };
 		F573C56EF5AD966B4BEF92DE /* identifier-cases.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; path = "identifier-cases.json"; sourceTree = "<group>"; };
 		F6313DEDC9948912EE4870BF /* BrowseViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseViewModelTests.swift; sourceTree = "<group>"; };
@@ -603,7 +601,6 @@
 				A1C0DE0000000000CA7A1009 /* Catalogue.xcassets */,
 				11A88F37BEB4F499B34315C7 /* PrivacyInfo.xcprivacy */,
 				1841662D7C429447DBC1E1C6 /* PartPhotoStrip.swift */,
-				F226B75ED44F78D62A70F7DA /* PhotoMarkOverlay.swift */,
 			);
 			path = SharedResources;
 			sourceTree = "<group>";
@@ -1147,7 +1144,6 @@
 				743B3CF9DB2466A1E5055BA8 /* MarkedPhotoModel.swift in Sources */,
 				BC361AF2758B7EC8643FA139 /* PartPhotoUITestStub.swift in Sources */,
 				66B1105645E767CDF357C5A4 /* PartPhotoStrip.swift in Sources */,
-				83EBE0CD294A13E500EF0698 /* PhotoMarkOverlay.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
