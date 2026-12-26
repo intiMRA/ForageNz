@@ -120,7 +120,7 @@ Blocking:
 - a use mark whose `UseKind` the entry has no use for;
 - a `part` not found in its text after folding (case, macrons, hyphens, plural "-s/-es", the same
   folding as search);
-- a mark on a CC BY-SA, ND or unknown-licence photo;
+- a mark on an ND or unknown-licence photo;
 - (app copy only) any mark with `reviewed: false`.
 
 Report only (`catalogue_report.py`, new "Part photos" section):
@@ -198,6 +198,6 @@ Settled (owner, 26/11/2026):
 
 Settled (owner, 22/12/2026):
 - **A. Use marks:** food and uses from the start.
-- **B. CC BY-SA photos:** kept unmarked.
+- **B. CC BY-SA photos:** kept unmarked. Changed 24/12/2026 (owner: 'yes'): share-alike photos may be tagged and used for parts with no other photo. The ban was for marks drawn on the photo, which are gone; a tag sits beside the untouched photo. No-derivatives photos stay out.
 - **C. Strip placement:** under the Edible parts text, and under each use's parts.
 - **D. Review queue:** in species.json as `reviewed: false`, dropped at export.

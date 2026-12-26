@@ -30,7 +30,7 @@ struct PhotoMarksEditor: View {
                 .disabled(!photo.licenceAllowsMarks)
                 .help(photo.licenceAllowsMarks
                     ? "Say which part this photo shows, in the page's own words"
-                    : "This photo's licence doesn't clearly allow marking")
+                    : "This photo's licence doesn't clearly allow a tag")
             }
         }
     }

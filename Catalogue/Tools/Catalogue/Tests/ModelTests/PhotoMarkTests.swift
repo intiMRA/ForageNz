@@ -97,7 +97,7 @@ struct PhotoMarkTests {
         #expect(!species.isPublishable)
     }
 
-    @Test("Only licences that clearly allow a changed rendering", arguments: [
+    @Test("Only licences that allow a tag beside the photo", arguments: [
         ("(c) A, some rights reserved (CC BY)", true),
         ("(c) A, some rights reserved (CC-BY)", true),
         ("A (CC BY 4.0)", true),
@@ -105,8 +105,10 @@ struct PhotoMarkTests {
         ("A, no rights reserved", true),
         ("A (CC0)", true),
         ("Colin C. Ogle / NZPCN, public domain", true),
-        ("(c) A, some rights reserved (CC BY-SA)", false),
-        ("(c) A, some rights reserved (CC BY-NC-SA)", false),
+        ("(c) A, some rights reserved (CC BY-SA)", true),
+        ("A, CC BY-SA 4.0, via Pl@ntNet", true),
+        ("(c) A, some rights reserved (CC BY-NC-SA)", true),
+        ("A (CC BY-SA-ND)", false),
         ("(c) A, some rights reserved (CC BY-ND)", false),
         ("(c) A, some rights reserved (CC-BY-NC-ND)", false),
         ("(c) A, all rights reserved", false),
@@ -243,10 +245,10 @@ struct PartPhotoSurveyTests {
         #expect(proposals(parts: parts, caption: caption).isEmpty)
     }
 
-    @Test("Nothing is proposed off food or on a share-alike photo")
+    @Test("Nothing is proposed off food or on a no-derivatives photo")
     func safety() {
         #expect(proposals(parts: "Leaves.", caption: "Leaves", caution: .doNotEat).isEmpty)
-        #expect(proposals(parts: "Leaves.", caption: "Leaves", credit: "A (CC BY-SA)").isEmpty)
+        #expect(proposals(parts: "Leaves.", caption: "Leaves", credit: "A (CC BY-ND)").isEmpty)
     }
 
     @Test("A photo that carries a mark is left alone, so a second run changes nothing")

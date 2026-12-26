@@ -32,7 +32,7 @@ public extension ForageSpecies {
         }
 
         if !photo.licenceAllowsMarks {
-            problems.append("This photo's licence doesn't clearly allow marking — only CC0, CC BY, CC BY-NC and public domain photos can be marked.")
+            problems.append("This photo's licence doesn't clearly allow a tag — only CC0, CC BY, CC BY-NC, share-alike (CC BY-SA) and public domain photos can be tagged.")
         }
         return PhotoMarkCheck(problems: problems, doubts: doubts)
     }
@@ -55,9 +55,10 @@ public extension PhotoMark.Scope {
 }
 
 public extension SpeciesPhoto {
-    /// Whether the credit names a licence that allows a changed rendering without conditions on
-    /// it. Share-alike and no-derivatives photos do not, nor does a licence nobody recognises.
+    /// Whether the credit names a licence the guide may show a part tag beside. A tag is a label
+    /// under the untouched photo, so share-alike is allowed (owner, 24/12/2026); no-derivatives
+    /// photos are not, nor is a licence nobody recognises.
     var licenceAllowsMarks: Bool {
-        credit.contains(#/\bCC0\b|\bCC[ -]BY(?:-NC)?\b(?!-)|no rights reserved|public domain/#.ignoresCase())
+        credit.contains(#/\bCC0\b|\bCC[ -]BY(?:-NC)?(?:-SA)?\b(?!-)|no rights reserved|public domain/#.ignoresCase())
     }
 }
