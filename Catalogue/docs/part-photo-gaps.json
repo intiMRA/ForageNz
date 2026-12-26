@@ -1,48 +1,13 @@
 [
   {
     "entry" : "aleppo-pine",
-    "part" : "Seeds — ground and strained for the dark, resin-scented 'milk' of the Tunisian pudding assidat zgougou",
-    "scope" : "food"
-  },
-  {
-    "entry" : "aleppo-pine",
     "part" : "Needles",
     "scope" : "dye"
   },
   {
     "entry" : "aleppo-pine",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "aleppo-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "aleppo-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "aleppo-pine",
     "part" : "Needles",
     "scope" : "craft"
-  },
-  {
-    "entry" : "aleppo-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "aleppo-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "alexanders",
-    "part" : "Root — cooked",
-    "scope" : "food"
   },
   {
     "entry" : "alsike-clover",
@@ -70,61 +35,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "american-sea-rocket",
-    "part" : "Root — has been dried and ground into flour for bread, but only as a famine food",
-    "scope" : "food"
-  },
-  {
-    "entry" : "apple",
-    "part" : "Leaves — fresh or dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "apple",
-    "part" : "Bark — fresh or dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "apple",
-    "part" : "Windfallen branches — fresh or dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "apple",
-    "part" : "Branches",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "apple",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "arrow-bamboo",
-    "part" : "Young shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "arrow-bamboo",
-    "part" : "Shoot — taken while it is still soft, standing about 8–10 cm above the ground, with the stem cut 5 cm or more below soil level",
-    "scope" : "food"
-  },
-  {
-    "entry" : "aspen",
-    "part" : "Inner bark — peeled from living branches in spring while the sap is up",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "atlas-cedar",
-    "part" : "Wood",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "australasian-cranesbill",
-    "part" : "Roots",
-    "scope" : "food"
-  },
-  {
     "entry" : "australasian-cranesbill",
     "part" : "Large fleshy roots — roasted and eaten by First Nations people",
     "scope" : "food"
@@ -146,11 +56,6 @@
   },
   {
     "entry" : "austrian-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "austrian-pine",
     "part" : "Roots",
     "scope" : "fibre"
   },
@@ -168,11 +73,6 @@
     "entry" : "autumn-hawkbit",
     "part" : "Catsear leaves — in salads or as a cooked green",
     "scope" : "food"
-  },
-  {
-    "entry" : "balm-of-gilead-poplar",
-    "part" : "Leaf buds — gathered at the end of winter or the start of spring while still tightly closed, firm and thick with sticky resin",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "balm-of-gilead-poplar",
@@ -200,16 +100,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "barberry",
-    "part" : "Thick main stems",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "beach-spinach",
-    "part" : "Berries",
-    "scope" : "dye"
-  },
-  {
     "entry" : "bishop-pine",
     "part" : "Needles",
     "scope" : "dye"
@@ -225,84 +115,9 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "bishop-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "bishop-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "bishop-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "black-alder",
-    "part" : "Bark — fresh, peeled in spring or early summer while the sap is running and it comes away easily, or dried for later — with fallen twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "black-alder",
-    "part" : "Branches",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "black-alder",
-    "part" : "Woody cones",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "black-alder",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "black-cottonwood",
-    "part" : "Inner bark — in spring and early summer, while the sap is running, eaten fresh",
-    "scope" : "food"
-  },
-  {
-    "entry" : "black-cottonwood",
-    "part" : "Sap",
-    "scope" : "food"
-  },
-  {
-    "entry" : "black-cottonwood",
-    "part" : "Inner bark",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "black-cottonwood",
-    "part" : "Inner bark — peeled from living branches in spring while the sap is up",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "black-cottonwood",
-    "part" : "White inner bark",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "black-cottonwood",
-    "part" : "Leaf buds — gathered at the end of winter or the start of spring while still tightly closed, firm and thick with sticky resin",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "black-cottonwood",
     "part" : "Fallen branches",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "black-locust-tree",
-    "part" : "Wood",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "black-locust-tree",
-    "part" : "Wood",
-    "scope" : "dye"
   },
   {
     "entry" : "black-nightshade",
@@ -320,104 +135,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "black-passionfruit",
-    "part" : "Long runners",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "black-tree-fern",
-    "part" : "Pith — of the stalks of young fronds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "black-walnut",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "black-walnut",
-    "part" : "Stems",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "black-walnut",
-    "part" : "Leaves",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "black-walnut",
-    "part" : "Ground husks",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "blackberry",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "blackberry",
-    "part" : "Outer skin",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "blackwood",
-    "part" : "Flowers",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "blackwood",
-    "part" : "Flattened leaf-stalks",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "bladder-campion",
-    "part" : "Roots",
-    "scope" : "craft"
-  },
-  {
     "entry" : "bog-yellow-cress",
     "part" : "Young seedlings — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "bracken",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "bracken",
-    "part" : "Rhizome",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "bracken",
     "part" : "Fibrous remnants of roots — left after the edible starch has been taken",
     "scope" : "craft"
-  },
-  {
-    "entry" : "bracken",
-    "part" : "Leaves",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "bracken",
-    "part" : "Roots",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "broad-leaved-dock",
-    "part" : "Young stems — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "broad-leaved-dock",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "cabbage-tree",
-    "part" : "Roots — sweet when cooked and were an important food, especially for southern Māori",
-    "scope" : "food"
   },
   {
     "entry" : "cabbage-tree",
@@ -441,18 +166,8 @@
   },
   {
     "entry" : "cabbage-tree",
-    "part" : "Leaves",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "cabbage-tree",
     "part" : "Dried leaves",
     "scope" : "craft"
-  },
-  {
-    "entry" : "cabbage-tree",
-    "part" : "Flowers",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "calendula",
@@ -465,11 +180,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "calendula",
-    "part" : "Flowers — fresh or dried",
-    "scope" : "dye"
-  },
-  {
     "entry" : "canadian-poplar",
     "part" : "Inner bark — peeled from living branches in spring while the sap is up",
     "scope" : "fibre"
@@ -478,26 +188,6 @@
     "entry" : "canary-island-pine",
     "part" : "Cones",
     "scope" : "dye"
-  },
-  {
-    "entry" : "canary-island-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "canary-island-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "canary-island-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "canary-island-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "candelabra-aloe",
@@ -516,11 +206,6 @@
   },
   {
     "entry" : "celery",
-    "part" : "Cut leafy stalks",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "celery",
     "part" : "Base",
     "scope" : "craft"
   },
@@ -535,39 +220,14 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "century-plant",
-    "part" : "Leaf tip",
-    "scope" : "craft"
-  },
-  {
     "entry" : "cheeseweed-mallow",
     "part" : "Few leaves",
     "scope" : "food"
   },
   {
-    "entry" : "cheeseweed-mallow",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "cheeseweed-mallow",
-    "part" : "Seed heads",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "cheeseweed-mallow",
-    "part" : "Roots",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "cherry-guava",
     "part" : "Thin skin",
     "scope" : "food"
-  },
-  {
-    "entry" : "cherry-laurel",
-    "part" : "Berries",
-    "scope" : "dye"
   },
   {
     "entry" : "cherry-plum",
@@ -580,38 +240,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "cherry-plum",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "cherry-plum",
-    "part" : "Young stems",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "chickweed",
-    "part" : "Whole above-ground plant — fresh or dried",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "chilean-sea-fig",
-    "part" : "Fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chilean-sea-fig",
-    "part" : "Fruit — raw",
-    "scope" : "food"
-  },
-  {
     "entry" : "chilean-sea-fig",
     "part" : "Berry-like fruit — 17–20 mm long, green to yellowish, that stays closed when ripe",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chilean-sea-fig",
-    "part" : "Is full of tiny seeds",
     "scope" : "food"
   },
   {
@@ -622,16 +252,6 @@
   {
     "entry" : "choko",
     "part" : "Young shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "choko",
-    "part" : "Stems",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "cinquefoil-geranium",
-    "part" : "Root — raw or cooked",
     "scope" : "food"
   },
   {
@@ -646,58 +266,8 @@
   },
   {
     "entry" : "cleavers",
-    "part" : "Whole plant",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "cleavers",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "cleavers",
-    "part" : "Fine roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "cleavers",
     "part" : "Deeper roots",
     "scope" : "dye"
-  },
-  {
-    "entry" : "cleavers",
-    "part" : "Whole green plant — fresh, or dried",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "climbing-dock",
-    "part" : "Young green seed pods",
-    "scope" : "food"
-  },
-  {
-    "entry" : "climbing-dock",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "climbing-dock",
-    "part" : "Stalks",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "clustered-dock",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "clustered-dock",
-    "part" : "Stalks",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "common-inkcap",
-    "part" : "Black liquid of mature caps",
-    "scope" : "craft"
   },
   {
     "entry" : "common-lawn-daisy",
@@ -711,11 +281,6 @@
   },
   {
     "entry" : "common-lawn-daisy",
-    "part" : "Roots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-lawn-daisy",
     "part" : "Flower buds — raw in sandwiches, soups and salads",
     "scope" : "food"
   },
@@ -725,63 +290,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "common-mallow",
-    "part" : "Stems",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "common-mallow",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "common-mallow",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "common-mallow",
-    "part" : "Seed heads",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "common-mallow",
-    "part" : "Leaves",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "common-mullein",
-    "part" : "Flowers",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "common-mullein",
-    "part" : "Stems",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "common-mullein",
-    "part" : "Flowering stems",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "common-mullein",
-    "part" : "Flowers",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "common-orache",
     "part" : "Young leaves — raw or cooked, as a spinach substitute",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-pear",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "shield-fern",
-    "part" : "Tightly curled fronds — only, before they unfurl",
     "scope" : "food"
   },
   {
@@ -791,23 +301,8 @@
   },
   {
     "entry" : "common-sorrel",
-    "part" : "Root — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-sorrel",
     "part" : "Juice",
     "scope" : "food"
-  },
-  {
-    "entry" : "common-sorrel",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "common-sorrel",
-    "part" : "Leaves",
-    "scope" : "dye"
   },
   {
     "entry" : "common-sorrel",
@@ -815,44 +310,9 @@
     "scope" : "craft"
   },
   {
-    "entry" : "common-storksbill",
-    "part" : "Root",
-    "scope" : "food"
-  },
-  {
-    "entry" : "common-storksbill",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "contorta-pine",
-    "part" : "Seeds — raw or cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "contorta-pine",
     "part" : "Needles",
     "scope" : "dye"
-  },
-  {
-    "entry" : "contorta-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "contorta-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "contorta-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "contorta-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "coprosma-colensoi",
@@ -866,23 +326,8 @@
   },
   {
     "entry" : "corsican-pine",
-    "part" : "Seeds — raw or roasted",
-    "scope" : "food"
-  },
-  {
-    "entry" : "corsican-pine",
     "part" : "Young green cones",
     "scope" : "food"
-  },
-  {
-    "entry" : "corsican-pine",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "corsican-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
   },
   {
     "entry" : "corsican-pine",
@@ -905,59 +350,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "cow-parsley",
-    "part" : "Stalks",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "creeping-wood-sorrel",
-    "part" : "Whole plant — can also be boiled",
-    "scope" : "dye"
-  },
-  {
     "entry" : "curled-dock",
     "part" : "Roasted seed",
     "scope" : "food"
-  },
-  {
-    "entry" : "curled-dock",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "curled-dock",
-    "part" : "Flowering stalks",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "curled-dock",
-    "part" : "Seeds",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "curled-dock",
-    "part" : "Dried seed heads",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "dandelion",
-    "part" : "Roots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "dandelion",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "dandelion",
-    "part" : "Yellow petals",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "dandelion",
-    "part" : "Leave most flowers",
-    "scope" : "craft"
   },
   {
     "entry" : "darwins-barberry",
@@ -971,18 +366,8 @@
   },
   {
     "entry" : "douglas-fir",
-    "part" : "Bark",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "douglas-fir",
     "part" : "Pieces of rotten wood",
     "scope" : "craft"
-  },
-  {
-    "entry" : "douglas-fir",
-    "part" : "Young shoot tips",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "downy-birch",
@@ -996,27 +381,7 @@
   },
   {
     "entry" : "downy-birch",
-    "part" : "Dead outer bark",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "downy-birch",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "downy-birch",
-    "part" : "Shed bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "downy-birch",
     "part" : "Inner bark",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "downy-birch",
-    "part" : "White outer bark",
     "scope" : "craft"
   },
   {
@@ -1031,18 +396,8 @@
   },
   {
     "entry" : "dwarf-cabbage-tree",
-    "part" : "Leaves",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "dwarf-cabbage-tree",
     "part" : "Dried leaves",
     "scope" : "craft"
-  },
-  {
-    "entry" : "dwarf-mallow",
-    "part" : "Young shoots — raw or cooked",
-    "scope" : "food"
   },
   {
     "entry" : "dwarf-mallow",
@@ -1055,68 +410,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "dwarf-mallow",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "dwarf-mallow",
-    "part" : "Seed heads",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "dwarf-mallow",
-    "part" : "Roots",
-    "scope" : "craft"
-  },
-  {
     "entry" : "dwarf-mountain-pine",
     "part" : "Needles",
     "scope" : "dye"
-  },
-  {
-    "entry" : "dwarf-mountain-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "dwarf-mountain-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "dwarf-mountain-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "dwarf-mountain-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "dwarf-stinging-nettle",
-    "part" : "Stems",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "dwarf-stinging-nettle",
-    "part" : "Top — few leaves of young spring plants give the freshest colour",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "dwarf-stinging-nettle",
-    "part" : "Stems",
-    "scope" : "fibre"
   },
   {
     "entry" : "dwarf-stinging-nettle",
     "part" : "String",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "dwarf-stinging-nettle",
-    "part" : "This nettle's stems",
     "scope" : "fibre"
   },
   {
@@ -1131,11 +431,6 @@
   },
   {
     "entry" : "eastern-white-pine",
-    "part" : "Inner bark — raw or cooked, fresh or dried — a famine food",
-    "scope" : "food"
-  },
-  {
-    "entry" : "eastern-white-pine",
     "part" : "Young green cones — steeped in sugar for a syrup and strained out",
     "scope" : "food"
   },
@@ -1143,41 +438,6 @@
     "entry" : "eastern-white-pine",
     "part" : "Cones",
     "scope" : "dye"
-  },
-  {
-    "entry" : "eastern-white-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "eastern-white-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "eastern-white-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "eastern-white-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "elderflower",
-    "part" : "Berries — fresh or frozen",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "elderflower",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "elderflower",
-    "part" : "Stalks",
-    "scope" : "craft"
   },
   {
     "entry" : "english-oak",
@@ -1191,22 +451,12 @@
   },
   {
     "entry" : "english-oak",
-    "part" : "Wood",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "english-oak",
     "part" : "Twigs",
     "scope" : "dye"
   },
   {
     "entry" : "english-oak",
     "part" : "Branches",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "english-oak",
-    "part" : "Acorns",
     "scope" : "dye"
   },
   {
@@ -1220,21 +470,6 @@
     "scope" : "craft"
   },
   {
-    "entry" : "english-oak",
-    "part" : "Trunks",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "european-beech",
-    "part" : "Leaf buds",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "european-beech",
-    "part" : "Fallen autumn leaves",
-    "scope" : "dye"
-  },
-  {
     "entry" : "european-plum",
     "part" : "Ripe fruit — raw or cooked",
     "scope" : "food"
@@ -1245,39 +480,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "european-plum",
-    "part" : "Seeds",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "european-plum",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "european-plum",
-    "part" : "Young stems",
-    "scope" : "dye"
-  },
-  {
     "entry" : "fairy-ring-champignon",
     "part" : "Stems",
     "scope" : "food"
-  },
-  {
-    "entry" : "fat-hen",
-    "part" : "Roots — fresh",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "fiddle-dock",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "fiddle-dock",
-    "part" : "Stalks",
-    "scope" : "dye"
   },
   {
     "entry" : "field-mustard",
@@ -1291,11 +496,6 @@
   },
   {
     "entry" : "fishpole-bamboo",
-    "part" : "Young shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "fishpole-bamboo",
     "part" : "Canes",
     "scope" : "food"
   },
@@ -1305,69 +505,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "fishpole-bamboo",
-    "part" : "Shoots — harvested when about 8cm above the ground, cutting them about 5cm below soil level",
-    "scope" : "food"
-  },
-  {
-    "entry" : "fishtail-oxalis",
-    "part" : "Stems — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "fishtail-oxalis",
-    "part" : "Root",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "forest-cabbage-tree",
-    "part" : "Root",
-    "scope" : "food"
-  },
-  {
-    "entry" : "foxglove",
-    "part" : "Stamens",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "french-broom",
-    "part" : "Branches",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "french-lavender",
-    "part" : "Flowering stems — once the flowers have been removed for pot-pourri",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "french-mallow",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "french-mallow",
-    "part" : "Seed heads",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "french-mallow",
-    "part" : "Roots",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "provence-rose",
-    "part" : "Petals — picked when freshly opened",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "fruit-salad-plant",
     "part" : "Ripe fruit — raw",
     "scope" : "food"
-  },
-  {
-    "entry" : "fruit-salad-plant",
-    "part" : "Aerial roots — dried or fresh",
-    "scope" : "fibre"
   },
   {
     "entry" : "fuchsia-colensoi",
@@ -1401,16 +541,6 @@
   },
   {
     "entry" : "garden-parsley",
-    "part" : "Stems",
-    "scope" : "food"
-  },
-  {
-    "entry" : "garden-parsley",
-    "part" : "Roots — recorded as eaten in only one source",
-    "scope" : "food"
-  },
-  {
-    "entry" : "garden-parsley",
     "part" : "Juice",
     "scope" : "craft"
   },
@@ -1418,16 +548,6 @@
     "entry" : "giant-knotweed",
     "part" : "Shoot tips — cooked and best peeled",
     "scope" : "food"
-  },
-  {
-    "entry" : "giant-puffball",
-    "part" : "Fruitbody",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "giant-umbrella-sedge",
-    "part" : "Leaves",
-    "scope" : "fibre"
   },
   {
     "entry" : "gorse",
@@ -1440,54 +560,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "gorse",
-    "part" : "Flowers — picked without stalks",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "gorse",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "gorse",
-    "part" : "Wood",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "gorse",
-    "part" : "Seed — soaked",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "gossamer-wattle",
-    "part" : "Flowers",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "grain-amaranth",
-    "part" : "Flower heads — best when the flowers are opening and before seed sets",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "grain-amaranth",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "grain-amaranth",
-    "part" : "Fresh seed heads",
-    "scope" : "dye"
-  },
-  {
     "entry" : "greater-plantain",
     "part" : "Older leaves — cooked",
     "scope" : "food"
-  },
-  {
-    "entry" : "greater-plantain",
-    "part" : "Leaves",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "grey-poplar",
@@ -1500,34 +575,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "ground-ivy",
-    "part" : "Stems",
-    "scope" : "dye"
-  },
-  {
     "entry" : "halls-totara",
     "part" : "Ripe receptacles — on which the seed sits — raw",
     "scope" : "food"
   },
   {
-    "entry" : "hangehange",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
     "entry" : "harakeke",
     "part" : "Gum",
     "scope" : "food"
-  },
-  {
-    "entry" : "harakeke",
-    "part" : "Fibre",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "harakeke",
-    "part" : "Seed pods — fresh in summer, whole with their seeds",
-    "scope" : "dye"
   },
   {
     "entry" : "harakeke",
@@ -1537,21 +592,6 @@
   {
     "entry" : "harakeke",
     "part" : "Reddish pods",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "hawthorn",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "hawthorn",
-    "part" : "Inner bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "hawthorn",
-    "part" : "Chop small twigs",
     "scope" : "dye"
   },
   {
@@ -1565,26 +605,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "heather",
-    "part" : "Branches",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "heather",
-    "part" : "Flowering tips — traditionally gathered just before they flower",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "heather",
-    "part" : "Tips",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "heather",
-    "part" : "Woody stems — dye too, but take only the tips, bagged where you pick them",
-    "scope" : "dye"
-  },
-  {
     "entry" : "hedge-mustard",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
@@ -1593,11 +613,6 @@
     "entry" : "hedge-woundwort",
     "part" : "It has a mushroom",
     "scope" : "food"
-  },
-  {
-    "entry" : "hedge-woundwort",
-    "part" : "Stems — cut when mature",
-    "scope" : "fibre"
   },
   {
     "entry" : "henbit-deadnettle",
@@ -1615,16 +630,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "hinau",
-    "part" : "Fallen leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "hinau",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
     "entry" : "holm-oak",
     "part" : "Some trees bear sweet acorns",
     "scope" : "food"
@@ -1633,26 +638,6 @@
     "entry" : "holm-oak",
     "part" : "Fibre",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "holm-oak",
-    "part" : "Wood",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "holm-oak",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "holm-oak",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "holm-oak",
-    "part" : "Branches",
-    "scope" : "dye"
   },
   {
     "entry" : "holm-oak",
@@ -1665,29 +650,9 @@
     "scope" : "craft"
   },
   {
-    "entry" : "holm-oak",
-    "part" : "Trunks",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "honesty",
-    "part" : "Root — raw or cooked, before the plant flowers",
-    "scope" : "food"
-  },
-  {
     "entry" : "honey-mushroom",
     "part" : "Young caps",
     "scope" : "food"
-  },
-  {
-    "entry" : "hooked-dock",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "hooked-dock",
-    "part" : "Stalks",
-    "scope" : "dye"
   },
   {
     "entry" : "hops",
@@ -1710,26 +675,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "hops",
-    "part" : "Stems",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "horse-chestnut",
-    "part" : "Seeds — fresh or chopped small and dried",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "horse-chestnut",
-    "part" : "Flowers",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "horse-chestnut",
-    "part" : "Husks",
-    "scope" : "dye"
-  },
-  {
     "entry" : "hounds-tongue-fern",
     "part" : "Young fronds — raw or cooked as greens",
     "scope" : "food"
@@ -1746,57 +691,12 @@
   },
   {
     "entry" : "jack-pine",
-    "part" : "Young green cones — steeped in sugar for a syrup and strained out",
-    "scope" : "food"
-  },
-  {
-    "entry" : "jack-pine",
     "part" : "Needles",
     "scope" : "dye"
-  },
-  {
-    "entry" : "jack-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "jack-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "jack-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "jack-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "japanese-cedar",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "japanese-cedar",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "japanese-honeysuckle",
-    "part" : "Flexible stems — from plants growing wild in hedges, along field and lane edges, at woodland edges and on neglected ground",
-    "scope" : "fibre"
   },
   {
     "entry" : "japanese-knotweed",
     "part" : "Shoot tips — recorded as food in one plant database only",
-    "scope" : "food"
-  },
-  {
-    "entry" : "japanese-knotweed",
-    "part" : "Root — recorded as food in one plant database only",
     "scope" : "food"
   },
   {
@@ -1815,11 +715,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "japanese-mahonia",
-    "part" : "Thick main stems",
-    "scope" : "dye"
-  },
-  {
     "entry" : "japanese-walnut",
     "part" : "Kernel — of the ripe nut",
     "scope" : "food"
@@ -1827,41 +722,6 @@
   {
     "entry" : "kahikatea",
     "part" : "Resin",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kamahi",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "kanono",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "kawakawa",
-    "part" : "Leaves — fresh and whole",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "kiekie",
-    "part" : "Leaves",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "kiekie",
-    "part" : "Aerial roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "kiekie",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "king-fern",
-    "part" : "Starchy rhizome — that cover it, cooked only",
     "scope" : "food"
   },
   {
@@ -1890,16 +750,6 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "lacebark",
-    "part" : "Outer bark",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "lacebark",
-    "part" : "Tough bark",
-    "scope" : "fibre"
-  },
-  {
     "entry" : "leatherleaf-mahonia",
     "part" : "Fruit — raw or cooked",
     "scope" : "food"
@@ -1920,24 +770,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "leatherleaf-mahonia",
-    "part" : "Thick main stems",
-    "scope" : "dye"
-  },
-  {
     "entry" : "lemonwood",
     "part" : "Resin",
     "scope" : "food"
-  },
-  {
-    "entry" : "lemonwood",
-    "part" : "Gum",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "lemonwood",
-    "part" : "Gum",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "lesser-burdock",
@@ -1950,78 +785,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "lesser-burdock",
-    "part" : "Small green shoots — of young plants",
-    "scope" : "food"
-  },
-  {
-    "entry" : "lesser-burdock",
-    "part" : "Stems",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "linseed",
-    "part" : "Seeds",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "linseed",
-    "part" : "Seeds",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "loblolly-pine",
-    "part" : "Inner bark — in spring, peeled thin and toasted",
-    "scope" : "food"
-  },
-  {
     "entry" : "loblolly-pine",
     "part" : "Young green cones — steeped in sugar for a syrup and strained out",
     "scope" : "food"
   },
   {
-    "entry" : "loblolly-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "loblolly-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "loblolly-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "loblolly-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "lombardy-poplar",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "lombardy-poplar",
-    "part" : "Inner bark — peeled from living branches in spring while the sap is up",
-    "scope" : "fibre"
-  },
-  {
     "entry" : "long-leaved-lacebark",
     "part" : "Inner bark",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "long-leaved-lacebark",
-    "part" : "Outer bark",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "long-leaved-lacebark",
-    "part" : "Tough bark",
     "scope" : "fibre"
   },
   {
@@ -2030,74 +800,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "loquat",
-    "part" : "Leaves — fresh from a cut branch or fallen and dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "love-lies-bleeding",
-    "part" : "Seeds — cooked or popped",
-    "scope" : "food"
-  },
-  {
-    "entry" : "love-lies-bleeding",
-    "part" : "Flower spikes — cut with a long stem when the flowers are almost fully open and before they set seed",
-    "scope" : "craft"
-  },
-  {
     "entry" : "makomako",
     "part" : "Juice",
     "scope" : "food"
-  },
-  {
-    "entry" : "makomako",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "manuka",
-    "part" : "Leaves",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Needles",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Cones",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "maritime-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "matai",
@@ -2118,11 +823,6 @@
     "entry" : "medlar",
     "part" : "Stewed apple",
     "scope" : "food"
-  },
-  {
-    "entry" : "mexican-weeping-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
   },
   {
     "entry" : "mexican-weeping-pine",
@@ -2160,46 +860,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "monterey-pine",
-    "part" : "Needles",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "monterey-pine",
-    "part" : "Cones",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "monterey-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "monterey-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "monterey-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "monterey-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "monterey-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "moth-plant",
-    "part" : "Stems",
-    "scope" : "fibre"
-  },
-  {
     "entry" : "mountain-cabbage-tree",
     "part" : "Australis) leaves",
     "scope" : "food"
@@ -2220,73 +880,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "mountain-grape",
-    "part" : "Thick main stems",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "mountain-pine",
-    "part" : "Needles",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "mountain-pine",
-    "part" : "Cones",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "mountain-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "mountain-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "mountain-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "mountain-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "musk-mallow",
-    "part" : "Stems",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "musk-mallow",
-    "part" : "Seed heads",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "musky-storksbill",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "plantain",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "plantain",
-    "part" : "Seeds",
-    "scope" : "craft"
-  },
-  {
     "entry" : "nasturtium",
     "part" : "Flower buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "nasturtium",
-    "part" : "Stems",
     "scope" : "food"
   },
   {
@@ -2300,11 +895,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "necklace-poplar",
-    "part" : "Inner bark — peeled from living branches in spring while the sap is up",
-    "scope" : "fibre"
-  },
-  {
     "entry" : "nipplewort",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
@@ -2316,17 +906,7 @@
   },
   {
     "entry" : "norway-spruce",
-    "part" : "Needles — fresh or dried",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "norway-spruce",
     "part" : "Needles",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "norway-spruce",
-    "part" : "Thin twigs",
     "scope" : "dye"
   },
   {
@@ -2338,11 +918,6 @@
     "entry" : "oat",
     "part" : "Roasted seed",
     "scope" : "food"
-  },
-  {
-    "entry" : "oat",
-    "part" : "Grain",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "olive",
@@ -2385,11 +960,6 @@
     "scope" : "dye"
   },
   {
-    "entry" : "oregon-grape",
-    "part" : "Stems",
-    "scope" : "dye"
-  },
-  {
     "entry" : "ox-eye-daisy",
     "part" : "Young leaves",
     "scope" : "food"
@@ -2425,11 +995,6 @@
     "scope" : "craft"
   },
   {
-    "entry" : "pate",
-    "part" : "Ripe berries",
-    "scope" : "dye"
-  },
-  {
     "entry" : "peppermint",
     "part" : "Dried leaves",
     "scope" : "food"
@@ -2441,18 +1006,8 @@
   },
   {
     "entry" : "peppermint",
-    "part" : "Leaves",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "peppermint",
     "part" : "Leaves — dried",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "perching-astelia",
-    "part" : "Ripe berries",
-    "scope" : "food"
   },
   {
     "entry" : "perching-astelia",
@@ -2486,22 +1041,12 @@
   },
   {
     "entry" : "pin-oak",
-    "part" : "Acorns",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "pin-oak",
     "part" : "Inner bark",
     "scope" : "craft"
   },
   {
     "entry" : "pin-oak",
     "part" : "Rotting branches",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "pin-oak",
-    "part" : "Trunks",
     "scope" : "craft"
   },
   {
@@ -2520,31 +1065,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "ponderosa-pine",
-    "part" : "Inner bark — raw or cooked, best in spring",
-    "scope" : "food"
-  },
-  {
-    "entry" : "ponderosa-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "ponderosa-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "ponderosa-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "ponderosa-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "porcini",
     "part" : "Trim any maggot-riddled stem base",
     "scope" : "food"
@@ -2553,11 +1073,6 @@
     "entry" : "prickly-lettuce",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
-  },
-  {
-    "entry" : "prickly-pear",
-    "part" : "Stem — of boiled stem segments",
-    "scope" : "craft"
   },
   {
     "entry" : "prickly-pear",
@@ -2585,36 +1100,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "puriri",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "purple-amaranth",
-    "part" : "Seeds — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "purple-amaranth",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "purslane",
-    "part" : "Flower buds — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "quince",
-    "part" : "Seeds",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "quince",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
     "entry" : "radish",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
@@ -2630,41 +1115,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "railway-creeper",
-    "part" : "Tuberous roots — also eaten cooked, but they are bitter",
-    "scope" : "food"
-  },
-  {
-    "entry" : "railway-creeper",
-    "part" : "Stems — also eaten cooked, but they are bitter",
-    "scope" : "food"
-  },
-  {
-    "entry" : "raupo",
-    "part" : "Young green flower stalk — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "raupo",
-    "part" : "Fruits",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "raupo",
-    "part" : "Seed-head",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "raupo",
-    "part" : "Stems",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "raupo",
-    "part" : "Female flower heads",
-    "scope" : "craft"
-  },
-  {
     "entry" : "red-campion",
     "part" : "Roots",
     "scope" : "craft"
@@ -2675,19 +1125,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "red-clover",
-    "part" : "Flower heads — dried and crumbled",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "red-deadnettle",
     "part" : "Young leaves — raw or cooked as a potherb",
     "scope" : "food"
-  },
-  {
-    "entry" : "red-deadnettle",
-    "part" : "Whole plant — fresh",
-    "scope" : "dye"
   },
   {
     "entry" : "red-oak",
@@ -2701,31 +1141,6 @@
   },
   {
     "entry" : "red-oak",
-    "part" : "Wood",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "red-oak",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "red-oak",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "red-oak",
-    "part" : "Branches",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "red-oak",
-    "part" : "Acorns",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "red-oak",
     "part" : "Inner bark",
     "scope" : "craft"
   },
@@ -2735,44 +1150,9 @@
     "scope" : "craft"
   },
   {
-    "entry" : "red-oak",
-    "part" : "Trunks",
-    "scope" : "craft"
-  },
-  {
     "entry" : "red-raspberry",
     "part" : "Root — cooked",
     "scope" : "food"
-  },
-  {
-    "entry" : "red-raspberry",
-    "part" : "Last berries",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "red-raspberry",
-    "part" : "Shoot tips",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "red-raspberry",
-    "part" : "Stems — harvested in summer after the fruit has been picked",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "redroot",
-    "part" : "Tender stalks — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "redroot",
-    "part" : "Flower spikes — cut with a long stem when the flowers are almost fully open and before they set seed",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "redroot-amaranth",
-    "part" : "Flower spikes — cut with a long stem when the flowers are almost fully open and before they set seed",
-    "scope" : "craft"
   },
   {
     "entry" : "rengarenga",
@@ -2780,28 +1160,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "roman-chamomile",
-    "part" : "Whole plant — growing or dried",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "roman-chamomile",
-    "part" : "Flowers",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "roman-chamomile",
-    "part" : "Leaves",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "rosy-garlic",
     "part" : "Bulbils — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rosy-sandcrocus",
-    "part" : "White flesh",
     "scope" : "food"
   },
   {
@@ -2845,11 +1205,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "scarlet-pimpernel",
-    "part" : "Whole plant",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "scotch-broom",
     "part" : "Flower buds",
     "scope" : "food"
@@ -2865,58 +1220,8 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "scotch-broom",
-    "part" : "Branches",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "scotch-broom",
-    "part" : "Stalks",
-    "scope" : "dye"
-  },
-  {
     "entry" : "scots-pine",
     "part" : "Young needles — in spring while they are fresh and green, chopped as a seasoning or for tea",
-    "scope" : "food"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Inner bark — dried and ground into a flour for bread — a famine food",
-    "scope" : "food"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Needles",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Cones",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Needles",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "scots-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "sea-celery",
-    "part" : "Stems — raw or cooked",
     "scope" : "food"
   },
   {
@@ -2925,43 +1230,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "sea-rocket",
-    "part" : "Root — has been dried and ground into flour for bread, but only as a famine food",
-    "scope" : "food"
-  },
-  {
-    "entry" : "self-heal",
-    "part" : "Stems — of the plant, fresh or dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "self-heal",
-    "part" : "Flowering tops — of the plant, fresh or dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "shaggy-inkcap",
-    "part" : "Mature cap",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "sheep-sorrel",
-    "part" : "Roots — above ground",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "sheep-sorrel",
-    "part" : "Whole plant — above ground",
-    "scope" : "dye"
-  },
-  {
     "entry" : "shepherds-purse",
     "part" : "Young flowering shoots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "shepherds-purse",
-    "part" : "Root — fresh or dried, as a ginger substitute",
     "scope" : "food"
   },
   {
@@ -2970,33 +1240,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "shining-gum",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "shining-gum",
-    "part" : "Seed capsules",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "shining-gum",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "silver-birch",
-    "part" : "Sap — drunk fresh or boiled down to a syrup",
-    "scope" : "food"
-  },
-  {
     "entry" : "silver-birch",
     "part" : "Inner bark",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "silver-birch",
-    "part" : "Dead outer bark",
     "scope" : "fibre"
   },
   {
@@ -3008,26 +1253,6 @@
     "entry" : "slash-pine",
     "part" : "Cones",
     "scope" : "dye"
-  },
-  {
-    "entry" : "slash-pine",
-    "part" : "Long fallen needles",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "slash-pine",
-    "part" : "Roots",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "slash-pine",
-    "part" : "Resin",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "slash-pine",
-    "part" : "Resin",
-    "scope" : "cosmetics"
   },
   {
     "entry" : "slender-wild-oat",
@@ -3040,59 +1265,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "slim-amaranth",
-    "part" : "Flower spikes — cut with a long stem when the flowers are almost fully open and before they set seed",
-    "scope" : "craft"
-  },
-  {
     "entry" : "snow-gum",
     "part" : "Bark",
     "scope" : "dye"
   },
   {
-    "entry" : "snow-gum",
-    "part" : "Seed capsules",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "snow-gum",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "soapwort",
-    "part" : "Whole plant",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "soapwort",
-    "part" : "Roots",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "soapwort",
-    "part" : "Roots — dried",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "south-african-ice-plant",
     "part" : "It has very little flesh",
     "scope" : "food"
-  },
-  {
-    "entry" : "southern-magnolia",
-    "part" : "Leafy stems",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "spanish-broom",
-    "part" : "Branches",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "spanish-broom",
-    "part" : "Shoots",
-    "scope" : "fibre"
   },
   {
     "entry" : "creeping-saltbush",
@@ -3110,56 +1290,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "st-johns-wort",
-    "part" : "Flowering tops — gathered from when the flowers begin to open",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "st-johns-wort",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "st-johns-wort",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "st-johns-wort",
-    "part" : "Stems",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "st-johns-wort",
-    "part" : "Tops",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "st-johns-wort",
-    "part" : "Flowering tops — with the top leaves, gathered when the flowers are just opening",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "staghorn-sumac",
-    "part" : "Fruit",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "nettle",
-    "part" : "Roots",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "nettle",
-    "part" : "Young tops",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "nettle",
-    "part" : "Straight stems — cut once they begin to toughen after flowering",
-    "scope" : "fibre"
-  },
-  {
     "entry" : "nettle",
     "part" : "Summer stems — tall but young enough for the skin to part easily from the pith",
     "scope" : "fibre"
@@ -3170,24 +1300,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "strawberry-tree",
-    "part" : "Leaves",
-    "scope" : "dye"
-  },
-  {
     "entry" : "kareao",
     "part" : "Mostly seed",
     "scope" : "food"
-  },
-  {
-    "entry" : "kareao",
-    "part" : "Stems",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "kareao",
-    "part" : "Thin stem",
-    "scope" : "craft"
   },
   {
     "entry" : "swamp-maire",
@@ -3200,28 +1315,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "sweet-broom",
-    "part" : "Branches",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "sweet-broom",
-    "part" : "Flowers",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "sweet-chestnut",
     "part" : "Inner bark — of a young",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "sweet-chestnut",
-    "part" : "Straight stem — with few knots, taken in spring while the sap is rising, for woven bark baskets",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "sweet-chestnut",
-    "part" : "Branch — with few knots, taken in spring while the sap is rising, for woven bark baskets",
     "scope" : "craft"
   },
   {
@@ -3260,64 +1355,14 @@
     "scope" : "craft"
   },
   {
-    "entry" : "sydney-golden-wattle",
-    "part" : "Flowers",
-    "scope" : "dye"
-  },
-  {
     "entry" : "taiwan-cherry",
     "part" : "Cherry",
     "scope" : "food"
   },
   {
-    "entry" : "tanekaha",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "kahakaha",
-    "part" : "Leaves",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "kahakaha",
-    "part" : "Snowy white downy fibres",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "tasmanian-blue-gum",
-    "part" : "Finely powdered bark",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "tasmanian-blue-gum",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "tasmanian-blue-gum",
-    "part" : "Seed capsules",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "tasmanian-blue-gum",
-    "part" : "Twigs",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "titoki",
-    "part" : "Seeds",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "titoki",
     "part" : "Tarata gum",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "topped-lavender",
-    "part" : "Flowering stems — once the flowers have been removed for pot-pourri",
-    "scope" : "craft"
   },
   {
     "entry" : "topped-lavender",
@@ -3330,34 +1375,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "tree-fuchsia",
-    "part" : "Bright blue pollen",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "tree-mallow",
     "part" : "Young leaves — raw or cooked",
     "scope" : "food"
   },
   {
-    "entry" : "tree-of-heaven",
-    "part" : "Flowers",
-    "scope" : "craft"
-  },
-  {
     "entry" : "tulip-tree",
     "part" : "Inner bark — for baskets, from saplings or young trees whose bark is still smooth",
     "scope" : "fibre"
-  },
-  {
-    "entry" : "twin-cress",
-    "part" : "Roots — cooked, or ground and mixed with vinegar as a horseradish-like relish",
-    "scope" : "food"
-  },
-  {
-    "entry" : "twin-cress",
-    "part" : "Root — use rests on a single source, and another source records only",
-    "scope" : "food"
   },
   {
     "entry" : "variegated-thistle",
@@ -3371,33 +1396,13 @@
   },
   {
     "entry" : "variegated-thistle",
-    "part" : "Young stems — peeled, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "variegated-thistle",
-    "part" : "Flower buds — before the flowers open, cooked like small globe artichokes",
-    "scope" : "food"
-  },
-  {
-    "entry" : "variegated-thistle",
     "part" : "Receptacle",
-    "scope" : "food"
-  },
-  {
-    "entry" : "variegated-thistle",
-    "part" : "Roots — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "walnut",
     "part" : "Kernel",
     "scope" : "food"
-  },
-  {
-    "entry" : "walnut",
-    "part" : "Kernels",
-    "scope" : "craft"
   },
   {
     "entry" : "water-pepper",
@@ -3410,44 +1415,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "water-plantain",
-    "part" : "Starchy rootstock — dried or cooked first",
-    "scope" : "food"
-  },
-  {
-    "entry" : "water-plantain",
-    "part" : "Leaf stalks — after long boiling",
-    "scope" : "food"
-  },
-  {
-    "entry" : "wavy-bittercress",
-    "part" : "Root — also listed as eaten raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "weeping-willow",
-    "part" : "Leafy stems",
-    "scope" : "dye"
-  },
-  {
     "entry" : "weeping-willow",
     "part" : "Bark — peeled from a felled willow log in spring while the sap is rising, and cut into strips",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "weeping-willow",
-    "part" : "Straight stems — cut with sharp secateurs, taking only",
     "scope" : "fibre"
   },
   {
     "entry" : "western-hemlock",
     "part" : "Inner bark — in spring, cooked or dried",
     "scope" : "food"
-  },
-  {
-    "entry" : "western-hemlock",
-    "part" : "Bark",
-    "scope" : "craft"
   },
   {
     "entry" : "white-campion",
@@ -3475,26 +1450,6 @@
     "scope" : "food"
   },
   {
-    "entry" : "white-poplar",
-    "part" : "Bark",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "white-poplar",
-    "part" : "Inner bark — peeled from living branches in spring while the sap is up",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "wild-carrot",
-    "part" : "Flower heads — picked fresh in summer",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "wild-carrot",
-    "part" : "Leafy tops — which keep their colour for a day or two after picking",
-    "scope" : "dye"
-  },
-  {
     "entry" : "wild-fennel",
     "part" : "Older leaves",
     "scope" : "food"
@@ -3510,43 +1465,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "wild-fennel",
-    "part" : "Flowering tops — fresh or dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "wild-fennel",
-    "part" : "Flowers",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "wild-fennel",
-    "part" : "Stems",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "wild-fennel",
-    "part" : "More flowers",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "wild-fennel",
-    "part" : "Fresh flower heads",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "wild-fennel",
-    "part" : "Flowers",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "wild-garlic",
     "part" : "Juice",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "wild-garlic",
-    "part" : "Whole plant",
     "scope" : "craft"
   },
   {
@@ -3585,29 +1505,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "wisteria",
-    "part" : "Long ground runners",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "wisteria",
-    "part" : "Bark",
-    "scope" : "fibre"
-  },
-  {
-    "entry" : "wisteria",
-    "part" : "Runners",
-    "scope" : "fibre"
-  },
-  {
     "entry" : "wood-blewit",
     "part" : "Young caps",
     "scope" : "food"
-  },
-  {
-    "entry" : "wood-blewit",
-    "part" : "Whole mushrooms",
-    "scope" : "dye"
   },
   {
     "entry" : "woodland-strawberry",
@@ -3620,49 +1520,14 @@
     "scope" : "food"
   },
   {
-    "entry" : "woodland-strawberry",
-    "part" : "Ripe fruit",
-    "scope" : "cosmetics"
-  },
-  {
     "entry" : "yarrow",
     "part" : "Young leaves — raw or cooked — bitter, so used in small amounts in salads, as a herb, or cooked as a vegetable in soups and sauces",
     "scope" : "food"
   },
   {
     "entry" : "yarrow",
-    "part" : "Flower heads — dried",
-    "scope" : "craft"
-  },
-  {
-    "entry" : "yarrow",
-    "part" : "Flowering tops — picked while it is flowering",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "yarrow",
-    "part" : "Whole plant — picked while it is flowering",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "yarrow",
-    "part" : "Flowering tops — with a few leaves, usually dried",
-    "scope" : "cosmetics"
-  },
-  {
-    "entry" : "yarrow",
     "part" : "Leave more flowers",
     "scope" : "cosmetics"
-  },
-  {
-    "entry" : "yew",
-    "part" : "Wood",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "yew",
-    "part" : "Wood",
-    "scope" : "dye"
   },
   {
     "entry" : "yunnan-poplar",
@@ -3680,11 +1545,6 @@
     "scope" : "fibre"
   },
   {
-    "entry" : "chatham-island-karamu",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
     "entry" : "coprosma-virescens",
     "part" : "Ripe fruit",
     "scope" : "food"
@@ -3695,48 +1555,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "leafy-coprosma",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "coprosma-neglecta",
-    "part" : "Ripe fruit",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cardoon",
-    "part" : "Blanched stems — cooked or in salads",
-    "scope" : "food"
-  },
-  {
     "entry" : "cardoon",
     "part" : "Root — cooked",
     "scope" : "food"
   },
   {
     "entry" : "burdock",
-    "part" : "Root — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "burdock",
-    "part" : "Branches — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "burdock",
     "part" : "Sprouted seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "californian-thistle",
-    "part" : "Roots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "canary-island-palm",
-    "part" : "Sweet sap",
     "scope" : "food"
   },
   {
@@ -3751,27 +1576,12 @@
   },
   {
     "entry" : "chicory",
-    "part" : "Roots",
-    "scope" : "food"
-  },
-  {
-    "entry" : "chicory",
     "part" : "Roasted root",
     "scope" : "food"
   },
   {
     "entry" : "chilean-guava",
     "part" : "Roasted seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "large-flowered-evening-primrose",
-    "part" : "Root — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "rape",
-    "part" : "Immature flowering stems — cooked",
     "scope" : "food"
   },
   {
@@ -3782,16 +1592,6 @@
   {
     "entry" : "galinsoga",
     "part" : "Buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "horseradish",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "indian-shot",
-    "part" : "Root — cooked",
     "scope" : "food"
   },
   {
@@ -3810,33 +1610,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "manchurian-wild-rice",
-    "part" : "Seed",
-    "scope" : "food"
-  },
-  {
-    "entry" : "manchurian-wild-rice",
-    "part" : "Young shoots",
-    "scope" : "food"
-  },
-  {
     "entry" : "snowberry",
     "part" : "Berries",
-    "scope" : "food"
-  },
-  {
-    "entry" : "spur-valerian",
-    "part" : "Root — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "sour-cherry",
-    "part" : "Gum",
-    "scope" : "food"
-  },
-  {
-    "entry" : "scotch-thistle",
-    "part" : "Cooked root",
     "scope" : "food"
   },
   {
@@ -3850,28 +1625,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "apricot",
-    "part" : "Seeds — raw or cooked, with bitter seeds only in strict moderation",
-    "scope" : "food"
-  },
-  {
     "entry" : "garlic-chives",
     "part" : "Flower buds — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "garlic-chives",
-    "part" : "Roots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "kiwifruit",
-    "part" : "Seeds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "yellow-nut-grass",
-    "part" : "Inner base — of young stems can be used in salads",
     "scope" : "food"
   },
   {
@@ -3890,24 +1645,9 @@
     "scope" : "food"
   },
   {
-    "entry" : "aromatic-aniseed",
-    "part" : "Root",
-    "scope" : "food"
-  },
-  {
     "entry" : "tawapou",
     "part" : "Flesh — of the ripe fruit is eaten",
     "scope" : "food"
-  },
-  {
-    "entry" : "weld",
-    "part" : "Flowering plants — fresh or dried",
-    "scope" : "dye"
-  },
-  {
-    "entry" : "english-ivy",
-    "part" : "Leaves — preferably young, glossy ones",
-    "scope" : "craft"
   },
   {
     "entry" : "goldenrod",
@@ -3920,23 +1660,8 @@
     "scope" : "dye"
   },
   {
-    "entry" : "goldenrod",
-    "part" : "Whole plant",
-    "scope" : "dye"
-  },
-  {
     "entry" : "bangalow-palm",
     "part" : "Palm heart — and tissue around it, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bangalow-palm",
-    "part" : "Growing shoot — and tissue around it, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "bangalow-palm",
-    "part" : "Young leaves — and tissue around it, raw or cooked",
     "scope" : "food"
   },
   {
@@ -3950,43 +1675,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "marsh-clubrush",
-    "part" : "Tubers — also eaten raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "marsh-clubrush",
-    "part" : "Tubers",
-    "scope" : "food"
-  },
-  {
-    "entry" : "marsh-woundwort",
-    "part" : "Tubers — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "marsh-woundwort",
-    "part" : "Young shoots — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "marsh-woundwort",
-    "part" : "Tubers — have a pleasant, mild, nutty flavour and can be dried and ground into a powder for bread",
-    "scope" : "food"
-  },
-  {
-    "entry" : "marsh-woundwort",
-    "part" : "Shoots",
-    "scope" : "food"
-  },
-  {
     "entry" : "cape-pondweed",
     "part" : "Flower buds — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "cape-pondweed",
-    "part" : "Tuber — roasted",
     "scope" : "food"
   },
   {
@@ -4000,18 +1690,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "formosa-lily",
-    "part" : "Bulb — cooked",
-    "scope" : "food"
-  },
-  {
     "entry" : "barnyard-grass",
     "part" : "Stem tips — of the culm, raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "barnyard-grass",
-    "part" : "Heart — of the culm, raw or cooked",
     "scope" : "food"
   },
   {
@@ -4020,18 +1700,8 @@
     "scope" : "food"
   },
   {
-    "entry" : "st-lucie-cherry",
-    "part" : "Seed kernel — inside the stone, ground as a spice",
-    "scope" : "food"
-  },
-  {
     "entry" : "cuckooflower",
     "part" : "Flower buds",
-    "scope" : "food"
-  },
-  {
-    "entry" : "tiger-lily",
-    "part" : "Bulb — cooked",
     "scope" : "food"
   },
   {
@@ -4046,11 +1716,6 @@
   },
   {
     "entry" : "brown-mustard",
-    "part" : "Young flowering stems — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "brown-mustard",
     "part" : "Sprouted seeds",
     "scope" : "food"
   },
@@ -4060,33 +1725,13 @@
     "scope" : "food"
   },
   {
-    "entry" : "palm-grass",
-    "part" : "Very young plants — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "siberian-lyme-grass",
-    "part" : "Young underground shoots — raw",
-    "scope" : "food"
-  },
-  {
     "entry" : "crowfoot-grass",
     "part" : "Young seedlings — raw or cooked",
     "scope" : "food"
   },
   {
     "entry" : "european-white-waterlily",
-    "part" : "Rhizome — peeled and cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "european-white-waterlily",
     "part" : "Seed — cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "european-white-waterlily",
-    "part" : "Young leaves",
     "scope" : "food"
   },
   {
@@ -4102,16 +1747,6 @@
   {
     "entry" : "coltsfoot",
     "part" : "Young leaves — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "meadow-salsify",
-    "part" : "Roots — raw or cooked",
-    "scope" : "food"
-  },
-  {
-    "entry" : "meadow-salsify",
-    "part" : "Shoots — raw or cooked",
     "scope" : "food"
   },
   {
