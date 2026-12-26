@@ -104,7 +104,9 @@ To be filled in when the round of 25/12/2026 is reviewed.
 | iNaturalist older photos | 3,600 | 65 | 10 | 51 (2 no) | 1 | 41 |
 | Commons text search | 610 | 27 | 4 | 24 | 2 | 20 |
 | GBIF other sites | 1,654 | 11 | 6 | 2 | 1 suspected | 2 |
-| Flickr and others through Openverse (26/12, 98 part groups) | 163 | 2 | 1 | awaiting review (1) | 0 | at most 1 |
+| Flickr and others through Openverse (26/12, 98 part groups) | 163 | 2 | 1 | 1 | 0 | 1 |
+| iNaturalist observations awaiting identification (26/12) | about 1,900 | 38 | 16 | 22 | 0 found; species is the observer's word | 21 |
+| Commons text search in German, French, Spanish, Russian (27/12) | 92 | 0 | 0 | 0 | – | 0 |
 
 Counted on 26/12/2026 from the review rounds of 25–26/12. "Offered" is what reached the contact sheets (the best 24 a part after ranking), not everything read. Six food picks, four of them from GBIF, still wait on the owner's review.
 
@@ -114,6 +116,8 @@ Verdict by the rule above (at least 1 in 5 picks approved, no wrong species, par
 - **iNaturalist share-alike and notes search: good.** 30 of 64 approved, 28 parts filled, no wrong species. Half of its picks were refused by me, mostly green needles and leaves on labels that ask for something else.
 - **Commons text search: good, with a species check.** 24 of 27 approved and it is the only source of parts off the plant (cut wood, resin, dug roots, seeds). Two wrong or unnamed species were caught before review, so every Commons pick needs its file title read.
 - **Flickr through Openverse: not worth building.** 163 photos for 30 of 98 part groups, and one showed the part (a Canary Island palm tapped for sap). The rest are whole trees, outer bark, flowers and garden shots. The free key (registered 26/12) allows 10,000 searches a day; without one the limit is 10.
+- **iNaturalist observations awaiting identification: good, with a warning.** 22 of 38 picks approved, 21 parts filled, from photos the research-grade searches never see. The species is unconfirmed, so each pick must be compared with confirmed photos and the owner told.
+- **Commons in other languages: nothing.** 92 photos, none showing a part the English search had missed.
 - **GBIF other sites: not worth building.** 2 approved from 1,654 offered. The photos are whole plants in the field, and species are unconfirmed.
 
 Found while measuring: iNaturalist answers with a server error when one broken record is in the page. Seven common plants failed every round at the same record until the search read smaller pages and stepped over it. Any module built from this plan needs that handling.
