@@ -2221,7 +2221,9 @@
         "lookalike" : "pennyroyal",
         "text" : {
           "sources" : [
-
+            "Poison Control (National Capital Poison Center, US), 'Pennyroyal oil: A potentially toxic folk remedy', https://www.poison.org/articles/pennyroyal-oil, retrieved 04/11/2026",
+            "Wikipedia, 'Mentha pulegium' (CC BY-SA 4.0), https://en.wikipedia.org/wiki/Mentha_pulegium, retrieved 04/11/2026",
+            "Flora of New Zealand vol. IV (Webb et al. 1988, Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), genus 'Mentha L.' key, https://floraseries.landcareresearch.co.nz/taxa/ef507cd1-91c5-41f2-ae13-27d89b332ef2, retrieved 04/11/2026"
           ],
           "text" : "The flowers are in several narrow, densely hairy spikes at the stem tips, not in spaced rings in the leaf joints along the stem."
         }
@@ -2373,6 +2375,9 @@
       "Useful Temperate Plants, 'Mentha suaveolens' (Ken Fern, CC BY-NC-SA, restated)",
       "Flora of New Zealand vol. IV (Webb et al. 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA) (restated)",
       "Useful Temperate Plants / Plants For A Future, 'Mentha suaveolens' (Ken Fern, CC BY-NC-SA, restated)",
+      "Poison Control (National Capital Poison Center, US), 'Pennyroyal oil: A potentially toxic folk remedy', https://www.poison.org/articles/pennyroyal-oil, retrieved 04/11/2026",
+      "Wikipedia, 'Mentha pulegium' (CC BY-SA 4.0), https://en.wikipedia.org/wiki/Mentha_pulegium, retrieved 04/11/2026",
+      "Flora of New Zealand vol. IV (Webb et al. 1988, Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), genus 'Mentha L.' key, https://floraseries.landcareresearch.co.nz/taxa/ef507cd1-91c5-41f2-ae13-27d89b332ef2, retrieved 04/11/2026",
       "Shipped-entries sweep 04/11/2026: warnings — the catalogue's standard spray sentence; the Flora habitat is 'Waste places, roadsides and pastures in the vicinity of habitations' (Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), https://floraseries.landcareresearch.co.nz/taxa/4fef7123-68b7-4f1b-8e58-ae181b22ec23, retrieved 04/11/2026)."
     ],
     "summary" : {
@@ -2594,7 +2599,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Food Standards Australia New Zealand, 'Cassava and bamboo shoots', https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026"
           ],
           "text" : "You will cook the shoots fully before eating and will not eat them raw."
         }
@@ -2735,7 +2740,8 @@
       "Flora of New Zealand vol. V (Edgar & Connor 2000, Sykes), 'Pseudosasa japonica', Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA) — restated",
       "Flora of New Zealand Online, Manaaki Whenua – Landcare Research (CC BY 3.0 NZ) — abbreviations spelled out",
       "Useful Temperate Plants, 'Pseudosasa japonica' (CC BY-NC-SA 3.0)",
-      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots' (consumer page, page last updated 2 October 2025), https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026 — restated"
+      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots' (consumer page, page last updated 2 October 2025), https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026 — restated",
+      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots', https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -7663,7 +7669,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Food Standards Australia New Zealand, 'Cassava and bamboo shoots', https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026"
           ],
           "text" : "The shoots will be fully cooked before you eat them."
         }
@@ -7672,7 +7678,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Food Standards Australia New Zealand, 'Cassava and bamboo shoots', https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026"
           ],
           "text" : "You will not eat the shoots raw, as fresh bamboo shoots contain cyanogenic glycosides, which can break down to release hydrogen cyanide."
         }
@@ -7817,7 +7823,8 @@
       "Auckland Council, 'Bamboo species' pest page (facts restated)",
       "Flora of New Zealand Online, Manaaki Whenua – Landcare Research (CC BY 3.0 NZ) — units converted to metric — abbreviations spelled out",
       "Useful Temperate Plants (Ken Fern, CC BY-NC-SA 3.0), 'Phyllostachys nigra'",
-      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots' (consumer page, page last updated 2 October 2025), https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026 — restated"
+      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots' (consumer page, page last updated 2 October 2025), https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026 — restated",
+      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots', https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -9558,7 +9565,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
           ],
           "text" : "You are sure the tree fern is mamaku."
         }
@@ -9718,7 +9725,8 @@
       "Te Papa Collections Online, Leon Perrie, 'mamaku' topic (citing Crowe 2004, A Field Guide to the Native Edible Plants of New Zealand), https://collections.tepapa.govt.nz/topic/2989, retrieved 15/11/2026",
       "Auckland Zoo, 'Unearthing the rich past of New Zealand's black tree fern' (28/06/2018), https://www.aucklandzoo.co.nz/news/unearthing-the-rich-past-of-new-zealands-black-tree-fern, retrieved 15/11/2026",
       "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Cyathea medullaris. Mamaku.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/e533344b-b4c7-49a0-a8c0-2e25857b1054, retrieved 15/11/2026 (Makereti 1938: slices cooked for a long time in the hāngī, threaded on flax and sun-dried; Taylor 1855 'slightly sweet'; Best 1942: 'steaming' more accurate than 'baked'; Karetai to Beattie: about two days in the umu)",
-      "NZPCN, 'Sphaeropteris medullaris' — regional conservation statuses: Otago 2025 Regionally Threatened – Regionally Critical (Jarvie et al. 2025). https://www.nzpcn.org.nz/flora/species/sphaeropteris-medullaris/"
+      "NZPCN, 'Sphaeropteris medullaris' — regional conservation statuses: Otago 2025 Regionally Threatened – Regionally Critical (Jarvie et al. 2025). https://www.nzpcn.org.nz/flora/species/sphaeropteris-medullaris/",
+      "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -10913,7 +10921,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Recreating the Country (Victoria, Australia), 'Blackwood, Acacia melanoxylon' (blog), https://www.recreatingthecountry.com.au/blog/blackwood-connecting-with-nature-one-plant-at-a-time-going-wild-in-isolation, retrieved 29/11/2026 — restated; the bark's pain-easing use is not written"
           ],
           "text" : "You wear leather gloves and a dust mask when rubbing the arils off the seeds, which raises a fine dust that is very irritating to the lungs."
         }
@@ -14521,7 +14529,10 @@
         "lookalike" : "tree-privet",
         "text" : {
           "sources" : [
-
+            "Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Syzygium australe' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 06/11/2026, https://floraseries.landcareresearch.co.nz/taxa/40080c82-9196-4a54-a992-0ab6a4dd0412",
+            "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Brush cherry, Syzygium australe' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/syzaus/",
+            "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Tree privet, Ligustrum lucidum' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/ligluc/",
+            "Sykes, W.R. 2002, 'Plants in New Zealand Poisonous to Children' (Landcare Research; National Poisons Centre pamphlet), section 4 'Common non-poisonous berried plants', retrieved 06/11/2026, https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/003fe3fc44/0011_Plants_in_New_Zealand_Poisonous_To_Children.pdf"
           ],
           "text" : "The fruit is crimson to crimson-purple and glossy, not bluish or purplish black with a powdery bloom."
         }
@@ -14531,7 +14542,11 @@
         "lookalike" : "tree-privet",
         "text" : {
           "sources" : [
-
+            "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Brush cherry, Syzygium australe' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/syzaus/",
+            "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Tree privet, Ligustrum lucidum' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/ligluc/",
+            "Sykes, W.R. 2002, 'Plants in New Zealand Poisonous to Children' (Landcare Research; National Poisons Centre pamphlet), section 4 'Common non-poisonous berried plants', retrieved 06/11/2026, https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/003fe3fc44/0011_Plants_in_New_Zealand_Poisonous_To_Children.pdf",
+            "Flora of New Zealand Online, 'Syzygium australe' factsheet (Description from Webb et al. 1988, Flora of New Zealand vol. IV), Manaaki Whenua – Landcare Research, CC BY 3.0 NZ, retrieved 06/11/2026, https://www.nzflora.info/factsheet/Taxon/Syzygium-australe.html — abbreviations spelled out | Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Syzygium australe' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 06/11/2026, https://floraseries.landcareresearch.co.nz/taxa/40080c82-9196-4a54-a992-0ab6a4dd0412 — notes, verbatim fragment",
+            "Weedbusters, 'Tree privet' weed information sheet (all rights reserved; facts restated), retrieved 06/11/2026, https://www.weedbusters.org.nz/all-about-weeds/weed-list/tree-privet/"
           ],
           "text" : "The new leaves are reddish."
         }
@@ -14672,7 +14687,12 @@
       "Wikipedia contributors, 'Syzygium australe', Wikipedia, The Free Encyclopedia, CC BY-SA 4.0, retrieved 06/11/2026, https://en.wikipedia.org/wiki/Syzygium_australe | Queensland Bushfood Association, 'Brush cherry Syzygium australe (Southern Form)' (21/07/2020; facts restated), retrieved 06/11/2026, https://qldbushfood.org.au/2020/07/21/brush-cherry-syzygium-australe-southern-form/ | Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Syzygium australe' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 06/11/2026, https://floraseries.landcareresearch.co.nz/taxa/40080c82-9196-4a54-a992-0ab6a4dd0412",
       "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Brush cherry, Syzygium australe' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/syzaus/ | McAlpine & Howell 2024, List of environmental weeds in New Zealand 2024 (DOC Science for Conservation 340, CC BY 4.0), Table 2, https://www.doc.govt.nz/globalassets/documents/science-and-technical/sfc340.pdf",
       "Ministry for Primary Industries, 'Myrtle rust in New Zealand'",
-      "Department of Conservation, 'Myrtle rust'"
+      "Department of Conservation, 'Myrtle rust'",
+      "Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Syzygium australe' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 06/11/2026, https://floraseries.landcareresearch.co.nz/taxa/40080c82-9196-4a54-a992-0ab6a4dd0412",
+      "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Brush cherry, Syzygium australe' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/syzaus/",
+      "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Tree privet, Ligustrum lucidum' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/ligluc/",
+      "Sykes, W.R. 2002, 'Plants in New Zealand Poisonous to Children' (Landcare Research; National Poisons Centre pamphlet), section 4 'Common non-poisonous berried plants', retrieved 06/11/2026, https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/003fe3fc44/0011_Plants_in_New_Zealand_Poisonous_To_Children.pdf",
+      "Weedbusters, 'Tree privet' weed information sheet (all rights reserved; facts restated), retrieved 06/11/2026, https://www.weedbusters.org.nz/all-about-weeds/weed-list/tree-privet/"
     ],
     "summary" : {
       "sources" : [
@@ -14906,7 +14926,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Cressey P. et al. (ESR, Cawthron Institute, NZ Food Safety), 'Evaluation of food safety risks associated with seaweed and seaweed products', New Zealand Food Safety Technical Paper 2023/01 (February 2023), https://www.mpi.govt.nz/dmsdocument/55825-Evaluation-of-food-safety-risks-associated-with-seaweed-and-seaweed-products, retrieved 09/11/2026"
           ],
           "text" : "You are collecting from clean coast, away from wastewater outfalls, sewage discharges and farm run-off."
         }
@@ -14926,7 +14946,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Cressey P. et al. (ESR, Cawthron Institute, NZ Food Safety), 'Evaluation of food safety risks associated with seaweed and seaweed products', New Zealand Food Safety Technical Paper 2023/01 (February 2023), https://www.mpi.govt.nz/dmsdocument/55825-Evaluation-of-food-safety-risks-associated-with-seaweed-and-seaweed-products, retrieved 09/11/2026"
           ],
           "text" : "The water is not contaminated with human sewage, which can carry norovirus."
         }
@@ -15087,6 +15107,7 @@
       "Ngāi Tahu Claims Settlement Act 1998, s 306 (legislation.govt.nz, https://www.legislation.govt.nz/act/public/1998/0097/latest/whole.html), retrieved 04/11/2026",
       "Fisheries (Amateur Fishing) Regulations 2013 (legislation.govt.nz, https://www.legislation.govt.nz/regulation/public/2013/0482/latest/whole.html), retrieved 09/11/2026, reg. 91(1): 'A person must not take fish, aquatic life, or seaweed from Pukerua Bay except by hand-held line'",
       "Brown seaweeds standards round 09/11/2026: warnings' sources. Sea-safety warning restated from rock-fishing advice, the closest NZ source found; no NZ source written for seaweed gathering was found: Department of Conservation, 'Fishing safety in New Zealand: Know before you go', https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/fishing-safety-in-new-zealand, retrieved 09/11/2026; Water Safety New Zealand, 'How to stay safe while fishing' (rock fishing), https://watersafetynz.org/resources/rock-fishing, retrieved 09/11/2026 — written for rock fishing, not seaweed gathering: 'Watch the sea for at least ten minutes before going onto the rocks. Never turn your back on the sea.'; 'Never fish alone'; 'Never fish from wet rocks where waves and spray have obviously been sweeping over them.' Exposure: NIWA ('low intertidal zone of exposed coasts'). 'People drown doing this' is dropped (no source). Not used: Water Safety NZ 'Rocky shores, sandy beaches and river mouths' (kaimoana lesson; lists not turning your back to the sea, but not seaweed). Holdfast warning: Fica-Rojas E. et al., 'Rapid population recovery of a foundation species from experimental small-scale harvesting', bioRxiv preprint doi:10.1101/2023.12.14.571731 (published 2025, Journal of Phycology, doi:10.1111/jpy.70048), https://www.biorxiv.org/content/10.1101/2023.12.14.571731v1.full, retrieved 09/11/2026 — study species Durvillaea in",
+      "Cressey P. et al. (ESR, Cawthron Institute, NZ Food Safety), 'Evaluation of food safety risks associated with seaweed and seaweed products', New Zealand Food Safety Technical Paper 2023/01 (February 2023), https://www.mpi.govt.nz/dmsdocument/55825-Evaluation-of-food-safety-risks-associated-with-seaweed-and-seaweed-products, retrieved 09/11/2026",
       "Brown seaweeds standards round 09/11/2026: warnings' sources. Sea-safety warning restated from rock-fishing advice, the closest NZ source found; no NZ source written for seaweed gathering was found: Department of Conservation, 'Fishing safety in New Zealand: Know before you go', https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/fishing-safety-in-new-zealand, retrieved 09/11/2026; Water Safety New Zealand, 'How to stay safe while fishing' (rock fishing), https://watersafetynz.org/resources/rock-fishing, retrieved 09/11/2026 — written for rock fishing, not seaweed gathering: 'Watch the sea for at least ten minutes before going onto the rocks. Never turn your back on the sea.'; 'Never fish alone'; 'Never fish from wet rocks where waves and spray have obviously been sweeping over them.' Exposure: NIWA ('low intertidal zone of exposed coasts'). 'People drown doing this' is dropped (no source). Not used: Water Safety NZ 'Rocky shores, sandy beaches and river mouths' (kaimoana lesson; lists not turning your back to the sea, but not seaweed). Holdfast warning: Fica-Rojas E. et al., 'Rapid population recovery of a foundation species from experimental small-scale harvesting', bioRxiv preprint doi:10.1101/2023.12.14.571731 (published 2025, Journal of Phycology, doi:10.1111/jpy.70048), https://www.biorxiv.org/content/10.1101/2023.12.14.571731v1.full, retrieved 09/11/2026 — study species Durvillaea incurvata (Chile); the frond-regrowth points rest on Westermeier et al. 1994 (Marine Ecology Progress Series 110: 187–194, not read), which the preprint cites for D. antarctica: 'Fronds cannot regrow from the holdfasts after harvesting'; 'pruning the kelp fronds near to the holdfast (instead of removing whole individuals as in our study), could reduce the ability to regenerate fronds, promote the recruitment on holdfasts that later detach from primary substrate, resulting in delayed or lack of recovery in populations of _D. antarctica_'"
     ],
     "summary" : {
@@ -16589,7 +16610,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "National Capital Poison Center (US), 'What to know about California poppy products', https://www.poison.org/articles/what-to-know-california-poppy-products-211, retrieved 17/11/2026"
           ],
           "text" : "If you take any other prescription or over-the-counter medicine, you have checked with a doctor or pharmacist before eating it."
         }
@@ -16729,6 +16750,7 @@
       "Other trees and climbers fill round 10/11/2026: warnings — Plants For A Future Known Hazards (above): 'California poppy contains multiple alkaloids, and modern research confirms that alkaloids are prominent in the leaves. It is widely used as a calming medicinal herb', 'Use only small amounts, avoid regular meal-sized consumption, and avoid use by pregnant people, children, or anyone taking sedatives or other nervous-system-active medications unless professionally advised.'",
       "Other trees and climbers fill round 10/11/2026: warnings — Plants For A Future Known Hazards (above): 'California poppy contains multiple alkaloids, and modern research confirms that alkaloids are prominent in the leaves. It is widely used as a calming medicinal herb', 'Use only small amounts, avoid regular meal-sized consumption, and avoid use by pregnant people, children, or anyone taking sedatives or other nervous-system-active medications unless professionally advised.' European Medicines Agency, EU herbal monograph on Eschscholzia californica Cham., herba (EMA/HMPC/680372/2013, 28/01/2015, https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-eschscholzia-californica-cham-herba_en.pdf, retrieved 10/11/2026): traditional herbal medicinal product 'for relief of mild symptoms of mental stress' and 'to aid sleep'; 'Safety during pregnancy and lactation has not been established. In the absence of sufficient data, the use during pregnancy and lactation is not recommended.'",
       "Other trees and climbers fill round 10/11/2026: warnings — Plants For A Future Known Hazards (above): 'California poppy contains multiple alkaloids, and modern research confirms that alkaloids are prominent in the leaves. It is widely used as a calming medicinal herb', 'Use only small amounts, avoid regular meal-sized consumption, and avoid use by pregnant people, children, or anyone taking sedatives or other nervous-system-active medications unless professionally advised.' European Medicines Agency, EU herbal monograph on Eschscholzia californica Cham., herba (EMA/HMPC/680372/2013, 28/01/2015, https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-eschscholzia-californica-cham-herba_en.pdf, retrieved 10/11/2026): traditional herbal medicinal product 'for relief of mild symptoms of mental stress' and 'to aid sleep'; 'Safety during pregnancy and lactation has not been established. In the absence of sufficient data, the use during pregnancy and lactation is not recommended.'; 'The use in children and adolescents under 18 years of age is not recommended'",
+      "National Capital Poison Center (US), 'What to know about California poppy products', https://www.poison.org/articles/what-to-know-california-poppy-products-211, retrieved 17/11/2026",
       "Other trees and climbers fill round 10/11/2026: warnings — Plants For A Future Known Hazards (above): 'California poppy contains multiple alkaloids, and modern research confirms that alkaloids are prominent in the leaves. It is widely used as a calming medicinal herb', 'Use only small amounts, avoid regular meal-sized consumption, and avoid use by pregnant people, children, or anyone taking sedatives or other nervous-system-active medications unless professionally advised.' European Medicines Agency, EU herbal monograph on Eschscholzia californica Cham., herba (EMA/HMPC/680372/2013, 28/01/2015, https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-eschscholzia-californica-cham-herba_en.pdf, retrieved 10/11/2026): traditional herbal medicinal product 'for relief of mild symptoms of mental stress' and 'to aid sleep'; 'Safety during pregnancy and lactation has not been established. In the absence of sufficient data, the use during pregnancy and lactation is not recommended.'; 'The use in children and adolescents under 18 years of age is not recommended'; 'May impair ability to drive and use machines.'"
     ],
     "summary" : {
@@ -17827,7 +17849,10 @@
         "lookalike" : "apple-of-peru",
         "text" : {
           "sources" : [
-
+            "Sykes, W.R. 2002: Plants in New Zealand Poisonous to Children (Landcare Research; National Poisons Centre distribution), section '1. Internal Poisons – poisonous if eaten', https://www.rnzih.org.nz/pages/Poisonous_plants_nz.pdf",
+            "Wild Flower Finder (UK), 'Apple-of-Peru' (all rights reserved, restated), https://wildflowerfinder.org.uk/Flowers/A/AppleofPeru/AppleofPeru.htm, retrieved 13/11/2026",
+            "Michigan State University, MISIN Learn, 'Apple of Peru (Nicandra physalodes)' (all rights reserved, restated), https://learn.misin.msu.edu/webapp/facts/detail/?project=misin&id=377&cname=Apple+of+Peru, retrieved 13/11/2026",
+            "Flora of New Zealand Series vol. IV (Webb, Sykes & Garnock-Jones 1988), Manaaki Whenua – Landcare Research (CC BY-NC-SA), https://floraseries.landcareresearch.co.nz/taxa/03e83fac-d694-4a8d-97f7-f3396ed9d86e — abbreviations spelled out"
           ],
           "text" : "The plant is densely hairy, with a hairy calyx, not almost hairless."
         }
@@ -18012,6 +18037,10 @@
       "Ngā Rauropi Whakaoranga, 'Physalis peruviana. Cape gooseberry.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/d0a388d9-40c3-40bd-b999-4c79929ddadd (retrieved 13/11/2026); Flora of New Zealand Series vol. IV 'Physalis peruviana'; Sykes, Plants in New Zealand Poisonous to Children (2002); Plants For A Future, 'Physalis peruviana', https://pfaf.org/user/Plant.aspx?LatinName=Physalis+peruviana (retrieved 13/11/2026); Kings Plant Barn, 'Cape Gooseberry Jam', https://www.kings.co.nz/advice-and-articles/cape-gooseberry-jam (retrieved 13/11/2026)",
       "Plants For A Future, 'Physalis peruviana', https://pfaf.org/user/Plant.aspx?LatinName=Physalis+peruviana (retrieved 13/11/2026); Kings Plant Barn, 'Cape Gooseberry Jam' (https://www.kings.co.nz/advice-and-articles/cape-gooseberry-jam); Sids Sauce, 'Cape Gooseberry Chutney' (https://sidssauce.co.nz/products/cape-gooseberry-chutney); Hawke's Bay Today, 'Berries thrive in Aunty's Garden', NZ Herald, 23/04/2023 (Cape Gooseberry Crumble); Kōanga, 'Cape Gooseberry' (https://koanga.org.nz/gardens/all-vegetables/cape-gooseberry/) — all retrieved 13/11/2026, restated",
       "Piwakawaka Valley, '5 Delicious Ground Cherry Recipes (Cape Gooseberry)', https://piwakawakavalley.co.nz/5-delicious-ground-cherry-recipes-cape-gooseberry/; This Healthy Table, 'Goldenberry Burrata Salad', https://thishealthytable.com/blog/goldenberry-burrata-salad/; Vikalinka, 'Chile Verde with Physalis and Padron Peppers', https://vikalinka.com/chile-verde-with-physalis-and-padron-peppers/ — retrieved 13/11/2026, restated",
+      "Sykes, W.R. 2002: Plants in New Zealand Poisonous to Children (Landcare Research; National Poisons Centre distribution), section '1. Internal Poisons – poisonous if eaten', https://www.rnzih.org.nz/pages/Poisonous_plants_nz.pdf",
+      "Wild Flower Finder (UK), 'Apple-of-Peru' (all rights reserved, restated), https://wildflowerfinder.org.uk/Flowers/A/AppleofPeru/AppleofPeru.htm, retrieved 13/11/2026",
+      "Michigan State University, MISIN Learn, 'Apple of Peru (Nicandra physalodes)' (all rights reserved, restated), https://learn.misin.msu.edu/webapp/facts/detail/?project=misin&id=377&cname=Apple+of+Peru, retrieved 13/11/2026",
+      "Flora of New Zealand Series vol. IV (Webb, Sykes & Garnock-Jones 1988), Manaaki Whenua – Landcare Research (CC BY-NC-SA), https://floraseries.landcareresearch.co.nz/taxa/03e83fac-d694-4a8d-97f7-f3396ed9d86e — abbreviations spelled out",
       "Nightshades fill round 13/11/2026: warning added (unripe fruit, leaves, stems, flowers): Wikipedia 'Physalis peruviana' ('Unripe raw fruits, flowers, leaves, and stems of the plant contain solanine and solanidine alkaloids that may cause poisoning if ingested by humans'); PFAF 'All parts of the plant, except the fruit, are poisonous'; Plant Pono (Hawai'i-Pacific weed risk assessment) 'Foliage and green fruits toxic to people'; the NC State Extension Physalis (genus) page says the same for the genus ('All parts are toxic except the ripe fruits') — three independent species-level sources plus one genus-level, retrieved 13/11/2026.",
       "Nightshades fill round 13/11/2026: warning added (husk): PFAF 'This calyx is toxic and should not be eaten'; Wikipedia 'The calyx is inedible' (retrieved 13/11/2026). Wording kept to 'do not eat' because the two sources differ on 'toxic' vs 'inedible'."
     ],
@@ -19065,7 +19094,7 @@
         "lookalike" : "soap-aloe",
         "text" : {
           "sources" : [
-
+            "Healy, A.J.; Edgar, E. 1980: Flora of New Zealand vol. III, 'Agave americana L.' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 27/11/2026, https://floraseries.landcareresearch.co.nz/taxa/4824cf06-2791-494c-b0de-5bd7859d2fb4"
           ],
           "text" : "The mature leaves are over 30 cm long, or the flower stalk is taller than 1 m, which means it is not soap aloe."
         }
@@ -19092,7 +19121,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Green Deane, Eat The Weeds, 'Agave, Century Plant' (31/08/2011), https://www.eattheweeds.com/century-plant/, retrieved 28/11/2026 — restated"
           ],
           "text" : "You will wear eye protection when cutting it, and you will not cut it with a chainsaw."
         }
@@ -19110,7 +19139,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Green Deane, Eat The Weeds, 'Agave, Century Plant' (31/08/2011), https://www.eattheweeds.com/century-plant/, retrieved 28/11/2026 — restated"
           ],
           "text" : "You have the plain grey-green wild form, not a striped or variegated garden cultivar, which have no food record."
         }
@@ -20871,7 +20900,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Stellaria media', https://pfaf.org/user/Plant.aspx?LatinName=Stellaria+media, retrieved 04/11/2026"
           ],
           "text" : "You do not eat large quantities, as the leaves contain saponins and paralysis has been reported from eating too much."
         }
@@ -21097,7 +21126,8 @@
       "Tanya Anderson, Lovely Greens, '7 Ways to Make Infused Oil for Skin, Salves, and Soap' (03/12/2024), https://lovelygreens.com/herb-infused-oil-for-skincare-salves/, retrieved 02/12/2026 — general fresh-material settling step and botulism note; restated",
       "Lookalike card to Petty spurge — https://www.nzflora.info/factsheet/Taxon/Euphorbia-peplus.html [saved pages/b4-flora-Euphorbia-peplus.txt] — 'Glabrous, erect or spreading annual'; 'Lvs alternate'. | Flora of New Zealand Online, Manaaki Whenua (CC BY 3.0 NZ), 'Euphorbia' (Webb et al. 1988 / Edgar & Connor 2000 text) — https://www.nzflora.info/factsheet/Taxon/Euphorbia.html [saved pages/b4-flora-Euphorbia.txt] — 'with milky sap'; 'Fls lacking a perianth, grouped in cyathia consisting of a cup-shaped involucre with usually 4–5 petal-like glands'. | Wikipedia, 'Euphorbia peplus' (CC BY-SA 4.0) [saved pages/b4-wiki-Euphorbia_peplus.txt] — 'typically grows in cultivated arable land, gardens and other disturbed land'; 'smooth hairless stems'; sap 'toxic to rapidly replicating human tissue'. | Basak SK et al. (2009) 'Keratouveitis caused by Euphorbia plant sap', Indian Journal of Ophthalmology 57(4):311–313 — https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712704/ [saved pages/b4-pmc-keratouveitis.txt] — 'The milky sap or latex of Euphorbia plant is highly toxic and an irritant to the skin and eye'; 'may cause intense inflammation of the skin and the eye'. | Eke T (1994) 'Acute kerato-uveitis associated with topical self-administration of the sap of the Petty Spurge (Euphorbia peplus)', Eye 8(6):694–696 — cited by title only (in the reference list of McVeigh et al. 2017, Eye, https://www.nature.com/articles/eye2017204, saved pages/b4-eye2017.txt); full text not read. | Flora of New Zealand Online, Manaaki Whenua (CC BY 3.0 NZ), 'Stellaria media' (Webb et al. 1988 / Edgar & Connor 2000 text) — https://www.nzflora.info/factsheet/Taxon/Stellaria-media.html [saved pages/flora-Stellaria-media.txt] — 'Stems weak, ascending, terete ... with 1 line of hairs'. (My own fetch of this page returned a server error; the copy saved by a sibling batch was read.) | Flora of New Zealand Online, Manaaki Whenua (CC BY 3.0 NZ), 'Stellaria' (Webb et al. 1988 / Edgar & Connor 2000 text) — https://www.nzflora.info/factsheet/Taxon/Stellaria.html [saved pages/b4-flora-Stellaria.txt] — 'Lvs opposite'; 'Petals white, divided almost to base, rarely 0'; NZ taxa include Stellaria apetala. | Wikipedia, 'Stellaria media' (CC BY-SA 4.0) [saved pages/b4-wiki-Stellaria_media.txt] — 'a line (very occasionally 2 lines) of hairs running straight down its length, alternating sides at the nodes'; leaves 'opposite'; '5 bifid white petals'; 'a weed of waste ground, farmland and gardens'; 'sometimes grown as a salad crop'. No mention of sap. Risk 'toxic' kept: 'The plant's sap is toxic to rapidly replicating human tissue' — b4-wiki-Euphorbia_peplus.txt; 'The milky sap or latex of Euphorbia plant is highly toxic' — b4-pmc-keratouveitis.txt (genus level). Ingestion toxicity is not described in any page read; NZ poisonous-plant texts (Connor 1977, Stewart 1971) are only in Flora's bibliography. The cited 'pages/flora-Stellaria-media.txt' is a server-error JSON page, NOT a Flora text; the quoted text is in b5-flora-Stellaria-media.txt, which I used instead.",
       "Lookalike card to Scarlet pimpernel — CC BY 3.0 NZ), https://www.nzflora.info/factsheet/Taxon/Stellaria-media.html | Flora of New Zealand Online, 'Stellaria' (Webb et al. 1988 / Edgar & Connor 2000 / Allan 1961 text; CC BY 3.0 NZ), https://www.nzflora.info/factsheet/Taxon/Stellaria.html | Flora of New Zealand Online, 'Lysimachia arvensis' (Webb et al. 1988 / Edgar & Connor 2000 / Allan 1961 text; CC BY 3.0 NZ), https://www.nzflora.info/factsheet/Taxon/Lysimachia-arvensis.html (as Anagallis arvensis) | PlantNET, NSW Flora Online, 'Lysimachia arvensis', https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Lysimachia~arvensis — stems 'glabrous, angular with 4 prominent longitudinal keels'; corolla 'red, pink, orange or blue' (saved pages/b5-plantnet-Lysimachia-arvensis.txt) | Wikipedia, 'Lysimachia arvensis' (CC BY-SA 4.0), https://en.wikipedia.org/wiki/Lysimachia_arvensis — 'weak sprawling stems with square cross-section'; toxic to livestock, saponins, human nausea from experimental doses, dermatitis (supports toxic risk; last-resort source) | Flora of NZ Lysimachia arvensis bibliography lists Connor 1977, The Poisonous Plants in New Zealand (not read) At that sweep the toxic risk rested on Wikipedia only (Connor 1977, listed by Flora, not read) and the square-stem character on Australian PlantNET and Wikipedia, not Flora of New Zealand; Massey University's 'Scarlet pimpernel' page later gave the square, hairless stem too (see the blue pimpernel cards line). Risk 'toxic' (the catalogue risk) checked.",
-      "Blue pimpernel cards (30/10/2026): bird's-eye speedwell — Massey 'Scarlet pimpernel' (https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/our-research/themes-and-research-strengths/plant-science-research/new-zealand-weeds-database/scarlet-pimpernel/, retrieved 30/10/2026) calls the species 'similar in size and growth habit to … scrambling speedwell' and notes 'a variant of the species which has blue flowers'; chickweed — the same page names chickweed as similar ('white flowers, round stems and a single line of hairs'). Pimpernel characters: Flora of New Zealand vol. IV (Webb et al. 1988) 'Anagallis' (glabrous, leaves entire, corolla deeply 5-lobed), 'Anagallis arvensis' (leaves sessile, (2)–5–25 mm, black glands beneath, pedicels (0.5)–1–2 cm, corolla (2)–6–15 mm diameter) and 'var. coerulea' ('Corolla blue; margin distinctly crenulate', grows with var. arvensis in the same habitats — 'cultivated land, waste places and most other open disturbed sites'); square hairless stem — Massey. Speedwell characters as on the scarlet pimpernel card (Flora of New Zealand Online, Garnock-Jones 2023; Massey). Chickweed characters as on the chickweed ↔ scarlet pimpernel card (Flora of New Zealand Online 'Stellaria media'); chickweed edible parts from its own entry."
+      "Blue pimpernel cards (30/10/2026): bird's-eye speedwell — Massey 'Scarlet pimpernel' (https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/our-research/themes-and-research-strengths/plant-science-research/new-zealand-weeds-database/scarlet-pimpernel/, retrieved 30/10/2026) calls the species 'similar in size and growth habit to … scrambling speedwell' and notes 'a variant of the species which has blue flowers'; chickweed — the same page names chickweed as similar ('white flowers, round stems and a single line of hairs'). Pimpernel characters: Flora of New Zealand vol. IV (Webb et al. 1988) 'Anagallis' (glabrous, leaves entire, corolla deeply 5-lobed), 'Anagallis arvensis' (leaves sessile, (2)–5–25 mm, black glands beneath, pedicels (0.5)–1–2 cm, corolla (2)–6–15 mm diameter) and 'var. coerulea' ('Corolla blue; margin distinctly crenulate', grows with var. arvensis in the same habitats — 'cultivated land, waste places and most other open disturbed sites'); square hairless stem — Massey. Speedwell characters as on the scarlet pimpernel card (Flora of New Zealand Online, Garnock-Jones 2023; Massey). Chickweed characters as on the chickweed ↔ scarlet pimpernel card (Flora of New Zealand Online 'Stellaria media'); chickweed edible parts from its own entry.",
+      "Plants For A Future, 'Stellaria media', https://pfaf.org/user/Plant.aspx?LatinName=Stellaria+media, retrieved 04/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -21488,7 +21518,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Anna-Marie Barnes, 'Your Backyard Fruit Bowl – The Humble Choko', New Zealand Tree Crops Association, https://treecrops.org.nz/your-backyard-fruit-bowl-the-humble-choko/, retrieved 10/11/2026",
+            "Jensen, L.P. & Lai, A.R. 1986, 'Chayote (Sechium edule) causing hypokalemia in pregnancy', American Journal of Obstetrics and Gynecology 155(5): 1048–1049, doi:10.1016/0002-9378(86)90344-3, https://pubmed.ncbi.nlm.nih.gov/3777045/, retrieved 10/11/2026"
           ],
           "text" : "You do not eat large amounts of choko, a strong diuretic: eating it in large amounts has caused severe low blood potassium in a pregnant woman."
         }
@@ -21716,7 +21747,9 @@
       "May Lotito, 'Crafting with plant residues', Permies plant fibers forum (thread with photos dated November–December 2023), https://permies.com/t/234589/Crafting-plant-residues, retrieved 01/12/2026 — restated; chayote (Sechium edule) named",
       "Plants For A Future, 'Sechium edule' (Other Uses), https://pfaf.org/user/Plant.aspx?LatinName=Sechium+edule, retrieved 27/11/2026 — one source with Useful Temperate Plants",
       "Ruth Woods, Craft School Oz, 'Natural Basket Weaving: Collecting Vines and Basket Making' (25/03/2024), https://www.craftschooloz.com/post/natural-basket-weaving-vines-and-creeper-for-basket-making, retrieved 01/12/2026 — restated; vines generally, choko not named",
-      "Other trees and climbers fill round 10/11/2026: warnings — sap: National Center for Home Food Preservation (above): 'Caution: It is advisable to use gloves when peeling and handling chayote, to prevent contact with the sap that oozes out that may cause skin irritation.' Moth plant: Weedbusters 'Moth plant' (https://www.weedbusters.org.nz/all-about-weeds/weed-list/moth-plant/, retrieved 10/11/2026): other names include 'wild choko vine'; 'twining flexible stems'; leaves 'greyish-downy underneath, and opposite on the stems'; 'distinctive thick, leathery, pear-shaped choko-like pods (10 x 7 cm) containing kapok-like pulp', 'many black, thistledown-like seeds'; 'Choko fruit is similar but leaves are more grape-like.'; 'Poisonous'. Flora of New Zealand vol. IV 'Araujia sericifera' (https://floraseries.landcareresearch.co.nz/taxa/5683e518-6d91-4980-bed7-b64b5b8795d0, retrieved 10/11/2026): 'Vigorous liane with twining puberulent stems', lamina 'glaucous-white tomentulose beneath', follicle 'thick and leathery', seeds with 'silken apical tuft 3-5 cm long'; naturalised 'occasional throughout, especially in the Auckland area and coastal Bay of Plenty' — the same districts as wild choko. Tim Entwisle, Talking Plants: 'not to be confused with, the False Choko or Moth Vine, Araujia sericifera', 'The true choko fruit ... is firm and light green, with a single seed; the moth vine fruit soft and furry, with many seeds.' Wikipedia 'Chayote': 'tendrils on the stem', 'a single, large, flattened stone'."
+      "Other trees and climbers fill round 10/11/2026: warnings — sap: National Center for Home Food Preservation (above): 'Caution: It is advisable to use gloves when peeling and handling chayote, to prevent contact with the sap that oozes out that may cause skin irritation.' Moth plant: Weedbusters 'Moth plant' (https://www.weedbusters.org.nz/all-about-weeds/weed-list/moth-plant/, retrieved 10/11/2026): other names include 'wild choko vine'; 'twining flexible stems'; leaves 'greyish-downy underneath, and opposite on the stems'; 'distinctive thick, leathery, pear-shaped choko-like pods (10 x 7 cm) containing kapok-like pulp', 'many black, thistledown-like seeds'; 'Choko fruit is similar but leaves are more grape-like.'; 'Poisonous'. Flora of New Zealand vol. IV 'Araujia sericifera' (https://floraseries.landcareresearch.co.nz/taxa/5683e518-6d91-4980-bed7-b64b5b8795d0, retrieved 10/11/2026): 'Vigorous liane with twining puberulent stems', lamina 'glaucous-white tomentulose beneath', follicle 'thick and leathery', seeds with 'silken apical tuft 3-5 cm long'; naturalised 'occasional throughout, especially in the Auckland area and coastal Bay of Plenty' — the same districts as wild choko. Tim Entwisle, Talking Plants: 'not to be confused with, the False Choko or Moth Vine, Araujia sericifera', 'The true choko fruit ... is firm and light green, with a single seed; the moth vine fruit soft and furry, with many seeds.' Wikipedia 'Chayote': 'tendrils on the stem', 'a single, large, flattened stone'.",
+      "Anna-Marie Barnes, 'Your Backyard Fruit Bowl – The Humble Choko', New Zealand Tree Crops Association, https://treecrops.org.nz/your-backyard-fruit-bowl-the-humble-choko/, retrieved 10/11/2026",
+      "Jensen, L.P. & Lai, A.R. 1986, 'Chayote (Sechium edule) causing hypokalemia in pregnancy', American Journal of Obstetrics and Gynecology 155(5): 1048–1049, doi:10.1016/0002-9378(86)90344-3, https://pubmed.ncbi.nlm.nih.gov/3777045/, retrieved 10/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -24181,7 +24214,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Malva sylvestris' (Known Hazards; PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Malva+sylvestris, retrieved 18/11/2026"
           ],
           "text" : "The plant has not grown on nitrogen rich soils, particularly ones cultivated inorganically, where it tends to concentrate high levels of nitrates in its leaves."
         }
@@ -24483,7 +24516,8 @@
       "Plants For A Future, 'Malva sylvestris' (Other Uses: a tincture of the flowers as a test for alkalis), https://pfaf.org/user/Plant.aspx?LatinName=Malva+sylvestris, retrieved 26/11/2026 — restated",
       "Annmarie Gianni, 'Malva for Skin: The Gentle, Soothing, and Softening Flower' (updated 21/03/2022), https://www.annmariegianni.com/malva-for-skin-the-gentle-soothing-and-softening-flower/, retrieved 26/11/2026 — restated",
       "Skintique, 'Malva Sylvestris Extract' ingredient glossary (updated 18/08/2026), https://skintique.co.uk/community/academy/ingredients/glossary/malva-sylvestris-extract, retrieved 26/11/2026 — restated",
-      "Felicity Joy, Wild Botanica, 'Mallow' (14/09/2026), https://www.wildbotanica.co.nz/blogs/articles/mallow-1, retrieved 26/11/2026 — restated (the genus line 'used externally for soothing dry … skin')"
+      "Felicity Joy, Wild Botanica, 'Mallow' (14/09/2026), https://www.wildbotanica.co.nz/blogs/articles/mallow-1, retrieved 26/11/2026 — restated (the genus line 'used externally for soothing dry … skin')",
+      "Plants For A Future, 'Malva sylvestris' (Known Hazards; PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Malva+sylvestris, retrieved 18/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -26034,7 +26068,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "New Zealand Food Safety, 'Contaminants in Animal Feed', NZFS Technical Paper 2020/21, https://www.mpi.govt.nz/dmsdocument/41142/direct, retrieved 11/11/2026",
+            "Tuazon-Nartea & Savage 2013, 'Investigation of Oxalate Levels in Sorrel Plant Parts and Sorrel-Based Products', Food and Nutrition Sciences 4: 838–843, https://doi.org/10.4236/fns.2013.48109, retrieved 11/11/2026"
           ],
           "text" : "You eat raw leaves only occasionally or in small amounts."
         }
@@ -26043,7 +26078,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Rumex acetosa' (Other Uses), https://pfaf.org/user/Plant.aspx?LatinName=Rumex+acetosa, retrieved 26/11/2026 — restated"
           ],
           "text" : "If you are prone to rheumatism, arthritis, gout, kidney or bladder stones, or hyperacidity, you take particular care."
         }
@@ -26272,7 +26307,9 @@
       "Diego Bonetto, 'How to identify and use yellow dock and its close relatives' (03/06/2020), https://www.diegobonetto.com/blog/how-to-identify-and-use-yellow-dock-and-its-close-relatives, retrieved 26/11/2026 — restated",
       "The Foraging Course Company, 'Common sorrel (Rumex acetosa)' (09/01/2025), https://www.foragingcoursecompany.co.uk/post/foraging-guide-common-sorrel, retrieved 26/11/2026 — restated",
       "Abigail Booth, The Wild Dyer, extract 'Shades of summer and a note on foraging' (Octopus Books, 07/05/2020), https://www.octopusbooks.co.uk/make-create-blog/2020/05/07/shades-of-summer-and-foraging/, retrieved 26/11/2026 — restated",
-      "Lookalike card common sorrel <-> Italian arum added 11/11/2026 (Pinks round 11/11/2026 (lookalike draft)). Confusion named in Wikipedia contributors, 'Arum maculatum' (CC BY-SA 4.0), retrieved 11/11/2026, https://en.wikipedia.org/wiki/Arum_maculatum — 'The leaves, which are toxic, can be mistaken for edible sorrel' and Wild Food UK, 'Lords and Ladies' (all rights reserved; facts restated), retrieved 11/11/2026, https://www.wildfooduk.com/wild-plants/lords-and-ladies/ — 'Arum italicum, pictured, is almost identical but has green and white variagated leaves. Can be confused with Common Sorrel' — both for lords-and-ladies (Arum maculatum), which Wild Food UK calls 'almost identical' to Italian arum, the only Arum wild in New Zealand (Flora vol. III 'Adventive sp. 1'). Tests from Flora of New Zealand Online, 'Arum italicum' factsheet (Manaaki Whenua – Landcare Research, CC BY 3.0 NZ), retrieved 11/11/2026, https://www.nzflora.info/factsheet/Taxon/Arum-italicum.html and Healy, A.J.; Edgar, E. 1980: Flora of New Zealand vol. III, 'Arum italicum' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 11/11/2026, https://floraseries.landcareresearch.co.nz/taxa/07004325-c5c2-4560-8b70-269598803fb7 (laminae 'hastate, to 30 cm long, dark green with lighter yellow-green midrib and main veins', 'petioles 20–40 cm long, lower half membranous, sheathing, purple-tinged', 'Juvenile leaves are lanceolate', 'Tuber c. 4 cm diam., producing small tubers'"
+      "Lookalike card common sorrel <-> Italian arum added 11/11/2026 (Pinks round 11/11/2026 (lookalike draft)). Confusion named in Wikipedia contributors, 'Arum maculatum' (CC BY-SA 4.0), retrieved 11/11/2026, https://en.wikipedia.org/wiki/Arum_maculatum — 'The leaves, which are toxic, can be mistaken for edible sorrel' and Wild Food UK, 'Lords and Ladies' (all rights reserved; facts restated), retrieved 11/11/2026, https://www.wildfooduk.com/wild-plants/lords-and-ladies/ — 'Arum italicum, pictured, is almost identical but has green and white variagated leaves. Can be confused with Common Sorrel' — both for lords-and-ladies (Arum maculatum), which Wild Food UK calls 'almost identical' to Italian arum, the only Arum wild in New Zealand (Flora vol. III 'Adventive sp. 1'). Tests from Flora of New Zealand Online, 'Arum italicum' factsheet (Manaaki Whenua – Landcare Research, CC BY 3.0 NZ), retrieved 11/11/2026, https://www.nzflora.info/factsheet/Taxon/Arum-italicum.html and Healy, A.J.; Edgar, E. 1980: Flora of New Zealand vol. III, 'Arum italicum' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 11/11/2026, https://floraseries.landcareresearch.co.nz/taxa/07004325-c5c2-4560-8b70-269598803fb7 (laminae 'hastate, to 30 cm long, dark green with lighter yellow-green midrib and main veins', 'petioles 20–40 cm long, lower half membranous, sheathing, purple-tinged', 'Juvenile leaves are lanceolate', 'Tuber c. 4 cm diam., producing small tubers'",
+      "New Zealand Food Safety, 'Contaminants in Animal Feed', NZFS Technical Paper 2020/21, https://www.mpi.govt.nz/dmsdocument/41142/direct, retrieved 11/11/2026",
+      "Tuazon-Nartea & Savage 2013, 'Investigation of Oxalate Levels in Sorrel Plant Parts and Sorrel-Based Products', Food and Nutrition Sciences 4: 838–843, https://doi.org/10.4236/fns.2013.48109, retrieved 11/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -30964,7 +31001,7 @@
         "lookalike" : "field-woundwort",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Stachys arvensis (L.) L.' (https://floraseries.landcareresearch.co.nz/taxa/fb823b11-8550-43c6-b141-207dc3b052b8), retrieved 31/12/2026 — abbreviations spelled out, restated"
           ],
           "text" : "The flowers are 11–15 mm long with a hooded upper lip, not small flowers 6–7 mm long with a small upper lip that is not hooded."
         }
@@ -31101,7 +31138,8 @@
       "Flora of New Zealand vol. IV (Webb et al. 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA)",
       "Flora of New Zealand vol. IV (Webb et al. 1988), Flora of New Zealand Series (Manaaki Whenua – Landcare Research, CC BY-NC-SA) — abbreviations spelled out",
       "Paul Kirtley, 'Red Dead-nettle, Lamium purpureum' (paulkirtley.co.uk, 2011, all rights reserved, restated)",
-      "Zoë Devlin, Wildflowers of Ireland, 'Cut-leaved Dead-nettle' (all rights reserved, restated)"
+      "Zoë Devlin, Wildflowers of Ireland, 'Cut-leaved Dead-nettle' (all rights reserved, restated)",
+      "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Stachys arvensis (L.) L.' (https://floraseries.landcareresearch.co.nz/taxa/fb823b11-8550-43c6-b141-207dc3b052b8), retrieved 31/12/2026 — abbreviations spelled out, restated"
     ],
     "sourcingNote" : "Text is owed; the note is in the catalogue.",
     "summary" : {
@@ -31170,7 +31208,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "U.S. National Center for Complementary and Integrative Health, 'Dandelion', https://www.nccih.nih.gov/health/dandelion"
           ],
           "text" : "If you are sensitive to related plants like ragweed, chrysanthemums, marigolds and daisies, you take care: the evidence on whether dandelion causes an allergic reaction in such people is conflicting."
         }
@@ -31465,7 +31503,8 @@
       "Homespun Seasonal Living, 'Dandelion Salve Recipe' (https://homespunseasonalliving.com/dandelion-salve/) — names Taraxacum officinale; restated, US cups converted, retrieved 02/12/2026",
       "Montana Homestead Harvest, 'How to Make Dandelion Salve' (https://montanahomesteadharvest.com/how-to-make-dandelion-salve/) — names Taraxacum officinale; restated, US cups and ounces converted, healing and antimicrobial claims left out, retrieved 02/12/2026",
       "Barbi Gardiner, The Outdoor Apothecary, 'Easy Small-Batch Dandelion Soap Recipe' (18/05/2024), https://www.outdoorapothecary.com/dandelion-soap-recipe/, retrieved 03/12/2026 — restated; oz and °F converted",
-      "Shipped-entries sweep 04/11/2026 : identification: 'No branching stem — this is the key check' is contradicted by this entry's own cards and Flora of New Zealand vol. IV (retrieved 04/11/2026): the Lactuceae key separates dandelions ('Stem hollow, leafless, bearing a solitary capitulum')"
+      "Shipped-entries sweep 04/11/2026 : identification: 'No branching stem — this is the key check' is contradicted by this entry's own cards and Flora of New Zealand vol. IV (retrieved 04/11/2026): the Lactuceae key separates dandelions ('Stem hollow, leafless, bearing a solitary capitulum')",
+      "U.S. National Center for Complementary and Integrative Health, 'Dandelion', https://www.nccih.nih.gov/health/dandelion"
     ],
     "summary" : {
       "sources" : [
@@ -32169,7 +32208,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Knox, Johanna. A Forager's Treasury: A New Zealand guide to finding and using wild plants (Allen & Unwin, 2013), 'Bamboo' (pp. 111–113), group-level, restated"
           ],
           "text" : "If you are unsure how long the species needs, you will boil halved shoots for at least two hours."
         }
@@ -33403,7 +33442,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "New Mexico State University, Guide E-217 'Prickly Pear Cactus and Fruit' (Aaron, Davies, Flores and Nummer, March 2019), https://pubs.nmsu.edu/_e/E217/, retrieved 08/11/2026"
           ],
           "text" : "Any juice or fruit you can is first acidified and processed in a boiling-water bath, or pressure processed, because prickly pear juice is a low-acid food."
         }
@@ -33576,7 +33615,8 @@
       "NZ Plant Conservation Network, 'Opuntia monacantha' (all rights reserved, restated) — spread by stem pieces and seed",
       "J. M. Jamison, backyard dyer blog (Los Angeles), 'Prickly Pear Cactus Fruit: Dye Experiment', https://www.jmjamison.com/prickly-pear-cactus-fruit-dye-experiment/, retrieved 01/12/2026 — restated; species not named; 1 lb taken as about 450 g, 1 oz as about 28 g; the gloves from a reader's comment on the page",
       "Heritage Dye Plants blog, 'Dyeing with Prickly Pear' (27/04/2019 per page), https://heritagedyeplants.home.blog/2019/04/26/dyeing-with-prickly-pear/, retrieved 02/12/2026 — restated; Opuntia fruit in general, species not named; colours from one dyer's test, hedged",
-      "Small Things (Ginny Sheller), 'Prickly Pear {Yarn}' (November 2015 per URL), https://gsheller.com/2015/11/prickly-pear-yarn.html, retrieved 02/12/2026 — restated; species not named; mordant and colour not stated in the text, so none taken; reached from Brenda Griffith's 'Prickly Pear PINK'"
+      "Small Things (Ginny Sheller), 'Prickly Pear {Yarn}' (November 2015 per URL), https://gsheller.com/2015/11/prickly-pear-yarn.html, retrieved 02/12/2026 — restated; species not named; mordant and colour not stated in the text, so none taken; reached from Brenda Griffith's 'Prickly Pear PINK'",
+      "New Mexico State University, Guide E-217 'Prickly Pear Cactus and Fruit' (Aaron, Davies, Flores and Nummer, March 2019), https://pubs.nmsu.edu/_e/E217/, retrieved 08/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -34070,7 +34110,10 @@
         "lookalike" : "turutu",
         "text" : {
           "sources" : [
-
+            "Department of Conservation, 'Cabbage tree/tī kōuka', https://www.doc.govt.nz/nature/native-plants/cabbage-tree-ti-kouka/, retrieved 10/11/2026",
+            "NZ Plant Conservation Network, 'Cordyline pumilio' fact sheet (de Lange; all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/cordyline-pumilio/, retrieved 10/11/2026",
+            "Moore & Edgar 1970, Flora of New Zealand vol. II, 'Cordyline pumilio Hook.f.', https://floraseries.landcareresearch.co.nz/taxa/5c8f2fdb-ee89-4235-9c72-cf46bce046ed, CC BY-NC-SA 4.0, retrieved 10/11/2026",
+            "Moore & Edgar 1970, Flora of New Zealand vol. II, 'Cordyline' genus, https://floraseries.landcareresearch.co.nz/taxa/a621a41f-eb83-4b86-9b56-9dcd660b0ebf, CC BY-NC-SA 4.0, retrieved 10/11/2026"
           ],
           "text" : "The flowers are small and widely spaced on very short stalks, not nodding on thread-like stalks 1.5–4 cm long."
         }
@@ -34228,7 +34271,11 @@
       "Plants For A Future, 'Cordyline australis' (Other Uses: leaf fibre for paper, twine, cloth, baskets, thatching and rain capes; leaves for paper picked in summer, scraped, soaked 24 hours and cooked), https://pfaf.org/user/Plant.aspx?LatinName=Cordyline+australis, retrieved 26/11/2026 — restated",
       "Ngā Rauropi Whakaoranga, 'Cordyline pumilio' (Manaaki Whenua – Landcare Research, data CC BY 4.0; Domestic: leaf midribs made into sieve baskets for hīnau berries), https://rauropiwhakaoranga.landcareresearch.co.nz/names/6b07bb2a-c554-4e61-adfc-3f4d0e8bd328, retrieved 26/11/2026 — restated",
       "Zenobia, 'Tī Kōuka: The Cabbage Tree', The Dwindle River Garden (06/04/2024), https://dwindleriver.substack.com/p/ti-kouka-the-cabbage-tree, retrieved 26/11/2026 — restated",
-      "Knox, Johanna. A Forager's Treasury: A New Zealand guide to finding and using wild plants (Allen & Unwin, 2013), pp. 47 ('Cordyline flowers have potential in perfumery'; they do not tincture well but make a pomade) and 265 ('Pomades', enfleurage method)"
+      "Knox, Johanna. A Forager's Treasury: A New Zealand guide to finding and using wild plants (Allen & Unwin, 2013), pp. 47 ('Cordyline flowers have potential in perfumery'; they do not tincture well but make a pomade) and 265 ('Pomades', enfleurage method)",
+      "Department of Conservation, 'Cabbage tree/tī kōuka', https://www.doc.govt.nz/nature/native-plants/cabbage-tree-ti-kouka/, retrieved 10/11/2026",
+      "NZ Plant Conservation Network, 'Cordyline pumilio' fact sheet (de Lange; all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/cordyline-pumilio/, retrieved 10/11/2026",
+      "Moore & Edgar 1970, Flora of New Zealand vol. II, 'Cordyline pumilio Hook.f.', https://floraseries.landcareresearch.co.nz/taxa/5c8f2fdb-ee89-4235-9c72-cf46bce046ed, CC BY-NC-SA 4.0, retrieved 10/11/2026",
+      "Moore & Edgar 1970, Flora of New Zealand vol. II, 'Cordyline' genus, https://floraseries.landcareresearch.co.nz/taxa/a621a41f-eb83-4b86-9b56-9dcd660b0ebf, CC BY-NC-SA 4.0, retrieved 10/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -37595,7 +37642,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes', https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026",
+            "SideCountry, 'Beech (Fagus sylvatica): identification and uses' (Richard Prideaux; facts restated), https://sidecountry.co.uk/resources/species/beech/, retrieved 30/11/2026"
           ],
           "text" : "You will roast the nuts if you want to avoid the stomach upset that raw nuts can cause."
         }
@@ -37604,7 +37652,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Robin Harford, Eatweeds, 'The traditional and modern uses of beech' (all rights reserved, restated), https://www.eatweeds.co.uk/beech-fagus-sylvatica, retrieved 30/11/2026"
           ],
           "text" : "You are not pregnant or breastfeeding."
         }
@@ -37613,7 +37661,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Eatweeds, 'Aged beech leaf tea', https://www.eatweeds.co.uk/beech-leaf-tea-recipe, retrieved 30/11/2026"
           ],
           "text" : "You do not drink the aged leaf tea if you have kidney problems: the leaves are high in tannins."
         }
@@ -37804,7 +37852,11 @@
       "Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes' (extract from Glennie Kindred, 'Walking With Trees'; published 01/08/2022), https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026 ('Beech leaves can be made into a soothing oil or ointment, which is good for dry skin') — restated",
       "Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes' (extract from Glennie Kindred, 'Walking With Trees'; published 01/08/2022), https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026 (Beech leaf oil; 'Making herbal oils (macerations)') — restated",
       "Stonehorse Atelier (UK), 'Dyeing with Autumn Beech Leaves' (undated; 'beech', species not named), https://stonehorse-atelier.co.uk/dyeing-with-autumn-beech-leaves/, retrieved 03/12/2026 — restated",
-      "Associations round 23/11/2026 — food records: (1) Plants For A Future 'Fagus sylvatica' — 'Young leaves - raw', 'Seed - raw or cooked', ground with cereal flours, 'The seed is rich in oil', 'The roasted seed is used as a coffee substitute', Known Hazards 'Large quantities of the seed may be toxic'"
+      "Associations round 23/11/2026 — food records: (1) Plants For A Future 'Fagus sylvatica' — 'Young leaves - raw', 'Seed - raw or cooked', ground with cereal flours, 'The seed is rich in oil', 'The roasted seed is used as a coffee substitute', Known Hazards 'Large quantities of the seed may be toxic'",
+      "Permaculture magazine, 'The Signature Picture of Beech Trees and Recipes', https://www.permaculture.co.uk/articles/the-signature-picture-of-beech-trees-and-recipes/, retrieved 30/11/2026",
+      "SideCountry, 'Beech (Fagus sylvatica): identification and uses' (Richard Prideaux; facts restated), https://sidecountry.co.uk/resources/species/beech/, retrieved 30/11/2026",
+      "Robin Harford, Eatweeds, 'The traditional and modern uses of beech' (all rights reserved, restated), https://www.eatweeds.co.uk/beech-fagus-sylvatica, retrieved 30/11/2026",
+      "Eatweeds, 'Aged beech leaf tea', https://www.eatweeds.co.uk/beech-leaf-tea-recipe, retrieved 30/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -39869,7 +39921,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Wikipedia, 'Brassica rapa - Wikipedia' (rev 1368757372, CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Brassica_rapa, retrieved 26/10/2026"
           ],
           "text" : "If the oil in the seeds irritates you, you leave the seeds alone."
         }
@@ -40087,6 +40139,7 @@
       "Diego Bonetto, 'Wild about brassica' (Australia, all rights reserved, restated)",
       "Wikipedia, 'Brassica rapa' (CC BY-SA 4.0)",
       "Lookalike cards (26/10/2026): Flora of New Zealand vol. IV descriptions — Sisymbrium officinale https://floraseries.landcareresearch.co.nz/taxa/28dfc36a-c7ac-4e9a-97d2-8ccb7321011c, S. orientale https://floraseries.landcareresearch.co.nz/taxa/c02dabba-4ec1-41f2-b39a-f33d2e2e7732, Sisymbrium genus key https://floraseries.landcareresearch.co.nz/taxa/f483e3d5-cd82-494e-bc96-4b19cd558d6a ('beak 0 or very short, seedless'), Brassica rapa https://floraseries.landcareresearch.co.nz/taxa/96b97484-e189-4aa5-a42d-8fe3bd40bfeb, Brassica genus key (rapa v. napus: open flowers overtopping v. below the buds, petals 6–10 v. 10–12 mm), Solanum nigrum https://floraseries.landcareresearch.co.nz/taxa/e76bee02-c64c-47f1-854f-ea5d62e8dded (corolla 10–13 mm, usually white; berry 7–10 mm; lamina ovate, sometimes lobulate; petioles to 7 cm), Raphanus raphanistrum (see wild-radish). The confusions: Massey 'Hedge mustard' (rosettes look like sow thistle, Cape weed, wild turnip, wild radish and twin cress; flowers smaller than wild turnip's; pods parallel to the stem, 'rather than sticking out as in wild turnip'), Massey 'Wild turnip' and 'Black nightshade' (each lists the other as a similar species; black nightshade 'tall, upright plant, usually much branched', flowers 'usually white with yellow anthers', toxicity 'especially with the unripe green berries'), Herbiguide 'Hedge Mustard' and 'Indian Hedge Mustard' (the two Sisymbrium 'almost identical' as seedlings; rosette end lobe 'short and rounded' v. 'more elongated and pointed'; similar plants wild radish and wild turnips). No sow thistle, Cape weed or twin cress card: Massey names the rosette confusion but gives no separating character before the flower stems. Every number checked against those pages. Black nightshade card risk 'toxic' (black-nightshade is doNotEat).",
+      "Wikipedia, 'Brassica rapa - Wikipedia' (rev 1368757372, CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Brassica_rapa, retrieved 26/10/2026",
       "Edible parts and preparation (restated): Johanna Knox, Wild Picnic 'Wild turnip (Brassica rapa ssp sylvestris)' (http://wildpicnic.blogspot.com/2009/09/wild-turnip-brassica-rapa-ssp.html, Wellington and Wairarapa) — leaves (younger less bitter), flowers, buds, roots, seeds; bok choy, a few seconds; taste and heat lost in cooking; buds like broccoli; flowers in salad; young small roots, larger fibrous, good in stock; seeds dried on a plate, like mustard seeds, paste with vinegar; the nitrate warning.",
       "Herbicide warning: Massey 'Wild turnip' — 'Although wild turnip is susceptible to many herbicides' and the crop programmes (chlorsulfuron with herbicide-tolerant brassicas).",
       "Heavy-metal warning (copied from annual-wall-rocket, same family-level scope: the habitat field records roadsides and waste land): Ressurreição, S.; Salgueiro, L.; Figueirinha, A. 'Diplotaxis muralis as an Emerging Food Crop: Chemical Composition, Nutritional Profile and Antioxidant Activities'. Plants 2025, 14, 844. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Retrieved 08/10/2026. https://doi.org/10.3390/plants14060844 (PDF via mdpi-res.com; www.mdpi.com 403s). Quoted verbatim, with the article's bracketed reference markers removed and no other change."
@@ -40429,7 +40482,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Food Standards Australia New Zealand, 'Cassava and bamboo shoots', https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026"
           ],
           "text" : "The shoots will be fully cooked before eating and not eaten raw."
         }
@@ -40571,7 +40624,8 @@
       "Flora of New Zealand Online, Manaaki Whenua – Landcare Research (CC BY 3.0 NZ) — abbreviations spelled out",
       "Wikipedia contributors. 'Phyllostachys aurea', revision 1383279273, CC BY-SA 4.0, reworded to agree with the Flora of New Zealand Online ('nodes on some shoots congested … internodes swollen and often asymmetric')",
       "Useful Temperate Plants (Ken Fern, CC BY-NC-SA 3.0), 'Phyllostachys aurea'",
-      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots' (consumer page, page last updated 2 October 2025), https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026 — restated"
+      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots' (consumer page, page last updated 2 October 2025), https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026 — restated",
+      "Food Standards Australia New Zealand, 'Cassava and bamboo shoots', https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava, retrieved 19/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -40628,7 +40682,10 @@
         "lookalike" : "purple-wood-sorrel",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+            "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+            "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+            "Flora of New Zealand Online, 'Oxalis latifolia', https://www.nzflora.info/factsheet/Taxon/Oxalis-latifolia.html, retrieved 03/11/2026"
           ],
           "text" : "About 5–15 (up to 20) flowers sit in an umbel-like cluster on a stalk about 10–50 cm tall, where purple wood sorrel carries a single flower on each stalk."
         }
@@ -40833,6 +40890,10 @@
       "Himalayan Wild Food Plants, 'Oxalis latifolia Kunth – Trikhada' (restated)",
       "Useful Temperate Plants, 'Oxalis latifolia' (Ken Fern, CC BY-NC-SA, restated)",
       "Useful Temperate Plants, 'Oxalis latifolia' (Other Uses: 'The root is mixed with natural dyes in order to make the colour fast', after Manandhar 2002, Plants and People of Nepal; Ken Fern, CC BY-NC-SA), https://temperate.theferns.info/plant/Oxalis+latifolia, retrieved 27/11/2026 — restated",
+      "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+      "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+      "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+      "Flora of New Zealand Online, 'Oxalis latifolia', https://www.nzflora.info/factsheet/Taxon/Oxalis-latifolia.html, retrieved 03/11/2026",
       "Edible parts and preparation (03/11/2026): Useful Temperate Plants (Ken Fern), 'Oxalis latifolia', CC BY-NC-SA, https://temperate.theferns.info/plant/Oxalis+latifolia, and Useful Tropical Plants, 'Oxalis latifolia', https://tropical.theferns.info/viewtropical.php?id=Oxalis+latifolia — read through the Internet Archive because the live sites returned HTTP 500 (one author, counted as one source): 'Leaves and stems are eaten as a vegetable or made into tea in Mexico' (citing Kermath, Bennett & Pulsipher, Food Plants in the Americas), 'An acid flavour', 'The leaves are pickled' (Nepal), 'The plant is harvested from the wild for local use as a food'; Known Hazards the same oxalic acid text as on shamrock wood sorrel, so the warning is the same sentence."
     ],
     "summary" : {
@@ -45995,7 +46056,9 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Encyclopaedia Britannica 11th ed. (1911), 'Cytisine', https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cytisine, retrieved 04/11/2026",
+            "Hornoy, B.; Atlan, A.; Tarayre, M.; Dugravot, S.; Wink, M. 2012: 'Alkaloid concentration of the invasive plant species Ulex europaeus in relation to geographic origin and herbivory', Naturwissenschaften 99: 883–892. https://doi.org/10.1007/s00114-012-0970-9",
+            "Wild Food UK, 'Gorse' (restated), https://www.wildfooduk.com/wild-plants/gorse/, retrieved 04/11/2026"
           ],
           "text" : "You will pick only the flowers and flower buds, not the pods or seeds, which are toxic."
         }
@@ -46211,6 +46274,9 @@
       "Plants For A Future, 'Ulex europaeus' (Other Uses: 'The plant has an old reputation as a pesticide, the soaked seed being used against fleas'), https://pfaf.org/user/Plant.aspx?LatinName=Ulex+europaeus, retrieved 27/11/2026 — restated",
       "Plants For A Future, 'Ulex europaeus' (Other Uses: 'the soaked seed being used against fleas'), https://pfaf.org/user/Plant.aspx?LatinName=Ulex+europaeus, retrieved 27/11/2026 — restated",
       "Lookalike cards to french-broom and sweet-broom added 26/10/2026 (Genista goal): Langlands names broom (Cytisus, Genista, Spartium) as a gorse lookalike; card facts from Flora of New Zealand vol. IV (Ulex europaeus, Teline monspessulana, Teline stenopetala, Faboideae key), numbers checked.",
+      "Encyclopaedia Britannica 11th ed. (1911), 'Cytisine', https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cytisine, retrieved 04/11/2026",
+      "Hornoy, B.; Atlan, A.; Tarayre, M.; Dugravot, S.; Wink, M. 2012: 'Alkaloid concentration of the invasive plant species Ulex europaeus in relation to geographic origin and herbivory', Naturwissenschaften 99: 883–892. https://doi.org/10.1007/s00114-012-0970-9",
+      "Wild Food UK, 'Gorse' (restated), https://www.wildfooduk.com/wild-plants/gorse/, retrieved 04/11/2026",
       "Shipped-entries sweep 01/11/2026 : Warning on flower alkaloids restated 04/11/2026: the evidence is thin. Plants For A Future, 'Ulex europaeus' (https://pfaf.org/user/Plant.aspx?LatinName=Ulex+europaeus, retrieved 04/11/2026): 'we have never been able to find an authenticated account of them being safe to eat… it is also possible that the flowers contain small quantities of alkaloids… restrict yourself to just a few'; Wild Food UK, 'Gorse' (https://www.wildfooduk.com/edible-wild-plants/gorse/, retrieved 04/11/2026) states the flowers 'contain small amounts of toxic alkaloids' and 'should not be eaten too often or in large quantities'. Hornoy et al. 2012, Naturwissenschaften 99:883–92 (PubMed 23007201) confirms gorse carries quinolizidine alkaloids, very variable between plants, but gives no flower figures."
     ],
     "summary" : {
@@ -49297,7 +49363,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Langlands, Peter. Foraging New Zealand (Penguin Random House NZ, 2024), Hall's tōtara (06/11/2026)",
+            "Useful Temperate Plants, 'Podocarpus laetus' (Ken Fern, Plants For A Future; CC BY-NC-SA, facts only), https://temperate.theferns.info/plant/Podocarpus+laetus, retrieved 06/11/2026"
           ],
           "text" : "You will eat only the red flesh, not the seed."
         }
@@ -50419,7 +50486,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Hutchison, M., Mountain Rose Herbs, 'Homemade Hawthorn Berry Elixir for Heart Health', retrieved 01/11/2026",
+            "Useful Temperate Plants, 'Crataegus monogyna' (CC BY-NC-SA), https://temperate.theferns.info/plant/Crataegus+monogyna"
           ],
           "text" : "You will strain out the stones and never crush them into a preparation."
         }
@@ -50680,6 +50748,8 @@
       "Herbal Reality, 'Hawthorn flower cordial' (restated)",
       "Snapdragon Life, 'Natural Dyeing with Hawthorn: Four Colours from One Tree' (UK; a self-seeded garden shrub, species not named), https://www.snapdragonlife.com/news/blog/natural-dyeing-with-hawthorn-four-colours-from-one-tree/, retrieved 01/12/2026 — restated",
       "Fran, Wool – Tribulations of Hand Spinning and Herbal Dyeing (Wales, UK), 'Dyeing Wool with Hawthorn Flowers and Leaves' (09/05/2014; 'hawthorn'), http://wooltribulations.blogspot.com/2014/05/dyeing-wool-with-hawthorn-flowers-and.html, retrieved 03/12/2026 — restated",
+      "Hutchison, M., Mountain Rose Herbs, 'Homemade Hawthorn Berry Elixir for Heart Health', retrieved 01/11/2026",
+      "Useful Temperate Plants, 'Crataegus monogyna' (CC BY-NC-SA), https://temperate.theferns.info/plant/Crataegus+monogyna",
       "de la Forêt, R. 'Hawthorn for the Heart: Hawthorn Cordial Recipe', LearningHerbs (excerpt from Alchemy of Herbs, Hay House 2017), https://www.learningherbs.com/blog/hawthorn-cordial-recipe, retrieved 31/10/2026 — leaves and flowers make a slightly tannic tea like black tea (edible parts); people on heart medicines such as digitalis and beta-blockers should check first (warning, with NCCIH). Not used: 'large dosages of the leaf and flower may cause stomach upset' (single herbalist source; NCCIH's side-effect list is used instead). Not used: the cordial itself (shop-bought dried berries steeped in brandy with spices and honey — a near-duplicate of the hawthorn brandy, which uses fresh haws); the medicinal sections, study summaries, dosages and 'diastolic congestive heart failure' contraindication; 'all species used similarly'.",
       "US National Center for Complementary and Integrative Health, 'Hawthorn: Usefulness and Safety', https://www.nccih.nih.gov/health/hawthorn, retrieved 31/10/2026 — side effects of hawthorn can include dizziness, nausea, vomiting, diarrhoea and muscle pain; little is known about safety in pregnancy or breastfeeding; herbs and medicines can interact (warning)."
     ],
@@ -54198,7 +54268,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future 'Rumex brownii', https://pfaf.org/user/Plant.aspx?LatinName=Rumex+brownii, retrieved 11/11/2026",
+            "New Zealand Food Safety, 'Contaminants in Animal Feed', NZFS Technical Paper 2020/21, https://www.mpi.govt.nz/dmsdocument/41142/direct, retrieved 11/11/2026"
           ],
           "text" : "You eat only a little at a time, because large amounts can lock up calcium and other minerals in food."
         }
@@ -54207,7 +54278,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future 'Rumex brownii', https://pfaf.org/user/Plant.aspx?LatinName=Rumex+brownii, retrieved 11/11/2026",
+            "Useful Temperate Plants (Ken Fern, CC BY-NC-SA 3.0), 'Rumex brownii', Known Hazards, https://temperate.theferns.info/plant/Rumex+brownii, retrieved 11/11/2026"
           ],
           "text" : "You take particular care, or leave it alone, if you are prone to rheumatism, arthritis, gout, kidney stones or hyperacidity."
         }
@@ -54349,7 +54421,10 @@
       "Useful Temperate Plants, 'Rumex brownii' (Ken Fern, CC BY-NC-SA, restated)",
       "Survive.au, 'Rumex – Docks' (citing Low, Weeds, and Richardson & Shepherd; all rights reserved, restated) — swamp dock included",
       "Plants For A Future, 'Rumex brownii' (Other Uses), https://pfaf.org/user/Plant.aspx?LatinName=Rumex+brownii, retrieved 26/11/2026 — restated",
-      "Diego Bonetto, 'How to identify and use yellow dock and its close relatives' (03/06/2020), https://www.diegobonetto.com/blog/how-to-identify-and-use-yellow-dock-and-its-close-relatives, retrieved 26/11/2026 — restated"
+      "Diego Bonetto, 'How to identify and use yellow dock and its close relatives' (03/06/2020), https://www.diegobonetto.com/blog/how-to-identify-and-use-yellow-dock-and-its-close-relatives, retrieved 26/11/2026 — restated",
+      "Plants For A Future 'Rumex brownii', https://pfaf.org/user/Plant.aspx?LatinName=Rumex+brownii, retrieved 11/11/2026",
+      "New Zealand Food Safety, 'Contaminants in Animal Feed', NZFS Technical Paper 2020/21, https://www.mpi.govt.nz/dmsdocument/41142/direct, retrieved 11/11/2026",
+      "Useful Temperate Plants (Ken Fern, CC BY-NC-SA 3.0), 'Rumex brownii', Known Hazards, https://temperate.theferns.info/plant/Rumex+brownii, retrieved 11/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -55804,7 +55879,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
           ],
           "text" : "The fern is hound's tongue fern, as only about seven of New Zealand's roughly 200 ferns are edible."
         }
@@ -55813,7 +55888,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Microsorum pustulatum. Pāraharaha. Hound's tongue fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/048bd8b8-a18d-4435-8664-7130a8e48301, retrieved 15/11/2026",
+            "Te Ara – the Encyclopedia of New Zealand, Rāwiri Taonui, 'Te ngahere – forest lore – Ground ferns' (page 7; CC BY-NC 3.0 NZ), https://teara.govt.nz/en/te-ngahere-forest-lore/page-7, retrieved 15/11/2026"
           ],
           "text" : "You will eat only young fronds."
         }
@@ -55922,7 +55998,9 @@
       "Gisborne Herald (unsigned, NZME), 'Native plants you didn't know could feed or heal you', 12/09/2023, https://www.nzherald.co.nz/gisborne-herald/news/native-plants-you-didnt-know-could-feed-or-heal-you/ZYCXIOHU3RAVTKFQOB7MFLG4WI/, retrieved 15/11/2026 ('Eat the opaque ends of fresh fronds'; 'a staple replacement for salad in the bush')",
       "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Microsorum pustulatum. Pāraharaha. Hound's tongue fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/048bd8b8-a18d-4435-8664-7130a8e48301, retrieved 15/11/2026 (young stems cooked as greens, Best 1902, 1907, Crowe 1981; fronds lining baskets in which hīnau meal and tawa kernels were cooked 'imparted a pleasing flavour', Best 1942, 1902)",
       "Gisborne Herald (unsigned, NZME), 'Native plants you didn't know could feed or heal you', 12/09/2023, https://www.nzherald.co.nz/gisborne-herald/news/native-plants-you-didnt-know-could-feed-or-heal-you/ZYCXIOHU3RAVTKFQOB7MFLG4WI/, retrieved 15/11/2026 (raw as salad, the pale ends of fresh fronds, 'a nutty, creamy, flavour a bit like macadamia nuts')",
-      "NZPCN, 'Zealandia pustulata subsp. pustulata' — 2023 Not Threatened (de Lange et al. 2024, NZTCS 43); Auckland, Otago and Wellington 2025 Regionally Not Threatened. https://www.nzpcn.org.nz/flora/species/zealandia-pustulata-subsp-pustulata/"
+      "NZPCN, 'Zealandia pustulata subsp. pustulata' — 2023 Not Threatened (de Lange et al. 2024, NZTCS 43); Auckland, Otago and Wellington 2025 Regionally Not Threatened. https://www.nzpcn.org.nz/flora/species/zealandia-pustulata-subsp-pustulata/",
+      "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026",
+      "Te Ara – the Encyclopedia of New Zealand, Rāwiri Taonui, 'Te ngahere – forest lore – Ground ferns' (page 7; CC BY-NC 3.0 NZ), https://teara.govt.nz/en/te-ngahere-forest-lore/page-7, retrieved 15/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -57836,7 +57914,10 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Sykes, W.R. 2002, 'Plants in New Zealand Poisonous to Children' (Landcare Research; National Poisons Centre pamphlet), section 4 'Common non-poisonous berried plants', retrieved 06/11/2026, https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/003fe3fc44/0011_Plants_in_New_Zealand_Poisonous_To_Children.pdf",
+            "Mother Earth News, 'Honeysuckle Syrup Recipe' (Emily Han, excerpt from Wild Drinks and Cocktails, Fair Winds Press, 2015; restated), https://www.motherearthnews.com/real-food/honeysuckle-syrup-zerz1605zcbru/, retrieved 13/11/2026",
+            "North Carolina State University Extension, 'Lonicera japonica (Chinese Honeysuckle, Gold-and-silver Honeysuckle, Hall's Honeysuckle, Honeysuckle, Japanese Honeysuckle) | North Carolina Extension Gardener Plant Toolbox' (restated), https://plants.ces.ncsu.edu/plants/lonicera-japonica/, retrieved 13/11/2026",
+            "Plants For A Future, 'Lonicera japonica', https://pfaf.org/user/Plant.aspx?LatinName=Lonicera+japonica, retrieved 01/12/2026 — one source with Useful Temperate Plants"
           ],
           "text" : "You have separated the flowers from the leaves and the shining black berries, which can be poisonous in large amounts; eating a lot of the berries can upset the stomach."
         }
@@ -57855,7 +57936,9 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Weedbusters New Zealand, Japanese honeysuckle information sheet (https://www.weedbusters.org.nz/all-about-weeds/weed-list/japanese-honeysuckle/, retrieved 13/11/2026), and Bay of Plenty Regional Council, Japanese honeysuckle pest page (https://www.boprc.govt.nz/environment/pests/pest-plants/climber/japanese-honeysuckle/, retrieved 13/11/2026), facts restated (stem twining, woody and hollow stems, opposite leaves)",
+            "Unruly Gardening, 'Honeysuckle jelly' (https://unrulygardening.com/honeysuckle-jelly/, retrieved 13/11/2026); Lugonja, Valerie, A Canadian Foodie, 'Honeysuckle sorbet' (https://www.acanadianfoodie.com/2013/07/05/honeysuckle-sorbet/, retrieved 13/11/2026), restated",
+            "Eat The Planet, 'Lonicera japonica – Japanese honeysuckle' (https://eattheplanet.org/lonicera-japonica-japanese-honeysuckle/, retrieved 13/11/2026); North Carolina State Extension Gardener Plant Toolbox, Lonicera japonica (https://plants.ces.ncsu.edu/plants/lonicera-japonica/, retrieved 13/11/2026); Unruly Gardening, 'Foraging Japanese honeysuckle' (https://unrulygardening.com/foraging-honeysuckle/, retrieved 13/11/2026); Han, Emily, Wild Drinks and Cocktails (Fair Winds Press, 2015), 'Honeysuckle syrup' recipe as published by Mother Earth News (https://www.motherearthnews.com/real-food/honeysuckle-syrup-zerz1605zcbru/, retrieved 13/11/2026); Plants For A Future, Lonicera japonica (https://pfaf.org/user/Plant.aspx?LatinName=Lonicera+japonica, retrieved 13/11/2026), restated"
           ],
           "text" : "The flowers are paired and two-lipped, on a climber with simple leaves, white turning yellow."
         }
@@ -58058,7 +58141,10 @@
       "Unruly Gardening, 'Honeysuckle jelly' (https://unrulygardening.com/honeysuckle-jelly/, retrieved 13/11/2026); Lugonja, Valerie, A Canadian Foodie, 'Honeysuckle sorbet' (https://www.acanadianfoodie.com/2013/07/05/honeysuckle-sorbet/, retrieved 13/11/2026), restated",
       "Plants For A Future, 'Lonicera japonica', https://pfaf.org/user/Plant.aspx?LatinName=Lonicera+japonica, retrieved 01/12/2026 — one source with Useful Temperate Plants",
       "Doris Messick, 'Weave a Basket out of Vines', Mother Earth News (01/08/1993; adapted from Natural Basketry, ed. Maryanne Gillooly), https://www.motherearthnews.com/diy/weave-a-basket-zmaz93asztak/, retrieved 01/12/2026 — restated; species not named",
-      "Ruth Woods, Craft School Oz, 'Natural Basket Weaving: Collecting Vines and Basket Making' (25/03/2024), https://www.craftschooloz.com/post/natural-basket-weaving-vines-and-creeper-for-basket-making, retrieved 01/12/2026 — restated; lists the genus only"
+      "Ruth Woods, Craft School Oz, 'Natural Basket Weaving: Collecting Vines and Basket Making' (25/03/2024), https://www.craftschooloz.com/post/natural-basket-weaving-vines-and-creeper-for-basket-making, retrieved 01/12/2026 — restated; lists the genus only",
+      "Sykes, W.R. 2002, 'Plants in New Zealand Poisonous to Children' (Landcare Research; National Poisons Centre pamphlet), section 4 'Common non-poisonous berried plants', retrieved 06/11/2026, https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/003fe3fc44/0011_Plants_in_New_Zealand_Poisonous_To_Children.pdf",
+      "Mother Earth News, 'Honeysuckle Syrup Recipe' (Emily Han, excerpt from Wild Drinks and Cocktails, Fair Winds Press, 2015; restated), https://www.motherearthnews.com/real-food/honeysuckle-syrup-zerz1605zcbru/, retrieved 13/11/2026",
+      "North Carolina State University Extension, 'Lonicera japonica (Chinese Honeysuckle, Gold-and-silver Honeysuckle, Hall's Honeysuckle, Honeysuckle, Japanese Honeysuckle) | North Carolina Extension Gardener Plant Toolbox' (restated), https://plants.ces.ncsu.edu/plants/lonicera-japonica/, retrieved 13/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -60539,7 +60625,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Tāne's Tree Trust, 'Kunzea ericoides' species profile, https://www.tanestrees.org.nz/species-profiles/kanuka/, retrieved 06/11/2026",
+            "Ngā Rauropi Whakaoranga, 'Leptospermum scoparium. Mānuka. Kahikatoa.' (Manaaki Whenua – Landcare Research), https://rauropiwhakaoranga.landcareresearch.co.nz/names/34969a5f-698d-437d-8a84-c71dd21351a5, retrieved 06/11/2026"
           ],
           "text" : "The tea is not a strong brew, as a strong brew of the leaves can make you vomit."
         }
@@ -60548,7 +60635,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Herb Federation of New Zealand, 'Kānuka' (from Rasmussen 2010, Therapeutic Uses of New Zealand Native Phytomedicines), https://herbs.org.nz/herbs/kanuka/, retrieved 06/11/2026"
           ],
           "text" : "If you will drink the tea regularly over a long time, you keep it away from meals."
         }
@@ -60708,7 +60795,10 @@
       "NZTCS 2023 vascular assessment (de Lange et al. 2024), Kunzea records",
       "Kahutoi Te Kanawa, 'Māori weaving and tukutuku – te raranga me te whatu', page 5 'Revival of Māori fibre work', Te Ara – the Encyclopedia of New Zealand, published 22/10/2014 (CC BY-NC 3.0 NZ, restated), https://teara.govt.nz/en/maori-weaving-and-tukutuku-te-raranga-me-te-whatu/page-5 (read from the Wayback Machine copy of 13/04/2024), retrieved 27/11/2026: 'the traditions and tikanga (protocols) and the stories and designs unique to each iwi'; 'The kaitiaki (guardians) of tikanga (customs) associated with weaving uphold these traditions as they apply them through the processes of making.'",
       "Department of Conservation, 'Conservation General Policy', https://www.doc.govt.nz/about-us/our-policies-and-plans/conservation-general-policy/, retrieved 27/11/2026 — customary use is the 'Gathering and use of natural resources by tangata whenua according to tikanga' and may be authorised case by case; collection of indigenous species from public conservation lands is by application. DOC, 'Eco-sourcing, collecting and propagating seeds', https://www.doc.govt.nz/nature/native-plants/native-plant-restoration/ecosourcing-collecting-and-propagating-seeds/, retrieved 27/11/2026: 'you will need to apply for a permit from DOC if planning to collect from public conservation land'.",
-      "Ngā Rauropi Whakaoranga 'Kunzea spp. Kānuka.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/86974d3c-11b5-4d76-aa18-ca88747c36ae, retrieved 27/11/2026 — restated (Best 1907: 'Fragrant leaves used to scent oil')"
+      "Ngā Rauropi Whakaoranga 'Kunzea spp. Kānuka.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/86974d3c-11b5-4d76-aa18-ca88747c36ae, retrieved 27/11/2026 — restated (Best 1907: 'Fragrant leaves used to scent oil')",
+      "Tāne's Tree Trust, 'Kunzea ericoides' species profile, https://www.tanestrees.org.nz/species-profiles/kanuka/, retrieved 06/11/2026",
+      "Ngā Rauropi Whakaoranga, 'Leptospermum scoparium. Mānuka. Kahikatoa.' (Manaaki Whenua – Landcare Research), https://rauropiwhakaoranga.landcareresearch.co.nz/names/34969a5f-698d-437d-8a84-c71dd21351a5, retrieved 06/11/2026",
+      "Herb Federation of New Zealand, 'Kānuka' (from Rasmussen 2010, Therapeutic Uses of New Zealand Native Phytomedicines), https://herbs.org.nz/herbs/kanuka/, retrieved 06/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -62215,7 +62305,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
           ],
           "text" : "You are eating only young fronds you are sure are kiokio."
         }
@@ -62331,7 +62421,8 @@
       "New Zealand Geographic, 'Ferns: the glory of the forest' (photo caption), https://www.nzgeo.com/stories/ferns-the-glory-of-the-forest/, retrieved 15/11/2026",
       "Tararua Tramping Club, 'In The Hills', June 2016, 'Blechnum novae-zelandiae, kiokio', https://ttc.org.nz/InTheHills/InTheHills2016-06, retrieved 15/11/2026",
       "Tararua Tramping Club, 'In The Hills', June 2016, 'Blechnum novae-zelandiae, kiokio', https://ttc.org.nz/InTheHills/InTheHills2016-06, retrieved 15/11/2026 ('Kiokio koru/fiddleheads are edible, raw or cooked.')",
-      "NZPCN, 'Parablechnum novae-zelandiae' — 2023 Not Threatened (de Lange et al. 2024, NZTCS 43); Northland 2026, Auckland, Otago and Wellington 2025 Regionally Not Threatened. https://www.nzpcn.org.nz/flora/species/parablechnum-novae-zelandiae/, retrieved 15/11/2026"
+      "NZPCN, 'Parablechnum novae-zelandiae' — 2023 Not Threatened (de Lange et al. 2024, NZTCS 43); Northland 2026, Auckland, Otago and Wellington 2025 Regionally Not Threatened. https://www.nzpcn.org.nz/flora/species/parablechnum-novae-zelandiae/, retrieved 15/11/2026",
+      "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -62766,7 +62857,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Juliet Blankespoor, 'Cold Season Wild Greens and Pecan Feta Wild Greens Pesto', Chestnut School of Herbal Medicine, https://chestnutherbs.com/cold-season-wild-greens-and-pecan-feta-wild-greens-pesto/, retrieved 28/10/2026"
           ],
           "text" : "You pick at least 9 m from roads."
         }
@@ -62992,7 +63083,8 @@
       "McCampbell, Harvest. 'Land Cress (Barbarea verna)', Biodiverse Press (Substack, 2025, restated). https://biodiversepress.substack.com/p/land-cress-barbaraea-verna",
       "Wikipedia, 'Barbarea verna' (CC BY-SA 4.0), revision 1373600435",
       "Riverford, 'Landcress and potato soup' (restated). https://www.riverford.co.uk/recipes/landcress-and-potato-soup",
-      "Harvest McCampbell, 'Land Cress (Barbarea verna)', Biodiverse Press, 2025, https://biodiversepress.substack.com/p/land-cress-barbaraea-verna, retrieved 28/10/2026 — leaves raw or cooked, young shoots lightly steamed, raw taste bitter notes, flowering shoots hottest, low-heat wilting, creeping buttercup intergrowth, sprayed/polluted areas (restated). Her identification notes (mixed petal arrangement) were not used — single source."
+      "Harvest McCampbell, 'Land Cress (Barbarea verna)', Biodiverse Press, 2025, https://biodiversepress.substack.com/p/land-cress-barbaraea-verna, retrieved 28/10/2026 — leaves raw or cooked, young shoots lightly steamed, raw taste bitter notes, flowering shoots hottest, low-heat wilting, creeping buttercup intergrowth, sprayed/polluted areas (restated). Her identification notes (mixed petal arrangement) were not used — single source.",
+      "Juliet Blankespoor, 'Cold Season Wild Greens and Pecan Feta Wild Greens Pesto', Chestnut School of Herbal Medicine, https://chestnutherbs.com/cold-season-wild-greens-and-pecan-feta-wild-greens-pesto/, retrieved 28/10/2026"
     ],
     "summary" : {
       "sources" : [
@@ -65912,7 +66004,8 @@
         "lookalike" : "tree-privet",
         "text" : {
           "sources" : [
-
+            "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Monkey apple, Syzygium smithii' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/syzsmi/",
+            "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Tree privet, Ligustrum lucidum' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/ligluc/"
           ],
           "text" : "The new leaves are reddish."
         }
@@ -65931,7 +66024,8 @@
         "lookalike" : "tree-privet",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand Online, 'Syzygium smithii' factsheet (Description from Webb et al. 1988, Flora of New Zealand vol. IV, as Acmena smithii), Manaaki Whenua – Landcare Research, CC BY 3.0 NZ, retrieved 06/11/2026, https://www.nzflora.info/factsheet/Taxon/Syzygium-smithii.html — abbreviations spelled out",
+            "Flora of New Zealand Online, 'Ligustrum lucidum' factsheet, Manaaki Whenua – Landcare Research, CC BY 3.0 NZ, retrieved 22/11/2026, https://www.nzflora.info/factsheet/taxon/Ligustrum-lucidum.html"
           ],
           "text" : "The fruit is pinkish mauve or white, not bluish or purplish black with a powdery bloom."
         }
@@ -66074,7 +66168,10 @@
       "Useful Tropical Plants (Ken Fern, Plants For A Future — the same organisation as PFAF, so counted with it as one source), 'Syzygium smithii', retrieved 06/11/2026, https://tropical.theferns.info/viewtropical.php?id=Syzygium+smithii | Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Acmena smithii' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 06/11/2026, https://floraseries.landcareresearch.co.nz/taxa/15153034-2e3d-4716-9b60-bdd183ad932f",
       "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Monkey apple, Syzygium smithii' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/syzsmi/ | McAlpine & Howell 2024, List of environmental weeds in New Zealand 2024 (DOC Science for Conservation 340, CC BY 4.0), Table 2, https://www.doc.govt.nz/globalassets/documents/science-and-technical/sfc340.pdf",
       "Ministry for Primary Industries, 'Myrtle rust in New Zealand'",
-      "Department of Conservation, 'Myrtle rust'"
+      "Department of Conservation, 'Myrtle rust'",
+      "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Monkey apple, Syzygium smithii' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/syzsmi/",
+      "Auckland Council, Tiaki Tāmaki Makaurau, pest search 'Tree privet, Ligustrum lucidum' (all rights reserved; facts restated), retrieved 06/11/2026, https://www.tiakitamakimakaurau.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/ligluc/",
+      "Flora of New Zealand Online, 'Ligustrum lucidum' factsheet, Manaaki Whenua – Landcare Research, CC BY 3.0 NZ, retrieved 22/11/2026, https://www.nzflora.info/factsheet/taxon/Ligustrum-lucidum.html"
     ],
     "summary" : {
       "sources" : [
@@ -69251,7 +69348,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Ngā Rauropi Whakaoranga, 'Leptospermum scoparium. Mānuka. Kahikatoa.' (Manaaki Whenua – Landcare Research), https://rauropiwhakaoranga.landcareresearch.co.nz/names/34969a5f-698d-437d-8a84-c71dd21351a5, retrieved 06/11/2026"
           ],
           "text" : "A strong brew of the leaves can make you vomit, so the tea is not strong."
         }
@@ -69260,7 +69357,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Herb Federation of New Zealand, 'Manuka' (Iren MacCulloch, 2007), https://herbs.org.nz/herbs/manuka/, retrieved 06/11/2026"
           ],
           "text" : "You will not take large amounts with meals over a long time."
         }
@@ -69417,7 +69514,9 @@
       "Kahutoi Te Kanawa, 'Māori weaving and tukutuku – te raranga me te whatu', page 5 'Revival of Māori fibre work', Te Ara – the Encyclopedia of New Zealand, published 22/10/2014 (CC BY-NC 3.0 NZ, restated), https://teara.govt.nz/en/maori-weaving-and-tukutuku-te-raranga-me-te-whatu/page-5 (read from the Wayback Machine copy of 13/04/2024), retrieved 27/11/2026: 'the traditions and tikanga (protocols) and the stories and designs unique to each iwi'; 'The kaitiaki (guardians) of tikanga (customs) associated with weaving uphold these traditions as they apply them through the processes of making.'",
       "Department of Conservation, 'Conservation General Policy', https://www.doc.govt.nz/about-us/our-policies-and-plans/conservation-general-policy/, retrieved 27/11/2026 — customary use is the 'Gathering and use of natural resources by tangata whenua according to tikanga' and may be authorised case by case; collection of indigenous species from public conservation lands is by application. DOC, 'Eco-sourcing, collecting and propagating seeds', https://www.doc.govt.nz/nature/native-plants/native-plant-restoration/ecosourcing-collecting-and-propagating-seeds/, retrieved 27/11/2026: 'you will need to apply for a permit from DOC if planning to collect from public conservation land'.",
       "Ngā Rauropi Whakaoranga 'Leptospermum scoparium. Mānuka. Kahikatoa.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/34969a5f-698d-437d-8a84-c71dd21351a5, retrieved 27/11/2026 — restated (Best 1942, Scent: 'Crushed leaves soaked in tītoki oil, rubbed into skin for scent')",
-      "Wild Botanica, 'Mānuka' (12/10/2026), https://www.wildbotanica.co.nz/blogs/articles/manuka, retrieved 27/11/2026 — restated ('harvesting Mānuka flowers at their prime to infuse into organic apricot or almond oil')"
+      "Wild Botanica, 'Mānuka' (12/10/2026), https://www.wildbotanica.co.nz/blogs/articles/manuka, retrieved 27/11/2026 — restated ('harvesting Mānuka flowers at their prime to infuse into organic apricot or almond oil')",
+      "Ngā Rauropi Whakaoranga, 'Leptospermum scoparium. Mānuka. Kahikatoa.' (Manaaki Whenua – Landcare Research), https://rauropiwhakaoranga.landcareresearch.co.nz/names/34969a5f-698d-437d-8a84-c71dd21351a5, retrieved 06/11/2026",
+      "Herb Federation of New Zealand, 'Manuka' (Iren MacCulloch, 2007), https://herbs.org.nz/herbs/manuka/, retrieved 06/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -74692,7 +74791,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Malva moschata' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Malva+moschata, retrieved 18/11/2026"
           ],
           "text" : "The leaves are not from nitrogen-rich soils, particularly ones fertilised inorganically, where the plant tends to concentrate high levels of nitrates in its leaves."
         }
@@ -74906,7 +75005,8 @@
       "The Grizzly Forager, 'Mallow' (Musk Mallow), https://www.thegrizzlyforager.co.uk/mallow/, retrieved 26/11/2026 — restated",
       "Martin Crawford, 'Malva: the mallows', The Monkey Puzzler (27/04/2026), https://martincrawford.substack.com/p/malva-the-mallows, retrieved 26/11/2026 — restated",
       "Plants For A Future, 'Malva moschata' (Other Uses: cream, yellow and green dyes from the plant and the seed heads), https://pfaf.org/user/Plant.aspx?LatinName=Malva+moschata, retrieved 26/11/2026 — restated",
-      "Handweavers, Spinners and Dyers Guild of Tasmania, 'Virtual Dye Day - Mallow' (Bronwyn Platz, dyeing by Di Kearney, 29/05/2020), https://www.hwsdguildtasmania.org/post/virtual-dye-day-mallow, retrieved 26/11/2026 — restated"
+      "Handweavers, Spinners and Dyers Guild of Tasmania, 'Virtual Dye Day - Mallow' (Bronwyn Platz, dyeing by Di Kearney, 29/05/2020), https://www.hwsdguildtasmania.org/post/virtual-dye-day-mallow, retrieved 26/11/2026 — restated",
+      "Plants For A Future, 'Malva moschata' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Malva+moschata, retrieved 18/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -75593,7 +75693,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "CDC, 'About Fasciola'. https://www.cdc.gov/liver-flukes/fasciola/index.html",
+            "Useful Temperate Plants (Ken Fern, CC BY-NC-SA 3.0), 'Nasturtium officinale', Known Hazards. https://temperate.theferns.info/plant/Nasturtium+officinale"
           ],
           "text" : "If the water drains from land where sheep or cattle graze, you will cook it: plants there can carry Fasciola hepatica (liver fluke)."
         }
@@ -78182,7 +78283,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Savage & Klunklin 2018, Lincoln University, https://doi.org/10.5539/jfr.v7n3p76, retrieved 04/11/2026",
+            "Diego Bonetto, 'Native spinach', https://www.diegobonetto.com/blog/native-spinach, retrieved 04/11/2026"
           ],
           "text" : "You will blanch the leaves in boiling water for one to two minutes, discard the water and refresh them in cold water before cooking."
         }
@@ -78191,7 +78293,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Diego Bonetto, 'Native spinach', https://www.diegobonetto.com/blog/native-spinach, retrieved 04/11/2026"
           ],
           "text" : "If you have a history of kidney stones, you eat it only in moderation."
         }
@@ -78310,7 +78412,9 @@
       "Manaaki Whenua – Landcare Research, Ngā Rauropi Whakaoranga, 'Tetragonia spp. Kōkihi. New Zealand spinach.' (CC BY 4.0) — restated; Plants For A Future, 'Tetragonia tetragonioides' (written for this species), retrieved 09/11/2026",
       "Te Ara – the Encyclopedia of New Zealand, 'Revegetation and crop plants (Horticultural use of native plants)' (Te Ara text CC BY-NC 4.0; facts only), https://teara.govt.nz/en/horticultural-use-of-native-plants/page-5, retrieved 11/12/2026",
       "Ngā Rauropi Whakaoranga, 'Tetragonia spp. Kōkihi. New Zealand spinach.' (© Manaaki Whenua – Landcare Research; facts only), https://rauropiwhakaoranga.landcareresearch.co.nz/names/26746101-d9dc-42b9-9385-c4ece9963569, retrieved 11/12/2026",
-      "NZPCN, 'Tetragonia tetragonoides' — regional conservation statuses: Auckland 2025 Regionally Threatened – Regionally Endangered (Simpkins et al. 2025). https://www.nzpcn.org.nz/flora/species/tetragonia-tetragonoides/"
+      "NZPCN, 'Tetragonia tetragonoides' — regional conservation statuses: Auckland 2025 Regionally Threatened – Regionally Endangered (Simpkins et al. 2025). https://www.nzpcn.org.nz/flora/species/tetragonia-tetragonoides/",
+      "Savage & Klunklin 2018, Lincoln University, https://doi.org/10.5539/jfr.v7n3p76, retrieved 04/11/2026",
+      "Diego Bonetto, 'Native spinach', https://www.diegobonetto.com/blog/native-spinach, retrieved 04/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -82107,7 +82211,12 @@
         "lookalike" : "purple-wood-sorrel",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+            "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+            "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+            "Flora of New Zealand Online, 'Oxalis incarnata', https://www.nzflora.info/factsheet/Taxon/Oxalis-incarnata.html, retrieved 03/11/2026",
+            "Flora of New Zealand vol. IV (Webb et al. 1988), Flora of New Zealand Series, CC BY-NC-SA, 'Oxalis incarnata L.', retrieved 03/11/2026",
+            "Plants of South Eastern NSW, 'Oxalis incarnata', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_incarnata.htm, retrieved 03/11/2026"
           ],
           "text" : "The stem is leafy and branched and the sepal tips have orange dots, which only pale-pink wood sorrel has."
         }
@@ -82375,6 +82484,12 @@
       "Wild Picnic (Johanna Knox), 'Wood sorrel (Oxalis incarnata)' (all rights reserved, facts only), https://wildpicnic.blogspot.com/2009/07/wood-sorrel-oxalis-acetosella.html, retrieved 16/10/2026",
       "Heartland Folk, 'Pale Wood Sorrel ~ Oxalis incarnata', Wild Food Wednesday issue 10 (Substack, 2026; all rights reserved, facts only), https://heartlandfolk.substack.com/p/pale-wood-sorrel-oxalis-incarnata, retrieved 16/10/2026",
       "Heartland Folk, 'Pale Wood Sorrel ~ Oxalis incarnata' (all rights reserved, restated); Johanna Knox, Wild Picnic, 'Wood sorrel (Oxalis incarnata)' (all rights reserved, restated)",
+      "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+      "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+      "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+      "Flora of New Zealand Online, 'Oxalis incarnata', https://www.nzflora.info/factsheet/Taxon/Oxalis-incarnata.html, retrieved 03/11/2026",
+      "Flora of New Zealand vol. IV (Webb et al. 1988), Flora of New Zealand Series, CC BY-NC-SA, 'Oxalis incarnata L.', retrieved 03/11/2026",
+      "Plants of South Eastern NSW, 'Oxalis incarnata', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_incarnata.htm, retrieved 03/11/2026",
       "Warning added 16/10/2026 : the oxalic-acid sentence used on creeping, shamrock and snowdrop wood sorrel, copied unchanged. It comes from Useful Tropical/Temperate Plants' Known Hazards text (Bown), which is word for word the same on those species' pages; it is a general statement about wood sorrels, not one found written for Oxalis incarnata. Preparation left empty: no source covers how to prepare this species.",
       "Edibility sources (16/10/2026, warnings added 16/10/2026, preparation filled 03/11/2026 from the two sources below, 'Leafs, flowers and stems.', spelling regularised 16/10/2026) — no openly licensed source found that records this species as edible (Useful Temperate Plants has no record; Plants For A Future returned no entry; Wikipedia and Flora of New Zealand say nothing of use). The only species-specific source is Johanna Knox's Wild Picnic post above (all rights reserved, so not quoted), which records: raw leaves and stalks have a bright, sour taste and suit sweet and savoury dishes; leaves and flowers in a green salad, flowers as a garnish; it goes with root vegetables, fish, chicken and cream; used in place of lemon. Its caution: high oxalic acid levels, so not too much, and avoid it if you have gout, kidney trouble or rheumatoid arthritis and are avoiding high-oxalic-acid foods. Knox's A Forager's Treasury and Langlands' Foraging New Zealand (both owned, cited above) are the book routes. Not copied from creeping-wood-sorrel, whose text is about Oxalis corniculata. Web search 16/10/2026 found no openly licensed text either; details in the next line."
     ],
@@ -83230,7 +83345,8 @@
         "lookalike" : "pennyroyal",
         "text" : {
           "sources" : [
-
+            "Poison Control (National Capital Poison Center, US), 'Pennyroyal oil: A potentially toxic folk remedy', https://www.poison.org/articles/pennyroyal-oil",
+            "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Mentha ×piperita' and 'Mentha pulegium', https://floraseries.landcareresearch.co.nz/, CC BY-NC-SA"
           ],
           "text" : "The flowers are in a rounded head or an oblong spike at the stem tips, often with a few separate whorls below, not packed in spaced rings in the leaf joints."
         }
@@ -83452,6 +83568,8 @@
       "Vanessa Dixon, Simply Natural Nessa, 'How to Make Peppermint Infused Oil for Skin' (https://simplynaturalnessa.com/peppermint-infused-oil/) — peppermint; restated, US cups converted; acne, eczema, bite and muscle claims and the bought essential oil left out, retrieved 02/12/2026",
       "Tamara White, Homestead How-To, 'Homemade Peppermint Infused Oil' (https://homesteadhow-to.com/homemade-peppermint-infused-oil/) — peppermint; restated, headache and muscle claims left out, retrieved 02/12/2026",
       "Jim Long, Mother Earth Gardener, 'Refreshing Natural Foot Soak' (11/08/2016), https://www.motherearthgardener.com/diy/refreshing-foot-soak-zmaz14fzsbak/, retrieved 03/12/2026 — restated; cups as NZ 250 ml",
+      "Poison Control (National Capital Poison Center, US), 'Pennyroyal oil: A potentially toxic folk remedy', https://www.poison.org/articles/pennyroyal-oil",
+      "Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), 'Mentha ×piperita' and 'Mentha pulegium', https://floraseries.landcareresearch.co.nz/, CC BY-NC-SA",
       "Warnings — liver fluke: Mas-Coma, S.; Bargues, M.D.; Valero, M.A. 2018: 'Human fascioliasis infection sources, their diversity, incidence factors, analytical methods and prevention measures', Parasitology 145, CC BY, https://doi.org/10.1017/S0031182018000914, retrieved 04/11/2026 — 'Mentha viridis (spearmint)' among freshwater plants reported as vehicles of human infection, 'Mentha longifolia' and 'Mentha spp.' in Iran, and wild 'species of Eryngium and Mentha, which are (i) eaten raw'; heat kills the cysts (as used on the bog yellow cress entry).",
       "Warnings — hybrids: Plants For A Future 'Mentha x piperita vulgaris', retrieved 04/11/2026: 'Hybridizes freely with other members of this genus.'; Flora of New Zealand vol. IV: 'In N.Z. there are 2 distinct forms of this hybrid growing wild.' Polluted-water sentence: the catalogue's standard wording for waterside plants (habitat drains and streams)."
     ],
@@ -84196,7 +84314,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Wikipedia, 'Sonchus arvensis - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Sonchus_arvensis, retrieved 24/10/2026 — citing Elias & Dykeman (2009)",
+            "Ontario Ministry of Agriculture, Food and Agribusiness, 'Poisoning of livestock by plants', https://www.ontario.ca/page/poisoning-livestock-plants, published 20/07/2022"
           ],
           "text" : "The plant is not on heavily fertilised ground, after drought or in low light, when it holds more nitrate (it can contain toxic nitrates anyway)."
         }
@@ -84339,7 +84458,9 @@
       "Wikipedia, 'Sonchus arvensis' (CC BY-SA 4.0) — units converted to metric",
       "Native Plant Trust, Go Botany, 'Sonchus arvensis' (all rights reserved, restated)",
       "Flora of New Zealand Online, Manaaki Whenua – Landcare Research, 'Sonchus arvensis' factsheet (description from Webb et al. 1988), CC BY 3.0 NZ, retrieved 18/11/2026, https://www.nzflora.info/factsheet/Taxon/Sonchus-arvensis.html — abbreviations spelled out",
-      "Useful Temperate Plants, Ken Fern, temperate.theferns.info (CC BY-NC-SA 3.0)"
+      "Useful Temperate Plants, Ken Fern, temperate.theferns.info (CC BY-NC-SA 3.0)",
+      "Wikipedia, 'Sonchus arvensis - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Sonchus_arvensis, retrieved 24/10/2026 — citing Elias & Dykeman (2009)",
+      "Ontario Ministry of Agriculture, Food and Agribusiness, 'Poisoning of livestock by plants', https://www.ontario.ca/page/poisoning-livestock-plants, published 20/07/2022"
     ],
     "summary" : {
       "sources" : [
@@ -86148,7 +86269,10 @@
         "lookalike" : "purple-wood-sorrel",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+            "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+            "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+            "Flora of New Zealand Online, 'Oxalis debilis', https://www.nzflora.info/factsheet/Taxon/Oxalis-debilis.html, retrieved 03/11/2026"
           ],
           "text" : "The flowers come 3–7 or 10–18 in a cluster on a stalk up to 35 cm long."
         }
@@ -86158,7 +86282,10 @@
         "lookalike" : "purple-wood-sorrel",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+            "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+            "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+            "Flora of New Zealand Online, 'Oxalis debilis', https://www.nzflora.info/factsheet/Taxon/Oxalis-debilis.html, retrieved 03/11/2026"
           ],
           "text" : "Each sepal has two (sometimes four) prominent orange dots at its tip."
         }
@@ -86344,6 +86471,10 @@
       "Hawaiian Plants and Tropical Flowers, 'Oxalis debilis var. corymbosa' (restated)",
       "Wikipedia, 'Oxalis debilis' (CC BY-SA 4.0) — support only",
       "Useful Temperate Plants, 'Oxalis debilis' (Ken Fern, CC BY-NC-SA, restated)",
+      "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+      "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+      "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+      "Flora of New Zealand Online, 'Oxalis debilis', https://www.nzflora.info/factsheet/Taxon/Oxalis-debilis.html, retrieved 03/11/2026",
       "Edible parts and preparation: Useful Temperate Plants (Ken Fern), 'Oxalis debilis', CC BY-NC-SA, https://temperate.theferns.info/plant/Oxalis+debilis (record dated 11/05/2026), and Useful Tropical Plants, 'Oxalis debilis', https://tropical.theferns.info/viewtropical.php?id=Oxalis+debilis (record dated 14/04/2026) — both read through the Internet Archive because the live sites returned HTTP 500 on 03/11/2026 (the two are the same author's text, counted as one source): 'Leaves and leafstalks - raw or cooked' (citing Cribb & Cribb, Wild Food in Australia), 'The acid-flavoured leaves are used as a seasoning with a flavour similar to tamarind', 'Use in moderation', 'Flowers - raw. A pleasant acid flavour, they make an ornamental addition to a mixed salad' (Ken Fern's own notes), 'Root - raw. Sweet, crisp and succulent'; 'sometimes harvested from the wild for its edible leaves, flowers and root'. Known Hazards: the same oxalic acid text (after Bown, Encyclopaedia of Herbs and their Uses) as on shamrock wood sorrel, so the warning is the same sentence."
     ],
     "summary" : {
@@ -87537,7 +87668,9 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Dunedin Botanic Garden, 'The good, the bad and the not so ugly', https://dunedinbotanicgarden.co.nz/collections/garden-life-article/the-good,-the-bad-and-the-not-so-ugly, retrieved 13/11/2026",
+            "Plants For A Future, 'Solanum laciniatum' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Solanum+laciniatum, retrieved 13/11/2026",
+            "Knox, Johanna. A Forager's Treasury (Allen & Unwin, 2013), p. 137"
           ],
           "text" : "You will eat none of the green parts of the plant, including the leaves and stems, which are poisonous."
         }
@@ -92529,7 +92662,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Silene dioica' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 12/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Silene+dioica",
+            "Woodland Ways, 'Red Campion' (Hedgerow Medicines; all rights reserved, facts restated), retrieved 12/11/2026, https://blog.woodland-ways.co.uk/hedgerow-medicines/red-campion/"
           ],
           "text" : "You will eat only small amounts, because the plant contains saponins, which are concentrated in the roots."
         }
@@ -92648,7 +92782,9 @@
       "Plants For A Future, 'Silene dioica' (Other Uses: soap; Known Hazards: saponins, much more toxic to fish), https://pfaf.org/user/Plant.aspx?LatinName=Silene+dioica, retrieved 27/11/2026 — restated",
       "jonathan, 'Red Campion', Congleton Biodiversity & Heritage Planting Group (23/04/2020), https://congletonbhpg.co.uk/our-plants/red-campion/, retrieved 27/11/2026 — restated",
       "Woodland Ways, 'Red Campion' (no author or date shown), https://blog.woodland-ways.co.uk/hedgerow-medicines/red-campion/, retrieved 27/11/2026 — restated",
-      "Organic Roofs, 'Red campion – the soap substitute' (no author or date shown), https://organicroofs.co.uk/red-campion-the-soap-substitute/, retrieved 27/11/2026 — restated"
+      "Organic Roofs, 'Red campion – the soap substitute' (no author or date shown), https://organicroofs.co.uk/red-campion-the-soap-substitute/, retrieved 27/11/2026 — restated",
+      "Plants For A Future, 'Silene dioica' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 12/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Silene+dioica",
+      "Woodland Ways, 'Red Campion' (Hedgerow Medicines; all rights reserved, facts restated), retrieved 12/11/2026, https://blog.woodland-ways.co.uk/hedgerow-medicines/red-campion/"
     ],
     "summary" : {
       "sources" : [
@@ -92744,7 +92880,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Natural Medicines (TRC) 'Red clover' monograph via Vital.ly, https://www.vital.ly/trc/Red-clover/monograph=1108/, retrieved 14/11/2026"
           ],
           "text" : "If you have a bleeding disorder or take medicines that slow clotting, you take care with red clover, because it may slow blood clotting."
         }
@@ -93018,6 +93154,7 @@
       "Hawk Point HomeStead, 'Red Clover Salve Recipe - Plus Many Benefits for the Skin' (https://hawkpointhomestead.com/red-clover-salve-recipe-plus-many-benefits-for-the-skin/) — red clover; restated, US cups converted, skin-benefit claims left out, retrieved 02/12/2026",
       "Lookalike card to Purple wood sorrel, written 16/10/2026 . That they look alike: SANBI PlantZAfrica, 'Oxalis purpurea' (Adam Harrower, Kirstenbosch NBG, December 2009; © SANBI, facts only), https://pza.sanbi.org/oxalis-purpurea, retrieved 16/10/2026 — it 'often occurs commonly in lawns (not to be confused with clover weed Trifolium pretense)'. Every test: Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), retrieved 16/10/2026: 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html ('Apparently acaulous'; 'Lvs radical'; leaflets 10–35–(45) mm, apex rounded, hairy beneath; petiole hairy; 'Fls solitary'; peduncles 1–11 cm; corolla 'a deep cup'; petals 2–4 cm, 'lower part yellowish', limb 'usually rose or purplish, sometimes white flushed pink outside'), and 'Trifolium pratense', https://www.nzflora.info/factsheet/Taxon/Trifolium-pratense.html (stems 'erect or decumbent'; leaflets c. 15–40 mm, 'usually obtuse', 'usually with a crescentic spot'",
       "Lookalike card to Purple wood sorrel, written 16/10/2026 . That they look alike: SANBI PlantZAfrica, 'Oxalis purpurea' (Adam Harrower, Kirstenbosch NBG, December 2009; © SANBI, facts only), https://pza.sanbi.org/oxalis-purpurea, retrieved 16/10/2026 — it 'often occurs commonly in lawns (not to be confused with clover weed Trifolium pretense)'. Every test: Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), retrieved 16/10/2026: 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html ('Apparently acaulous'; 'Lvs radical'; leaflets 10–35–(45) mm, apex rounded, hairy beneath; petiole hairy; 'Fls solitary'; peduncles 1–11 cm; corolla 'a deep cup'; petals 2–4 cm, 'lower part yellowish', limb 'usually rose or purplish, sometimes white flushed pink outside'), and 'Trifolium pratense', https://www.nzflora.info/factsheet/Taxon/Trifolium-pratense.html (stems 'erect or decumbent'; leaflets c. 15–40 mm, 'usually obtuse', 'usually with a crescentic spot'; petioles and leaflet undersides usually moderately hairy; heads terminal, usually sessile; corolla 10–16 mm, pink, purple-pink or rarely cream)",
+      "Natural Medicines (TRC) 'Red clover' monograph via Vital.ly, https://www.vital.ly/trc/Red-clover/monograph=1108/, retrieved 14/11/2026",
       "Shipped-entries sweep 04/11/2026 (batch 8): the edible parts include sprouted seed, but the seeds' trypsin inhibitors were not in the warnings. Practical Plants, 'Trifolium pratense' (CC BY-NC-SA, fork of Plants For A Future; Wayback copy retrieved 04/11/2026) — 'The seeds are reported as containing trypsin inhibitors [8] . These can interfere with certain enzymes that help in the digestion of proteins, but are normally destroyed if the seed is sprouted first.'"
     ],
     "summary" : {
@@ -93930,7 +94067,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "European Medicines Agency, Committee on Herbal Medicinal Products, 'Community herbal monograph on Rubus idaeus L., folium', EMA/HMPC/44211/2012, adopted 28/01/2014, https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-rubus-idaeus-l-folium_en.pdf, retrieved 01/11/2026, section 4.6"
           ],
           "text" : "You will not use raspberry-leaf tea during pregnancy or breastfeeding, as its safety then has not been established."
         }
@@ -94164,7 +94301,8 @@
       "Janice Cox, Natural Beauty at Home, 'Natural Beauty with Rubus' (04/08/2021, https://www.naturalbeautyathome.com/single-post/natural-beauty-with-rubus) — 'Raspberry Leaf Astringent'; restated, US cups converted, retrieved 02/12/2026",
       "Leena, Riihivilla, 'Experimenting for sources of tannins' (08/2020; names Rubus idaeus, in Finnish and English), https://riihivilla.blogspot.com/2020/08/experimenting-for-sources-of-tannins.html, retrieved 03/12/2026 — restated",
       "Botanical Colors, 'How To Make Your Own Signature Black Natural Dye' (Kathy Hattori, 26/11/2021; a general tannin, iron and logwood recipe naming no raspberry — used only for its iron-handling note), https://botanicalcolors.com/how-to-make-your-own-signature-black-natural-dye/, retrieved 02/12/2026 — restated",
-      "Plants For A Future, 'Rubus idaeus' (Other Uses, cited there to Bell, L.A., Plant Fibres for Papermaking, Liliaceae Press 1988 [189]), https://pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus, retrieved 17/12/2026 — restated"
+      "Plants For A Future, 'Rubus idaeus' (Other Uses, cited there to Bell, L.A., Plant Fibres for Papermaking, Liliaceae Press 1988 [189]), https://pfaf.org/user/Plant.aspx?LatinName=Rubus+idaeus, retrieved 17/12/2026 — restated",
+      "European Medicines Agency, Committee on Herbal Medicinal Products, 'Community herbal monograph on Rubus idaeus L., folium', EMA/HMPC/44211/2012, adopted 28/01/2014, https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-rubus-idaeus-l-folium_en.pdf, retrieved 01/11/2026, section 4.6"
     ],
     "summary" : {
       "sources" : [
@@ -95476,7 +95614,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
           ],
           "text" : "The fern is rereti, as only about seven of New Zealand's roughly 200 ferns are edible."
         }
@@ -95485,7 +95623,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Blechnum chambersii. Rereti. Lance fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/9d4c0ba4-587c-4bad-be96-3673f4f97492, retrieved 15/11/2026"
           ],
           "text" : "You will eat only young fronds."
         }
@@ -95606,7 +95744,8 @@
       "Tararua Tramping Club, Chris Horne and Barbara Mitcalfe, 'In The Hills 2016-10: Blechnum chambersii, nini, lance fern' (first published in the Tararua Tramper vol. 88 no. 9, October 2016), https://ttc.org.nz/InTheHills/InTheHills2016-10, read via Wayback (https://web.archive.org/web/20260611164905/https://ttc.org.nz/InTheHills/InTheHills2016-10; the live page returns a bot check), retrieved 15/11/2026 ('Māori cooked young fronds of nini … in hangi/earth ovens, to eat as a green vegetable')",
       "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Blechnum chambersii. Rereti. Lance fern.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/9d4c0ba4-587c-4bad-be96-3673f4f97492, retrieved 15/11/2026 ('Young fronds cooked and eaten as greens. Sometimes used to cover baskets of eels or kokopu when cooking.' — Best 1903, 1908)",
       "Tararua Tramping Club, Chris Horne and Barbara Mitcalfe, 'In The Hills 2016-10: Blechnum chambersii, nini, lance fern' (first published in the Tararua Tramper vol. 88 no. 9, October 2016), https://ttc.org.nz/InTheHills/InTheHills2016-10, read via Wayback (https://web.archive.org/web/20260611164905/https://ttc.org.nz/InTheHills/InTheHills2016-10; the live page returns a bot check), retrieved 15/11/2026 (hāngī cooking)",
-      "NZPCN, 'Austroblechnum lanceolatum' — 2023 Not Threatened (Qualifier SO; de Lange et al. 2024, NZTCS 43); Northland 2026, Auckland, Otago and Wellington 2025 Regionally Not Threatened. https://www.nzpcn.org.nz/flora/species/austroblechnum-lanceolatum/, retrieved 15/11/2026"
+      "NZPCN, 'Austroblechnum lanceolatum' — 2023 Not Threatened (Qualifier SO; de Lange et al. 2024, NZTCS 43); Northland 2026, Auckland, Otago and Wellington 2025 Regionally Not Threatened. https://www.nzpcn.org.nz/flora/species/austroblechnum-lanceolatum/, retrieved 15/11/2026",
+      "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -98534,7 +98673,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "National Poisons Centre pamphlet, Hall, I.R. & Fountain, J., 'Some poisonous mushrooms associated with trees in New Zealand', https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/9c71b4a8f3/0030_Poisonous_Mushrooms_associated_with_trees_in_NZ.pdf, retrieved 16/11/2026"
           ],
           "text" : "The cap edge is not tightly rolled under and the cut surfaces do not quickly turn rusty brown."
         }
@@ -98773,7 +98912,8 @@
       "Food Nutters; Practical Self Reliance, 'Saffron Milk Cap Tartlets / Foraging Saffron Milk Caps' (all rights reserved; facts only), https://foodnutters.com/lactarius-deliciosus-recipe/, retrieved 11/12/2026",
       "Lookalike card to Downy milkcap",
       "Lookalike card to Rufous milkcap",
-      "Lookalike card to Ugly milkcap"
+      "Lookalike card to Ugly milkcap",
+      "National Poisons Centre pamphlet, Hall, I.R. & Fountain, J., 'Some poisonous mushrooms associated with trees in New Zealand', https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/9c71b4a8f3/0030_Poisonous_Mushrooms_associated_with_trees_in_NZ.pdf, retrieved 16/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -100105,7 +100245,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "RxList 'Scotch Broom', https://www.rxlist.com/supplements/scotch_broom.htm, published 11/06/2021, retrieved 09/11/2026"
           ],
           "text" : "You are not taking MAOI antidepressants, which stop the body breaking down its tyramine and can lead to dangerously high blood pressure, or lithium, haloperidol or quinidine."
         }
@@ -100114,7 +100254,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "RxList 'Scotch Broom', https://www.rxlist.com/supplements/scotch_broom.htm, published 11/06/2021, retrieved 09/11/2026"
           ],
           "text" : "You do not have heart disease or kidney disease, as broom should not be eaten by people with them; it contains tyramine, which can raise or lower blood pressure."
         }
@@ -100301,6 +100441,7 @@
       "Fabaceae fill round 09/11/2026 — warnings: seeds (Sykes 2002, kept); alkaloids 'that depress the heart and nervous system' and main alkaloids cytisine and sparteine (Wikipedia 'Cytisus scoparius', citing Pojar & MacKinnon 1994 and Murakoshi et al. 1986 / Wink et al. 1982); pods toxic and 'Only flower buds and flowers are edible' (Charnwood Foraging)",
       "Warnings added 28/10/2026, restated: Sykes, W.R. (1991, revised October 2002). Plants in New Zealand Poisonous to Children. Landcare Research New Zealand Ltd; 'may be copied and distributed to others without limitation, provided Landcare Research New Zealand Ltd and the source of the information is acknowledged'. Distributed by the National Poisons Centre: https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/003fe3fc44/0011_Plants_in_New_Zealand_Poisonous_To_Children.pdf, retrieved 28/10/2026 — 'The seeds are poisonous, especially if chewed and crushed before swallowing.'",
       "Fabaceae fill round 09/11/2026 — warnings: seeds (Sykes 2002, kept); alkaloids 'that depress the heart and nervous system' and main alkaloids cytisine and sparteine (Wikipedia 'Cytisus scoparius', citing Pojar & MacKinnon 1994 and Murakoshi et al. 1986 / Wink et al. 1982); pods toxic and 'Only flower buds and flowers are edible' (Charnwood Foraging); 'may be toxic to some people' (Agroforestry Research Trust) and 'large doses are likely to upset the stomach' (PFAF, citing Grieve [4, 21]); pregnancy and high blood pressure (Totally Wild 'Should not be given to pregnant women or people with high blood pressure'; Charnwood 'Pregnant and lactating women should not use it', tyramine 'can heighten or lower blood pressure'; PFAF 'should not be prescribed to pregnant women or patients with high blood pressure')",
+      "RxList 'Scotch Broom', https://www.rxlist.com/supplements/scotch_broom.htm, published 11/06/2021, retrieved 09/11/2026",
       "Fabaceae fill round 09/11/2026 — warnings: seeds (Sykes 2002, kept); alkaloids 'that depress the heart and nervous system' and main alkaloids cytisine and sparteine (Wikipedia 'Cytisus scoparius', citing Pojar & MacKinnon 1994 and Murakoshi et al. 1986 / Wink et al. 1982); pods toxic and 'Only flower buds and flowers are edible' (Charnwood Foraging); 'may be toxic to some people' (Agroforestry Research Trust) and 'large doses are likely to upset the stomach' (PFAF, citing Grieve [4, 21]);"
     ],
     "summary" : {
@@ -103607,7 +103748,11 @@
         "lookalike" : "purple-wood-sorrel",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+            "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+            "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+            "Flora of New Zealand Online, 'Oxalis articulata', https://www.nzflora.info/factsheet/Taxon/Oxalis-articulata.html, retrieved 03/11/2026",
+            "Plants of South Eastern NSW, 'Oxalis articulata', retrieved 03/11/2026"
           ],
           "text" : "It grows from a short, thick, fleshy rhizome, rough with old leaf-base scars, and has no bulbs or bulbils."
         }
@@ -103617,7 +103762,10 @@
         "lookalike" : "purple-wood-sorrel",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+            "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+            "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+            "Flora of New Zealand Online, 'Oxalis articulata', https://www.nzflora.info/factsheet/Taxon/Oxalis-articulata.html, retrieved 03/11/2026"
           ],
           "text" : "The leaflets are broadly heart-shaped with a narrow notch up to a third of their length and a band of orange dots along the edge, and the bracts and sepals carry orange dots."
         }
@@ -103838,6 +103986,11 @@
       "Plants of South Eastern New South Wales, 'Oxalis articulata' (Betty Wood; CC BY 4.0)",
       "Flora of New Zealand Online, Manaaki Whenua – Landcare Research (CC BY 3.0 NZ) — abbreviations spelled out",
       "Useful Tropical Plants, 'Oxalis articulata' (CC BY-NC-SA 3.0)",
+      "Flora of New Zealand Online (Webb et al. 1988; CC BY 3.0 NZ), 'Oxalis purpurea', https://www.nzflora.info/factsheet/Taxon/Oxalis-purpurea.html, retrieved 03/11/2026",
+      "Flora of Tasmania Online, Oxalidaceae, retrieved 03/11/2026",
+      "Plants of South Eastern New South Wales (Betty Wood, CC BY 4.0), 'Oxalis purpurea', https://apps.lucidcentral.org/plants_se_nsw/text/entities/oxalis_purpurea.htm, retrieved 03/11/2026",
+      "Flora of New Zealand Online, 'Oxalis articulata', https://www.nzflora.info/factsheet/Taxon/Oxalis-articulata.html, retrieved 03/11/2026",
+      "Plants of South Eastern NSW, 'Oxalis articulata', retrieved 03/11/2026",
       "Edible parts, preparation and warning: Useful Tropical Plants (Ken Fern), 'Oxalis articulata', https://tropical.theferns.info/viewtropical.php?id=Oxalis+articulata, CC BY-NC-SA 3.0, retrieved 16/10/2026 — Edible Uses 'Leaves and flowers - raw or cooked. A pleasant lemony flavour, they make a nice flavouring in salads' (Ken Fern's own tasting notes) and 'Use in moderation'; General Information 'harvested from the wild for its edible leaves and flowers'; Known Hazards (cited to Bown, Encyclopaedia of Herbs and their Uses) — the same text as on creeping-wood-sorrel, so the warning is the same sentence: oxalic acid, not in large amounts since it can bind the body's calcium, less after cooking, especial caution for rheumatism, arthritis, gout, kidney stones or hyperacidity",
       "Oxalis round 16/11/2026: PFAF check — Plants For A Future 'Oxalis articulata' (https://pfaf.org/user/Plant.aspx?LatinName=Oxalis+articulata, retrieved 16/11/2026; same organisation as Useful Temperate Plants, so one source). Edible Uses: 'Leaves and flowers - raw or cooked. A pleasant lemony flavour, they make a nice flavouring in salads[K]', leaves June to October and flowers July to October in Britain [K], 'Use in moderation'. Known Hazards: the oxalic acid text after Bown, Encyclopaedia of Herbs [238] — the same as the page's warning"
     ],
@@ -104016,7 +104169,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Rumex acetosella' (Other Uses), https://pfaf.org/user/Plant.aspx?LatinName=Rumex+acetosella, retrieved 26/11/2026 — restated",
+            "New Zealand Food Safety, 'Contaminants in Animal Feed', NZFS Technical Paper 2020/21, https://www.mpi.govt.nz/dmsdocument/41142/direct, retrieved 11/11/2026"
           ],
           "text" : "You are eating only small amounts, and cooking lowers the oxalic acid."
         }
@@ -104025,7 +104179,9 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Rumex acetosella' (Other Uses), https://pfaf.org/user/Plant.aspx?LatinName=Rumex+acetosella, retrieved 26/11/2026 — restated",
+            "New Zealand Food Safety, 'Contaminants in Animal Feed', NZFS Technical Paper 2020/21, https://www.mpi.govt.nz/dmsdocument/41142/direct, retrieved 11/11/2026",
+            "Fresh & Foraged, 'Sheep Sorrel Soup Recipe' (restated), https://freshandforaged.com/2020/11/15/sheep-sorrel-soup-recipe.html, retrieved 11/11/2026"
           ],
           "text" : "If you are prone to rheumatism, arthritis, gout, kidney stones or hyperacidity, you take particular care."
         }
@@ -104169,7 +104325,9 @@
       "Diego Bonetto, 'How to identify and use yellow dock and its close relatives' (03/06/2020), https://www.diegobonetto.com/blog/how-to-identify-and-use-yellow-dock-and-its-close-relatives, retrieved 26/11/2026 — restated",
       "The Foraging Course Company, 'Sheep's sorrel (Rumex acetosella)', https://www.foragingcoursecompany.co.uk/post/foraging-guide-sheeps-sorrel, retrieved 26/11/2026 — restated",
       "Forest and the Spirit, 'Plant dyes: Sheep sorrel (Rumex acetosella)' (31/05/2016), https://forestandthespirit.wordpress.com/2016/05/31/plant-dyes-sheep-sorrel/, retrieved 26/11/2026 — restated",
-      "r ransom, permies.com dyeing forum, 'Natural Dyeing with Sheeps Sorrel' (thread from 13/07/2017), https://permies.com/t/68332/dyeing/Natural-Dyeing-Sheeps-Sorrel, retrieved 26/11/2026 — restated"
+      "r ransom, permies.com dyeing forum, 'Natural Dyeing with Sheeps Sorrel' (thread from 13/07/2017), https://permies.com/t/68332/dyeing/Natural-Dyeing-Sheeps-Sorrel, retrieved 26/11/2026 — restated",
+      "New Zealand Food Safety, 'Contaminants in Animal Feed', NZFS Technical Paper 2020/21, https://www.mpi.govt.nz/dmsdocument/41142/direct, retrieved 11/11/2026",
+      "Fresh & Foraged, 'Sheep Sorrel Soup Recipe' (restated), https://freshandforaged.com/2020/11/15/sheep-sorrel-soup-recipe.html, retrieved 11/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -105057,7 +105215,10 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Ngā Rauropi Whakaoranga (Manaaki Whenua – Landcare Research), 'Asplenium oblongifolium. Huruhuru whenua. Shining spleenwort.', https://rauropiwhakaoranga.landcareresearch.co.nz/names/bcbdcff3-27f9-4800-9095-29d907dbf6bb, retrieved 15/11/2026",
+            "Te Ara – the Encyclopedia of New Zealand, Rāwiri Taonui, 'Te ngahere – forest lore – Ground ferns' (page 7; CC BY-NC 3.0 NZ), https://teara.govt.nz/en/te-ngahere-forest-lore/page-7, retrieved 15/11/2026",
+            "Te Māra Reo (Benton Family Trust), 'Mahuku' page, https://www.temarareo.org/PPN-Mahuku.html, retrieved 15/11/2026",
+            "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
           ],
           "text" : "You eat only young fronds you are sure are shining spleenwort."
         }
@@ -105220,7 +105381,9 @@
       "Te Māra Reo (Benton Family Trust), 'Mahuku' page, https://www.temarareo.org/PPN-Mahuku.html, retrieved 15/11/2026",
       "Te Ara – the Encyclopedia of New Zealand, Charles Royal and Jenny Kaka-Scott, 'Māori foods – kai Māori' (print version), https://teara.govt.nz/en/maori-foods-kai-maori/print, read via Wayback (https://web.archive.org/web/20261022051108/https://teara.govt.nz/en/maori-foods-kai-maori/print; the live page returns a bot check), retrieved 15/11/2026 ('Once harvested, pikopiko can be peeled and washed to remove the bitterness, then steamed, boiled, stir-fried …'; given for pikopiko, fern shoots, in general — the same page names huruhuru whenua (Asplenium oblongifolium) among them and gives no separate preparation for it), restated",
       "NZPCN, 'Asplenium oblongifolium' — regional conservation statuses: Otago 2025 Regionally Threatened – Regionally Critical (Jarvie et al. 2025). https://www.nzpcn.org.nz/flora/species/asplenium-oblongifolium/",
-      "NZPCN, 'Asplenium oblongifolium' re-read retrieved 15/11/2026: 2023 Not Threatened; Northland 2026, Auckland and Wellington 2025 Regionally Not Threatened; Otago 2025 Regionally Threatened – Regionally Critical — text unchanged."
+      "NZPCN, 'Asplenium oblongifolium' re-read retrieved 15/11/2026: 2023 Not Threatened; Northland 2026, Auckland and Wellington 2025 Regionally Not Threatened; Otago 2025 Regionally Threatened – Regionally Critical — text unchanged.",
+      "Te Ara – the Encyclopedia of New Zealand, Rāwiri Taonui, 'Te ngahere – forest lore – Ground ferns' (page 7; CC BY-NC 3.0 NZ), https://teara.govt.nz/en/te-ngahere-forest-lore/page-7, retrieved 15/11/2026",
+      "Te Ara – the Encyclopedia of New Zealand, 'Māori foods – kai Māori', page 3, https://teara.govt.nz/en/maori-foods-kai-maori/page-3, retrieved 15/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -112675,7 +112838,8 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Kings Plant Barn, 'Stock' growing guide, https://www.kings.co.nz/growing-guides/stock, retrieved 29/10/2026",
+            "Emerden (New Zealand flower-seed grower), 'Stock' collection, https://emerden.com/collections/stock, retrieved 29/10/2026"
           ],
           "text" : "The flowers are not from a garden plant unless you know what it has been sprayed with."
         }
@@ -112843,7 +113007,9 @@
       "Useful Temperate Plants, 'Matthiola incana' (Ken Fern, CC BY-NC-SA, restated)",
       "Taviano et al., 'Cytotoxic, Antioxidant, and Enzyme Inhibitory Properties of the Traditional Medicinal Plant Matthiola incana (L.) R. Br.', Biology 2020 (CC BY 4.0, restated)",
       "Green Deane, Eat The Weeds, edible cultivated flowers article (Matthiola incana tag archive), 'Stock' paragraph (restated)",
-      "Zeng et al., 'Evaluation of antioxidant activities of extracts from 19 Chinese edible flowers', SpringerPlus 2014 (CC BY 4.0, restated)"
+      "Zeng et al., 'Evaluation of antioxidant activities of extracts from 19 Chinese edible flowers', SpringerPlus 2014 (CC BY 4.0, restated)",
+      "Kings Plant Barn, 'Stock' growing guide, https://www.kings.co.nz/growing-guides/stock, retrieved 29/10/2026",
+      "Emerden (New Zealand flower-seed grower), 'Stock' collection, https://emerden.com/collections/stock, retrieved 29/10/2026"
     ],
     "summary" : {
       "sources" : [
@@ -113885,7 +114051,9 @@
         "lookalike" : "lilly-pilly",
         "text" : {
           "sources" : [
-
+            "NZ Plant Conservation Network, 'Syzygium maire' fact sheet (de Lange; all rights reserved, restated), retrieved 06/11/2026, https://www.nzpcn.org.nz/flora/species/syzygium-maire/",
+            "Flora of New Zealand Online, 'Syzygium maire' factsheet (Description from Webb et al. 1988, Flora of New Zealand vol. IV), Manaaki Whenua – Landcare Research, CC BY 3.0 NZ, retrieved 06/11/2026, https://www.nzflora.info/factsheet/Taxon/Syzygium-maire.html",
+            "Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, genus 'Syzygium P.Browne ex Gaertn.' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 06/11/2026, https://floraseries.landcareresearch.co.nz/taxa/fa9165f5-47f4-4ac7-9e68-47b4a2c6a037"
           ],
           "text" : "The fruit is deep crimson and glossy, 10–15 mm across, with its very short, broad calyx lobes still on the tip."
         }
@@ -114017,7 +114185,10 @@
       "New Zealand Threat Classification System database (DOC, https://nztcs.org.nz), record 6190 'Syzygium maire', retrieved 06/11/2026 — Vascular plants 2023 (de Lange et al. 2024): Threatened – Nationally Vulnerable",
       "NZ Plant Conservation Network, 'Syzygium maire' fact sheet (de Lange; all rights reserved, restated), retrieved 06/11/2026, https://www.nzpcn.org.nz/flora/species/syzygium-maire/ — '2023 | Threatened – Nationally Vulnerable'; regional conservation statuses: Northland 2026 Regionally Threatened – Regionally Vulnerable (Ford et al. 2026); Auckland 2025 Regionally Threatened – Regionally Critical (Simpkins et al. 2025); Wellington 2025 Regionally Threatened – Regionally Vulnerable (Enright et al. 2025)",
       "Ministry for Primary Industries, 'Myrtle rust in New Zealand'",
-      "Department of Conservation, 'Myrtle rust'"
+      "Department of Conservation, 'Myrtle rust'",
+      "NZ Plant Conservation Network, 'Syzygium maire' fact sheet (de Lange; all rights reserved, restated), retrieved 06/11/2026, https://www.nzpcn.org.nz/flora/species/syzygium-maire/",
+      "Flora of New Zealand Online, 'Syzygium maire' factsheet (Description from Webb et al. 1988, Flora of New Zealand vol. IV), Manaaki Whenua – Landcare Research, CC BY 3.0 NZ, retrieved 06/11/2026, https://www.nzflora.info/factsheet/Taxon/Syzygium-maire.html",
+      "Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, genus 'Syzygium P.Browne ex Gaertn.' (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 06/11/2026, https://floraseries.landcareresearch.co.nz/taxa/fa9165f5-47f4-4ac7-9e68-47b4a2c6a037"
     ],
     "summary" : {
       "sources" : [
@@ -114275,7 +114446,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Wikipedia, 'Lobularia maritima', revision 1351738834, retrieved 18/11/2026"
           ],
           "text" : "You are not eating it in quantity, as there is no record of eating it in quantity."
         }
@@ -114476,7 +114647,8 @@
       "Green Deane, 'Edible Flowers: Part Twelve', Eat The Weeds (restated)",
       "Go Botany, 'Lobularia maritima', Native Plant Trust (restated)",
       "Foraging Texas (Mark Vorderbrueggen), 'Alyssum' (restated)",
-      "Mark Vorderbrueggen, 'Alyssum', Foraging Texas (2012), https://www.foragingtexas.com/2012/11/alyssum.html, retrieved 28/10/2026 — raw young green seed pods (radish/horseradish use), flowers, leaves unpleasant but cookable as mustard greens, pesticide warning. Its 'Fall, Winter, Spring' season (Texas) not used."
+      "Mark Vorderbrueggen, 'Alyssum', Foraging Texas (2012), https://www.foragingtexas.com/2012/11/alyssum.html, retrieved 28/10/2026 — raw young green seed pods (radish/horseradish use), flowers, leaves unpleasant but cookable as mustard greens, pesticide warning. Its 'Fall, Winter, Spring' season (Texas) not used.",
+      "Wikipedia, 'Lobularia maritima', revision 1351738834, retrieved 18/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -115111,7 +115283,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Viola odorata' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Viola+odorata, retrieved 18/11/2026"
           ],
           "text" : "You are not taking laxatives, since sweet violet may add to their effect, and it may cause vomiting."
         }
@@ -115349,7 +115521,8 @@
       "The Mother Earth News Editors, 'Sweet Violets: Edible Flowers, Medicinal Plants', Mother Earth News (01/03/1984; names Viola odorata), https://www.motherearthnews.com/natural-health/sweet-violets-edible-flowers-zmaz84mazgoe/, retrieved 02/12/2026 — the colour released by infusion turns red with acid and green with an alkali, used as a substitute for litmus; restated",
       "Plants For A Future, 'Viola odorata' database entry (Other Uses: a pigment in the flowers used as a litmus test for acids and alkalis), https://pfaf.org/user/Plant.aspx?LatinName=Viola+odorata, re-read 27/11/2026 — facts only",
       "Dana Lee Ling, 'Floral litmus solutions' (21/11/2011, College of Micronesia physical science laboratory; names no Viola), https://danaleeling.blogspot.com/2011/11/floral-litmus-solutions.html, retrieved 02/12/2026 — general method only: flowers boiled for a litmus solution, key lime juice as the known acid and baking soda as the known base; restated",
-      "Cards 02/12/2026: sweet violet ↔ lesser celandine, both ways. The confusion is named by Grow Forage Cook Ferment, 'Foraging for Wild Violets' (https://www.growforagecookferment.com/foraging-for-wild-violets/), retrieved 02/12/2026 — lesser celandine (Ficaria verna) named as the one wild-violet lookalike to be aware of, and toxic; Unruly Gardening, 'Foraging Violets: How to Identify, Harvest & Use!' (15/03/2023), https://unrulygardening.com/foraging-violets/, retrieved 02/12/2026 — lesser celandine's leaves closely resemble violet leaves; yellow flowers with 8 to 12 petals; toxic; The Foraged Foodie, 'Foraging for wild violets: identification, edibility and sustainable harvesting' (03/2017), https://foragedfoodie.blogspot.com/2017/03/foraging-for-wild-violets.html, retrieved 02/12/2026 — lesser celandine 'the only potentially dangerous look-a-like', the leaves very similar; beginners shouldn't harvest the leaves without the flowers; violet leaves saw-toothed, celandine's subtly scalloped, glossy or waxy, with less strongly palmate veins. Tests from the Flora descriptions of both species (sweet violet: Flora vol. IV and nzflora.info as in its identification sources — fine hairs on both faces, more than 15 crenations, deflexed hairs on the petiole, no aerial stems, petals violet, white or pink, laterals bearded, spur; lesser celandine: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Ranunculus ficaria L.' (https://floraseries.landcareresearch.co.nz/taxa/6ba9048a-010f-4b9f-98cf-a34230637234), with 'subsp. bulbilifer' (https://floraseries.landcareresearch.co.nz/taxa/8ba01b71-8957-4ae0-942c-f1c545ae7a7c) and 'subsp. ficariiformis' (https://floraseries.landcareresearch.co.nz/taxa/914c9a08-7996-4d87-9a04-983789fd85e7), retrieved 02/12/2026 — abbreviations spelled out, restated — glabrous, fleshy, entire or shallowly crenate or dentate leaves, erect stems, swollen roots, axillary bulbils, 3 sepals, 8–12(–15) yellow petals), with the glossy leaf, the less palmate veins and the 'pick leaves only from a plant in flower' advice from The Foraged Foodie and the overlapping flowering months from the iNaturalist lines on both entries."
+      "Cards 02/12/2026: sweet violet ↔ lesser celandine, both ways. The confusion is named by Grow Forage Cook Ferment, 'Foraging for Wild Violets' (https://www.growforagecookferment.com/foraging-for-wild-violets/), retrieved 02/12/2026 — lesser celandine (Ficaria verna) named as the one wild-violet lookalike to be aware of, and toxic; Unruly Gardening, 'Foraging Violets: How to Identify, Harvest & Use!' (15/03/2023), https://unrulygardening.com/foraging-violets/, retrieved 02/12/2026 — lesser celandine's leaves closely resemble violet leaves; yellow flowers with 8 to 12 petals; toxic; The Foraged Foodie, 'Foraging for wild violets: identification, edibility and sustainable harvesting' (03/2017), https://foragedfoodie.blogspot.com/2017/03/foraging-for-wild-violets.html, retrieved 02/12/2026 — lesser celandine 'the only potentially dangerous look-a-like', the leaves very similar; beginners shouldn't harvest the leaves without the flowers; violet leaves saw-toothed, celandine's subtly scalloped, glossy or waxy, with less strongly palmate veins. Tests from the Flora descriptions of both species (sweet violet: Flora vol. IV and nzflora.info as in its identification sources — fine hairs on both faces, more than 15 crenations, deflexed hairs on the petiole, no aerial stems, petals violet, white or pink, laterals bearded, spur; lesser celandine: Flora of New Zealand vol. IV (Webb, Sykes & Garnock-Jones 1988), Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Ranunculus ficaria L.' (https://floraseries.landcareresearch.co.nz/taxa/6ba9048a-010f-4b9f-98cf-a34230637234), with 'subsp. bulbilifer' (https://floraseries.landcareresearch.co.nz/taxa/8ba01b71-8957-4ae0-942c-f1c545ae7a7c) and 'subsp. ficariiformis' (https://floraseries.landcareresearch.co.nz/taxa/914c9a08-7996-4d87-9a04-983789fd85e7), retrieved 02/12/2026 — abbreviations spelled out, restated — glabrous, fleshy, entire or shallowly crenate or dentate leaves, erect stems, swollen roots, axillary bulbils, 3 sepals, 8–12(–15) yellow petals), with the glossy leaf, the less palmate veins and the 'pick leaves only from a plant in flower' advice from The Foraged Foodie and the overlapping flowering months from the iNaturalist lines on both entries.",
+      "Plants For A Future, 'Viola odorata' (all rights reserved, facts only), https://pfaf.org/user/Plant.aspx?LatinName=Viola+odorata, retrieved 18/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -119176,7 +119349,11 @@
         "lookalike" : "scrambling-fuchsia",
         "text" : {
           "sources" : [
-
+            "Wikipedia contributors, 'Fuchsia perscandens' (CC BY-SA 4.0), https://en.wikipedia.org/wiki/Fuchsia_perscandens, retrieved 06/11/2026",
+            "Flora of New Zealand Series vol. IV, Webb, Sykes & Garnock-Jones 1988 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Fuchsia ×colensoi', https://floraseries.landcareresearch.co.nz/taxa/1c2d4743-7029-442e-abeb-f549c6a7d3d6, retrieved 06/11/2026",
+            "Flora of New Zealand Series vol. IV, Webb, Sykes & Garnock-Jones 1988 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Fuchsia excorticata', https://floraseries.landcareresearch.co.nz/taxa/62ac4621-455b-4e29-8a59-d6f246c89738, retrieved 06/11/2026",
+            "Flora of New Zealand Series vol. IV, Webb, Sykes & Garnock-Jones 1988 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Fuchsia perscandens', https://floraseries.landcareresearch.co.nz/taxa/8979324e-fe88-4f37-89a8-ae054a74e01a, retrieved 06/11/2026",
+            "Flora of New Zealand Series vol. I, Allan 1961 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Fuchsia colensoi', https://floraseries.landcareresearch.co.nz/taxa/32c916cc-d1aa-4655-bdb6-665a00dfc418, retrieved 06/11/2026"
           ],
           "text" : "The leaves are usually lance-shaped to narrowly egg-shaped or oblong, with a pointed to drawn-out tip, not broadly egg-shaped to almost round."
         }
@@ -119326,7 +119503,11 @@
       "Robert Vennell, The Meaning of Trees, 'Tree Fuchsia – Fuchsia excorticata' (09/10/2016, all rights reserved, restated), https://meaningoftrees.com/2016/10/09/tree-fuchsia-fuchsia-excorticata/, retrieved 07/11/2026 (settlers stewed the berries with honey)",
       "NZPCN, 'Fuchsia excorticata' — regional conservation statuses: Northland 2026 Regionally At Risk – Regionally Declining (Ford et al. 2026); Auckland 2025 Regionally At Risk – Regionally Declining (Simpkins et al. 2025). https://www.nzpcn.org.nz/flora/species/fuchsia-excorticata/",
       "Ngā Rauropi Whakaoranga 'Fuchsia excorticata. Kōtukutuku. Kōnini. Tree fuchsia.' (Manaaki Whenua – Landcare Research, data CC BY 4.0), https://rauropiwhakaoranga.landcareresearch.co.nz/names/aaf2398b-242d-44ad-b9f0-2ed94559ce5e, retrieved 03/12/2026 — restated; original author cited there: Colenso 1881b",
-      "Plants For A Future, 'Fuchsia excorticata' (Other Uses: 'The pollen is bright blue and was used by the Maoris as a face powder'), https://pfaf.org/user/Plant.aspx?LatinName=Fuchsia+excorticata, retrieved 03/12/2026 — restated"
+      "Plants For A Future, 'Fuchsia excorticata' (Other Uses: 'The pollen is bright blue and was used by the Maoris as a face powder'), https://pfaf.org/user/Plant.aspx?LatinName=Fuchsia+excorticata, retrieved 03/12/2026 — restated",
+      "Wikipedia contributors, 'Fuchsia perscandens' (CC BY-SA 4.0), https://en.wikipedia.org/wiki/Fuchsia_perscandens, retrieved 06/11/2026",
+      "Flora of New Zealand Series vol. IV, Webb, Sykes & Garnock-Jones 1988 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Fuchsia ×colensoi', https://floraseries.landcareresearch.co.nz/taxa/1c2d4743-7029-442e-abeb-f549c6a7d3d6, retrieved 06/11/2026",
+      "Flora of New Zealand Series vol. IV, Webb, Sykes & Garnock-Jones 1988 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Fuchsia perscandens', https://floraseries.landcareresearch.co.nz/taxa/8979324e-fe88-4f37-89a8-ae054a74e01a, retrieved 06/11/2026",
+      "Flora of New Zealand Series vol. I, Allan 1961 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Fuchsia colensoi', https://floraseries.landcareresearch.co.nz/taxa/32c916cc-d1aa-4655-bdb6-665a00dfc418, retrieved 06/11/2026"
     ],
     "summary" : {
       "sources" : [
@@ -125548,7 +125729,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Plants For A Future, 'Silene latifolia' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Silene+latifolia"
           ],
           "text" : "You are not pregnant or breastfeeding."
         }
@@ -125727,7 +125908,8 @@
       "Webb, C.J.; Sykes, W.R.; Garnock-Jones, P.J. 1988: Flora of New Zealand vol. IV, 'Silene' (genus description and key) (Flora of New Zealand Series, Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), retrieved 11/11/2026, https://floraseries.landcareresearch.co.nz/taxa/165e2f6c-5db5-4ba1-bc80-5723b22a8ae8 — key: 'Plants unisexual; fls with either 10 stamens or 5 styles'",
       "Edible Wild Food (ediblewildfood.com, no author named), 'White Campion: Pictures, Flowers, Leaves & Identification' (all rights reserved, facts restated), retrieved 12/11/2026, https://www.ediblewildfood.com/white-campion.aspx",
       "Plants For A Future, 'Silene latifolia' (Other Uses: soap; Known Hazards: saponins, much more toxic to fish), https://pfaf.org/user/Plant.aspx?LatinName=Silene+latifolia, retrieved 27/11/2026 — restated",
-      "Pinks round 11/11/2026 (lookalike draft) — warning: saponins in white campion from Plants For A Future, 'Silene latifolia' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 11/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Silene+latifolia (Known hazards: 'it does contain saponins') and Mamadalieva, N.Z.; Lafont, R.; Wink, M. 2014: Diversity of secondary metabolites in the genus Silene L. (Caryophyllaceae) — structures, distribution, and biological properties. Diversity 6: 415–499 (CC BY 3.0), retrieved 11/11/2026, https://www.mdpi.com/1424-2818/6/3/415/htm ('The roots of several species, such as S. latifolia ... which are rich in saponins')"
+      "Pinks round 11/11/2026 (lookalike draft) — warning: saponins in white campion from Plants For A Future, 'Silene latifolia' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), retrieved 11/11/2026, https://pfaf.org/user/Plant.aspx?LatinName=Silene+latifolia (Known hazards: 'it does contain saponins') and Mamadalieva, N.Z.; Lafont, R.; Wink, M. 2014: Diversity of secondary metabolites in the genus Silene L. (Caryophyllaceae) — structures, distribution, and biological properties. Diversity 6: 415–499 (CC BY 3.0), retrieved 11/11/2026, https://www.mdpi.com/1424-2818/6/3/415/htm ('The roots of several species, such as S. latifolia ... which are rich in saponins')",
+      "Plants For A Future, 'Silene latifolia' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Silene+latifolia"
     ],
     "summary" : {
       "sources" : [
@@ -132440,7 +132622,9 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Giftzentrale Bonn, 'Eibe (Taxus baccata)', https://www.gizbonn.de/giftzentrale-bonn/pflanzen/eibe, retrieved 06/11/2026",
+            "CliniTox (Institut für Veterinärpharmakologie und -toxikologie, Universität Zürich), 'Taxus baccata', https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0039_tox.htm, retrieved 06/11/2026",
+            "Labossiere, A.W. & Thompson, D.F. (2018), 'Clinical Toxicology of Yew Poisoning', Annals of Pharmacotherapy 52(6):591–599, PubMed 29363354, retrieved 06/11/2026"
           ],
           "text" : "You do not chew or crush any seed: chewing or crushing even a few seeds can cause severe heart poisoning, and there is no specific antidote."
         }
@@ -132449,7 +132633,11 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Giftzentrale Bonn, 'Eibe (Taxus baccata)', https://www.gizbonn.de/giftzentrale-bonn/pflanzen/eibe, retrieved 06/11/2026",
+            "CliniTox (Institut für Veterinärpharmakologie und -toxikologie, Universität Zürich), 'Taxus baccata', https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0039_tox.htm, retrieved 06/11/2026",
+            "Labossiere, A.W. & Thompson, D.F. (2018), 'Clinical Toxicology of Yew Poisoning', Annals of Pharmacotherapy 52(6):591–599, PubMed 29363354, retrieved 06/11/2026",
+            "Naturalis Biodiversity Center (Natuurwijzer), 'De Taxus: levensgevaarlijk en levensreddend' (19/09/2017), https://natuurwijzer.naturalis.nl/leerobjecten/de-taxus-levensgevaarlijk-en-levensreddend, retrieved 06/11/2026",
+            "Plants For A Future, 'Taxus baccata' (all rights reserved, facts only), https://pfaf.org/user/plant.aspx?LatinName=Taxus+baccata, retrieved 06/11/2026"
           ],
           "text" : "You do not swallow any seed whole: a seed swallowed whole is not reliably harmless and can be broken down in the gut and release the poison."
         }
@@ -132458,7 +132646,12 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Green Deane, Eat The Weeds, 'Yew', https://www.eattheweeds.com/yew/, retrieved 06/11/2026",
+            "Four Season Foraging, 'Yew: The Hedgerow Poisoner' (17/01/2018), https://www.fourseasonforaging.com/blog/2018/1/13/yew-the-deadly-ornamental, retrieved 06/11/2026",
+            "Hedgewitch Adventures, '(Very Cautiously) Edible Tree of the Week: YEW' (04/02/2022), https://hedgewitchadventures.com/2022/02/04/very-cautiously-edible-tree-of-the-week-yew/, retrieved 06/11/2026",
+            "Mark Williams, Galloway Wild Foods, 'Super Simple Wild Fruit Leathers', https://gallowaywildfoods.com/super-simple-wild-fruit-leathers/, retrieved 06/11/2026",
+            "CliniTox (Institut für Veterinärpharmakologie und -toxikologie, Universität Zürich), 'Taxus baccata', https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0039_tox.htm, retrieved 06/11/2026",
+            "Vallis-Booth, E. & Moore, S. (2022), 'Fatal overdose of Taxus baccata plant matter treated in a rural district general hospital', BMJ Case Reports 15(4), https://pmc.ncbi.nlm.nih.gov/articles/PMC9014055/, retrieved 06/11/2026"
           ],
           "text" : "You do not crush, blend, juice or boil whole fruit to separate the seeds."
         }
@@ -132467,7 +132660,10 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Tox Info Suisse, 'Eibe (Taxus baccata, Familie Taxaceae)' (updated April 2023), https://www.toxinfo.ch/taxus_baccata_eibe_en/1, retrieved 06/11/2026",
+            "Flora of New Zealand Series vol. IV, Webb et al. 1988 (Manaaki Whenua – Landcare Research, CC BY-NC-SA 4.0), 'Taxus baccata', https://floraseries.landcareresearch.co.nz/taxa/43594917-07ff-4b5c-96a3-7e821f34a7a1, retrieved 06/11/2026",
+            "LBC, 'Boy, 14, died after eating poisonous yew tree berries during walk in Manchester park, inquest hears' (04/12/2023), https://www.lbc.co.uk/news/boy-14-died-after-eating-poisonous-yew-tree-berries-inquest-hears/, retrieved 06/11/2026",
+            "Vallis-Booth, E. & Moore, S. (2022), 'Fatal overdose of Taxus baccata plant matter treated in a rural district general hospital', BMJ Case Reports 15(4), https://pmc.ncbi.nlm.nih.gov/articles/PMC9014055/, retrieved 06/11/2026"
           ],
           "text" : "You do not eat the berries together with leaves, which has killed people."
         }
@@ -132476,7 +132672,10 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Hedgewitch Adventures, '(Very Cautiously) Edible Tree of the Week: YEW' (04/02/2022), https://hedgewitchadventures.com/2022/02/04/very-cautiously-edible-tree-of-the-week-yew/, retrieved 06/11/2026",
+            "CliniTox (Institut für Veterinärpharmakologie und -toxikologie, Universität Zürich), 'Taxus baccata', https://www.vetpharm.uzh.ch/GIFTDB/PFLANZEN/0039_tox.htm, retrieved 06/11/2026",
+            "Green Deane, Eat The Weeds, 'Yew', https://www.eattheweeds.com/yew/, retrieved 06/11/2026",
+            "Four Season Foraging, 'Yew: The Hedgerow Poisoner' (17/01/2018), https://www.fourseasonforaging.com/blog/2018/1/13/yew-the-deadly-ornamental, retrieved 06/11/2026"
           ],
           "text" : "You are not drying or cooking whole fruit or seeds to get rid of the poison: drying and cooking do not destroy it."
         }
@@ -132485,7 +132684,9 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "'Toxicology', The British and Foreign Medical Review, April 1837, vol. 3, p. 564 (summarising Hurt, Lancet 10/12/1836), https://pmc.ncbi.nlm.nih.gov/articles/PMC5589326/, retrieved 06/11/2026",
+            "Madaus, G. (1938), Lehrbuch der Biologischen Heilmittel, 'Taxus baccata', via Henriette's Herbal, https://www.henriettes-herb.com/eclectic/madaus/taxus.html, retrieved 06/11/2026",
+            "Tox Info Suisse, 'Eibe (Taxus baccata, Familie Taxaceae)' (updated April 2023), https://www.toxinfo.ch/taxus_baccata_eibe_en/1, retrieved 06/11/2026"
           ],
           "text" : "You keep children away from the yew."
         }
@@ -132703,6 +132904,12 @@
       "Vallis-Booth, E. & Moore, S. (2022), 'Fatal overdose of Taxus baccata plant matter treated in a rural district general hospital', BMJ Case Reports 15(4), https://pmc.ncbi.nlm.nih.gov/articles/PMC9014055/, retrieved 06/11/2026",
       "Jenny Dean's Wild Colour, 'Yew Tree Wood Shavings' (09/11/2008), https://www.jennydean.co.uk/yew-tree-wood-shavings/, retrieved 27/11/2026 — restated",
       "Isle Inspired Yarn, Facebook post (26/09/2021) and the author's reply to a comment, https://www.facebook.com/isleinspiredyarn/posts/been-dyeing-with-some-yew-taxus-baccata-wood-chippings-today-fiddled-with-the-ph/1552341555110267/, retrieved 02/12/2026 — restated",
+      "Labossiere, A.W. & Thompson, D.F. (2018), 'Clinical Toxicology of Yew Poisoning', Annals of Pharmacotherapy 52(6):591–599, PubMed 29363354, retrieved 06/11/2026",
+      "Naturalis Biodiversity Center (Natuurwijzer), 'De Taxus: levensgevaarlijk en levensreddend' (19/09/2017), https://natuurwijzer.naturalis.nl/leerobjecten/de-taxus-levensgevaarlijk-en-levensreddend, retrieved 06/11/2026",
+      "Plants For A Future, 'Taxus baccata' (all rights reserved, facts only), https://pfaf.org/user/plant.aspx?LatinName=Taxus+baccata, retrieved 06/11/2026",
+      "LBC, 'Boy, 14, died after eating poisonous yew tree berries during walk in Manchester park, inquest hears' (04/12/2023), https://www.lbc.co.uk/news/boy-14-died-after-eating-poisonous-yew-tree-berries-inquest-hears/, retrieved 06/11/2026",
+      "'Toxicology', The British and Foreign Medical Review, April 1837, vol. 3, p. 564 (summarising Hurt, Lancet 10/12/1836), https://pmc.ncbi.nlm.nih.gov/articles/PMC5589326/, retrieved 06/11/2026",
+      "Madaus, G. (1938), Lehrbuch der Biologischen Heilmittel, 'Taxus baccata', via Henriette's Herbal, https://www.henriettes-herb.com/eclectic/madaus/taxus.html, retrieved 06/11/2026",
       "Conifers fill round 05/11/2026 : Conifer draft fill 05/11/2026 : Warning added: Poisons Centre number from Sykes, W.R. (1991, revised 2002), Plants in New Zealand Poisonous to Children (Landcare Research; free to copy with acknowledgement), National Poisons Centre, https://poisons-centre.s3.ap-southeast-2.amazonaws.com/public/Uploads/003fe3fc44/0011_Plants_in_New_Zealand_Poisonous_To_Children.pdf, retrieved 28/10/2026 — '0800 POISON (0800-764766).'; urgency from Wikipedia contributors, 'Taxus baccata' (CC BY-SA 4.0), https://en.wikipedia.org/wiki/Taxus_baccata, retrieved 05/11/2026 — 'If any leaves or seeds of the plant are ingested, urgent medical attention is recommended'"
     ],
     "summary" : {
@@ -138963,7 +139170,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Wild Food UK, 'Green Alkanet', https://www.wildfooduk.com/wild-plants/green-alkanet/"
           ],
           "text" : "You will eat the flowers only as an occasional garnish, not as a regular food."
         }
@@ -139060,7 +139267,8 @@
     "scientificName" : "Pentaglottis sempervirens",
     "sources" : [
       "Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), 'Pentaglottis sempervirens' (https://floraseries.landcareresearch.co.nz/taxa/a793caa3-b71b-40c7-8e08-9ed6044c66b3), retrieved 10/12/2026 — abbreviations spelled out, restated",
-      "Plants For A Future, 'Pentaglottis sempervirens' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Pentaglottis+sempervirens, retrieved 10/12/2026"
+      "Plants For A Future, 'Pentaglottis sempervirens' (PFAF = Useful Temperate Plants, one source; all rights reserved, facts restated), https://pfaf.org/user/Plant.aspx?LatinName=Pentaglottis+sempervirens, retrieved 10/12/2026",
+      "Wild Food UK, 'Green Alkanet', https://www.wildfooduk.com/wild-plants/green-alkanet/"
     ],
     "summary" : {
       "sources" : [
@@ -140458,7 +140666,8 @@
         "lookalike" : "english-ivy",
         "text" : {
           "sources" : [
-
+            "NZPCN, https://www.nzpcn.org.nz/flora/species/houttuynia-cordata/",
+            "Weedbusters, 'Houttuynia' weed information sheet, https://www.weedbusters.org.nz/all-about-weeds/weed-list/houttuynia/, retrieved 11/12/2026"
           ],
           "text" : "The stem is not woody; if the stem is woody, do not eat it."
         }
@@ -140659,7 +140868,9 @@
       "Baidu Baike (English), 'Cold Tossed Houttuynia Cordata', https://baike.baidu.com/en/item/Cold%20Tossed%20Houttuynia%20Cordata/114710, retrieved 11/12/2026",
       "Phuket Index, 'Houttuynia cordata Salad' (27/06/2014), https://live.phuketindex.com/houttuynia-cordata-salad-2973.html, retrieved 11/12/2026",
       "Watarai, 'Edible Weeds #31: Houttuynia Cordata Cider and Stir-fry with Fish Sauce' (note.com blog, 12/05/2025, read in the site's English translation), https://note.com/y_f1342/n/n2eb305d33e4f",
-      "NZPCN, 'Houttuynia cordata' — flagged 'NPPA pest plant', https://www.nzpcn.org.nz/flora/species/houttuynia-cordata/, retrieved 10/12/2026."
+      "NZPCN, 'Houttuynia cordata' — flagged 'NPPA pest plant', https://www.nzpcn.org.nz/flora/species/houttuynia-cordata/, retrieved 10/12/2026.",
+      "NZPCN, https://www.nzpcn.org.nz/flora/species/houttuynia-cordata/",
+      "Weedbusters, 'Houttuynia' weed information sheet, https://www.weedbusters.org.nz/all-about-weeds/weed-list/houttuynia/, retrieved 11/12/2026"
     ],
     "sourcingNote" : "Text is owed; the note is in the catalogue.",
     "summary" : {
@@ -155770,7 +155981,8 @@
         "lookalike" : "yellow-flag-iris",
         "text" : {
           "sources" : [
-
+            "Flora of New Zealand vol. III (1980), 'Hemerocallis fulva (L.) L.', Flora of New Zealand Series, Manaaki Whenua – Landcare Research (CC BY-NC-SA), https://floraseries.landcareresearch.co.nz/taxa/35788b33-33f5-4dce-8e28-0c6a390bf26b, retrieved 11/12/2026 — abbreviations spelled out, restated",
+            "New Zealand Plant Conservation Network, 'Hemerocallis fulva' (all rights reserved, restated), https://www.nzpcn.org.nz/flora/species/hemerocallis-fulva/, retrieved 11/12/2026"
           ],
           "text" : "It grows on drier ground such as roadsides, fields and clay banks, not in or beside water."
         }
@@ -157916,7 +158128,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Wikipedia, 'Macadamia - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Macadamia, retrieved 12/12/2026"
           ],
           "text" : "You have no allergy to macadamia nuts, or to coconut, walnut, hazelnut or cashew, which the allergy can cross-react with."
         }
@@ -157925,7 +158137,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Wikipedia, 'Macadamia - Wikipedia' (CC BY-SA 4.0, restated), https://en.wikipedia.org/wiki/Macadamia, retrieved 12/12/2026"
           ],
           "text" : "The nuts come from a tree you know is a macadamia grown for its nuts."
         }
@@ -164744,7 +164956,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "Wikipedia, 'Sorghum' (CC BY-SA, restated), https://en.wikipedia.org/wiki/Sorghum_bicolor, retrieved 13/12/2026"
           ],
           "text" : "The grain is not attacked by the toxic ergot fungus."
         }
@@ -164753,7 +164965,7 @@
         "kind" : "safety",
         "text" : {
           "sources" : [
-
+            "North Carolina State University Extension, 'Sorghum bicolor (Common Wild Sorghum, Durra, Grain Sorghum, Great Millet, Indian Millet, Jowar, Milo, Sorghum, Sudangrass) | North Carolina Extension Gardener Plant Toolbox' (restated), https://plants.ces.ncsu.edu/plants/sorghum-bicolor/, retrieved 13/12/2026"
           ],
           "text" : "The plant is known to be the grain type grown for food, not grass sorghum grown for animal feed."
         }
