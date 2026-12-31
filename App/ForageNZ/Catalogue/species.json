@@ -273,6 +273,11 @@
             "part" : "Long fallen needles",
             "reviewed" : true,
             "scope" : "fibre"
+          },
+          {
+            "part" : "Needles",
+            "reviewed" : true,
+            "scope" : "craft"
           }
         ],
         "sourceURL" : "https://www.inaturalist.org/observations/199025863"
