@@ -2,7 +2,7 @@
 
 Last release: 1.1, shipped from `main` at `33087ac` (21/12/2026). This release ships branch
 `edible-part-photos`: semantic search, photos of the parts you eat and use, part tags, the link and
-check-credit fixes, and the catalogue rounds since then. Android is not part of this release.
+check-credit fixes, and the catalogue rounds since then.
 
 Pre-release audit 31/12/2026: 278 unit tests and 38 UI tests pass; the catalogue has 728 entries, no
 drafts, no dead species links and no missing photo files.
