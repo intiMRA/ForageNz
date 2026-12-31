@@ -104,7 +104,6 @@ nonisolated struct WordPieceTokenizer: Sendable {
             }
         }
         if !current.isEmpty { words.append(current) }
-        current = ""
         return words
     }
 

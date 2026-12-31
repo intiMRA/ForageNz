@@ -17,6 +17,7 @@ struct PartPhotoStrip: View {
                         .font(.footnote)
                         .italic()
                         .foregroundStyle(.secondary)
+                        .accessibilityIdentifier("partPhoto.lookalikeNote")
                 }
                 PhotoStrip(photos: photos, identifierPrefix: identifierPrefix)
             }

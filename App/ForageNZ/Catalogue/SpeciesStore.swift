@@ -22,6 +22,10 @@ final class SpeciesStore {
     /// semantic ranking joins it after the catalogue shows, and the lists re-rank when it does.
     private(set) var searchIndex = SpeciesSearch.Index.empty
 
+    /// Where adding ranking by meaning stands: `.done` once it is added or has failed for good.
+    private enum SemanticState { case idle, loading, done }
+    @ObservationIgnored private var semanticState = SemanticState.idle
+
     /// The non-food use kinds some listed entry carries, in `UseKind` order. The filter menu
     /// offers only these, so it never offers a use that would empty every list.
     private(set) var useKinds: [UseKind] = []
@@ -56,7 +60,10 @@ final class SpeciesStore {
 
     /// Loads the catalogue unless it is already loaded or in flight. A failed load may retry.
     func loadIfNeeded() async {
-        guard loadState.canStart else { return }
+        guard loadState.canStart else {
+            if loadState == .loaded { await loadSemanticSearchIfNeeded() }
+            return
+        }
 
         loadState = .loading
         do {
@@ -74,16 +81,23 @@ final class SpeciesStore {
             loadState = .failed(message: error.userMessage)
             return
         }
-        await loadSemanticSearch()
+        await loadSemanticSearchIfNeeded()
     }
 
     /// Ranking by meaning, added once the catalogue is showing so it never delays it. Without
-    /// it search still works, ranking by words alone.
-    private func loadSemanticSearch() async {
+    /// it search still works, ranking by words alone. A load cut short by cancellation leaves
+    /// this `.idle`, so the next `loadIfNeeded()` tries again; a real failure is final.
+    private func loadSemanticSearchIfNeeded() async {
+        guard semanticState == .idle else { return }
+        semanticState = .loading
         do {
             let semantic = try await semanticSearchRepository.loadSemanticSearch()
             searchIndex = searchIndex.with(semantic)
+            semanticState = .done
+        } catch .cancelled {
+            semanticState = .idle
         } catch {
+            semanticState = .done
             Self.logger.error("Semantic search unavailable: \(String(describing: error), privacy: .public)")
         }
     }

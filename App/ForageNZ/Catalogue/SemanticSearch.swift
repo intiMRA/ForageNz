@@ -46,4 +46,6 @@ nonisolated enum SemanticSearchError: Error, Sendable, Equatable {
     case vectorsUnreadable(description: String)
     case modelUnavailable(description: String)
     case encodingFailed(description: String)
+    /// The load was cancelled before it finished; it may be tried again.
+    case cancelled
 }

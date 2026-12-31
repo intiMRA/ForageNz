@@ -27,7 +27,7 @@ final class PartPhotoUITests: XCTestCase {
 
         XCTAssertEqual(flowers.label, "Flowers and leaves. Part shown: Flowers")
         XCTAssertEqual(leaves.label, "Leaf. Part shown: Leaves")
-        XCTAssertTrue(app.staticTexts["Check How to find it and Lookalikes first."].exists, "Dandelion has lookalikes, so its part photos must say so")
+        XCTAssertTrue(app.staticTexts["partPhoto.lookalikeNote"].exists, "Dandelion has lookalikes, so its part photos must say so")
         XCTAssertFalse(app.buttons["ediblePart.dandelion-5.heic"].exists, "A dye part is shown as food")
 
         flowers.tap()

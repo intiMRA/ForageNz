@@ -1,6 +1,7 @@
 import CryptoKit
 import Dependencies
 import Foundation
+import Synchronization
 import SwiftUI
 import Testing
 
@@ -31,6 +32,25 @@ private struct StubSpeciesRepository: SpeciesRepository {
 struct UnavailableSemanticSearchRepository: SemanticSearchRepository {
     func loadSemanticSearch() async throws(SemanticSearchError) -> SemanticSearch {
         throw .resourceMissing(name: "TextEncoder.mlmodelc")
+    }
+}
+
+/// Cancelled on its first load, as a `.task` torn down mid-load would be; loads after that.
+final class CancelledOnceSemanticSearchRepository: SemanticSearchRepository, Sendable {
+    private let semantic: SemanticSearch
+    private let calls = Mutex(0)
+
+    init(semantic: SemanticSearch) { self.semantic = semantic }
+
+    var callCount: Int { calls.withLock { $0 } }
+
+    func loadSemanticSearch() async throws(SemanticSearchError) -> SemanticSearch {
+        let call = calls.withLock { count in
+            count += 1
+            return count
+        }
+        if call == 1 { throw .cancelled }
+        return semantic
     }
 }
 
@@ -223,6 +243,70 @@ struct SemanticSearchTests {
         #expect(store.searchIndex.similarities(to: "apple") == ["apple": 0.5])
     }
 
+    @Test("A semantic load cut short by cancellation is tried again on the next load")
+    @MainActor
+    func cancelledSemanticLoadRetries() async {
+        let species = [makeSpecies(id: "apple", commonName: "Apple")]
+        let repository = CancelledOnceSemanticSearchRepository(semantic: SemanticSearch(
+            vectors: ["apple": vector(similarity: 0.5)],
+            encoder: StubSentenceEncoder(embeddings: ["apple": queryVector])
+        ))
+        let store = withDependencies {
+            $0.speciesRepository = StubSpeciesRepository(species: species)
+            $0.semanticSearchRepository = repository
+        } operation: {
+            SpeciesStore()
+        }
+
+        await store.loadIfNeeded()
+        #expect(store.searchIndex.similarities(to: "apple").isEmpty)
+
+        await store.loadIfNeeded()
+        #expect(store.searchIndex.similarities(to: "apple") == ["apple": 0.5])
+
+        await store.loadIfNeeded()
+        #expect(repository.callCount == 2)
+    }
+
+    @Test("A failed semantic load is not tried again")
+    @MainActor
+    func failedSemanticLoadIsFinal() async {
+        let store = withDependencies {
+            $0.speciesRepository = StubSpeciesRepository(species: [makeSpecies(id: "apple", commonName: "Apple")])
+            $0.semanticSearchRepository = UnavailableSemanticSearchRepository()
+        } operation: {
+            SpeciesStore()
+        }
+
+        await store.loadIfNeeded()
+        await store.loadIfNeeded()
+
+        #expect(store.loadState == .loaded)
+        #expect(store.searchIndex.similarities(to: "apple").isEmpty)
+    }
+
+    // MARK: - Bundled repository faults
+
+    @Test("A bundle without the vocabulary reports it missing")
+    func repositoryMissingResource() async throws {
+        let bundle = try temporaryBundle(files: [:])
+        defer { try? FileManager.default.removeItem(at: bundle.bundleURL) }
+
+        await #expect(throws: SemanticSearchError.resourceMissing(name: "vocab.txt")) {
+            try await BundledSemanticSearchRepository(bundle: bundle).loadSemanticSearch()
+        }
+    }
+
+    @Test("A vocabulary without the special tokens is refused before the model loads")
+    func repositoryBadVocabulary() async throws {
+        let bundle = try temporaryBundle(files: ["vocab.txt": "apple\nberry\n"])
+        defer { try? FileManager.default.removeItem(at: bundle.bundleURL) }
+
+        await #expect(throws: SemanticSearchError.vocabularyUnreadable) {
+            try await BundledSemanticSearchRepository(bundle: bundle).loadSemanticSearch()
+        }
+    }
+
     // MARK: - Tokenizer
 
     @Test(
@@ -319,4 +403,14 @@ struct SemanticSearchTests {
         #expect(Set(results.prefix(2).map(\.id)) == ["horse-chestnut", "sweet-chestnut"])
         #expect(GroupedSpeciesList<EmptyView>.groupOrder(of: results, isRanked: true).first == .nuts)
     }
+}
+
+/// A directory bundle holding only `files`, for the repository's fault paths.
+private func temporaryBundle(files: [String: String]) throws -> Bundle {
+    let directory = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory)
+    try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+    for (name, contents) in files {
+        try contents.write(to: directory.appending(path: name), atomically: true, encoding: .utf8)
+    }
+    return try #require(Bundle(url: directory))
 }

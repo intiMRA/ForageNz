@@ -93,6 +93,8 @@ actor BundledSemanticSearchRepository: SemanticSearchRepository {
     private static func model(at url: URL) async throws(SemanticSearchError) -> MLModel {
         do {
             return try await MLModel.load(contentsOf: url, configuration: MLModelConfiguration())
+        } catch is CancellationError {
+            throw .cancelled
         } catch {
             throw .modelUnavailable(description: String(describing: error))
         }
@@ -107,6 +109,13 @@ nonisolated final class CoreMLSentenceEncoder: SentenceEncoder {
         let model: MLModel
         var lastText: String?
         var lastEmbedding: [Float] = []
+        /// The last query that failed to encode, so redraws of it neither retry nor log again.
+        var failed: FailedQuery?
+    }
+
+    private struct FailedQuery {
+        let text: String
+        let error: SemanticSearchError
     }
 
     /// The model's input and output names, as `Tools/convert_search_model.py` converts it.
@@ -131,8 +140,15 @@ nonisolated final class CoreMLSentenceEncoder: SentenceEncoder {
     func embedding(for text: String) throws(SemanticSearchError) -> [Float] {
         try state.withLock { state throws(SemanticSearchError) in
             if state.lastText == text { return state.lastEmbedding }
+            if let failed = state.failed, failed.text == text { throw failed.error }
             let tokens = tokenizer.tokens(for: text, lengths: Self.sequenceLengths)
-            let embedding = try Self.predict(tokens, with: state.model)
+            let embedding: [Float]
+            do throws(SemanticSearchError) {
+                embedding = try Self.predict(tokens, with: state.model)
+            } catch {
+                state.failed = FailedQuery(text: text, error: error)
+                throw error
+            }
             state.lastText = text
             state.lastEmbedding = embedding
             return embedding
