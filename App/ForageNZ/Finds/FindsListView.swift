@@ -67,12 +67,10 @@ struct FindsListView: View {
                 Text(pin.commonName ?? String(localized: "No longer in the guide"))
                     .font(.headline)
                 Text(pin.foundAt.formatted(date: .numeric, time: .omitted))
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .secondaryTextStyle(.subheadline)
                 Text(coordinateText(pin.coordinate))
-                    .font(.caption)
+                    .secondaryTextStyle(.caption)
                     .monospacedDigit()
-                    .foregroundStyle(.secondary)
             }
             .padding(.bottom, .xxSmall)
 

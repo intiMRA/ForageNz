@@ -80,8 +80,7 @@ struct SpeciesRow<BelowPhoto: View>: View {
     var groupView: some View {
         VStack(alignment: .leading, spacing: .xxxSmall) {
             Text("Group:")
-                .bold()
-                .font(.footnote)
+                .emphasisedStyle(.footnote)
             model.group.image
                 .icon(size: .standard, color: .primary)
                 .accessibilityLabel(Text(model.group.displayName))
@@ -96,8 +95,7 @@ struct SpeciesRow<BelowPhoto: View>: View {
         if !model.habitats.isEmpty {
             VStack(alignment: .leading, spacing: .xxxSmall) {
                 Text("Habitat:")
-                    .bold()
-                    .font(.footnote)
+                    .emphasisedStyle(.footnote)
                 HabitatView(
                     habitats: model.habitats,
                     layoutDirection: .rightToLeft,
@@ -110,12 +108,9 @@ struct SpeciesRow<BelowPhoto: View>: View {
     var seasonView: some View {
         VStack(alignment: .leading, spacing: .xxxSmall) {
             Text("Season:")
-                .bold()
-                .font(.footnote)
+                .emphasisedStyle(.footnote)
             Text(model.seasonDescription)
-                .font(model.seasonDescription.contains(String.comma) ? .caption2 : .footnote)
-                .foregroundStyle(.secondary)
-                .italic()
+                .noteStyle(model.seasonDescription.contains(String.comma) ? .caption2 : .footnote)
         }
     }
     
@@ -128,8 +123,7 @@ struct SpeciesRow<BelowPhoto: View>: View {
             )
 
             Text(model.summary)
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+                .secondaryTextStyle(.subheadline)
                 .lineLimit(3)
                 .padding(.bottom, .medium)
         }

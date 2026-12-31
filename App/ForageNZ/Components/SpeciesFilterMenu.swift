@@ -92,8 +92,7 @@ struct OriginGuidance: View {
     var body: some View {
         if let origin {
             Text(origin.harvestGuidance)
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+                .secondaryTextStyle(.subheadline)
                 .accessibilityIdentifier("originHarvestGuidance")
         }
     }
@@ -111,8 +110,7 @@ struct SearchUnderstoodLine: View {
     var body: some View {
         if search.recognisesFacets || (isReading && !search.terms.isEmpty) {
             Label(labels.joined(separator: .dotSeparator), systemImage: isReading ? "sparkle.magnifyingglass" : "text.magnifyingglass")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+                .secondaryTextStyle(.subheadline)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .accessibilityIdentifier("searchUnderstood")
         }

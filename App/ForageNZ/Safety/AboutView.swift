@@ -25,14 +25,12 @@ struct AboutView: View {
                     section(AboutCopy.softwareHeading, text: AboutCopy.software)
                     credits(AboutCopy.softwareCredits)
                     Text(AboutCopy.mitLicence)
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
+                        .secondaryTextStyle(.footnote)
                         .accessibilityIdentifier("about.mitLicence")
 
                     if let version = AboutCopy.version(of: .main) {
                         Text(version)
-                            .font(.footnote)
-                            .foregroundStyle(.secondary)
+                            .secondaryTextStyle(.footnote)
                             .accessibilityIdentifier("about.version")
                     }
                 }
@@ -69,8 +67,7 @@ private struct CreditView: View {
             Text(credit.name)
                 .font(.headline)
             Text(credit.credit)
-                .font(.callout)
-                .foregroundStyle(.secondary)
+                .secondaryTextStyle(.callout)
             if let url = URL(string: credit.url) {
                 Link(destination: url) {
                     Text(credit.url)

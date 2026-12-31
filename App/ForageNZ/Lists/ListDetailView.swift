@@ -104,8 +104,7 @@ struct ListDetailView: View {
     private func missingSection(_ idsRaw: [String], in list: SpeciesListSnapshot) -> some View {
         VStack(alignment: .leading, spacing: .xSmall) {
             Text("No longer in the guide")
-                .bold()
-                .font(.headline)
+                .emphasisedStyle(.headline)
                 .padding(.vertical, .xSmall)
             ForEach(idsRaw, id: \.self) { idRaw in
                 HStack {

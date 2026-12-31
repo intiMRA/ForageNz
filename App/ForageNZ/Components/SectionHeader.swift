@@ -13,17 +13,13 @@ struct SectionHeader: View {
     var body: some View {
         HStack(alignment: alignment, spacing: .xxSmall) {
             image
-                .icon(size: .small, color: .primary)
-                .accessibilityHidden(true)
+                .decorativeIcon(size: .small, color: .primary)
             VStack(alignment: .leading, spacing: .empty) {
                 Text(title)
-                    .font(.callout)
-                    .bold()
+                    .emphasisedStyle(.callout)
                 if let subTitle {
                     Text(subTitle)
-                        .font(.footnote)
-                        .italic()
-                        .foregroundStyle(.secondary)
+                        .noteStyle()
                 }
             }
         }

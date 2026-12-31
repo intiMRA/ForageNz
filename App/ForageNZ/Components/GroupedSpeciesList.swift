@@ -20,8 +20,7 @@ struct GroupedSpeciesList<Row: View>: View {
                     }
                 } header: {
                     Text(group.displayName)
-                        .bold()
-                        .font(.headline)
+                        .emphasisedStyle(.headline)
                         .padding(.vertical, .xSmall)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .accessibilityAddTraits(.isHeader)

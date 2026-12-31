@@ -13,11 +13,7 @@ final class FindsStore {
     private(set) var loadState: LoadState = .idle
     private(set) var isLocating = false
     /// The last action that failed, for the screen to show and clear.
-    var errorMessage: String? {
-        didSet { if errorMessage == nil { errorNeedsSettings = false } }
-    }
-    /// The last failure was location being turned off, which only Settings can undo.
-    private(set) var errorNeedsSettings = false
+    var failure: FindsFailure?
 
     @ObservationIgnored @Dependency(\.findsRepository) private var repository
     @ObservationIgnored @Dependency(\.locationProvider) private var locations
@@ -41,7 +37,7 @@ final class FindsStore {
         finds.first { $0.id == id }
     }
 
-    /// The saved find, or `nil` with `errorMessage` set.
+    /// The saved find, or `nil` with `failure` set.
     func saveFind(of species: SpeciesID, at coordinate: Coordinate) async -> FindSnapshot? {
         do {
             let find = try await repository.saveFind(of: species, at: coordinate, on: date.now)
@@ -49,8 +45,7 @@ final class FindsStore {
             return find
         } catch {
             Self.logger.error("Saving a find failed: \(String(describing: error), privacy: .public)")
-            errorMessage = error.userMessage
-            errorNeedsSettings = false
+            failure = FindsFailure(title: "Couldn’t save the find", message: error.userMessage)
             return nil
         }
     }
@@ -61,12 +56,11 @@ final class FindsStore {
             finds.removeAll { $0.id == id }
         } catch {
             Self.logger.error("Deleting a find failed: \(String(describing: error), privacy: .public)")
-            errorMessage = error.userMessage
-            errorNeedsSettings = false
+            failure = FindsFailure(title: "Couldn’t delete the find", message: error.userMessage)
         }
     }
 
-    /// One fix for placing a find, or `nil` with `errorMessage` set.
+    /// One fix for placing a find, or `nil` with `failure` set.
     func currentLocation() async -> Coordinate? {
         guard !isLocating else { return nil }
         isLocating = true
@@ -74,9 +68,28 @@ final class FindsStore {
         do {
             return try await locations.currentCoordinate()
         } catch {
-            errorMessage = error.userMessage
-            errorNeedsSettings = error == .denied
+            failure = FindsFailure(location: error)
             return nil
+        }
+    }
+}
+
+nonisolated struct FindsFailure: Equatable, Sendable {
+    let title: LocalizedStringResource
+    let message: String
+    /// Location is turned off, which only Settings can undo.
+    var opensSettings = false
+}
+
+extension FindsFailure {
+    init(location error: LocationError) {
+        switch error {
+        case .denied:
+            self.init(title: "Location is turned off", message: error.userMessage, opensSettings: true)
+        case .restricted:
+            self.init(title: "Location is restricted", message: error.userMessage)
+        case .unavailable:
+            self.init(title: "No location fix", message: error.userMessage)
         }
     }
 }

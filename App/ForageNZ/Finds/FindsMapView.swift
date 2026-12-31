@@ -68,18 +68,19 @@ struct FindsMapView: View {
             }
         }
         .alert(
-            "Something went wrong",
+            finds.failure.map { Text($0.title) } ?? Text(verbatim: ""),
             isPresented: Binding(
-                get: { finds.errorMessage != nil },
-                set: { if !$0 { finds.errorMessage = nil } }
-            )
-        ) {
-            if finds.errorNeedsSettings {
+                get: { finds.failure != nil },
+                set: { if !$0 { finds.failure = nil } }
+            ),
+            presenting: finds.failure
+        ) { failure in
+            if failure.opensSettings {
                 OpenSettingsButton()
             }
             Button("OK", role: .cancel) {}
-        } message: {
-            Text(finds.errorMessage ?? "")
+        } message: { failure in
+            Text(failure.message)
         }
         .onChange(of: finds.loadState, initial: true) {
             guard finds.loadState == .loaded, !finds.finds.isEmpty else { return }
@@ -140,9 +141,7 @@ struct FindsMapView: View {
         } else if pins.isEmpty, finds.loadState == .loaded {
             Text(viewModel.isFiltering ? LocalizedStringKey("No finds match the search or filters.") : LocalizedStringKey("Tap + to save where you found a species."))
                 .font(.subheadline)
-                .padding(.all, .medium)
-                .conditionalGlass(in: Layout.cardShape)
-                .padding(.all, .medium)
+                .floatingPanel()
         }
     }
 
@@ -156,9 +155,7 @@ struct FindsMapView: View {
                 placementButtons(locationLabelStyle: .iconOnly)
             }
         }
-        .padding(.all, .medium)
-        .conditionalGlass(in: Layout.cardShape)
-        .padding(.all, .medium)
+        .floatingPanel()
     }
 
     private func placementButtons(locationLabelStyle: some LabelStyle) -> some View {

@@ -54,8 +54,7 @@ struct ChecklistView: View {
         } label: {
             HStack(alignment: .top, spacing: .small) {
                 (isChecked ? Image(.check) : Image(systemName: "circle"))
-                    .icon(size: .standard, color: isChecked ? .accent : .secondary)
-                    .accessibilityHidden(true)
+                    .decorativeIcon(size: .standard, color: isChecked ? .accent : .secondary)
 
                 VStack(alignment: .leading, spacing: .xxSmall) {
                     if let lookalike = item.lookalike {
@@ -83,8 +82,7 @@ struct ChecklistView: View {
     private var completion: some View {
             VStack(alignment: .leading, spacing: .xSmall) {
                 Text("You've checked everything this guide lists. If any check was uncertain, don't eat it.")
-                    .font(.callout)
-                    .bold()
+                    .emphasisedStyle(.callout)
                 if let callURL = PoisonsCentre.callURL {
                     Link("If you suspect poisoning, call the National Poisons Centre on \(PoisonsCentre.displayNumber).", destination: callURL)
                         .font(.footnote)

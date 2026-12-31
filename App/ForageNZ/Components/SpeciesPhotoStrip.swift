@@ -28,9 +28,7 @@ struct SpeciesPhotoStrip: View {
                                     .font(.caption)
                                 
                                 Text("Requires internet connection.")
-                                    .font(.caption)
-                                    .italic()
-                                    .foregroundStyle(.secondary)
+                                    .noteStyle(.caption)
                             }
                         }
                     }

@@ -45,8 +45,7 @@ struct HabitatView: View {
 
                 if includeName {
                     Text(names)
-                        .font(.caption2)
-                        .foregroundStyle(.secondary)
+                        .secondaryTextStyle(.caption2)
                         .fixedSize(horizontal: false, vertical: true)
                 }
             }

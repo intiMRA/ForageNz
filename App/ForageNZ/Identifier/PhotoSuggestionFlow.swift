@@ -95,8 +95,7 @@ struct PhotoSuggestionFlow: View {
                     work?.cancel()
                 } label: {
                     Text("Stop")
-                        .frame(minHeight: Layout.minimumTapHeight)
-                        .contentShape(.rect)
+                        .tapTarget()
                 }
             }
         case .results(let result):

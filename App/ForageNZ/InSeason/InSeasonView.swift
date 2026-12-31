@@ -25,9 +25,7 @@ struct InSeasonView: View {
                     }
                 } footer: {
                     Text("Year-round species are always included. Seasons are indicative and shift with region and altitude.")
-                        .font(.caption)
-                        .italic()
-                        .foregroundStyle(.secondary)
+                        .noteStyle(.caption)
                 }
             }
             .padding(.horizontal, .medium)

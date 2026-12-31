@@ -16,8 +16,7 @@ struct WhereYouAreSection: View {
                 HStack(spacing: .xSmall) {
                     ProgressView()
                     Text("Getting a fix…")
-                        .font(.callout)
-                        .foregroundStyle(.secondary)
+                        .secondaryTextStyle(.callout)
                 }
             case .read(let reading):
                 ForEach(Self.verdicts(for: reading), id: \.title) { verdict in
@@ -26,8 +25,7 @@ struct WhereYouAreSection: View {
                 checkButton(title: "Check again")
             case .failed(let message):
                 Text(message)
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
+                    .secondaryTextStyle(.callout)
                 if store.locationIsOff {
                     OpenSettingsButton()
                         .font(.callout.weight(.semibold))
@@ -37,9 +35,7 @@ struct WhereYouAreSection: View {
             }
 
             Text("Works offline. Boundaries are [DOC's](https://doc-deptconservation.opendata.arcgis.com/datasets/72354ba9bf7a4706af3fdfe60f86eea1_0/about), generalised to about \(LandStatusMap.approximateResolutionMetres) m — a prompt to check, never a legal answer. Private land, rāhui and council bylaws are not in this map.")
-                .font(.footnote)
-                .italic()
-                .foregroundStyle(.secondary)
+                .noteStyle()
         }
     }
 
@@ -122,8 +118,7 @@ extension WhereYouAreSection {
                     Text(verdict.title)
                         .font(.callout)
                     Text(verdict.detail)
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
+                        .secondaryTextStyle(.footnote)
                 }
             }
             .padding(.vertical, .xxSmall)

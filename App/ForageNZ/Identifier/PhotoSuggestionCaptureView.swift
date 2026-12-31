@@ -36,8 +36,7 @@ struct PhotoSuggestionCaptureView: View {
 
                 if let message {
                     Text(message)
-                        .font(.callout)
-                        .foregroundStyle(.secondary)
+                        .secondaryTextStyle(.callout)
                         .accessibilityIdentifier("photoSuggestion.photoMessage")
                 }
 

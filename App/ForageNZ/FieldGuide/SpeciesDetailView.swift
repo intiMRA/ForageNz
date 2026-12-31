@@ -87,16 +87,13 @@ struct SpeciesDetailView: View {
             
             if let maoriName = species.maoriName {
                 Text(maoriName)
-                    .font(.title3)
-                    .bold()
+                    .emphasisedStyle(.title3)
                     .padding(.bottom, .xxxSmall)
             }
             
             Text(species.scientificName)
-                .font(.body)
+                .noteStyle(.body)
                 .accessibilityIdentifier("speciesDetail.scientificName")
-                .italic()
-                .foregroundStyle(.secondary)
                 .padding(.bottom, .xxSmall)
             
             HStack(spacing: .xSmall) {
@@ -204,9 +201,7 @@ struct SpeciesDetailView: View {
 
                             Text(AttributedString(linkingSpeciesIn: warning))
                         }
-                        .font(.footnote)
-                        .italic()
-                        .foregroundStyle(.secondary)
+                        .noteStyle()
                     }
                 }
                 .padding(.bottom, .xxSmall)
@@ -277,16 +272,13 @@ struct SpeciesDetailView: View {
                     } label: {
                         HStack(spacing: .xxSmall) {
                             Image(systemName: "apple.meditate")
-                                .icon(size: .small, color: .accent)
-                                .accessibilityHidden(true)
+                                .decorativeIcon(size: .small, color: .accent)
                             Text("More symbiosis partners · \(model.associationCards.count) in all")
                             Spacer()
                             Image(.chevronRight)
-                                .icon(size: .small, color: .accent)
-                                .accessibilityHidden(true)
+                                .decorativeIcon(size: .small, color: .accent)
                         }
-                        .frame(minHeight: Layout.minimumTapHeight)
-                        .contentShape(.rect)
+                        .tapTarget()
                     }
                     .accessibilityIdentifier("speciesDetail.morePartners")
                 }
@@ -324,13 +316,11 @@ struct SpeciesDetailView: View {
             } label: {
                 HStack(spacing: .xxSmall) {
                     Image(.clipboardListOutline)
-                        .icon(size: .small, color: .accent)
-                        .accessibilityHidden(true)
+                        .decorativeIcon(size: .small, color: .accent)
                     Text("Before you eat: ^[\(checklist.itemCount) check](inflect: true)")
                     Spacer()
                     Image(.chevronRight)
-                        .icon(size: .small, color: .accent)
-                        .accessibilityHidden(true)
+                        .decorativeIcon(size: .small, color: .accent)
                 }
                 // No minimum tap height here, unlike the links further down: between the season
                 // and the description it would open a gap twice the page's section spacing.
@@ -348,16 +338,13 @@ struct SpeciesDetailView: View {
             } label: {
                 HStack(spacing: .xxSmall) {
                     Image(.chefHat)
-                        .icon(size: .small, color: .accent)
-                        .accessibilityHidden(true)
+                        .decorativeIcon(size: .small, color: .accent)
                     Text("How can I cook it? \(model.species.recipes.count) recipes")
                     Spacer()
                     Image(.chevronRight)
-                        .icon(size: .small, color: .accent)
-                        .accessibilityHidden(true)
+                        .decorativeIcon(size: .small, color: .accent)
                 }
-                .frame(minHeight: Layout.minimumTapHeight)
-                .contentShape(.rect)
+                .tapTarget()
             }
         }
     }
@@ -400,13 +387,10 @@ struct SpeciesDetailView: View {
             ForEach(use.warnings, id: \.self) { warning in
                 HStack(alignment: .top, spacing: .xSmall) {
                     Image(.outlineExclamation)
-                        .icon(size: .small, color: .primary)
-                        .accessibilityHidden(true)
+                        .decorativeIcon(size: .small, color: .primary)
                     Text(warning)
                 }
-                .font(.footnote)
-                .italic()
-                .foregroundStyle(.secondary)
+                .noteStyle()
             }
 
             if !use.recipes.isEmpty {
@@ -415,16 +399,13 @@ struct SpeciesDetailView: View {
                 } label: {
                     HStack(spacing: .xxSmall) {
                         use.kind.image
-                            .icon(size: .small, color: .accent)
-                            .accessibilityHidden(true)
+                            .decorativeIcon(size: .small, color: .accent)
                         Text("How can I make it? \(use.recipes.count) recipes")
                         Spacer()
                         Image(.chevronRight)
-                            .icon(size: .small, color: .accent)
-                            .accessibilityHidden(true)
+                            .decorativeIcon(size: .small, color: .accent)
                     }
-                    .frame(minHeight: Layout.minimumTapHeight)
-                    .contentShape(.rect)
+                    .tapTarget()
                 }
                 .accessibilityIdentifier("speciesDetail.useRecipes.\(index)")
             }
@@ -453,20 +434,15 @@ struct SpeciesDetailView: View {
             if species.isVerified {
                 ForEach(species.sources, id: \.self) { source in
                     Text(AttributedString(linkingWebAddressesIn: source))
-                        .font(.caption)
-                        .italic()
-                        .foregroundStyle(.secondary)
+                        .noteStyle(.caption)
                 }
             }
             else {
                 HStack(alignment: .top, spacing: .xxSmall) {
                     CautionLevel.careRequired.image
-                        .icon(size: .small, color: CautionLevel.careRequired.color)
-                        .accessibilityHidden(true)
+                        .decorativeIcon(size: .small, color: CautionLevel.careRequired.color)
                     Text("This entry has not been verified against a published field guide. Treat it as a starting point for your own identification, not an authority.")
-                        .font(.caption)
-                        .italic()
-                        .foregroundStyle(.secondary)
+                        .noteStyle(.caption)
                 }
             }
         }
@@ -485,16 +461,12 @@ struct SpeciesDetailView: View {
     private var doNotEatBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .small, color: CautionLevel.doNotEat.color)
-                .accessibilityHidden(true)
+                .decorativeIcon(size: .small, color: CautionLevel.doNotEat.color)
             // An entry with a use is not only here to be avoided (Antarctic beech, owner 07/12/2026).
             Text(species.uses.isEmpty
                  ? "Do not eat, this entry is here so you can recognise this species and avoid it."
                  : "Do not eat. This entry is here so you can recognise this species, and for its other uses below.")
-                .font(.footnote)
-                .italic()
-                .bold()
-                .foregroundStyle(.secondary)
+                .noteHeadingStyle()
         }
     }
     
@@ -503,13 +475,9 @@ struct SpeciesDetailView: View {
     private var notFoodBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.notFood.image
-                .icon(size: .small, color: CautionLevel.notFood.color)
-                .accessibilityHidden(true)
+                .decorativeIcon(size: .small, color: CautionLevel.notFood.color)
             Text("This is not food. It is in the guide for its other uses.")
-                .font(.footnote)
-                .italic()
-                .bold()
-                .foregroundStyle(.secondary)
+                .noteHeadingStyle()
         }
     }
 
@@ -524,23 +492,16 @@ struct SpeciesDetailView: View {
                 .scaledToFit()
                 .frame(width: IconSize.small.value(), height: IconSize.small.value())
             Text("This is not food. Its active compounds are controlled drugs — read the safety notes below.")
-                .font(.footnote)
-                .italic()
-                .bold()
-                .foregroundStyle(.secondary)
+                .noteHeadingStyle()
         }
     }
 
     private var photoGuessBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .small, color: CautionLevel.doNotEat.color)
-                .accessibilityHidden(true)
+                .decorativeIcon(size: .small, color: CautionLevel.doNotEat.color)
             Text(species.lookalikes.isEmpty ? PhotoSuggestionCopy.arrivedWithoutLookalikes : PhotoSuggestionCopy.arrivedWithLookalikes)
-                .font(.footnote)
-                .italic()
-                .bold()
-                .foregroundStyle(CautionLevel.doNotEat.color)
+                .noteHeadingStyle(color: CautionLevel.doNotEat.color)
         }
         .accessibilityIdentifier("speciesDetail.photoGuessBanner")
     }
@@ -548,13 +509,9 @@ struct SpeciesDetailView: View {
     private var deadlyLookalikeBanner: some View {
         HStack(alignment: .top, spacing: .xxSmall) {
             CautionLevel.doNotEat.image
-                .icon(size: .small, color: CautionLevel.doNotEat.color)
-                .accessibilityHidden(true)
+                .decorativeIcon(size: .small, color: CautionLevel.doNotEat.color)
             Text("Has a deadly lookalike, read the lookalikes section below before you harvest this.")
-                .font(.footnote)
-                .italic()
-                .bold()
-                .foregroundStyle(CautionLevel.doNotEat.color)
+                .noteHeadingStyle(color: CautionLevel.doNotEat.color)
         }
     }
     
@@ -567,9 +524,7 @@ struct SpeciesDetailView: View {
             \(PoisonsCentre.displayNumber).
             """
         )
-        .font(.footnote)
-        .italic()
-        .foregroundStyle(.secondary)
+        .noteStyle()
     }
     
 }
