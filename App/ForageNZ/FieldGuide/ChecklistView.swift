@@ -53,10 +53,9 @@ struct ChecklistView: View {
             viewModel.toggle(item.id)
         } label: {
             HStack(alignment: .top, spacing: .small) {
-                Image(.check)
+                (isChecked ? Image(.check) : Image(systemName: "circle"))
                     .icon(size: .standard, color: isChecked ? .accent : .secondary)
-                        .accessibilityHidden(true)
-                
+                    .accessibilityHidden(true)
 
                 VStack(alignment: .leading, spacing: .xxSmall) {
                     if let lookalike = item.lookalike {

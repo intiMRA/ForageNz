@@ -31,6 +31,7 @@ final class PhotoSuggestionStore {
 
     @ObservationIgnored @Dependency(\.identifierModelStore) private var modelStore
     @ObservationIgnored @Dependency(\.photoIdentifierLoader) private var loader
+    @ObservationIgnored @Dependency(\.cameraAccess) private var camera
     @ObservationIgnored private let catalogue: IdentifierCatalogue
     @ObservationIgnored private let ordering: SuggestionOrdering
     @ObservationIgnored private let rules = SuggestionRules()
@@ -89,6 +90,11 @@ final class PhotoSuggestionStore {
 
     func removePhoto(_ id: ChosenPhoto.ID) {
         photos.removeAll { $0.id == id }
+    }
+
+    /// Whether "Take a photo" may open the camera, asking the first time.
+    func cameraAccess() async -> CameraAccess {
+        await camera.access()
     }
 
     func reportUnreadablePhoto() {

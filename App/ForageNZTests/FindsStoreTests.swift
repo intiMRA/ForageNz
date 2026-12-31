@@ -114,6 +114,9 @@ struct FindsStoreTests {
 
         #expect(coordinate == nil)
         #expect(store.errorMessage == LocationError.denied.userMessage)
+        #expect(store.errorNeedsSettings)
+        store.errorMessage = nil
+        #expect(!store.errorNeedsSettings)
         #expect(!store.isLocating)
     }
 }

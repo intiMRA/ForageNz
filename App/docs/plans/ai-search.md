@@ -1,7 +1,8 @@
 # Plan: search the field guide in plain words
 
-**Status:** built 25/11/2026, uncommitted. A, B and C approved by the owner 25/11; waiting on a
-run on an iPhone, since the on-device model does not run in the simulator.
+**Status:** built 25/11/2026 and committed (`Catalogue/PlainWordsSearch.swift`), shipped in 1.2.
+A, B and C approved by the owner 25/11. Still to try on an iPhone: the on-device model does not
+run in the simulator.
 
 **History.** Written 16/10/2026 as "Siri, Spotlight and an on-device model for search", to come
 last. Started early on 25/11 ("implement this"); Siri, Spotlight and Shortcuts intents were built,

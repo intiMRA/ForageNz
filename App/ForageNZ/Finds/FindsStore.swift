@@ -13,7 +13,11 @@ final class FindsStore {
     private(set) var loadState: LoadState = .idle
     private(set) var isLocating = false
     /// The last action that failed, for the screen to show and clear.
-    var errorMessage: String?
+    var errorMessage: String? {
+        didSet { if errorMessage == nil { errorNeedsSettings = false } }
+    }
+    /// The last failure was location being turned off, which only Settings can undo.
+    private(set) var errorNeedsSettings = false
 
     @ObservationIgnored @Dependency(\.findsRepository) private var repository
     @ObservationIgnored @Dependency(\.locationProvider) private var locations
@@ -69,6 +73,7 @@ final class FindsStore {
             return try await locations.currentCoordinate()
         } catch {
             errorMessage = error.userMessage
+            errorNeedsSettings = error == .denied
             return nil
         }
     }

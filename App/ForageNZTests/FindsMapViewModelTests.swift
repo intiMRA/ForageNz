@@ -36,6 +36,34 @@ struct FindsMapViewModelTests {
         #expect(viewModel.selectedFindID == nil)
     }
 
+    @Test("Placing on a map zoomed out to the country zooms in on its middle first")
+    func placingZoomsIn() {
+        let viewModel = FindsMapViewModel()
+        viewModel.cameraHasChanged(region: MKCoordinateRegion(
+            center: CLLocationCoordinate2D(wellington),
+            span: MKCoordinateSpan(latitudeDelta: 10, longitudeDelta: 10)
+        ))
+
+        viewModel.startPlacing()
+
+        #expect(viewModel.position.region?.center.latitude == wellington.latitude)
+        #expect(viewModel.position.region?.span.latitudeDelta == FindsMapViewModel.FindsMapDefaults.placementSpan)
+    }
+
+    @Test("Placing on a map already zoomed in leaves the camera alone")
+    func placingKeepsZoom() {
+        let viewModel = FindsMapViewModel()
+        viewModel.position = .automatic
+        viewModel.cameraHasChanged(region: MKCoordinateRegion(
+            center: CLLocationCoordinate2D(wellington),
+            span: MKCoordinateSpan(latitudeDelta: 0.02, longitudeDelta: 0.02)
+        ))
+
+        viewModel.startPlacing()
+
+        #expect(viewModel.position == .automatic)
+    }
+
     @Test("Switching to the list ends a placement, and cancelling ends it on the map")
     func leavingPlacement() {
         let viewModel = FindsMapViewModel()

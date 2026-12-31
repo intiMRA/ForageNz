@@ -28,6 +28,11 @@ extension DependencyValues {
         set { self[LandStatusRepositoryKey.self] = newValue }
     }
 
+    var cameraAccess: any CameraAccessProvider {
+        get { self[CameraAccessKey.self] }
+        set { self[CameraAccessKey.self] = newValue }
+    }
+
     var locationProvider: any LocationProvider {
         get { self[LocationProviderKey.self] }
         set { self[LocationProviderKey.self] = newValue }
@@ -74,6 +79,10 @@ private enum SemanticSearchRepositoryKey: DependencyKey {
 
 private enum LandStatusRepositoryKey: DependencyKey {
     static let liveValue: any LandStatusRepository = BundledLandStatusRepository()
+}
+
+private enum CameraAccessKey: DependencyKey {
+    static let liveValue: any CameraAccessProvider = DeviceCameraAccessProvider()
 }
 
 private enum LocationProviderKey: DependencyKey {

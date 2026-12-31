@@ -53,6 +53,10 @@ struct PhotoSuggestionDownloadProgressView: View {
             }
             .accessibilityIdentifier("photoSuggestion.downloadProgress")
 
+            Text(PhotoSuggestionCopy.downloadKeepOpen)
+                .font(.callout)
+                .foregroundStyle(.secondary)
+
             Button(role: .cancel, action: onCancel) {
                 Text("Stop download")
                     .frame(minHeight: Layout.minimumTapHeight)

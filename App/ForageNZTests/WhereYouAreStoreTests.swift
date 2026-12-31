@@ -131,6 +131,7 @@ struct WhereYouAreStoreTests {
         )
         await store.check()
         #expect(store.state == .failed(message: LocationError.denied.userMessage))
+        #expect(store.locationIsOff)
     }
 
     @Test("a broken map is reported before anyone is asked for their location")

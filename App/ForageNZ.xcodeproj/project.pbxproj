@@ -92,6 +92,7 @@
 		7D35632F1F5EEB570322D3E0 /* PoisonsCentre.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2163C64C7220DD70F766A16E /* PoisonsCentre.swift */; };
 		7D9935934B1C50B3F6669FB9 /* identifier-cases.json in Resources */ = {isa = PBXBuildFile; fileRef = F573C56EF5AD966B4BEF92DE /* identifier-cases.json */; };
 		7F83D47960CFE20BF784F76C /* FieldGuideUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 452B052BD15DA513EB5F5BF3 /* FieldGuideUITests.swift */; };
+		802F3788E6272C8154FB1A5E /* OpenSettingsButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBFDF8CF1CE7B6582F7B0FD8 /* OpenSettingsButton.swift */; };
 		81159BD9E02D4AB374806AD6 /* TextLinkTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FFA5A6D2CBF0D6DD4FB60E /* TextLinkTests.swift */; };
 		88884AE952E8D6A46933C56A /* SpeciesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0408E8A6865DA99E0341C7 /* SpeciesRepository.swift */; };
 		8A1716FE308ECF9D00726869 /* RecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1716FC308ECF9D00726869 /* RecipeView.swift */; };
@@ -162,6 +163,7 @@
 		DBB2F966D0FE47D6D9467CEC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 11A88F37BEB4F499B34315C7 /* PrivacyInfo.xcprivacy */; };
 		DE362B0281EA65C91A6775FC /* SpeciesSearch+Vocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B13A7E8FA49FE5FE14F92805 /* SpeciesSearch+Vocabulary.swift */; };
 		E0E56E639A59BBA011C3905E /* LandStatusRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64F8E9DC97AD8C0C3504754F /* LandStatusRepository.swift */; };
+		E1AB45ADCE7A57D43779EF99 /* CameraAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 967CD63C1FE9D29E8B928357 /* CameraAccess.swift */; };
 		E22E84BE23CD28391706BBBE /* WordPieceTokenizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1F50F26D2B017059444C63 /* WordPieceTokenizer.swift */; };
 		E38BF889BCE993186EC71BF2 /* PhotoSuggestionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A77971E759B36638C38824D9 /* PhotoSuggestionStore.swift */; };
 		E4E2E4C30BD7DBA20651DB73 /* AboutCopyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 471E60B1BED7DE942A41BD10 /* AboutCopyTests.swift */; };
@@ -318,6 +320,7 @@
 		93618F36598D85AE42485D75 /* PhotoSuggestionsModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoSuggestionsModel.swift; sourceTree = "<group>"; };
 		94AB74BE0A954C6EA96153AE /* IdentifierThresholds.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierThresholds.swift; sourceTree = "<group>"; };
 		9536886EBCDFB8F20BD0B10E /* IdentifierCatalogue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierCatalogue.swift; sourceTree = "<group>"; };
+		967CD63C1FE9D29E8B928357 /* CameraAccess.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CameraAccess.swift; sourceTree = "<group>"; };
 		983D38C0AA6C37ED6EE1D4D1 /* LoadState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LoadState.swift; path = Models/LoadState.swift; sourceTree = "<group>"; };
 		985FA27BD44600FEF6E70DEA /* MarkedPhotoModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MarkedPhotoModel.swift; path = Catalogue/MarkedPhotoModel.swift; sourceTree = "<group>"; };
 		99B5CD4172A9826949FD6B49 /* IdentifierModelError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierModelError.swift; sourceTree = "<group>"; };
@@ -390,6 +393,7 @@
 		E7405ECAAF5A181891247F69 /* SemanticSearch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SemanticSearch.swift; path = Catalogue/SemanticSearch.swift; sourceTree = "<group>"; };
 		EA11341A3521A25AA8E3516D /* SpeciesPhotoStrip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesPhotoStrip.swift; path = Components/SpeciesPhotoStrip.swift; sourceTree = "<group>"; };
 		EB214D4274747C97AEAA6449 /* DependencyValues+ForageNZ.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DependencyValues+ForageNZ.swift"; path = "Dependencies/DependencyValues+ForageNZ.swift"; sourceTree = "<group>"; };
+		EBFDF8CF1CE7B6582F7B0FD8 /* OpenSettingsButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OpenSettingsButton.swift; path = ../Components/OpenSettingsButton.swift; sourceTree = "<group>"; };
 		EE102D10E219B5E57D316069 /* FindCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FindCard.swift; sourceTree = "<group>"; };
 		EE23F44C740462604FCC5A42 /* WhereYouAreStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WhereYouAreStore.swift; path = WhereYouAre/WhereYouAreStore.swift; sourceTree = "<group>"; };
 		F09E54A6E3CA58B5AFD2B132 /* InMemoryUserDataRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InMemoryUserDataRepository.swift; sourceTree = "<group>"; };
@@ -601,6 +605,7 @@
 				A1C0DE0000000000CA7A1009 /* Catalogue.xcassets */,
 				11A88F37BEB4F499B34315C7 /* PrivacyInfo.xcprivacy */,
 				1841662D7C429447DBC1E1C6 /* PartPhotoStrip.swift */,
+				EBFDF8CF1CE7B6582F7B0FD8 /* OpenSettingsButton.swift */,
 			);
 			path = SharedResources;
 			sourceTree = "<group>";
@@ -805,6 +810,7 @@
 				DBEC3B46CC0E22966923DB2B /* CameraCapture.swift */,
 				79F806788BDDD37F12FC396B /* PhotoSuggestionCaptureView.swift */,
 				B10E8C8ED385867D94AC79BF /* PhotoSuggestionResultsView.swift */,
+				967CD63C1FE9D29E8B928357 /* CameraAccess.swift */,
 			);
 			path = Identifier;
 			sourceTree = "<group>";
@@ -1144,6 +1150,8 @@
 				743B3CF9DB2466A1E5055BA8 /* MarkedPhotoModel.swift in Sources */,
 				BC361AF2758B7EC8643FA139 /* PartPhotoUITestStub.swift in Sources */,
 				66B1105645E767CDF357C5A4 /* PartPhotoStrip.swift in Sources */,
+				802F3788E6272C8154FB1A5E /* OpenSettingsButton.swift in Sources */,
+				E1AB45ADCE7A57D43779EF99 /* CameraAccess.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1316,7 +1324,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ.ForageNZWidget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -1438,7 +1446,7 @@
 					"@executable_path/Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1469,7 +1477,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ.ForageNZWidget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -1504,7 +1512,7 @@
 					"@executable_path/Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";

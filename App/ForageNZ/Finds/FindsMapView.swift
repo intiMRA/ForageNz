@@ -74,6 +74,9 @@ struct FindsMapView: View {
                 set: { if !$0 { finds.errorMessage = nil } }
             )
         ) {
+            if finds.errorNeedsSettings {
+                OpenSettingsButton()
+            }
             Button("OK", role: .cancel) {}
         } message: {
             Text(finds.errorMessage ?? "")
@@ -109,7 +112,7 @@ struct FindsMapView: View {
             locationButton
         }
         .onMapCameraChange(frequency: .continuous) { context in
-            viewModel.centre = Coordinate(context.region.center)
+            viewModel.cameraHasChanged(region: context.region)
         }
         .overlay {
             if viewModel.isPlacing {

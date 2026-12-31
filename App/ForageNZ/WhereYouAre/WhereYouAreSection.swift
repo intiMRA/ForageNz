@@ -28,6 +28,11 @@ struct WhereYouAreSection: View {
                 Text(message)
                     .font(.callout)
                     .foregroundStyle(.secondary)
+                if store.locationIsOff {
+                    OpenSettingsButton()
+                        .font(.callout.weight(.semibold))
+                        .padding(.bottom, .xxSmall)
+                }
                 checkButton(title: "Try again")
             }
 

@@ -11,6 +11,7 @@ struct PhotoSuggestionCaptureView: View {
 
     @State private var pickerItems: [PhotosPickerItem] = []
     @State private var showsCamera = false
+    @State private var showsCameraOff = false
 
     var body: some View {
         ScrollView {
@@ -63,13 +64,26 @@ struct PhotoSuggestionCaptureView: View {
             }
             .ignoresSafeArea()
         }
+        .alert("Camera is turned off", isPresented: $showsCameraOff) {
+            OpenSettingsButton()
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(PhotoSuggestionCopy.cameraOff)
+        }
+    }
+
+    private func openCamera() async {
+        switch await suggestions.cameraAccess() {
+        case .granted: showsCamera = true
+        case .off: showsCameraOff = true
+        }
     }
 
     private var addButtons: some View {
         HStack(spacing: .small) {
             if CameraCapture.isAvailable {
                 Button {
-                    showsCamera = true
+                    Task { await openCamera() }
                 } label: {
                     Label("Take a photo", systemImage: "camera")
                         .frame(minHeight: Layout.minimumTapHeight)

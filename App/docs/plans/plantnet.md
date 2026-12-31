@@ -11,7 +11,7 @@ one is approved).
 
 ## Chosen design (owner, 04/12/2026)
 
-**Status:** design settled after the bake-off (`docs/model-bakeoff.md`); steps 1–3 built 04/12/2026, no screens yet. This replaces the
+**Status:** design settled after the bake-off (`docs/model-bakeoff.md`); built, with its screens, and shipped in 1.2. This replaces the
 Pl@ntNet-API design further down, which is kept for the record: the identifier now runs two local
 models on the phone, needs no API key and works offline once downloaded. The safety rules in the
 next section (rewritten 04/12/2026 for the two local models) apply in full.
@@ -106,7 +106,7 @@ photos; paired with Waikato it gives a list for 90% of photos at 92.5% right, no
    (both Core ML packages + name files), SHA-256 checked, stored in Application Support, excluded
    from backup; offline afterwards; progress and failure states; Vision/Core ML inference off the
    main thread; EXIF stripped, nothing leaves the phone.
-   **Done 04/12/2026, release not yet uploaded** (`ForageNZ/Identifier/`: `IdentifierModelStore`,
+   **Done 04/12/2026; release uploaded** (`ForageNZ/Identifier/`: `IdentifierModelStore`,
    `ModelFileDownloader`, `PhotoIdentifier`, `PhotoPreparation`, `IdentifierScoring`; tests in
    `IdentifierModelStoreTests.swift` and `IdentifierInferenceTests.swift`). The release is tag
    `identifier-models-v1` on intiMRA/ForageNz (public, no key; owner 04/12). A release holds flat
