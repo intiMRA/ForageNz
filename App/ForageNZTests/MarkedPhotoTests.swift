@@ -34,6 +34,18 @@ struct MarkedPhotoTests {
         #expect(page.partPhotos(for: page.species.uses[0]).first?.labels == ["Dye: leaves"])
     }
 
+    @Test("The main strip shows the edible part first, the rest in catalogue order")
+    func ediblePartFirst() {
+        let page = page(marks: [[], [Self.dyeLeaves], [Self.leaves], [], [Self.leaves]])
+        #expect(page.identificationPhotos.map(\.id) == ["2.heic", "4.heic", "0.heic", "1.heic", "3.heic"])
+    }
+
+    @Test("Off food, or with an unconfirmed mark, the main strip keeps the catalogue's order")
+    func orderKeptOffFood() {
+        #expect(page(caution: .doNotEat, marks: [[], [Self.leaves]]).identificationPhotos.map(\.id) == ["0.heic", "1.heic"])
+        #expect(page(marks: [[], [PhotoMark(scope: .food, part: "Young leaves")]]).identificationPhotos.map(\.id) == ["0.heic", "1.heic"])
+    }
+
     @Test("An unconfirmed mark is never shown")
     func unreviewedIsHidden() {
         let page = page(marks: [[PhotoMark(scope: .food, part: "Young leaves")]])

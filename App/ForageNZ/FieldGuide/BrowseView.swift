@@ -35,7 +35,7 @@ struct BrowseView: View {
                     }
                     SearchUnderstoodLine(search: search, isReading: viewModel.currentReading != nil)
                 }
-                GroupedSpeciesList(species: results)
+                GroupedSpeciesList(species: results, isRanked: search.ranksByWords)
 
                 if results.isEmpty {
                     SpeciesFilterEmptyState(query: viewModel.filter.query)

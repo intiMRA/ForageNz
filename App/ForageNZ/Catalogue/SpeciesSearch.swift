@@ -91,6 +91,10 @@ nonisolated struct SpeciesSearch: Equatable {
     /// Whether the search asks for anything at all; one that does not matches everything.
     var isEmpty: Bool { phrase.isEmpty && terms.isEmpty && !recognisesFacets }
 
+    /// Whether the results come ranked by how well they answer the words typed. A search of
+    /// filters alone keeps the order given.
+    var ranksByWords: Bool { !phrase.isEmpty || !terms.isEmpty }
+
     /// Below this cosine similarity an entry no word matched is not shown. Measured on the
     /// catalogue: entries a query is about score 0.45–0.65, most of the rest under 0.4.
     static let relatedSimilarity: Float = 0.45

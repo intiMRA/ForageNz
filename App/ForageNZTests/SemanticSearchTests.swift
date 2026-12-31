@@ -1,6 +1,7 @@
 import CryptoKit
 import Dependencies
 import Foundation
+import SwiftUI
 import Testing
 
 @testable import ForageNZ
@@ -293,5 +294,29 @@ struct SemanticSearchTests {
         let meanRank = { (ranks: [Int]) in Double(ranks.reduce(0, +)) / Double(max(ranks.count, 1)) }
         #expect(!mentionsBerries.isEmpty)
         #expect(meanRank(mentionsBerries) < meanRank(others))
+    }
+
+    @Test("Ranked results put their best match's group first; unranked ones keep the guide's group order")
+    func groupOrder() {
+        let species = [
+            makeSpecies(id: "chestnut", commonName: "Chestnut", group: .nuts),
+            makeSpecies(id: "pine", commonName: "Pine", group: .greens),
+            makeSpecies(id: "walnut", commonName: "Walnut", group: .nuts),
+        ]
+        #expect(GroupedSpeciesList<EmptyView>.groupOrder(of: species, isRanked: true) == [.nuts, .greens])
+        #expect(GroupedSpeciesList<EmptyView>.groupOrder(of: species, isRanked: false) == ForageGroup.allCases)
+        #expect(SpeciesSearch("chestnut", currentMonth: .june).ranksByWords)
+        #expect(!SpeciesSearch(terms: [], groups: [.nuts], origins: [], habitats: [], months: []).ranksByWords)
+    }
+
+    @Test("For 'chestnut', both chestnuts come first, and their group heads the grouped list")
+    func chestnutRanking() async throws {
+        let semantic = try await BundledSemanticSearchRepository().loadSemanticSearch()
+        let catalogue = try await BundledSpeciesRepository().loadSpecies().filter { !$0.draft }
+        let index = SpeciesSearch.Index(catalogue).with(semantic)
+
+        let results = SpeciesFilter(query: "chestnut").apply(to: catalogue, index: index)
+        #expect(Set(results.prefix(2).map(\.id)) == ["horse-chestnut", "sweet-chestnut"])
+        #expect(GroupedSpeciesList<EmptyView>.groupOrder(of: results, isRanked: true).first == .nuts)
     }
 }

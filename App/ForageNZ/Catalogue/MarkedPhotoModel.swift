@@ -31,9 +31,12 @@ nonisolated struct MarkedPhotoModel: Equatable, Identifiable {
 }
 
 extension InfoPageModel {
-    /// Every photo, with no parts pointed out.
+    /// Every photo, with no parts pointed out. On an entry that is food, the photos of the part you
+    /// eat come first; each group keeps the catalogue's order.
     var identificationPhotos: [MarkedPhotoModel] {
-        species.photos.map { MarkedPhotoModel(photo: $0, marks: []) }
+        let edible = Set(ediblePartPhotos.map(\.id))
+        let ordered = species.photos.filter { edible.contains($0.id) } + species.photos.filter { !edible.contains($0.id) }
+        return ordered.map { MarkedPhotoModel(photo: $0, marks: []) }
     }
 
     /// The photos that show an edible part. None on an entry that is not food, whatever its

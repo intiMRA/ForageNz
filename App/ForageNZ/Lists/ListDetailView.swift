@@ -21,14 +21,15 @@ struct ListDetailView: View {
 
     private func content(for list: SpeciesListSnapshot) -> some View {
         let members = store.members(of: list)
-        let results = filter.apply(to: members.species, currentMonth: store.currentMonth, index: store.searchIndex)
+        let search = filter.search(currentMonth: store.currentMonth)
+        let results = filter.apply(to: members.species, using: search, index: store.searchIndex)
         // A List rather than a scroll view: swipe actions only work on List rows. Its separators
         // and background are off so the rows draw as the field guide's do.
         return List {
             Group {
                 OriginGuidance(origin: filter.origin)
-                SearchUnderstoodLine(search: filter.search(currentMonth: store.currentMonth))
-                GroupedSpeciesList(species: results) { species in
+                SearchUnderstoodLine(search: search)
+                GroupedSpeciesList(species: results, isRanked: search.ranksByWords) { species in
                     SpeciesRowButton(species: species)
                         .swipeActions {
                             Button("Remove", systemImage: "trash", role: .destructive) {
