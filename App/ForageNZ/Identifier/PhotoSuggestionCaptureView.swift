@@ -11,7 +11,8 @@ struct PhotoSuggestionCaptureView: View {
 
     @State private var pickerItems: [PhotosPickerItem] = []
     @State private var showsCamera = false
-    @State private var showsCameraOff = false
+    /// Why the camera could not open, for the alert; `nil` when there is nothing to say.
+    @State private var blockedCamera: CameraAccess?
 
     var body: some View {
         ScrollView {
@@ -64,18 +65,25 @@ struct PhotoSuggestionCaptureView: View {
             }
             .ignoresSafeArea()
         }
-        .alert("Camera is turned off", isPresented: $showsCameraOff) {
-            OpenSettingsButton()
+        .alert(
+            "Camera unavailable",
+            isPresented: Binding(get: { blockedCamera != nil }, set: { if !$0 { blockedCamera = nil } }),
+            presenting: blockedCamera
+        ) { access in
+            if access == .off {
+                OpenSettingsButton()
+            }
             Button("OK", role: .cancel) {}
-        } message: {
-            Text(PhotoSuggestionCopy.cameraOff)
+        } message: { access in
+            Text(access == .off ? PhotoSuggestionCopy.cameraOff : PhotoSuggestionCopy.cameraRestricted)
         }
     }
 
     private func openCamera() async {
-        switch await suggestions.cameraAccess() {
+        let access = await suggestions.cameraAccess()
+        switch access {
         case .granted: showsCamera = true
-        case .off: showsCameraOff = true
+        case .off, .restricted: blockedCamera = access
         }
     }
 

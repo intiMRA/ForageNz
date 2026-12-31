@@ -50,6 +50,7 @@ final class FindsStore {
         } catch {
             Self.logger.error("Saving a find failed: \(String(describing: error), privacy: .public)")
             errorMessage = error.userMessage
+            errorNeedsSettings = false
             return nil
         }
     }
@@ -61,6 +62,7 @@ final class FindsStore {
         } catch {
             Self.logger.error("Deleting a find failed: \(String(describing: error), privacy: .public)")
             errorMessage = error.userMessage
+            errorNeedsSettings = false
         }
     }
 

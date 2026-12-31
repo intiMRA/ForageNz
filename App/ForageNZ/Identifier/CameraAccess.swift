@@ -4,9 +4,12 @@ import AVFoundation
 /// so the app asks first and points to Settings instead.
 nonisolated enum CameraAccess: Sendable, Equatable {
     case granted
+    /// Refused; the user can turn it back on in Settings.
     case off
+    /// Blocked by Screen Time or a device profile, which Settings for ForageNZ cannot undo.
+    case restricted
 
-    /// Asks only when the user has not answered yet; any refusal or restriction is `.off`.
+    /// Asks only when the user has not answered yet.
     static func resolve(
         _ status: AVAuthorizationStatus,
         requestAccess: () async -> Bool
@@ -16,8 +19,10 @@ nonisolated enum CameraAccess: Sendable, Equatable {
             .granted
         case .notDetermined:
             await requestAccess() ? .granted : .off
-        case .denied, .restricted:
+        case .denied:
             .off
+        case .restricted:
+            .restricted
         @unknown default:
             .granted
         }

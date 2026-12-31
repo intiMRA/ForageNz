@@ -54,7 +54,7 @@ extension SpeciesSearch {
         /// Words that mean a facet without being its label. The habitat words are mostly the ones
         /// `Tools/classify_habitats.py` reads as that habitat when it classifies the catalogue's
         /// prose. "mānuka" and "kānuka" are left out: as search words they are names. A name such
-        /// as "sea rocket" or "winter squash" is still found whole (`nameBeatsFacet`).
+        /// as "sea rocket" or "winter squash" is still found whole (see `SpeciesSearchTests.nameBeatsFacet`).
         ///
         /// Listed for the owner in docs/plans/ai-search.md, tables A and D; change both together.
         static let synonyms: [String: Facet] = facets([

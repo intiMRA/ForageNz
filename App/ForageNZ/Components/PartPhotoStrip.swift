@@ -76,6 +76,8 @@ private struct PhotoCard: View {
 
             Text(model.photo.caption)
                 .font(.caption)
+                // Read out with the photo.
+                .accessibilityHidden(true)
 
             Text(model.photo.credit)
                 .font(.caption)

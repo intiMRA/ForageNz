@@ -30,6 +30,8 @@ nonisolated enum PhotoSuggestionCopy {
 
     static let cameraOff: LocalizedStringResource = "Turn on camera access for ForageNZ in Settings to take a photo, or choose photos from your library."
 
+    static let cameraRestricted: LocalizedStringResource = "The camera is restricted on this device. Choose photos from your library instead."
+
     static let photosInstruction: LocalizedStringResource = "Add 1 to 3 photos of the same plant or mushroom."
 
     // MARK: Results

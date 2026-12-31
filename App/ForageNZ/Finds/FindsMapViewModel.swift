@@ -57,9 +57,7 @@ final class FindsMapViewModel {
         latitudeSpan = region.span.latitudeDelta
     }
 
-    /// Puts the cross up. A map zoomed out to the country would save the find wherever its
-    /// middle happens to be (Cook Strait), so it zooms in on that middle first: the user then
-    /// sees exactly where the cross is and moves the map, or taps My location.
+    /// Puts the cross up, zooming in first when the map is too wide to place a find by eye.
     func startPlacing(_ species: SpeciesID? = nil) {
         showsList = false
         selectedFindID = nil

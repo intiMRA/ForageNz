@@ -447,7 +447,7 @@ struct CameraAccessTests {
             Case(status: .notDetermined, answer: true, expected: .granted, asks: true),
             Case(status: .notDetermined, answer: false, expected: .off, asks: true),
             Case(status: .denied, answer: true, expected: .off, asks: false),
-            Case(status: .restricted, answer: true, expected: .off, asks: false)
+            Case(status: .restricted, answer: true, expected: .restricted, asks: false)
         ]
     )
     func resolve(_ testCase: Case) async {
