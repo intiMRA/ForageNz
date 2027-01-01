@@ -163,7 +163,6 @@ struct SpeciesDetailView: View {
                 textSection(image: Image(.forkKnife), title: "Edible parts", text: species.edibleParts.text)
                 PartPhotoStrip(
                     photos: model.ediblePartPhotos,
-                    hasLookalikes: !species.lookalikes.isEmpty,
                     identifierPrefix: "ediblePart"
                 )
             }
@@ -378,7 +377,6 @@ struct SpeciesDetailView: View {
                 .font(.callout)
             PartPhotoStrip(
                 photos: model.partPhotos(for: use),
-                hasLookalikes: !species.lookalikes.isEmpty,
                 identifierPrefix: "usePart.\(use.kind.rawValue)"
             )
             Text(use.method.text)

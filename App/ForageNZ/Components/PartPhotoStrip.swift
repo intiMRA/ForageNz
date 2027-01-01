@@ -4,24 +4,13 @@ import SwiftUI
 /// The photos that show the part a text names, under that text.
 struct PartPhotoStrip: View {
     let photos: [MarkedPhotoModel]
-    /// Whether the page has lookalike cards. A photo of a part is not an identification.
-    let hasLookalikes: Bool
     /// Tells this strip's photos from the same ones elsewhere on the page, for UI tests.
     let identifierPrefix: String
 
     var body: some View {
         if !photos.isEmpty {
-            VStack(alignment: .leading, spacing: .xSmall) {
-                if hasLookalikes {
-                    Text("Check How to find it and Lookalikes first.")
-                        .font(.footnote)
-                        .italic()
-                        .foregroundStyle(.secondary)
-                        .accessibilityIdentifier("partPhoto.lookalikeNote")
-                }
-                PhotoStrip(photos: photos, identifierPrefix: identifierPrefix)
-            }
-            .padding(.top, .xSmall)
+            PhotoStrip(photos: photos, identifierPrefix: identifierPrefix)
+                .padding(.top, .xSmall)
         }
     }
 }
