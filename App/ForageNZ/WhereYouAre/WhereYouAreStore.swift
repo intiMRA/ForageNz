@@ -24,6 +24,8 @@ final class WhereYouAreStore {
     }
 
     private(set) var state: State = .idle
+    /// The last check failed because location is turned off, which only Settings can undo.
+    private(set) var locationIsOff = false
 
     @ObservationIgnored @Dependency(\.landStatusRepository) private var repository
     @ObservationIgnored @Dependency(\.locationProvider) private var locations
@@ -35,6 +37,7 @@ final class WhereYouAreStore {
     func check() async {
         guard !isChecking else { return }
         state = .checking
+        locationIsOff = false
 
         do {
             // The map first: a permission prompt the user then can't act on is worse than
@@ -55,6 +58,7 @@ final class WhereYouAreStore {
                 state = .failed(message: error.userMessage)
             } else if let error = error as? LocationError {
                 // Not logged: a denial is a choice, not a fault, and a fix is personal.
+                locationIsOff = error == .denied
                 state = .failed(message: error.userMessage)
             } else {
                 Self.logger.error("Land status check failed: \(String(describing: error), privacy: .public)")

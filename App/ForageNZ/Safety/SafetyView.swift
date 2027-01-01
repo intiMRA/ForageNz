@@ -33,9 +33,7 @@ struct SafetyView: View {
                 .accessibilityIdentifier("safety.poisoningHeader")
 
             Text(Self.poisoningAdvice)
-                .font(.callout)
-                .italic()
-                .foregroundStyle(.secondary)
+                .noteStyle(.callout)
             if let callURL = PoisonsCentre.callURL {
                 Link("Call \(PoisonsCentre.displayNumber)", destination: callURL)
                     .font(.callout.weight(.semibold))
@@ -49,9 +47,7 @@ struct SafetyView: View {
 
             ForEach(Self.groundRuleLines.indices, id: \.self) { index in
                 Text(Self.groundRuleLines[index])
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
-                    .italic()
+                    .noteStyle(.callout)
             }
         }
     }
@@ -85,8 +81,7 @@ struct SafetyView: View {
                 .icon(size: .small, color: .primary)
 
             Text(title)
-                .font(.title3)
-                .bold()
+                .emphasisedStyle(.title3)
         }
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(.isHeader)
@@ -139,16 +134,14 @@ private struct CollapsibleSpeciesList: View {
                 } label: {
                     HStack {
                         Text(title)
-                            .font(.title3)
-                            .bold()
+                            .emphasisedStyle(.title3)
                         Spacer()
                         Image(.chevronRight)
                             .icon(size: .small, color: .primary)
                             .rotationEffect(.degrees(isExpanded ? 90 : 0))
                             .accessibilityHidden(true)
                     }
-                    .frame(minHeight: Layout.minimumTapHeight)
-                    .contentShape(.rect)
+                    .tapTarget()
                 }
                 .accessibilityIdentifier("\(accessibilityIDPrefix).toggle")
                 .accessibilityValue(isExpanded ? Text("Expanded") : Text("Collapsed"))

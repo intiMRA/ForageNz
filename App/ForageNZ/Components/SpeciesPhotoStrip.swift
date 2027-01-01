@@ -8,22 +8,16 @@ import UIKit
 /// the photo is useful, and credits are a licence obligation. Tapping a photo opens it full
 /// screen, where it can be zoomed to see the detail the strip is too small to show.
 struct SpeciesPhotoStrip: View {
-    let species: ForageSpecies
+    let photos: [MarkedPhotoModel]
+    let moreImagesURL: URL?
 
     var body: some View {
         VStack(alignment: .leading, spacing: .xSmall) {
-            if !species.photos.isEmpty {
-                ScrollView(.horizontal) {
-                    LazyHStack(alignment: .top, spacing: .small) {
-                        ForEach(species.photos) { photo in
-                            photoCard(photo)
-                        }
-                    }
-                }
-                .scrollIndicators(.hidden)
+            if !photos.isEmpty {
+                PhotoStrip(photos: photos, identifierPrefix: "speciesPhoto")
             }
 
-            if let url = species.moreImagesURL {
+            if let url = moreImagesURL {
                 VStack(alignment: .leading, spacing: .xxxSmall) {
                     Link(destination: url) {
                         HStack(spacing: .xxSmall) {
@@ -34,9 +28,7 @@ struct SpeciesPhotoStrip: View {
                                     .font(.caption)
                                 
                                 Text("Requires internet connection.")
-                                    .font(.caption)
-                                    .italic()
-                                    .foregroundStyle(.secondary)
+                                    .noteStyle(.caption)
                             }
                         }
                     }
@@ -44,43 +36,18 @@ struct SpeciesPhotoStrip: View {
             }
         }
     }
-
-    private func photoCard(_ photo: SpeciesPhoto) -> some View {
-        VStack(alignment: .leading, spacing: .xxSmall) {
-            Button {
-                FullScreenPhotoViewer.present(photos: species.photos, selection: photo.id)
-            } label: {
-                BundledPhoto(fileName: photo.fileName)
-                    .frame(width: Layout.photoWidth, height: Layout.photoHeight)
-                    .clipShape(Layout.cardShape)
-            }
-            .buttonStyle(.plain)
-            .accessibilityLabel(photo.caption)
-            .accessibilityHint("Opens the photo full screen")
-            .accessibilityIdentifier("speciesPhoto.\(photo.fileName)")
-
-            Text(photo.caption)
-                .font(.caption)
-
-            Text(photo.credit)
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .italic()
-        }
-        .frame(width: Layout.photoWidth)
-    }
 }
 
-/// Every photo of one species, one at a time and full screen, swiped between like Photos.
+/// The photos of one strip, one at a time and full screen, swiped between like Photos.
 /// The caption and credit stay on screen: the credit is a licence obligation wherever the
 /// photo is shown, and the caption says which feature to look at once zoomed in. The credit
 /// links to the photo's own page, where its licence is stated in full.
 ///
 /// Swiping the photo up or down off the screen closes it, as in Photos, with the species page
 /// showing through as it goes.
-private struct FullScreenPhotoViewer: View {
-    let photos: [SpeciesPhoto]
-    @State var selection: SpeciesPhoto.ID
+struct FullScreenPhotoViewer: View {
+    let photos: [MarkedPhotoModel]
+    @State var selection: MarkedPhotoModel.ID
     let close: (_ animated: Bool) -> Void
     /// Hides the close button and caption while a photo is dragged. Flipped only at the start
     /// and end of a drag: the drag itself lives in UIKit, so the pager isn't re-rendered per frame.
@@ -90,7 +57,7 @@ private struct FullScreenPhotoViewer: View {
     /// it out of the window, so a photo dragged away revealed an empty screen instead of the
     /// species page. `.overFullScreen` leaves that page in place behind the viewer.
     @MainActor
-    static func present(photos: [SpeciesPhoto], selection: SpeciesPhoto.ID) {
+    static func present(photos: [MarkedPhotoModel], selection: MarkedPhotoModel.ID) {
         guard let presenter = topViewController() else { return }
         let viewer = FullScreenPhotoViewer(photos: photos, selection: selection) { [weak presenter] animated in
             presenter?.dismiss(animated: animated)
@@ -107,8 +74,8 @@ private struct FullScreenPhotoViewer: View {
         TabView(selection: $selection) {
             ForEach(photos) { photo in
                 ZoomablePhoto(
-                    fileName: photo.fileName,
-                    caption: photo.caption,
+                    fileName: photo.photo.fileName,
+                    accessibilityLabel: photo.accessibilityLabel,
                     onDragChanged: { isDragging = $0 },
                     // The photo has already left the screen; a second fade would only delay.
                     onDismiss: { close(false) }
@@ -152,17 +119,23 @@ private struct FullScreenPhotoViewer: View {
 
     /// Only the link takes touches: a drag that starts on the caption or the panel still
     /// reaches the photo beneath, so it can be swiped away from anywhere.
-    private func captionPanel(_ photo: SpeciesPhoto) -> some View {
+    private func captionPanel(_ photo: MarkedPhotoModel) -> some View {
         VStack(alignment: .leading, spacing: .xxSmall) {
-            Text(photo.caption)
+            ForEach(photo.labels, id: \.self) { label in
+                Text(label)
+                    .font(.callout.weight(.semibold))
+                    .allowsHitTesting(false)
+                    .accessibilityIdentifier("photoViewer.part")
+            }
+            Text(photo.photo.caption)
                 .font(.callout)
                 .allowsHitTesting(false)
-            Text(photo.credit)
+            Text(photo.photo.credit)
                 .font(.caption)
                 .italic()
                 .opacity(0.8)
                 .allowsHitTesting(false)
-            if let url = photo.sourceURL {
+            if let url = photo.photo.sourceURL {
                 Link(destination: url) {
                     Label("View the original photo", systemImage: "safari")
                         .font(.caption)
@@ -209,7 +182,7 @@ private struct FullScreenPhotoViewer: View {
 /// still reaches the pager.
 private struct ZoomablePhoto: UIViewRepresentable {
     let fileName: String
-    let caption: String
+    let accessibilityLabel: String
     let onDragChanged: (Bool) -> Void
     let onDismiss: () -> Void
 
@@ -217,7 +190,7 @@ private struct ZoomablePhoto: UIViewRepresentable {
         let view = ZoomingImageView(
             image: BundledPhoto.image(named: fileName, maxPixelSize: Layout.fullScreenPhotoDecodePixelSize)
         )
-        view.imageView.accessibilityLabel = caption
+        view.imageView.accessibilityLabel = accessibilityLabel
         updateUIView(view, context: context)
         return view
     }

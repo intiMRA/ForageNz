@@ -15,10 +15,14 @@
 		06E8FEEBF61ABF304600979E /* list-symbols.json in Resources */ = {isa = PBXBuildFile; fileRef = A910A2D47D7457ADB387DF05 /* list-symbols.json */; };
 		0A816877BA9AA045859E5529 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 817A298659AD6F2CD63D0228 /* Assets.xcassets */; };
 		0B5AAFE4DF3F45F6A1C21212 /* WidgetLinkTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62416C31619247D694C2EADB /* WidgetLinkTests.swift */; };
+		0D7BAA57A7BCA9224B404716 /* SpeciesSearch+Index.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DE57539DEF31198E0D5820C /* SpeciesSearch+Index.swift */; };
 		0EFC0592935EC3241932A7C6 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04B19F5173E05C2042951736 /* Colors.xcassets */; };
+		100736468143EC98B02B593E /* BundledSemanticSearchRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2FA0B58B8AFDB3CD85B654C /* BundledSemanticSearchRepository.swift */; };
 		101DE5141305F5CD132A6095 /* ListEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA352E5903551C859B71ADC4 /* ListEditor.swift */; };
 		10E34883BEFE3E062747198F /* SpeciesSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99FA482663F4C6D090A6B6EF /* SpeciesSearch.swift */; };
+		135A93ABC430909E22B0DF48 /* search-vectors.json in Resources */ = {isa = PBXBuildFile; fileRef = 9E64DA038F0722EE36F15E8F /* search-vectors.json */; };
 		149293F5FCD2440EB3F278B3 /* SpeciesLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331AC5CF89024501BDAB59D0 /* SpeciesLink.swift */; };
+		150757275940925AB3C44527 /* PartPhotoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6FAC59216543195F2868CC5 /* PartPhotoUITests.swift */; };
 		15710280CD151FE2F13C1D58 /* DesignLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = E009D8D65DBD3CF010DC67D8 /* DesignLibrary */; };
 		15886EDB209E6B1080D7691F /* SpeciesPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1148E743FAD404D0633179E /* SpeciesPickerView.swift */; };
 		16AF351E5E55AEB9978BCDD5 /* LocationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB674D266AEC3706DD237EA /* LocationProvider.swift */; };
@@ -26,6 +30,8 @@
 		16E8428F361DCD447A42C530 /* UserDataSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 678CA3E8C132BFD3EE8B301A /* UserDataSettings.swift */; };
 		177D70A9D5DC2D6E0E7165C8 /* RecipeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63075703147DDC37BECC2038 /* RecipeCard.swift */; };
 		1C083A6C444F7D63ABDBD004 /* SpeciesSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61922167ED98902D35A87C5B /* SpeciesSearchTests.swift */; };
+		1D681175169F7AFEE4F78ECB /* MarkedPhotoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F926392765B89145DEF2715 /* MarkedPhotoTests.swift */; };
+		1DAD3BA1CA86470BE751B91A /* SemanticSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7405ECAAF5A181891247F69 /* SemanticSearch.swift */; };
 		1F2073FFAB9BBA0BD0C9BB15 /* IdentifierModelStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEDDAE9863B77D4705245A00 /* IdentifierModelStoreTests.swift */; };
 		1F29FDDBC698AEF136020E11 /* PhotoSuggestionDownloadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E6B76A893F29B6F4FD01B5F /* PhotoSuggestionDownloadView.swift */; };
 		2419EA989959E66CD9C14599 /* CautionPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BDBC513CB04CB9AE280E8C9 /* CautionPalette.swift */; };
@@ -36,10 +42,12 @@
 		28CE6B4FE8E95DD4A1BB1633 /* SpeciesModelFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EC10D366D26564C8B7E4205 /* SpeciesModelFactory.swift */; };
 		2BB82EB485F18B9705B3F347 /* land-status.json in Resources */ = {isa = PBXBuildFile; fileRef = F3879044878C62F8D8F549D8 /* land-status.json */; };
 		2CA3EAD76EAE4CE824C68675 /* SpeciesRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD4F47E08118369C1720304 /* SpeciesRow.swift */; };
+		2EA5F7235DC6EB43336BB366 /* SemanticSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A8D8CEFC5433697DC181A4 /* SemanticSearchTests.swift */; };
 		2F2D0B17F09A51102681283C /* IdentifierUITestStub.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DDF217EFCB62CB17C4ADCD8 /* IdentifierUITestStub.swift */; };
 		2FFEC43C9B4D53C2E4ACBA15 /* ForageNZApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F39B686CA0E9CE04181DD40 /* ForageNZApp.swift */; };
 		3051F7D755D087F3893A3429 /* FindsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3AF13D1629E5656EC9FBA40 /* FindsStore.swift */; };
 		30EC1A35AC764929A74D9947 /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1D0A98837224B32BAF67570 /* ChecklistView.swift */; };
+		31DE198BD868D937C64C3F8A /* PhotoMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B11B790FF582EE0C2E824C3 /* PhotoMark.swift */; };
 		327B8A8A31A05AE701F53E8F /* WidgetLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A7252381F96DF69D3BBBDBE /* WidgetLink.swift */; };
 		335F9E4A7D59EA74DD58A9DF /* SpeciesUse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F8CC792C3B5AB840AEDE328 /* SpeciesUse.swift */; };
 		33F1FEE23644859BA88F9258 /* SpeciesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AC2A93A771996BA6E78A54D /* SpeciesDetailView.swift */; };
@@ -57,6 +65,7 @@
 		49CF5294C8DF4846981EA106 /* FieldCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C12E65A6FA84B238A2811B5 /* FieldCheck.swift */; };
 		4B5F405D44F09FC19531172D /* ListEditorViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD6425619AB4DD601A9145D /* ListEditorViewModelTests.swift */; };
 		4BB7620AB24EB7A8E15ADEB9 /* WhereYouAreSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1867CCA8A5C5E962FD60BBF8 /* WhereYouAreSection.swift */; };
+		4CAD510B2D6C82B54035B420 /* vocab.txt in Resources */ = {isa = PBXBuildFile; fileRef = 92E9529F689D9868A8E52E22 /* vocab.txt */; };
 		4CCD82CE448B568CA2ED776F /* SpeciesDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28FF7768A1A33F41DFEFA066 /* SpeciesDestination.swift */; };
 		4F9F8E1CC5EE49F68963D540 /* PhotoSuggestionWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08147A9A600B4B9C9E758366 /* PhotoSuggestionWidget.swift */; };
 		50980C635719E922E377B47C /* GroupedSpeciesList.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5BD7F4C4DAC84FA2F0E3BB4 /* GroupedSpeciesList.swift */; };
@@ -67,6 +76,7 @@
 		566613F76B253A99D963B234 /* land-status.png in Resources */ = {isa = PBXBuildFile; fileRef = B2D00CFE7D2AD3E97CCF1400 /* land-status.png */; };
 		5ED9D0371F62C6D1938C2B0F /* ListDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7791EA6160F36050C39244C2 /* ListDetailView.swift */; };
 		663A3FC4F77B87622BD1B478 /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4F90454DCD23471EAA95C57 /* Router.swift */; };
+		66B1105645E767CDF357C5A4 /* PartPhotoStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1841662D7C429447DBC1E1C6 /* PartPhotoStrip.swift */; };
 		6799DE71C175C1310FEE1353 /* SwiftDataUserDataRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1815ECF6690FE0157C6E07B5 /* SwiftDataUserDataRepositoryTests.swift */; };
 		69242F8D935959254849BA9D /* SpeciesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C6D5333F8A7A09C3B0043D /* SpeciesStore.swift */; };
 		69837CA567DFF8DEDAF98C62 /* IdentifierRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B3186095FFF9F36AA3C20C6 /* IdentifierRulesTests.swift */; };
@@ -76,12 +86,15 @@
 		719FBAC521915B599D53513E /* PlainWordsSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7ABB5286E0DBC16E486FE29 /* PlainWordsSearch.swift */; };
 		732EB0C3958667F5E1937D29 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F567D725B05CA6E238F22C8 /* RootView.swift */; };
 		73CF2EDBA57E7D2D4454DBD8 /* ListSymbolPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBFA72B5C5F97F5E8D92B3D0 /* ListSymbolPicker.swift */; };
+		743B3CF9DB2466A1E5055BA8 /* MarkedPhotoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 985FA27BD44600FEF6E70DEA /* MarkedPhotoModel.swift */; };
 		79283BD4101F75B425C68128 /* FindsMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF20B4529AACF074E7700D9 /* FindsMapView.swift */; };
 		7C6FDBCF73B576FD590EA10E /* SuggestionRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7EDC09547E0AE3C703A7604 /* SuggestionRules.swift */; };
 		7D35632F1F5EEB570322D3E0 /* PoisonsCentre.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2163C64C7220DD70F766A16E /* PoisonsCentre.swift */; };
 		7D9935934B1C50B3F6669FB9 /* identifier-cases.json in Resources */ = {isa = PBXBuildFile; fileRef = F573C56EF5AD966B4BEF92DE /* identifier-cases.json */; };
 		7F83D47960CFE20BF784F76C /* FieldGuideUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 452B052BD15DA513EB5F5BF3 /* FieldGuideUITests.swift */; };
+		802F3788E6272C8154FB1A5E /* OpenSettingsButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBFDF8CF1CE7B6582F7B0FD8 /* OpenSettingsButton.swift */; };
 		81159BD9E02D4AB374806AD6 /* TextLinkTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FFA5A6D2CBF0D6DD4FB60E /* TextLinkTests.swift */; };
+		81E3DD431D8AF2DD771B783B /* View+Styles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8701E81AB365BFA9EFFCE6B2 /* View+Styles.swift */; };
 		88884AE952E8D6A46933C56A /* SpeciesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E0408E8A6865DA99E0341C7 /* SpeciesRepository.swift */; };
 		8A1716FE308ECF9D00726869 /* RecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1716FC308ECF9D00726869 /* RecipeView.swift */; };
 		8AC1EA9830C783330069DAA5 /* FindsMapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AC1EA9730C7832E0069DAA5 /* FindsMapViewModel.swift */; };
@@ -93,6 +106,7 @@
 		8ADBF4A4306655F900B20F41 /* String+Separators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ADBF4A3306655F900B20F41 /* String+Separators.swift */; };
 		8C7E205C11264AE5C32B30B7 /* ListSymbolPickerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE1AF488FF240FA4AD17D70A /* ListSymbolPickerStore.swift */; };
 		8CA8741EC0DADF18D5B06D14 /* ModelFileDownloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A881FE8C1A20A49FCC0718A0 /* ModelFileDownloader.swift */; };
+		8D89BB9A599A79A513EF3ADA /* View+TextStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = D66AF65C4C2A69AEEEDCA227 /* View+TextStyles.swift */; };
 		919B154A996B13CF6C4002AC /* IdentifierCatalogue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9536886EBCDFB8F20BD0B10E /* IdentifierCatalogue.swift */; };
 		91E1E633F5ADEA9EF5395618 /* SpeciesFilterMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BABD59101CC31A8A411D293 /* SpeciesFilterMenu.swift */; };
 		93CFD6605976C844540E1F2C /* identifier-models.json in Resources */ = {isa = PBXBuildFile; fileRef = 5F09B3578BCDCDDA9664009B /* identifier-models.json */; };
@@ -120,6 +134,7 @@
 		B3AEB6516BA2BDF9C00B7E40 /* ScoredName.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A33A9390BEDB62D0AB5C412 /* ScoredName.swift */; };
 		B93BA6A59034E519AC12B2B9 /* CatalogueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6276DE2F1556F1A782D58DEF /* CatalogueTests.swift */; };
 		BAA24ADD5643D98E84B24B00 /* Logging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A21BD7B7E3E1BCD02A1F09 /* Logging.swift */; };
+		BC361AF2758B7EC8643FA139 /* PartPhotoUITestStub.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51E37951C59BC961B3947AF /* PartPhotoUITestStub.swift */; };
 		BC7A270E66145A359CC6F5BB /* species.json in Resources */ = {isa = PBXBuildFile; fileRef = D6ECE46F98F836C2B53E8AA5 /* species.json */; };
 		C0AAFB5942FC0EC5D7EBF90C /* PhotoSuggestionsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93618F36598D85AE42485D75 /* PhotoSuggestionsModel.swift */; };
 		C149004C25CAA4DF4B260CA3 /* RecipeCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8B6228E42326BD7547589CF /* RecipeCardTests.swift */; };
@@ -148,17 +163,22 @@
 		D6A620EAE6DA739BB9BD8F00 /* ListsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A280176C09840D8DD171A282 /* ListsStoreTests.swift */; };
 		DABF08A5D04B3B998975A84C /* SpeciesFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD99DFB2DBA33245B1BA2A4 /* SpeciesFilter.swift */; };
 		DBB2F966D0FE47D6D9467CEC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 11A88F37BEB4F499B34315C7 /* PrivacyInfo.xcprivacy */; };
+		DE362B0281EA65C91A6775FC /* SpeciesSearch+Vocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = B13A7E8FA49FE5FE14F92805 /* SpeciesSearch+Vocabulary.swift */; };
 		E0E56E639A59BBA011C3905E /* LandStatusRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64F8E9DC97AD8C0C3504754F /* LandStatusRepository.swift */; };
+		E1AB45ADCE7A57D43779EF99 /* CameraAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 967CD63C1FE9D29E8B928357 /* CameraAccess.swift */; };
+		E22E84BE23CD28391706BBBE /* WordPieceTokenizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1F50F26D2B017059444C63 /* WordPieceTokenizer.swift */; };
 		E38BF889BCE993186EC71BF2 /* PhotoSuggestionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A77971E759B36638C38824D9 /* PhotoSuggestionStore.swift */; };
 		E4E2E4C30BD7DBA20651DB73 /* AboutCopyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 471E60B1BED7DE942A41BD10 /* AboutCopyTests.swift */; };
 		E560E5926833FD6F7673C7A0 /* WidgetLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A7252381F96DF69D3BBBDBE /* WidgetLink.swift */; };
 		E6A0F80DC0C68D936C884962 /* PhotoSuggestionCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF2543B03ADDC8B90F5362A9 /* PhotoSuggestionCopy.swift */; };
 		E7057F68D7BCDBAEC626647A /* DesignLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = 83413BE0AA6927FA598C7C0C /* DesignLibrary */; };
+		E7A61BB0D9BD866D66FD1531 /* search-vectors.f16 in Resources */ = {isa = PBXBuildFile; fileRef = BCB7587E8BA39C8ADBC76CEE /* search-vectors.f16 */; };
 		EA815BC3846B59B12C39D5B8 /* PhotoPreparation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F514E76858D738A4858AC7 /* PhotoPreparation.swift */; };
 		EBCF1BB325E8DC34EBF8EDDE /* ListLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63D5EE60CF7481F6A95C3AD /* ListLabel.swift */; };
 		EC550DAA275840CA820771B2 /* SearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C5F69B01EC409A96CD5D0E /* SearchBar.swift */; };
 		EC850996A00DA519D4FADD69 /* ListSymbolRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D0446237105087BDFCC28FA /* ListSymbolRepository.swift */; };
 		ECD72EA80DC14B41801C98A0 /* ChecklistViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 572291DC8D8F4F4589F2D1DF /* ChecklistViewModelTests.swift */; };
+		F01A39952BF42EACB38D57D2 /* TextEncoder.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = F6D31CB5B2AC6340FDD3E362 /* TextEncoder.mlpackage */; };
 		F02795CA904DB7EB8E924011 /* PhotoSuggestionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587829A5E9DC3694FDA90803 /* PhotoSuggestionUITests.swift */; };
 		F27751D8CED545496FD78F35 /* AddToListMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7166AC7C55CEA87F2A7CE00E /* AddToListMenu.swift */; };
 		F3D4CB60FA829288FF51385C /* LookalikeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C595A6A649F412A4066591 /* LookalikeCardView.swift */; };
@@ -222,6 +242,7 @@
 		0DDF217EFCB62CB17C4ADCD8 /* IdentifierUITestStub.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierUITestStub.swift; sourceTree = "<group>"; };
 		11A88F37BEB4F499B34315C7 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		1815ECF6690FE0157C6E07B5 /* SwiftDataUserDataRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftDataUserDataRepositoryTests.swift; sourceTree = "<group>"; };
+		1841662D7C429447DBC1E1C6 /* PartPhotoStrip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PartPhotoStrip.swift; path = ../Components/PartPhotoStrip.swift; sourceTree = "<group>"; };
 		1867CCA8A5C5E962FD60BBF8 /* WhereYouAreSection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WhereYouAreSection.swift; path = WhereYouAre/WhereYouAreSection.swift; sourceTree = "<group>"; };
 		1A7252381F96DF69D3BBBDBE /* WidgetLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidgetLink.swift; sourceTree = "<group>"; };
 		1D7D4E62F42270D71D4BA248 /* ListsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListsView.swift; sourceTree = "<group>"; };
@@ -236,6 +257,7 @@
 		2F3FB017210A6E783F85B29E /* UserDataError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserDataError.swift; sourceTree = "<group>"; };
 		331AC5CF89024501BDAB59D0 /* SpeciesLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesLink.swift; path = Components/SpeciesLink.swift; sourceTree = "<group>"; };
 		351E9F949B037175BE70508F /* LandStatusMapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandStatusMapTests.swift; sourceTree = "<group>"; };
+		3C1F50F26D2B017059444C63 /* WordPieceTokenizer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WordPieceTokenizer.swift; path = Catalogue/WordPieceTokenizer.swift; sourceTree = "<group>"; };
 		3DEE90969BDB0EBE6CF9F173 /* SafetyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SafetyView.swift; path = Safety/SafetyView.swift; sourceTree = "<group>"; };
 		452B052BD15DA513EB5F5BF3 /* FieldGuideUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FieldGuideUITests.swift; sourceTree = "<group>"; };
 		471E60B1BED7DE942A41BD10 /* AboutCopyTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AboutCopyTests.swift; sourceTree = "<group>"; };
@@ -279,6 +301,8 @@
 		7D0446237105087BDFCC28FA /* ListSymbolRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListSymbolRepository.swift; sourceTree = "<group>"; };
 		81537D299113F560DA0998DA /* SyncSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SyncSettingsView.swift; sourceTree = "<group>"; };
 		817A298659AD6F2CD63D0228 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		82A8D8CEFC5433697DC181A4 /* SemanticSearchTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SemanticSearchTests.swift; sourceTree = "<group>"; };
+		8701E81AB365BFA9EFFCE6B2 /* View+Styles.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "View+Styles.swift"; sourceTree = "<group>"; };
 		8A1716FC308ECF9D00726869 /* RecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeView.swift; sourceTree = "<group>"; };
 		8AAD98CD750F96CCB1E26CB7 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; name = Localizable.xcstrings; path = ../Resources/Localizable.xcstrings; sourceTree = "<group>"; };
 		8AC1EA9730C7832E0069DAA5 /* FindsMapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FindsMapViewModel.swift; sourceTree = "<group>"; };
@@ -288,18 +312,25 @@
 		8ADBF4A1306655F900B20F41 /* View+If.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+If.swift"; sourceTree = "<group>"; };
 		8ADBF4A1306655F900B20F51 /* View+ConditionalGlass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+ConditionalGlass.swift"; sourceTree = "<group>"; };
 		8ADBF4A3306655F900B20F41 /* String+Separators.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "String+Separators.swift"; path = "Catalogue/Model/String+Separators.swift"; sourceTree = "<group>"; };
+		8B11B790FF582EE0C2E824C3 /* PhotoMark.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhotoMark.swift; path = ../Catalogue/Model/PhotoMark.swift; sourceTree = "<group>"; };
 		8B5CFF23B8C79B576A8D1B65 /* ForageNZTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ForageNZTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8DD6573C6114DE965BF4B19F /* ForageNZWidgetBundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ForageNZWidgetBundle.swift; sourceTree = "<group>"; };
+		8DE57539DEF31198E0D5820C /* SpeciesSearch+Index.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "SpeciesSearch+Index.swift"; path = "Catalogue/SpeciesSearch+Index.swift"; sourceTree = "<group>"; };
 		8E0408E8A6865DA99E0341C7 /* SpeciesRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesRepository.swift; path = Catalogue/SpeciesRepository.swift; sourceTree = "<group>"; };
+		8F926392765B89145DEF2715 /* MarkedPhotoTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MarkedPhotoTests.swift; sourceTree = "<group>"; };
+		92E9529F689D9868A8E52E22 /* vocab.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = vocab.txt; path = Catalogue/SearchModel/vocab.txt; sourceTree = "<group>"; };
 		934D95A7C1B1B80B4E67B9D7 /* ListsAndFindsUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListsAndFindsUITests.swift; sourceTree = "<group>"; };
 		93618F36598D85AE42485D75 /* PhotoSuggestionsModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoSuggestionsModel.swift; sourceTree = "<group>"; };
 		94AB74BE0A954C6EA96153AE /* IdentifierThresholds.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierThresholds.swift; sourceTree = "<group>"; };
 		9536886EBCDFB8F20BD0B10E /* IdentifierCatalogue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierCatalogue.swift; sourceTree = "<group>"; };
+		967CD63C1FE9D29E8B928357 /* CameraAccess.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CameraAccess.swift; sourceTree = "<group>"; };
 		983D38C0AA6C37ED6EE1D4D1 /* LoadState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LoadState.swift; path = Models/LoadState.swift; sourceTree = "<group>"; };
+		985FA27BD44600FEF6E70DEA /* MarkedPhotoModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MarkedPhotoModel.swift; path = Catalogue/MarkedPhotoModel.swift; sourceTree = "<group>"; };
 		99B5CD4172A9826949FD6B49 /* IdentifierModelError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierModelError.swift; sourceTree = "<group>"; };
 		99FA482663F4C6D090A6B6EF /* SpeciesSearch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesSearch.swift; path = Catalogue/SpeciesSearch.swift; sourceTree = "<group>"; };
 		9BF20B4529AACF074E7700D9 /* FindsMapView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FindsMapView.swift; sourceTree = "<group>"; };
 		9DE2E1227F9C1C691B2F945D /* WhereYouAreStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WhereYouAreStoreTests.swift; sourceTree = "<group>"; };
+		9E64DA038F0722EE36F15E8F /* search-vectors.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = "search-vectors.json"; path = "Catalogue/SearchModel/search-vectors.json"; sourceTree = "<group>"; };
 		9F8CC792C3B5AB840AEDE328 /* SpeciesUse.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesUse.swift; path = Catalogue/Model/SpeciesUse.swift; sourceTree = "<group>"; };
 		A157DE4D5FE34EAAA0E72E93 /* ChecklistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChecklistViewModel.swift; path = FieldGuide/ChecklistViewModel.swift; sourceTree = "<group>"; };
 		A1C0DE0000000000CA7A1006 /* CatalogueArtwork.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CatalogueArtwork.swift; path = Components/CatalogueArtwork.swift; sourceTree = "<group>"; };
@@ -307,6 +338,7 @@
 		A1C0DE0000000000CA7A1010 /* NeedsDesign.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NeedsDesign.swift; path = Components/NeedsDesign.swift; sourceTree = "<group>"; };
 		A2486A28D2BE30FC14DAE005 /* ListSymbolTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListSymbolTests.swift; sourceTree = "<group>"; };
 		A280176C09840D8DD171A282 /* ListsStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListsStoreTests.swift; sourceTree = "<group>"; };
+		A51E37951C59BC961B3947AF /* PartPhotoUITestStub.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PartPhotoUITestStub.swift; path = Catalogue/PartPhotoUITestStub.swift; sourceTree = "<group>"; };
 		A55C1A7E0F1D4C2B9E3A1B02 /* AssociationListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AssociationListView.swift; path = FieldGuide/AssociationListView.swift; sourceTree = "<group>"; };
 		A5BD7F4C4DAC84FA2F0E3BB4 /* GroupedSpeciesList.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GroupedSpeciesList.swift; path = Components/GroupedSpeciesList.swift; sourceTree = "<group>"; };
 		A63D5EE60CF7481F6A95C3AD /* ListLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ListLabel.swift; sourceTree = "<group>"; };
@@ -320,13 +352,16 @@
 		AEDDAE9863B77D4705245A00 /* IdentifierModelStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierModelStoreTests.swift; sourceTree = "<group>"; };
 		B10E8C8ED385867D94AC79BF /* PhotoSuggestionResultsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoSuggestionResultsView.swift; sourceTree = "<group>"; };
 		B1148E743FAD404D0633179E /* SpeciesPickerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpeciesPickerView.swift; sourceTree = "<group>"; };
+		B13A7E8FA49FE5FE14F92805 /* SpeciesSearch+Vocabulary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "SpeciesSearch+Vocabulary.swift"; path = "Catalogue/SpeciesSearch+Vocabulary.swift"; sourceTree = "<group>"; };
 		B23CB3FA9353E11476EEC70C /* ForageNZUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ForageNZUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B2D00CFE7D2AD3E97CCF1400 /* land-status.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = "land-status.png"; path = "Catalogue/land-status.png"; sourceTree = "<group>"; };
+		B2FA0B58B8AFDB3CD85B654C /* BundledSemanticSearchRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BundledSemanticSearchRepository.swift; path = Catalogue/BundledSemanticSearchRepository.swift; sourceTree = "<group>"; };
 		B3AF13D1629E5656EC9FBA40 /* FindsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FindsStore.swift; sourceTree = "<group>"; };
 		B5D3FB453CF93F89079D941E /* SpeciesStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpeciesStoreTests.swift; sourceTree = "<group>"; };
 		B86EF35FE6BEC4ECF0BD53B9 /* FindsStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FindsStoreTests.swift; sourceTree = "<group>"; };
 		B8B6228E42326BD7547589CF /* RecipeCardTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecipeCardTests.swift; sourceTree = "<group>"; };
 		BA5342DEA3408A9030EBA7F1 /* AboutView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AboutView.swift; path = Safety/AboutView.swift; sourceTree = "<group>"; };
+		BCB7587E8BA39C8ADBC76CEE /* search-vectors.f16 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = "search-vectors.f16"; path = "Catalogue/SearchModel/search-vectors.f16"; sourceTree = "<group>"; };
 		BF2543B03ADDC8B90F5362A9 /* PhotoSuggestionCopy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoSuggestionCopy.swift; sourceTree = "<group>"; };
 		C01B573B7032CC61E5AD877A /* IdentifierModelRelease.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentifierModelRelease.swift; sourceTree = "<group>"; };
 		C2C1E4BB891EDCD2F172DCFF /* UnavailableUserDataRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnavailableUserDataRepository.swift; sourceTree = "<group>"; };
@@ -349,7 +384,9 @@
 		D1D0A98837224B32BAF67570 /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChecklistView.swift; path = FieldGuide/ChecklistView.swift; sourceTree = "<group>"; };
 		D271FA601484668BEA2A2E9C /* ForageNZ.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ForageNZ.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D4F90454DCD23471EAA95C57 /* Router.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Router.swift; path = Navigation/Router.swift; sourceTree = "<group>"; };
+		D66AF65C4C2A69AEEEDCA227 /* View+TextStyles.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "View+TextStyles.swift"; sourceTree = "<group>"; };
 		D6ECE46F98F836C2B53E8AA5 /* species.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = species.json; path = Catalogue/species.json; sourceTree = "<group>"; };
+		D6FAC59216543195F2868CC5 /* PartPhotoUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PartPhotoUITests.swift; sourceTree = "<group>"; };
 		D90B10EF78BEEEED358AB658 /* Layout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Layout.swift; path = Components/Layout.swift; sourceTree = "<group>"; };
 		DBD4F47E08118369C1720304 /* SpeciesRow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesRow.swift; path = Components/SpeciesRow.swift; sourceTree = "<group>"; };
 		DBEC3B46CC0E22966923DB2B /* CameraCapture.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CameraCapture.swift; sourceTree = "<group>"; };
@@ -357,14 +394,17 @@
 		E2B08894D966D134BFDFA517 /* PhotoIdentifier.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoIdentifier.swift; sourceTree = "<group>"; };
 		E3BEAEAE3D024F1C6A9B9C10 /* ImageBadge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImageBadge.swift; path = Components/ImageBadge.swift; sourceTree = "<group>"; };
 		E6C4ED5A9B62C12BD6C3E48E /* InSeasonView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = InSeasonView.swift; path = InSeason/InSeasonView.swift; sourceTree = "<group>"; };
+		E7405ECAAF5A181891247F69 /* SemanticSearch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SemanticSearch.swift; path = Catalogue/SemanticSearch.swift; sourceTree = "<group>"; };
 		EA11341A3521A25AA8E3516D /* SpeciesPhotoStrip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SpeciesPhotoStrip.swift; path = Components/SpeciesPhotoStrip.swift; sourceTree = "<group>"; };
 		EB214D4274747C97AEAA6449 /* DependencyValues+ForageNZ.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "DependencyValues+ForageNZ.swift"; path = "Dependencies/DependencyValues+ForageNZ.swift"; sourceTree = "<group>"; };
+		EBFDF8CF1CE7B6582F7B0FD8 /* OpenSettingsButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OpenSettingsButton.swift; path = ../Components/OpenSettingsButton.swift; sourceTree = "<group>"; };
 		EE102D10E219B5E57D316069 /* FindCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FindCard.swift; sourceTree = "<group>"; };
 		EE23F44C740462604FCC5A42 /* WhereYouAreStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WhereYouAreStore.swift; path = WhereYouAre/WhereYouAreStore.swift; sourceTree = "<group>"; };
 		F09E54A6E3CA58B5AFD2B132 /* InMemoryUserDataRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InMemoryUserDataRepository.swift; sourceTree = "<group>"; };
 		F3879044878C62F8D8F549D8 /* land-status.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = "land-status.json"; path = "Catalogue/land-status.json"; sourceTree = "<group>"; };
 		F573C56EF5AD966B4BEF92DE /* identifier-cases.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; path = "identifier-cases.json"; sourceTree = "<group>"; };
 		F6313DEDC9948912EE4870BF /* BrowseViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseViewModelTests.swift; sourceTree = "<group>"; };
+		F6D31CB5B2AC6340FDD3E362 /* TextEncoder.mlpackage */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.mlpackage; name = TextEncoder.mlpackage; path = Catalogue/SearchModel/TextEncoder.mlpackage; sourceTree = "<group>"; };
 		F6DE5983A841F0D9A2F105AA /* Photos */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; name = Photos; path = Catalogue/Photos; sourceTree = "<group>"; };
 		F7EDC09547E0AE3C703A7604 /* SuggestionRules.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SuggestionRules.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -568,6 +608,8 @@
 				817A298659AD6F2CD63D0228 /* Assets.xcassets */,
 				A1C0DE0000000000CA7A1009 /* Catalogue.xcassets */,
 				11A88F37BEB4F499B34315C7 /* PrivacyInfo.xcprivacy */,
+				1841662D7C429447DBC1E1C6 /* PartPhotoStrip.swift */,
+				EBFDF8CF1CE7B6582F7B0FD8 /* OpenSettingsButton.swift */,
 			);
 			path = SharedResources;
 			sourceTree = "<group>";
@@ -578,6 +620,7 @@
 				CA7A1000000000000000001F /* Recipe.swift */,
 				8A1716FC308ECF9D00726869 /* RecipeView.swift */,
 				63075703147DDC37BECC2038 /* RecipeCard.swift */,
+				8B11B790FF582EE0C2E824C3 /* PhotoMark.swift */,
 			);
 			path = Recipies;
 			sourceTree = "<group>";
@@ -587,6 +630,8 @@
 			children = (
 				8ADBF4A1306655F900B20F51 /* View+ConditionalGlass.swift */,
 				8ADBF4A1306655F900B20F41 /* View+If.swift */,
+				D66AF65C4C2A69AEEEDCA227 /* View+TextStyles.swift */,
+				8701E81AB365BFA9EFFCE6B2 /* View+Styles.swift */,
 			);
 			path = Util;
 			sourceTree = "<group>";
@@ -618,6 +663,8 @@
 				F6313DEDC9948912EE4870BF /* BrowseViewModelTests.swift */,
 				572291DC8D8F4F4589F2D1DF /* ChecklistViewModelTests.swift */,
 				62416C31619247D694C2EADB /* WidgetLinkTests.swift */,
+				82A8D8CEFC5433697DC181A4 /* SemanticSearchTests.swift */,
+				8F926392765B89145DEF2715 /* MarkedPhotoTests.swift */,
 			);
 			path = ForageNZTests;
 			sourceTree = "<group>";
@@ -633,6 +680,17 @@
 				0BD99DFB2DBA33245B1BA2A4 /* SpeciesFilter.swift */,
 				A7ABB5286E0DBC16E486FE29 /* PlainWordsSearch.swift */,
 				99FA482663F4C6D090A6B6EF /* SpeciesSearch.swift */,
+				3C1F50F26D2B017059444C63 /* WordPieceTokenizer.swift */,
+				E7405ECAAF5A181891247F69 /* SemanticSearch.swift */,
+				B2FA0B58B8AFDB3CD85B654C /* BundledSemanticSearchRepository.swift */,
+				F6D31CB5B2AC6340FDD3E362 /* TextEncoder.mlpackage */,
+				92E9529F689D9868A8E52E22 /* vocab.txt */,
+				BCB7587E8BA39C8ADBC76CEE /* search-vectors.f16 */,
+				9E64DA038F0722EE36F15E8F /* search-vectors.json */,
+				8DE57539DEF31198E0D5820C /* SpeciesSearch+Index.swift */,
+				B13A7E8FA49FE5FE14F92805 /* SpeciesSearch+Vocabulary.swift */,
+				985FA27BD44600FEF6E70DEA /* MarkedPhotoModel.swift */,
+				A51E37951C59BC961B3947AF /* PartPhotoUITestStub.swift */,
 			);
 			name = Catalogue;
 			sourceTree = "<group>";
@@ -681,6 +739,7 @@
 				452B052BD15DA513EB5F5BF3 /* FieldGuideUITests.swift */,
 				934D95A7C1B1B80B4E67B9D7 /* ListsAndFindsUITests.swift */,
 				587829A5E9DC3694FDA90803 /* PhotoSuggestionUITests.swift */,
+				D6FAC59216543195F2868CC5 /* PartPhotoUITests.swift */,
 			);
 			path = ForageNZUITests;
 			sourceTree = "<group>";
@@ -757,6 +816,7 @@
 				DBEC3B46CC0E22966923DB2B /* CameraCapture.swift */,
 				79F806788BDDD37F12FC396B /* PhotoSuggestionCaptureView.swift */,
 				B10E8C8ED385867D94AC79BF /* PhotoSuggestionResultsView.swift */,
+				967CD63C1FE9D29E8B928357 /* CameraAccess.swift */,
 			);
 			path = Identifier;
 			sourceTree = "<group>";
@@ -916,6 +976,9 @@
 				06E8FEEBF61ABF304600979E /* list-symbols.json in Resources */,
 				93CFD6605976C844540E1F2C /* identifier-models.json in Resources */,
 				DBB2F966D0FE47D6D9467CEC /* PrivacyInfo.xcprivacy in Resources */,
+				4CAD510B2D6C82B54035B420 /* vocab.txt in Resources */,
+				E7A61BB0D9BD866D66FD1531 /* search-vectors.f16 in Resources */,
+				135A93ABC430909E22B0DF48 /* search-vectors.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -951,6 +1014,7 @@
 				7F83D47960CFE20BF784F76C /* FieldGuideUITests.swift in Sources */,
 				AE86D782173B2CAB6513BD62 /* ListsAndFindsUITests.swift in Sources */,
 				F02795CA904DB7EB8E924011 /* PhotoSuggestionUITests.swift in Sources */,
+				150757275940925AB3C44527 /* PartPhotoUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1082,6 +1146,20 @@
 				E560E5926833FD6F7673C7A0 /* WidgetLink.swift in Sources */,
 				F9AA0DC776B4449FAB802EF8 /* OpenPhotoSuggestionsIntent.swift in Sources */,
 				44AFFDEC0CF24B8316EAA8E4 /* AddToMap.swift in Sources */,
+				E22E84BE23CD28391706BBBE /* WordPieceTokenizer.swift in Sources */,
+				1DAD3BA1CA86470BE751B91A /* SemanticSearch.swift in Sources */,
+				100736468143EC98B02B593E /* BundledSemanticSearchRepository.swift in Sources */,
+				F01A39952BF42EACB38D57D2 /* TextEncoder.mlpackage in Sources */,
+				0D7BAA57A7BCA9224B404716 /* SpeciesSearch+Index.swift in Sources */,
+				DE362B0281EA65C91A6775FC /* SpeciesSearch+Vocabulary.swift in Sources */,
+				31DE198BD868D937C64C3F8A /* PhotoMark.swift in Sources */,
+				743B3CF9DB2466A1E5055BA8 /* MarkedPhotoModel.swift in Sources */,
+				BC361AF2758B7EC8643FA139 /* PartPhotoUITestStub.swift in Sources */,
+				66B1105645E767CDF357C5A4 /* PartPhotoStrip.swift in Sources */,
+				802F3788E6272C8154FB1A5E /* OpenSettingsButton.swift in Sources */,
+				E1AB45ADCE7A57D43779EF99 /* CameraAccess.swift in Sources */,
+				8D89BB9A599A79A513EF3ADA /* View+TextStyles.swift in Sources */,
+				81E3DD431D8AF2DD771B783B /* View+Styles.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1112,6 +1190,8 @@
 				C4ABC89EB557623E11F85A8C /* BrowseViewModelTests.swift in Sources */,
 				ECD72EA80DC14B41801C98A0 /* ChecklistViewModelTests.swift in Sources */,
 				0B5AAFE4DF3F45F6A1C21212 /* WidgetLinkTests.swift in Sources */,
+				2EA5F7235DC6EB43336BB366 /* SemanticSearchTests.swift in Sources */,
+				1D681175169F7AFEE4F78ECB /* MarkedPhotoTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1252,7 +1332,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ.ForageNZWidget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -1374,7 +1454,7 @@
 					"@executable_path/Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1405,7 +1485,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ.ForageNZWidget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -1440,7 +1520,7 @@
 					"@executable_path/Frameworks",
 				);
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = nz.co.intialbuquerque.ForageNZ;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";

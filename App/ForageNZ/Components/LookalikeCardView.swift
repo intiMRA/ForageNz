@@ -50,8 +50,7 @@ struct LookalikeCardView: View {
             )
 
             Text(model.howToTell)
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+                .secondaryTextStyle(.subheadline)
         }
     }
 }

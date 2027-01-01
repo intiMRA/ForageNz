@@ -290,7 +290,7 @@ public nonisolated extension Array where Element == ForageMonth {
             .map { run in
                 run.count > 1 ? "\(run[0].shortName) – \(run[run.count - 1].shortName)" : run[0].shortName
             }
-            .joined(separator: ", ")
+            .joined(separator: .commaSeparator)
     }
 
     /// Splits months already in reading order into runs of consecutive months.

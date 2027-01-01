@@ -16,13 +16,44 @@ public nonisolated struct SpeciesPhoto: Codable, Sendable, Hashable, Identifiabl
     /// Where the photo came from, for licence provenance.
     public let sourceURL: URL?
 
+    /// The parts this photo shows. Left out of the JSON when there are none.
+    public let marks: [PhotoMark]
+
     public var id: String { fileName }
 
-    public init(fileName: String, caption: String, credit: String, sourceURL: URL? = nil) {
+    public init(fileName: String, caption: String, credit: String, sourceURL: URL? = nil, marks: [PhotoMark] = []) {
         self.fileName = fileName
         self.caption = caption
         self.credit = credit
         self.sourceURL = sourceURL
+        self.marks = marks
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case fileName, caption, credit, sourceURL, marks
+    }
+
+    public init(from decoder: any Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        fileName = try container.decode(String.self, forKey: .fileName)
+        caption = try container.decode(String.self, forKey: .caption)
+        credit = try container.decode(String.self, forKey: .credit)
+        sourceURL = try container.decodeIfPresent(URL.self, forKey: .sourceURL)
+        marks = try container.decodeIfPresent([PhotoMark].self, forKey: .marks) ?? []
+    }
+
+    public func encode(to encoder: any Encoder) throws {
+        var container = encoder.container(keyedBy: CodingKeys.self)
+        try container.encode(fileName, forKey: .fileName)
+        try container.encode(caption, forKey: .caption)
+        try container.encode(credit, forKey: .credit)
+        try container.encodeIfPresent(sourceURL, forKey: .sourceURL)
+        if !marks.isEmpty { try container.encode(marks, forKey: .marks) }
+    }
+
+    /// The same photo with other marks.
+    public func with(marks: [PhotoMark]) -> SpeciesPhoto {
+        SpeciesPhoto(fileName: fileName, caption: caption, credit: credit, sourceURL: sourceURL, marks: marks)
     }
 }
 

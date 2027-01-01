@@ -44,7 +44,7 @@ public nonisolated struct PublicSources {
         }
         let result = ([parts[0]] + notes)
             .joined(separator: Self.noteSeparator)
-            .replacing(repeatedSpace, with: " ")
+            .replacing(repeatedSpace, with: String.space)
             .replacing(spaceBeforePunctuation) { String($0.output.1) }
             .trimmingCharacters(in: .whitespacesAndNewlines)
         return result.isEmpty || result.contains(internalWording) ? nil : result
@@ -110,7 +110,7 @@ public nonisolated struct PublicSources {
             let inner = String(match.output.1)
             guard inner.contains(internalWording) else { return String(match.output.0) }
             let kept = keepingClean(inner.split(separator: bracketClause, omittingEmptySubsequences: false).map(String.init))
-            return kept.isEmpty ? "" : "(\(kept.joined(separator: ", ")))"
+            return kept.isEmpty ? "" : "(\(kept.joined(separator: .commaSeparator)))"
         }
     }
 }

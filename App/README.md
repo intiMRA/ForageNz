@@ -121,10 +121,10 @@ rows; nothing answers "can I eat this?". The plan is `docs/plans/ai-search.md`.
 
 - **Search reads words, not prose** (`SpeciesSearch`). Macrons, case and hyphens fold away
   ("kanuka" finds kānuka), names outrank the summary, which outranks the identification and habitat
-  text, and words match at the start of a word (inside a name, ranked last). Words that are the
+  text, and words match at the start of a word (or the end of a name's word, ranked last). Words that are the
   guide's own labels act as filters: "fungi march", "native fruit", "coast", "in season". A test
   holds every such word to a label the app already shows. Habitat synonyms ("stream" → wetland,
-  "paddock" → grassland) are the owner-approved list in `Vocabulary.habitatSynonyms`, taken from
+  "paddock" → grassland) and the other synonyms are in `Vocabulary.synonyms`, the habitat ones mostly from
   the words `Tools/classify_habitats.py` reads; add one only with the owner's approval. An entry named by the whole query is always found, so
   "bush lawyer" is not read as forest. The line under the search box says which words became
   filters.

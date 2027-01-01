@@ -46,7 +46,7 @@ public nonisolated enum AppExport {
 
         public func summary(dryRun: Bool) -> String {
             let verb = dryRun ? "Would update" : "Updated"
-            let files = changedFiles.isEmpty ? "no data files" : changedFiles.joined(separator: ", ")
+            let files = changedFiles.isEmpty ? "no data files" : changedFiles.joined(separator: .commaSeparator)
             return "\(verb) \(target.name): \(files); photos added \(photosToCopy.count), removed \(photosToDelete.count)"
         }
     }
@@ -60,10 +60,11 @@ public nonisolated enum AppExport {
         }
     }
 
-    /// The catalogue as an app ships it: the same entries, their sources cut to citations.
+    /// The catalogue as an app ships it: the same entries, their sources cut to citations and
+    /// their photos carrying only the marks a person has confirmed.
     public static func publicCatalogue(_ species: [ForageSpecies]) throws(Failure) -> Data {
         do {
-            let encoded = try CatalogueFile.encoder().encode(species)
+            let encoded = try CatalogueFile.encoder().encode(species.map(\.withReviewedMarksOnly))
             guard let entries = try JSONSerialization.jsonObject(with: encoded) as? [[String: Any]] else {
                 throw Failure.unreadable("The catalogue did not encode as a list of entries.")
             }
@@ -72,7 +73,7 @@ public nonisolated enum AppExport {
                 withJSONObject: entries.map(cleaner.publicEntry),
                 options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
             )
-            return data + Data("\n".utf8)
+            return data + Data(String.newline.utf8)
         } catch let failure as Failure {
             throw failure
         } catch {

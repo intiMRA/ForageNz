@@ -1,5 +1,7 @@
+import AVFoundation
 import Dependencies
 import Foundation
+import Synchronization
 import Testing
 
 @testable import ForageNZ
@@ -424,5 +426,37 @@ private actor BlockingModelStore: IdentifierModelStore {
     func waitUntilInstalling() async {
         guard !started else { return }
         await withCheckedContinuation { waiters.append($0) }
+    }
+}
+
+@Suite("Camera access")
+struct CameraAccessTests {
+    struct Case: Sendable, CustomTestStringConvertible {
+        let status: AVAuthorizationStatus
+        let answer: Bool
+        let expected: CameraAccess
+        let asks: Bool
+
+        var testDescription: String { "status \(status.rawValue), answer \(answer)" }
+    }
+
+    @Test(
+        "Only an authorised camera, or a yes to the first ask, opens the camera",
+        arguments: [
+            Case(status: .authorized, answer: false, expected: .granted, asks: false),
+            Case(status: .notDetermined, answer: true, expected: .granted, asks: true),
+            Case(status: .notDetermined, answer: false, expected: .off, asks: true),
+            Case(status: .denied, answer: true, expected: .off, asks: false),
+            Case(status: .restricted, answer: true, expected: .restricted, asks: false)
+        ]
+    )
+    func resolve(_ testCase: Case) async {
+        let asked = Mutex(false)
+        let access = await CameraAccess.resolve(testCase.status) {
+            asked.withLock { $0 = true }
+            return testCase.answer
+        }
+        #expect(access == testCase.expected)
+        #expect(asked.withLock { $0 } == testCase.asks)
     }
 }

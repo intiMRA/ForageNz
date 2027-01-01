@@ -15,8 +15,7 @@ struct PhotoSuggestionDownloadView: View {
 
             if let message {
                 Text(message)
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
+                    .secondaryTextStyle(.callout)
                     .accessibilityIdentifier("photoSuggestion.downloadMessage")
             }
 
@@ -53,10 +52,12 @@ struct PhotoSuggestionDownloadProgressView: View {
             }
             .accessibilityIdentifier("photoSuggestion.downloadProgress")
 
+            Text(PhotoSuggestionCopy.downloadKeepOpen)
+                .secondaryTextStyle(.callout)
+
             Button(role: .cancel, action: onCancel) {
                 Text("Stop download")
-                    .frame(minHeight: Layout.minimumTapHeight)
-                    .contentShape(.rect)
+                    .tapTarget()
             }
                 .accessibilityIdentifier("photoSuggestion.stopDownload")
 

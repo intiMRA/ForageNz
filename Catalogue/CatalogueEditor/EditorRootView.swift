@@ -17,6 +17,12 @@ private enum Destination {
     case exporting(ExportPreview)
     case leaving(LeaveWarning)
     case refused(Refusal)
+    case reviewingParts(PartReviewRequest)
+}
+
+/// The part review, opened afresh each time.
+private struct PartReviewRequest: Identifiable {
+    let id = UUID()
 }
 
 /// A catalogue change waiting on what to do with unsaved edits.
@@ -157,6 +163,14 @@ struct EditorRootView: View {
                     .disabled(store.layout == nil)
             }
             ToolbarItem(placement: .primaryAction) {
+                let waiting = PartReview.queue(in: store.species).count
+                Button("Review parts (\(waiting))", systemImage: "tag") {
+                    destination = .reviewingParts(PartReviewRequest())
+                }
+                .disabled(waiting == 0)
+                .help("Confirm or reject the \(waiting) part tags waiting on photos")
+            }
+            ToolbarItem(placement: .primaryAction) {
                 Button("Sync", systemImage: "arrow.clockwise") { startReloading() }
                     .keyboardShortcut("r")
                     .help("Re-read species.json from disk — picks up catalogue-tool, the Python tools, or a git pull (⌘R)")
@@ -221,6 +235,9 @@ struct EditorRootView: View {
                 onChangeApp: { pickFolder(for: .exportApp) },
                 onCancel: { destination = nil }
             )
+        }
+        .sheet(item: $destination.reviewingParts) { _ in
+            PartReviewSheet(store: store) { selectedId = $0.id }
         }
         .alert(item: $destination.leaving) { _ in
             Text("Save changes first?")
@@ -461,10 +478,10 @@ struct EditorRootView: View {
         let time = date.formatted(date: .omitted, time: .shortened)
         let kept = fromDisk.isEmpty
             ? "nothing of theirs had changed"
-            : "kept \(fromDisk.count) from disk (\(fromDisk.joined(separator: ", ")))"
+            : "kept \(fromDisk.count) from disk (\(fromDisk.joined(separator: .commaSeparator)))"
         guard !collisions.isEmpty else { return "Merged \(time) — \(kept)" }
         return "Merged \(time) — \(kept). Both sides had changed "
-            + "\(collisions.joined(separator: ", ")) — your copy was kept, check them."
+            + "\(collisions.joined(separator: .commaSeparator)) — your copy was kept, check them."
     }
 
     private var saveBar: some View {
@@ -609,7 +626,7 @@ struct EditorRootView: View {
     private func blockingSummary(for species: ForageSpecies) -> String {
         store.blockingIssues(for: species.id)
             .map { "\(EditorTab.tab(owning: $0.field).title): \($0.message)" }
-            .joined(separator: "\n")
+            .joined(separator: .newline)
     }
 
     private func binding(for filter: EntryFilter) -> Binding<Bool> {

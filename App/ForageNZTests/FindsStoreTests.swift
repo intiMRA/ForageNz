@@ -70,7 +70,7 @@ struct FindsStoreTests {
 
         #expect(find == nil)
         #expect(store.finds.isEmpty)
-        #expect(store.errorMessage == reason.userMessage)
+        #expect(store.failure == FindsFailure(title: "Couldn’t save the find", message: reason.userMessage))
     }
 
     @Test("Deleting removes the find")
@@ -82,7 +82,7 @@ struct FindsStoreTests {
         await store.deleteFind(find.id)
 
         #expect(store.finds.isEmpty)
-        #expect(store.errorMessage == nil)
+        #expect(store.failure == nil)
     }
 
     @Test("A find whose species left the guide still loads, with no species id")
@@ -113,7 +113,19 @@ struct FindsStoreTests {
         let coordinate = await store.currentLocation()
 
         #expect(coordinate == nil)
-        #expect(store.errorMessage == LocationError.denied.userMessage)
+        #expect(store.failure?.title == "Location is turned off")
+        #expect(store.failure?.message == LocationError.denied.userMessage)
+        #expect(store.failure?.opensSettings == true)
         #expect(!store.isLocating)
+    }
+
+    @Test("No fix or a restriction says so without pointing to Settings", arguments: [LocationError.unavailable, .restricted])
+    func locationFailedOtherwise(error: LocationError) async {
+        let store = makeStore(locations: FailingLocations(error: error))
+
+        _ = await store.currentLocation()
+
+        #expect(store.failure?.message == error.userMessage)
+        #expect(store.failure?.opensSettings == false)
     }
 }

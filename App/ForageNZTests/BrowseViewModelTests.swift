@@ -87,7 +87,7 @@ struct BrowseViewModelTests {
     @Test("A reading replaces the typed search until the query is edited")
     func readingApplies() async {
         let viewModel = makeViewModel(reading: SpeciesSearch(terms: [], habitats: [.grassland]))
-        viewModel.filter.query = "plants that grow on grass"
+        viewModel.filter.query = "plants where cows graze"
         #expect(shownIDs(viewModel).isEmpty)
 
         viewModel.readPlainWords(currentMonth: .june)
@@ -99,7 +99,7 @@ struct BrowseViewModelTests {
         #expect(shownIDs(viewModel) == ["dandelion"])
         #expect(!viewModel.offersPlainWords(foundNothing: false), "already read")
 
-        viewModel.filter.query = "plants that grow on grass or sand"
+        viewModel.filter.query = "plants where cows graze or sleep"
         #expect(viewModel.currentReading == nil)
     }
 

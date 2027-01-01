@@ -1,6 +1,6 @@
 # Plan: "Before you eat" checklist
 
-Status: proposal for the owner's review (15/12/2026). Nothing built.
+Status: built 15/12/2026 (`FieldGuide/ChecklistView.swift`), shipped in 1.2.
 
 ## Goal
 

@@ -22,9 +22,15 @@ nonisolated enum PhotoSuggestionCopy {
     static func downloadExplanation(size: String) -> LocalizedStringResource {
         "Photo suggestions need a one-time download of \(size). Wi-Fi is suggested. After that they work without a signal."
     }
+    /// The download is a foreground session: leaving the app can stop it, and it resumes from its resume data.
+    static let downloadKeepOpen: LocalizedStringResource = "Keep ForageNZ open until it finishes. If you leave the app the download can stop; Try again carries on from where it stopped."
     static let downloadExplanationSizeUnknown: LocalizedStringResource = "Photo suggestions need a one-time download. Wi-Fi is suggested. After that they work without a signal."
 
     // MARK: Photos
+
+    static let cameraOff: LocalizedStringResource = "Turn on camera access for ForageNZ in Settings to take a photo, or choose photos from your library."
+
+    static let cameraRestricted: LocalizedStringResource = "The camera is restricted on this device. Choose photos from your library instead."
 
     static let photosInstruction: LocalizedStringResource = "Add 1 to 3 photos of the same plant or mushroom."
 

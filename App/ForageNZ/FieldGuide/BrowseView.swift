@@ -21,21 +21,19 @@ struct BrowseView: View {
                         Spacer()
                         ProgressView()
                         Text("Processing your search")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+                            .secondaryTextStyle(.caption)
                     }
                 } else {
                     plainWordsButton(foundNothing: results.isEmpty)
                     if let note = viewModel.note {
                         Text(note)
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+                            .secondaryTextStyle(.caption)
                             .frame(maxWidth: .infinity, alignment: .trailing)
                             .accessibilityIdentifier("plainWordsNote")
                     }
                     SearchUnderstoodLine(search: search, isReading: viewModel.currentReading != nil)
                 }
-                GroupedSpeciesList(species: results)
+                GroupedSpeciesList(species: results, isRanked: search.ranksByWords)
 
                 if results.isEmpty {
                     SpeciesFilterEmptyState(query: viewModel.filter.query)
@@ -82,14 +80,12 @@ struct BrowseView: View {
                 HStack(spacing: .xxSmall) {
                     Spacer()
                     Image(systemName: "sparkle.magnifyingglass")
-                        .icon(size: .small, color: .accent)
-                        .accessibilityHidden(true)
+                        .decorativeIcon(size: .small, color: .accent)
                     Text("Search in plain words")
                         .font(.caption)
                         .foregroundStyle(.accent)
                 }
-                .frame(minHeight: Layout.minimumTapHeight)
-                .contentShape(.rect)
+                .tapTarget()
             }
             .accessibilityIdentifier("plainWordsButton")
         }

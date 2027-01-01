@@ -18,7 +18,7 @@ public nonisolated struct AppTarget: Sendable, Equatable {
             case .notAFolder(let path): "\(path) is not a folder."
             case .noProject(let path): "\(path) does not look like an app: it holds no .xcodeproj."
             case .severalProjects(let names):
-                "The folder holds more than one Xcode project (\(names.joined(separator: ", "))); an app has one."
+                "The folder holds more than one Xcode project (\(names.joined(separator: .commaSeparator))); an app has one."
             case .noCatalogueFolder(let path): "The app has no \(path) folder for the catalogue to go into."
             }
         }

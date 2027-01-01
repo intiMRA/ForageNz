@@ -21,14 +21,15 @@ struct ListDetailView: View {
 
     private func content(for list: SpeciesListSnapshot) -> some View {
         let members = store.members(of: list)
-        let results = filter.apply(to: members.species, currentMonth: store.currentMonth, index: store.searchIndex)
+        let search = filter.search(currentMonth: store.currentMonth)
+        let results = filter.apply(to: members.species, using: search, index: store.searchIndex)
         // A List rather than a scroll view: swipe actions only work on List rows. Its separators
         // and background are off so the rows draw as the field guide's do.
         return List {
             Group {
                 OriginGuidance(origin: filter.origin)
-                SearchUnderstoodLine(search: filter.search(currentMonth: store.currentMonth))
-                GroupedSpeciesList(species: results) { species in
+                SearchUnderstoodLine(search: search)
+                GroupedSpeciesList(species: results, isRanked: search.ranksByWords) { species in
                     SpeciesRowButton(species: species)
                         .swipeActions {
                             Button("Remove", systemImage: "trash", role: .destructive) {
@@ -94,7 +95,7 @@ struct ListDetailView: View {
 
     /// A removed entry's id as words ("wild-fennel" → "Wild fennel"): its name went with it.
     static func readableName(_ idRaw: String) -> String {
-        let words = idRaw.replacingOccurrences(of: "-", with: " ")
+        let words = idRaw.replacingOccurrences(of: String.hyphen, with: String.space)
         return words.prefix(1).uppercased() + words.dropFirst()
     }
 
@@ -103,8 +104,7 @@ struct ListDetailView: View {
     private func missingSection(_ idsRaw: [String], in list: SpeciesListSnapshot) -> some View {
         VStack(alignment: .leading, spacing: .xSmall) {
             Text("No longer in the guide")
-                .bold()
-                .font(.headline)
+                .emphasisedStyle(.headline)
                 .padding(.vertical, .xSmall)
             ForEach(idsRaw, id: \.self) { idRaw in
                 HStack {

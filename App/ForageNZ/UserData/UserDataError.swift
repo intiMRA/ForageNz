@@ -15,7 +15,7 @@ nonisolated enum UserDataError: Error, Sendable {
     var userMessage: String {
         switch self {
         case .storeUnavailable:
-            "Your lists and finds can’t be opened on this device right now. The field guide still works."
+            "Your lists and finds can’t be opened on this device right now. The field guide still works. If iCloud sync is on, try turning it off, then open ForageNZ again."
         case .fetchFailed:
             "Your lists and finds couldn’t be read. Try again."
         case .saveFailed:

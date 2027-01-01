@@ -191,7 +191,7 @@ final class CatalogueStore {
             }
         }
         pendingPhotoDeletions = []
-        status = failures.isEmpty ? .saved(at: .now) : .failed(failures.joined(separator: "\n"))
+        status = failures.isEmpty ? .saved(at: .now) : .failed(failures.joined(separator: .newline))
     }
 
     // MARK: - Export

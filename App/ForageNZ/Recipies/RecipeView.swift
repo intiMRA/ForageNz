@@ -62,9 +62,7 @@ private struct RecipeSection: View {
 
             if card.steps.isEmpty && card.ingredients.isEmpty {
                 Text("No method written yet.")
-                    .font(.callout)
-                    .italic()
-                    .foregroundStyle(.secondary)
+                    .noteStyle(.callout)
             }
 
             if !card.ingredients.isEmpty {
@@ -91,8 +89,7 @@ private struct RecipeSection: View {
                 Image(systemName: "globe")
                     .icon(size: .small, color: .accent)
                 Text("View Source Recipe")
-                    .font(.callout)
-                    .bold()
+                    .emphasisedStyle(.callout)
             }
         }
         .accessibilityHint(Text(url.host() ?? url.absoluteString))
@@ -102,8 +99,7 @@ private struct RecipeSection: View {
         VStack(alignment: .leading, spacing: .xxSmall) {
             HStack(alignment: .firstTextBaseline, spacing: .xxSmall) {
                 Image(.chefHat)
-                    .icon(size: .small, color: .primary)
-                    .accessibilityHidden(true)
+                    .decorativeIcon(size: .small, color: .primary)
                 // One step above the section headers below it (callout), as the card's title,
                 // with the same small icon they use.
                 Text(title)
@@ -116,8 +112,7 @@ private struct RecipeSection: View {
                     Image(.forkKnife)
                         .icon(size: .small, color: .primary)
                     Text(card.yield.joined(separator: .dotSeparator))
-                        .font(.footnote)
-                        .bold()
+                        .emphasisedStyle(.footnote)
                         .foregroundStyle(.tint)
                 }
             }
@@ -136,8 +131,7 @@ private struct RecipeSection: View {
                 VStack(alignment: .leading, spacing: .xxxSmall) {
                     if let name = group.name {
                         Text(name)
-                            .font(.footnote)
-                            .bold()
+                            .emphasisedStyle(.footnote)
                             .foregroundStyle(.secondary)
                             .padding(.top, .xxSmall)
                     }
@@ -155,9 +149,7 @@ private struct RecipeSection: View {
 
             ForEach(card.ingredientNotes, id: \.self) { note in
                 Text(note)
-                    .font(.footnote)
-                    .italic()
-                    .foregroundStyle(.secondary)
+                    .noteStyle()
             }
         }
     }
@@ -169,8 +161,7 @@ private struct RecipeSection: View {
             ForEach(Array(card.steps.enumerated()), id: \.offset) { index, step in
                 HStack(alignment: .firstTextBaseline, spacing: .xSmall) {
                     Text("\(index + 1)")
-                        .font(.callout.monospacedDigit())
-                        .bold()
+                        .emphasisedStyle(.callout.monospacedDigit())
                         .foregroundStyle(.tint)
                         .accessibilityLabel("Step \(index + 1)")
                     stepText(step)
@@ -192,9 +183,7 @@ private struct RecipeSection: View {
             image
                 .icon(size: .small, color: .secondary)
             Text(text)
-                .font(.footnote)
-                .italic()
-                .foregroundStyle(.secondary)
+                .noteStyle()
         }
     }
 }

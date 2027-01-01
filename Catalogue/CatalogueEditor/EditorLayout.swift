@@ -21,6 +21,9 @@ enum EditorLayout {
     static let addSheetWidth: CGFloat = 420
     /// Wider than the add sheet: it lists file paths and blocking issues.
     static let exportSheetWidth: CGFloat = 520
+    /// The photo beside the text it must agree with.
+    static let reviewSheetSize = CGSize(width: 1040, height: 700)
+    static let reviewPhotoMaximumWidth: CGFloat = 560
     static let blockerListMaximumHeight: CGFloat = 240
     static let riskPickerWidth: CGFloat = 140
     static let monthButtonMinimumWidth: CGFloat = 26

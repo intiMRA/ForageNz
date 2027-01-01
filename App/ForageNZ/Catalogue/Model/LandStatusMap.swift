@@ -159,6 +159,14 @@ public nonisolated struct LandStatusMap: Sendable {
 
     // MARK: - Ground truth
 
+    /// A place whose land status is known, to check the map against.
+    public struct KnownPlace: Sendable {
+        public let name: String
+        public let latitude: Double
+        public let longitude: Double
+        public let expected: LandStatus
+    }
+
     /// Places whose status is not in doubt, mirroring the builder's own smoke test.
     ///
     /// The raster travels through Xcode's asset pipeline and ImageIO before anyone reads it,
@@ -168,13 +176,13 @@ public nonisolated struct LandStatusMap: Sendable {
     /// Every flag needs a point of its own. A check that only looks at `conservation` leaves
     /// `marineReserve` guarded by nothing, and the reserve bit is the one carrying the
     /// absolute prohibition.
-    public static let groundTruth: [(name: String, latitude: Double, longitude: Double, expected: LandStatus)] = [
-        ("Tongariro National Park", -39.2800, 175.5600, .conservation),
-        ("Fiordland National Park", -45.4000, 167.7000, .conservation),
-        ("Poor Knights Islands", -35.4667, 174.7333, .marineReserve),
-        ("Goat Island", -36.2686, 174.7967, [.conservation, .marineReserve]),
-        ("Wellington CBD", -41.2865, 174.7762, []),
-        ("Hamilton CBD", -37.7870, 175.2793, [])
+    public static let groundTruth: [KnownPlace] = [
+        KnownPlace(name: "Tongariro National Park", latitude: -39.2800, longitude: 175.5600, expected: .conservation),
+        KnownPlace(name: "Fiordland National Park", latitude: -45.4000, longitude: 167.7000, expected: .conservation),
+        KnownPlace(name: "Poor Knights Islands", latitude: -35.4667, longitude: 174.7333, expected: .marineReserve),
+        KnownPlace(name: "Goat Island", latitude: -36.2686, longitude: 174.7967, expected: [.conservation, .marineReserve]),
+        KnownPlace(name: "Wellington CBD", latitude: -41.2865, longitude: 174.7762, expected: []),
+        KnownPlace(name: "Hamilton CBD", latitude: -37.7870, longitude: 175.2793, expected: [])
     ]
 
     /// The first known place this map gets wrong, or `nil` if it gets them all right.

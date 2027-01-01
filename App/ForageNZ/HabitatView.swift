@@ -29,7 +29,7 @@ struct HabitatView: View {
     var arrangement: Arrangement = .grid
 
     private var names: String {
-        habitats.map { String(localized: $0.displayName) }.joined(separator: ", ")
+        habitats.map { String(localized: $0.displayName) }.joined(separator: .commaSeparator)
     }
 
     var body: some View {
@@ -45,8 +45,7 @@ struct HabitatView: View {
 
                 if includeName {
                     Text(names)
-                        .font(.caption2)
-                        .foregroundStyle(.secondary)
+                        .secondaryTextStyle(.caption2)
                         .fixedSize(horizontal: false, vertical: true)
                 }
             }

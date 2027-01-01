@@ -1218,3 +1218,14 @@ species whose pages name no in-scope use (*Agapanthus praecox*, *Alnus cordata*,
 - 17/12/2026: osier (*Salix viminalis*) built and shipped as `basket-willow` (basketry; PFAF's dye lead names no method and is not written) and pampas grass (*Cortaderia selloana*) as `common-pampas-grass` (paper), on the owner's word ('Pampas grass write, Osier write'); see docs/plans/new-species.md.
 - 17/12/2026, owner ('yeah remove anything that we wont add'): lead rows removed for species declined or cut in the candidates round (docs/plans/new-species.md, 17/12/2026): *Metrosideros perforata*, *Dodonaea viscosa*, *Acacia mearnsii*, *Coreopsis tinctoria*, *Salix fragilis*, *Arundo donax*, *Eleocharis sphacelata*, *Plagianthus regius*, *Furcraea foetida*, *Dracophyllum latifolium*, *Linum monogynum*, *Clematis vitalba*, *Vinca major*, *Elaeocarpus hookerianus*, *Tetrapanax papyrifer*, *Celmisia spectabilis*, *Entelea arborescens*, *Dipsacus fullonum*.
 - 17/12/2026, same instruction: mangemange (*Lygodium articulatum*, trap-making) and taramea (*Aciphylla squarrosa*, at risk) removed — both left out on the owner's word, 11/12/2026.
+
+Owner list 23/12/2026 (`nz_dye_and_ethnobotanical_additions_18.csv`, 18 names; names only used). **Written and shipped** (owner: 'once they are up
+to standard you can ship them'): goldenrod (new dye use, two cards), tānekaha and hīnau (fallen leaves), makomako (leaf prints, berries).
+**Not written, too thin:** tōtara (green prunings, soft peach after five days in the bath; grey then gentle brown in paru) and tawa (fallen berries: pinks,
+greys, purple, near-black on silk, changing with pH; fallen leaves: honey yellow, green in paru). Pirihira James is the only source for both and gives colours but
+not how the bath is made (heat, time, amounts). A second maker, or Joyce Lloyd's *Dyes from Plants of Australia and New Zealand* (1971), would settle them.
+**Nothing new:** nettle, wild carrot and dandelion (already say more). **No use, at risk in a region:** broadleaf (Endangered in Auckland,
+Naturally Uncommon in Northland), mountain flax (cleared 01/12). **No entry:** mangrove (Aston 1918 found virtually no tannin in the New Zealand
+tree), āwhato (tattoo pigment; one 1855 record of eating), kauri grass (berries for cheek colour, no method), Gastrodia sesamoides (Ngā Rauropi
+Whakaoranga: not recorded as eaten by Māori; Regionally Critical in Northland and Wellington), horned orchid (Declining in Auckland).
+**Owner's call:** white sun orchid (food recorded, Not Threatened, but eating it kills it). **Could be built:** field poppy (*Papaver rhoeas*).

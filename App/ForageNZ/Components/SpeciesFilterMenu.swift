@@ -92,8 +92,7 @@ struct OriginGuidance: View {
     var body: some View {
         if let origin {
             Text(origin.harvestGuidance)
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+                .secondaryTextStyle(.subheadline)
                 .accessibilityIdentifier("originHarvestGuidance")
         }
     }
@@ -110,9 +109,8 @@ struct SearchUnderstoodLine: View {
 
     var body: some View {
         if search.recognisesFacets || (isReading && !search.terms.isEmpty) {
-            Label(labels.joined(separator: " · "), systemImage: isReading ? "sparkle.magnifyingglass" : "text.magnifyingglass")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+            Label(labels.joined(separator: .dotSeparator), systemImage: isReading ? "sparkle.magnifyingglass" : "text.magnifyingglass")
+                .secondaryTextStyle(.subheadline)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .accessibilityIdentifier("searchUnderstood")
         }
@@ -123,8 +121,9 @@ struct SearchUnderstoodLine: View {
         let origins: [String] = ForageOrigin.allCases.filter(search.origins.contains).map { String(localized: $0.displayName) }
         let habitats: [String] = Habitat.allCases.filter(search.habitats.contains).map { String(localized: $0.shortLabel) }
         let months: [String] = ForageMonth.allCases.filter(search.months.contains).map(\.displayName)
+        let uses: [String] = UseKind.allCases.filter(search.uses.contains).map { String(localized: $0.displayName) }
         let words: [String] = isReading ? search.terms.map { "“\($0)”" } : []
-        return groups + origins + habitats + months + words
+        return groups + origins + habitats + months + uses + words
     }
 }
 

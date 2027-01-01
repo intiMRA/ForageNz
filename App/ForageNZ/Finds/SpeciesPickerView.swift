@@ -67,8 +67,7 @@ struct SpeciesPickerView: View {
                 Text(species.commonName)
                     .font(.headline)
                 Text(species.scientificName)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .secondaryTextStyle(.subheadline)
             }
             .padding(.bottom, .xxSmall)
             

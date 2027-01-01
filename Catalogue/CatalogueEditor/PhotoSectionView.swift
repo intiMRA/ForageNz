@@ -189,7 +189,7 @@ struct PhotoSectionView: View {
                 }
 
                 if !candidate.place.isEmpty || !candidate.observedOn.isEmpty {
-                    Text([candidate.place, candidate.observedOn].filter { !$0.isEmpty }.joined(separator: " · "))
+                    Text([candidate.place, candidate.observedOn].filter { !$0.isEmpty }.joined(separator: .dotSeparator))
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                 }
@@ -342,6 +342,12 @@ struct PhotoSectionView: View {
                         .font(.caption2)
                         .foregroundStyle(.secondary)
                 }
+
+                PhotoMarksEditor(
+                    species: species,
+                    photo: photo,
+                    onChange: onChange
+                )
             }
 
             Button {
@@ -410,7 +416,8 @@ struct PhotoSectionView: View {
             fileName: current.fileName,
             caption: caption ?? current.caption,
             credit: credit ?? current.credit,
-            sourceURL: sourceURL ?? current.sourceURL
+            sourceURL: sourceURL ?? current.sourceURL,
+            marks: current.marks
         )
         onChange(species.with(photos: next))
     }
@@ -466,6 +473,6 @@ struct PhotoSectionView: View {
         if added.count != species.photos.count {
             onChange(species.with(photos: added))
         }
-        importError = failures.isEmpty ? nil : failures.joined(separator: "\n")
+        importError = failures.isEmpty ? nil : failures.joined(separator: .newline)
     }
 }

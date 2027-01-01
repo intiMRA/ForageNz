@@ -19,12 +19,12 @@ public enum SpeciesIDGenerator {
             lines.append("    case \(caseName(for: id)) = \"\(id)\"")
         }
         lines.append("}")
-        return lines.joined(separator: "\n") + "\n"
+        return lines.joined(separator: .newline) + .newline
     }
 
     /// `death-cap` → `deathCap`; `red-pored-boletes` → `redPoredBoletes`.
     public static func caseName(for id: String) -> String {
-        let parts = id.split(separator: "-")
+        let parts = id.split(separator: .hyphen)
         guard let first = parts.first else { return id }
         let name = String(first) + parts.dropFirst().map { $0.prefix(1).uppercased() + $0.dropFirst() }.joined()
         return swiftKeywords.contains(name) ? "`\(name)`" : name

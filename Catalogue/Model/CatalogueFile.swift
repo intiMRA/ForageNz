@@ -30,7 +30,7 @@ public nonisolated enum CatalogueFile {
     public static func save(_ species: [ForageSpecies], to url: URL) throws(Failure) {
         do {
             let data = try encoder().encode(species)
-            try (data + Data("\n".utf8)).write(to: url, options: .atomic)
+            try (data + Data(String.newline.utf8)).write(to: url, options: .atomic)
         } catch {
             throw .unwritable(String(describing: error))
         }

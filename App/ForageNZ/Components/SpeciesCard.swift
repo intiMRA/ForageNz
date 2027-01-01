@@ -84,9 +84,7 @@ struct SpeciesCardTitle: View {
 
             if let scientificName {
                 Text(scientificName)
-                    .font(.caption)
-                    .italic()
-                    .foregroundStyle(.secondary)
+                    .noteStyle(.caption)
                     .padding(.bottom, .xSmall)
             }
         }

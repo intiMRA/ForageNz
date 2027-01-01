@@ -21,11 +21,15 @@ final class FindsMapViewModel {
         static let newZealandSpan = 14.0
         /// Degrees: a few hundred metres, close enough to place a find by eye.
         static let placementSpan = 0.01
+        /// Degrees: wider than this and the cross covers kilometres, so placing zooms in first.
+        static let widestPlacementSpan = 0.05
     }
 
     var position = MapCameraPosition.region(.newZealand)
     /// The middle of the map, where the placement cross sits and a new find is saved.
     var centre = Coordinate(CLLocationCoordinate2D.newZealandCentre)
+    /// How many degrees of latitude the map shows, so placing knows whether to zoom in.
+    var latitudeSpan = FindsMapDefaults.newZealandSpan
     var selectedFindID: FindSnapshot.ID?
     var showsSpeciesPicker = false
     /// The search field and filter menu, shared by the map and the list.
@@ -48,11 +52,21 @@ final class FindsMapViewModel {
         position = .region(MKCoordinateRegion(around: coordinate))
     }
 
+    func cameraHasChanged(region: MKCoordinateRegion) {
+        centre = Coordinate(region.center)
+        latitudeSpan = region.span.latitudeDelta
+    }
+
+    /// Puts the cross up, zooming in first when the map is too wide to place a find by eye.
     func startPlacing(_ species: SpeciesID? = nil) {
         showsList = false
         selectedFindID = nil
         isPlacing = true
         placingSpecies = species
+        if latitudeSpan > FindsMapDefaults.widestPlacementSpan {
+            positionHasChanged(coordinate: centre)
+            latitudeSpan = FindsMapDefaults.placementSpan
+        }
     }
 
     func cancelPlacing() {

@@ -40,3 +40,6 @@ __pycache__/
 .venv-bakeoff/
 .bakeoff-cache/
 .identifier-build/
+
+# The part-tag review page and its photo copies, made on demand.
+.part-review/

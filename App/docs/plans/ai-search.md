@@ -1,7 +1,8 @@
 # Plan: search the field guide in plain words
 
-**Status:** built 25/11/2026, uncommitted. A, B and C approved by the owner 25/11; waiting on a
-run on an iPhone, since the on-device model does not run in the simulator.
+**Status:** built 25/11/2026 and committed (`Catalogue/PlainWordsSearch.swift`), shipped in 1.2.
+A, B and C approved by the owner 25/11. Still to try on an iPhone: the on-device model does not
+run in the simulator.
 
 **History.** Written 16/10/2026 as "Siri, Spotlight and an on-device model for search", to come
 last. Started early on 25/11 ("implement this"); Siri, Spotlight and Shortcuts intents were built,
@@ -40,12 +41,16 @@ person wrote. On-device only: no Private Cloud Compute, no network.
 **Word search, no model** (`ForageNZ/Catalogue/SpeciesSearch.swift`, every species screen):
 
 - Folds macrons, case, hyphens and punctuation: `kanuka` finds kānuka.
-- Names, then summary, then identification and habitat text, at the start of a word; a word inside
-  a name ranks last ("cress" finds watercress). Every word must match; filler words do not count.
+- Names, then summary, then identification and habitat text, at the start of a word; a word that
+  ends a name ranks last ("cress" finds watercress). Every word must match; filler words do not count.
 - The guide's own labels act as filters: group ("fungi", "berries"), origin ("native" includes
   endemic, "weed"), habitat ("coast", "bush", "wetland", "waste ground"), month ("March", "mar"),
-  "in season". A test fails any filter word no label carries. An entry named by the whole query is
-  always found ("bush lawyer" is not read as forest).
+  "in season", non-food use ("dye", "weaving", "craft", "cosmetics"). A test fails any label word
+  no label carries. An entry named by the whole query is always found ("bush lawyer" is not read
+  as forest).
+- A dish ("jam", "soup", "balm") is also looked for in recipe titles. Only the words in
+  `Vocabulary.dishes`: a title also names what else goes in, so "garlic" there would find every
+  plant fried with garlic.
 - The line under the search box says which words became filters.
 
 **Plain words, on the device** (`ForageNZ/Catalogue/PlainWordsSearch.swift`, Field guide tab):
@@ -70,7 +75,7 @@ person wrote. On-device only: no Private Cloud Compute, no network.
 
 Each was drafted from the catalogue's own words and approved on 25/11/2026.
 
-### A. Search synonyms — approved by the owner 25/11/2026 ("A yeah do it"); in `SpeciesSearch.Vocabulary.habitatSynonyms`
+### A. Search synonyms — approved by the owner 25/11/2026 ("A yeah do it"); in `SpeciesSearch.Vocabulary.synonyms`
 
 The words `Tools/classify_habitats.py` already reads as each habitat when it classifies the
 catalogue's prose — the guide's own mapping, not a new one. Plurals match too ("streams").
@@ -87,7 +92,33 @@ catalogue's prose — the guide's own mapping, not a new one. Plurals match too 
 | Disturbed | roadside, verge, wayside, wasteland, railway, rubbish, vacant, abandoned, derelict, fallow, trackside, car park, pavement, kerb |
 
 Left out on purpose: "mānuka"/"kānuka" (the classifier reads them as shrubland, but as a search
-word they are species names), "sea" (ambiguous without the classifier's context rules).
+word they are species names). "sea" and "ocean" are Coast words
+too: a name such as "sea rocket" is still found whole.
+
+### D. More search words — asked for by the owner 22/12/2026 ("add more synonyms etc if needed"); in `SpeciesSearch.Vocabulary.synonyms`
+
+Added after running about 120 likely queries over the catalogue. The old table A words are unchanged.
+
+| Reads as | Search words |
+|---|---|
+| Fungi | mushroom, fungus, toadstool |
+| Seaweed | algae |
+| Herbs & flavour | spice, seasoning |
+| Native and endemic | indigenous |
+| Introduced and weed / pest | non-native, exotic, naturalised ("non-native" used to show native species) |
+| Weed / pest | invasive, noxious |
+| Dye | dyeing, natural dye |
+| Fibre & weaving | fiber, cordage, rope, basket, basketry |
+| Cosmetics | skincare, skin care (used to mean the Useful plants group, as "craft" did) |
+| This month | now, right now, ripe now, this month |
+| Season | summer (Dec–Feb), autumn (Mar–May), winter (Jun–Aug), spring (Sep–Nov) |
+| Coast | foreshore, salt marsh, reef |
+| Grassland | pastureland, sports field |
+| Wetland | swampy, boggy, marshy, riverbed, riverside, wet ground |
+| Disturbed | footpath |
+
+Left out on purpose: "poisonous", "toxic", "edible" (they search the text; a filter would be a
+safety claim), "field" (mostly names), "vegetable" (roots are not in Greens).
 
 ### B. The model's habitat wording — approved as written by the owner 25/11/2026 ("B yeah do it")
 

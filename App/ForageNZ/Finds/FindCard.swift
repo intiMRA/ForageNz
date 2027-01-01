@@ -59,8 +59,7 @@ struct FindCard: View {
 
     private var foundDate: some View {
         Text("Found \(pin.foundAt.formatted(date: .numeric, time: .omitted))")
-            .font(.caption2)
-            .foregroundStyle(.secondary)
+            .secondaryTextStyle(.caption2)
     }
 
     private func deleteButton(@ViewBuilder icon: () -> some View) -> some View {

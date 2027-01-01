@@ -18,9 +18,19 @@ extension DependencyValues {
         set { self[SpeciesRepositoryKey.self] = newValue }
     }
 
+    var semanticSearchRepository: any SemanticSearchRepository {
+        get { self[SemanticSearchRepositoryKey.self] }
+        set { self[SemanticSearchRepositoryKey.self] = newValue }
+    }
+
     var landStatusRepository: any LandStatusRepository {
         get { self[LandStatusRepositoryKey.self] }
         set { self[LandStatusRepositoryKey.self] = newValue }
+    }
+
+    var cameraAccess: any CameraAccessProvider {
+        get { self[CameraAccessKey.self] }
+        set { self[CameraAccessKey.self] = newValue }
     }
 
     var locationProvider: any LocationProvider {
@@ -55,11 +65,24 @@ extension DependencyValues {
 }
 
 private enum SpeciesRepositoryKey: DependencyKey {
-    static let liveValue: any SpeciesRepository = BundledSpeciesRepository()
+    static let liveValue: any SpeciesRepository = {
+        #if DEBUG
+        if PartPhotoUITestStub.isActive { return PartPhotoStubRepository() }
+        #endif
+        return BundledSpeciesRepository()
+    }()
+}
+
+private enum SemanticSearchRepositoryKey: DependencyKey {
+    static let liveValue: any SemanticSearchRepository = BundledSemanticSearchRepository()
 }
 
 private enum LandStatusRepositoryKey: DependencyKey {
     static let liveValue: any LandStatusRepository = BundledLandStatusRepository()
+}
+
+private enum CameraAccessKey: DependencyKey {
+    static let liveValue: any CameraAccessProvider = DeviceCameraAccessProvider()
 }
 
 private enum LocationProviderKey: DependencyKey {

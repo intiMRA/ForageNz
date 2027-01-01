@@ -102,9 +102,9 @@ struct SearchReading {
     /// The reading as a search. Words the query does not contain are dropped, which is what
     /// keeps model-made text off the screen: the search line echoes these words back.
     func search(keepingWordsFrom query: String) -> SpeciesSearch {
-        let typed = Set(SpeciesSearch.fold(query).split(separator: " ").map(String.init))
+        let typed = Set(SpeciesSearch.fold(query).split(separator: .space).map(String.init))
         var kept: [String] = []
-        for word in words.flatMap({ SpeciesSearch.fold($0).split(separator: " ").map(String.init) })
+        for word in words.flatMap({ SpeciesSearch.fold($0).split(separator: .space).map(String.init) })
         where typed.contains(word) && !SpeciesSearch.Vocabulary.filler.contains(word) && !kept.contains(word) {
             kept.append(word)
         }

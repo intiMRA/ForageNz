@@ -260,7 +260,13 @@ def test_top_up_skips_the_observations_already_kept() -> None:
     assert already_used_observations(entry) == {"https://www.inaturalist.org/observations/1"}
 
 
-def test_staging_numbering_continues_past_what_is_already_there(tmp_path: Path) -> None:
+def test_staging_numbering_continues_past_what_is_already_there(
+    tmp_path: Path, monkeypatch: Any
+) -> None:
+    import fetch_catalogue_photos as fetcher
+
+    # Not the real photos: the guide's own pūhā numbers grow.
+    monkeypatch.setattr(fetcher, "PHOTO_DIRECTORY", tmp_path / "Photos")
     directory = tmp_path / "puha"
     directory.mkdir()
     (directory / "puha-1.heic").write_bytes(b"")

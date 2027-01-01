@@ -37,8 +37,7 @@ struct AssociationCardView: View {
                 )
 
                 Text(model.note)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .secondaryTextStyle(.subheadline)
             }
             .padding(.bottom, .xxSmall)
 

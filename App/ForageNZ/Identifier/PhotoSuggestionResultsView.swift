@@ -36,8 +36,7 @@ struct PhotoSuggestionResultsView: View {
 
                     Button(action: onTryOtherPhotos) {
                         Text("Try other photos")
-                            .frame(minHeight: Layout.minimumTapHeight)
-                            .contentShape(.rect)
+                            .tapTarget()
                     }
                         .accessibilityIdentifier("photoSuggestion.tryAgain")
                 }
@@ -57,8 +56,7 @@ struct PhotoSuggestionResultsView: View {
             CautionLevel.careRequired.image
                 .icon(size: .small, color: CautionLevel.careRequired.color)
             Text(PhotoSuggestionCopy.resultsBanner)
-                .font(.footnote)
-                .bold()
+                .emphasisedStyle(.footnote)
         }
         .padding(.all, .xSmall)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -72,8 +70,7 @@ struct PhotoSuggestionResultsView: View {
             DangerLine(text: PhotoSuggestionCopy.lookalikePairWarning, identifier: "photoSuggestion.lookalikePairs")
             ForEach(model.lookalikePairs) { pair in
                 Text("\(pair.first) and \(pair.second)")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .secondaryTextStyle(.footnote)
             }
         }
     }
@@ -83,12 +80,10 @@ struct PhotoSuggestionResultsView: View {
             Text(PhotoSuggestionCopy.noConfidentMatch)
                 .font(.headline)
             Text(PhotoSuggestionCopy.noConfidentMatchAdvice)
-                .font(.callout)
-                .foregroundStyle(.secondary)
+                .secondaryTextStyle(.callout)
             Button(action: onClose) {
                 Text("Back to the guide")
-                    .frame(minHeight: Layout.minimumTapHeight)
-                    .contentShape(.rect)
+                    .tapTarget()
             }
         }
         .accessibilityIdentifier("photoSuggestion.noMatch")
@@ -114,8 +109,7 @@ private struct DangerLine: View {
             CautionLevel.doNotEat.image
                 .icon(size: .small, color: CautionLevel.doNotEat.color)
             Text(text)
-                .font(.footnote)
-                .bold()
+                .emphasisedStyle(.footnote)
                 .foregroundStyle(CautionLevel.doNotEat.color)
         }
         .accessibilityElement(children: .combine)
@@ -151,9 +145,7 @@ private struct PhotoSuggestionRow: View {
                     }
                     if model.isOutOfSeason {
                         Text(PhotoSuggestionCopy.outOfSeason)
-                            .font(.footnote)
-                            .italic()
-                            .foregroundStyle(.secondary)
+                            .noteStyle()
                             .accessibilityIdentifier("\(model.accessibilityIdentifier).outOfSeason")
                     }
                     Spacer()

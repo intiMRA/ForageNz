@@ -26,6 +26,10 @@ Pairs the associations plan already declined are left out of the page (owner 23/
 counted in a chip, and so are the hosts of a fungus declined with every tree.
 Host plants with no wild New Zealand presence (``NOT_IN_NZ_HOSTS``) are dropped from the leads.
 
+Once photos carry part tags the report has a *Part photos* section (``part_photos.py``). Refresh
+what it reads first: ``swift run catalogue-tool --part-gaps docs/part-photo-gaps.json`` and
+``Tools/fetch_photo_months.py``.
+
     python3 Tools/catalogue_report.py [--out docs/catalogue.html] [--leads docs/association-leads.json]
 """
 
@@ -40,6 +44,7 @@ import re
 import urllib.parse
 from typing import Any
 
+import part_photos
 from classify_habitats import evidence
 from use_leads import KIND_ORDER, PLAN, planned_kinds
 from use_leads import parse as parse_use_leads
@@ -47,6 +52,8 @@ from use_leads import parse as parse_use_leads
 REPO = pathlib.Path(__file__).resolve().parent.parent
 SPECIES = REPO / "Data" / "species.json"
 LEADS = REPO / "docs" / "association-leads.json"
+PART_GAPS = REPO / "docs" / "part-photo-gaps.json"
+PHOTO_MONTHS = REPO / "docs" / "photo-months.json"
 NEW_SPECIES_PLAN = REPO / "docs" / "plans" / "new-species.md"
 
 Entry = dict[str, Any]
@@ -1614,7 +1621,10 @@ def render(
     use_leads: dict[str, list[dict[str, Any]]] | None = None,
     recipe_required: list[dict[str, str]] | None = None,
     new_candidates: list[dict[str, str]] | None = None,
+    part_gaps: list[dict[str, str]] | None = None,
+    photo_months: dict[str, int] | None = None,
 ) -> str:
+    parts = part_photos.render(entries, GROUPS, part_gaps or [], photo_months or {}, MONTHS)
     filed = file_by_group(entries)
     uses = use_batches(entries, use_leads or {})
     new_drafts = new_draft_batches(entries)
@@ -1660,6 +1670,8 @@ def render(
     absence = absence_corrections(entries)
     if absence:
         out.append('<a href="#absence">Not in NZ, corrected</a>')
+    if parts:
+        out.append('<a href="#part-photos">Part photos</a>')
     for key, label in GROUPS:
         count = sum(1 for e in entries if e["group"] == key)
         out.append(f'<a href="#{key}">{esc(label)} · {count}</a>')
@@ -1676,6 +1688,7 @@ def render(
         out.extend(render_recipe_required(recipe_required, {e["id"]: e["commonName"] for e in entries}))
     if absence:
         out.extend(render_absence(absence))
+    out.extend(parts)
 
     for key, label in GROUPS:
         group = filed[key]
@@ -1730,7 +1743,19 @@ def main() -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
     plan_text = PLAN.read_text()
     candidates = parse_new_candidates(NEW_SPECIES_PLAN.read_text()) if NEW_SPECIES_PLAN.exists() else []
-    out.write_text(render(entries, leads, parse_use_leads(plan_text), parse_recipe_required(plan_text), candidates))
+    part_gaps = json.loads(PART_GAPS.read_text()) if PART_GAPS.exists() else None
+    photo_months = json.loads(PHOTO_MONTHS.read_text()) if PHOTO_MONTHS.exists() else None
+    out.write_text(
+        render(
+            entries,
+            leads,
+            parse_use_leads(plan_text),
+            parse_recipe_required(plan_text),
+            candidates,
+            part_gaps,
+            photo_months,
+        )
+    )
     print(f"{len(entries)} entries → {out}")
 
 

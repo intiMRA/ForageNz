@@ -32,6 +32,54 @@ struct TextLinkTests {
         #expect(linked == "https://www.yates.co.nz/problem-solver/weeds/oxalis/")
     }
 
+    @Test("A colon after an address ends the sentence, not the address")
+    func trailingColonIsLeftOut() throws {
+        let source = "Useful Temperate Plants, https://temperate.theferns.info/plant/Cucurbita+pepo: fruit and seeds"
+        let (linked, url) = try #require(Self.links(in: AttributedString(linkingWebAddressesIn: source)).first)
+
+        #expect(linked == "https://temperate.theferns.info/plant/Cucurbita+pepo")
+        #expect(url.absoluteString == linked)
+    }
+
+    @Test("A placeholder in an address is not linked, and the address is not encoded twice")
+    func placeholderIsLeftOut() throws {
+        let specimen = "Allan Herbarium, https://scd.landcareresearch.co.nz/Specimen/CHR%20<number>"
+        let (linkedSpecimen, specimenURL) = try #require(Self.links(in: AttributedString(linkingWebAddressesIn: specimen)).first)
+        #expect(linkedSpecimen == "https://scd.landcareresearch.co.nz/Specimen/CHR%20")
+        #expect(specimenURL.absoluteString == "https://scd.landcareresearch.co.nz/Specimen/CHR%20")
+
+        let species = "NZPCN, https://www.nzpcn.org.nz/flora/species/<name>/"
+        let (linkedSpecies, _) = try #require(Self.links(in: AttributedString(linkingWebAddressesIn: species)).first)
+        #expect(linkedSpecies == "https://www.nzpcn.org.nz/flora/species/")
+    }
+
+    @Test("A long percent-encoded address is linked whole")
+    func longEncodedAddressIsWhole() throws {
+        let address = "https://kyoto-nonohana.jp/school/%E6%9D%89%E3%81%A7%E6%9F%93%E3%82%81%E3%82%8B%EF%BD%9E%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E9%A4%8A%E6%88%90%E8%AC%9B%E5%BA%A7/"
+        let source = "Kyoto Nonohana, \(address), retrieved 03/12/2026"
+        let (linked, url) = try #require(Self.links(in: AttributedString(linkingWebAddressesIn: source)).first)
+
+        #expect(linked == address)
+        #expect(url.absoluteString == address)
+    }
+
+    @Test("A bare domain is linked as http, with its closing bracket left out")
+    func bareDomainInBrackets() throws {
+        let source = "Plants For A Future (pfaf.org), retrieved 01/12/2026"
+        let (linked, url) = try #require(Self.links(in: AttributedString(linkingWebAddressesIn: source)).first)
+
+        #expect(linked == "pfaf.org")
+        #expect(url.absoluteString == "http://pfaf.org")
+    }
+
+    @Test("A bare domain followed by a possessive links the domain only")
+    func bareDomainPossessive() throws {
+        let source = "Garden.org, garden.org's plant database"
+        let links = Self.links(in: AttributedString(linkingWebAddressesIn: source))
+
+        #expect(links.map(\.0) == ["Garden.org", "garden.org"])
+    }
+
     @Test("Every address in a line is linked")
     func linksEveryAddress() {
         let source = "Te Aka, https://maoridictionary.co.nz/search?keywords=karamu; NZPCN, https://www.nzpcn.org.nz/flora/species/coprosma-robusta/"

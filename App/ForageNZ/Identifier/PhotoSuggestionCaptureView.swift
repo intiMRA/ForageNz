@@ -11,6 +11,8 @@ struct PhotoSuggestionCaptureView: View {
 
     @State private var pickerItems: [PhotosPickerItem] = []
     @State private var showsCamera = false
+    /// Why the camera could not open, for the alert; `nil` when there is nothing to say.
+    @State private var blockedCamera: CameraAccess?
 
     var body: some View {
         ScrollView {
@@ -34,8 +36,7 @@ struct PhotoSuggestionCaptureView: View {
 
                 if let message {
                     Text(message)
-                        .font(.callout)
-                        .foregroundStyle(.secondary)
+                        .secondaryTextStyle(.callout)
                         .accessibilityIdentifier("photoSuggestion.photoMessage")
                 }
 
@@ -63,13 +64,33 @@ struct PhotoSuggestionCaptureView: View {
             }
             .ignoresSafeArea()
         }
+        .alert(
+            "Camera unavailable",
+            isPresented: Binding(get: { blockedCamera != nil }, set: { if !$0 { blockedCamera = nil } }),
+            presenting: blockedCamera
+        ) { access in
+            if access == .off {
+                OpenSettingsButton()
+            }
+            Button("OK", role: .cancel) {}
+        } message: { access in
+            Text(access == .off ? PhotoSuggestionCopy.cameraOff : PhotoSuggestionCopy.cameraRestricted)
+        }
+    }
+
+    private func openCamera() async {
+        let access = await suggestions.cameraAccess()
+        switch access {
+        case .granted: showsCamera = true
+        case .off, .restricted: blockedCamera = access
+        }
     }
 
     private var addButtons: some View {
         HStack(spacing: .small) {
             if CameraCapture.isAvailable {
                 Button {
-                    showsCamera = true
+                    Task { await openCamera() }
                 } label: {
                     Label("Take a photo", systemImage: "camera")
                         .frame(minHeight: Layout.minimumTapHeight)
